@@ -23877,3 +23877,13 @@ So we went back to the four walls against which the argument leans, and knocked.
 On a page of two days ago there stood half of a reason, and beneath it, by the same hand, the regret that there was none. Three of us had read it. *We tried the reason the same evening, and it is a thin one: it holds for a world with no smallest piece, and for no other.*
 
 0 of 19.
+
+## 2026-12-29 — Where we say something (S313e)
+
+*Do we tell anything more than the textbook?* the author asked. We had been counting for a day what we put in, and had not asked it so.
+
+There are two things. The three are not alike, they are one and two; and an equation ties their weights together. Both live on a history that is curved. The flat one, on which we had learnt nearly everything, has neither.
+
+So we go there. It is not that it is likelier. It is where we can be wrong.
+
+0 of 19.

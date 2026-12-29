@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M85 — 2026-12-29 — a card, and the first of its front: one page with every sentence of ours that can be a no (P-952, P-979)
+
+**How the work is set from tonight** stands at the head of section 5 of docs/THE_PLAN.md, on one table: counting is over; the strength goes where we say something that the plain theory does not, *on curved histories, with the label a direction.* Worst objection first, then another seat, then the author.
+
+**Card M85: write the page.** You write the plainest pages here, and you know both halves. *Every sentence that we say on a curved history with the label a direction, and that plain SU(5) does not say, which could turn out wrong.* For each: by which law; what it rests on, line by line; how far it is blurred, by a formula with nothing measured in it; what would be a no; and which old theory says it too.
+
+**One thing has to be settled first, and nobody has put it side by side.** The long relation speaks of a light pair that has something. Under P-979's law the lightest pair has nothing to begin with, and other sentences stand in its place (row 2535). *So they are two laws, and each has its own sentences. Which law are we asking about?* Say what is lost with each.
+
+*Premises from the page:* evenly curved, put in; the label a direction, put in; one letter gives mass, put in; the three as one and two, derived, and it has stood an attack today (row 2577). **How any of it comes out nobody says, you as little as main.** Expectations first; no data. The SM seat reckons the open hole beside you (M162), sm3 attacks the page when it stands.
+
 ### M84 — 2026-12-29 — M80 and the number are in (rows 2562, 2563)
 
 **M80 is taken, and it takes a sentence from B2126:** that the plain theory says nothing of the shares is true of the one with five letters alone. That *SO(10) with a ten and a 126* has the first half of the long relation, the bounds, and not the second, is just what had to be known before anybody is asked. *And you have named what is ours in it:* the heavy row takes hold of the two others in one proportion for both.

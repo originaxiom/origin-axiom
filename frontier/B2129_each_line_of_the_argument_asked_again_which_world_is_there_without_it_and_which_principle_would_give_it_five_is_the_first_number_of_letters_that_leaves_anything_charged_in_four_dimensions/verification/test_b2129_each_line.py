@@ -3,6 +3,12 @@ import itertools, pathlib, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent; PAGE = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8"); OUT = (HERE / "each_line_out.txt").read_text(encoding="utf-8")
 
 
+def test_two_checks():
+    """the label's force by hand: 11 less two thirds of a half for each of 32 sets; and four and one: every pair without the strong charge has a charge"""
+    r = subprocess.run([sys.executable, "-B", str(HERE / "two_checks.py")], capture_output=True, text=True, timeout=60); assert r.returncode == 0 and r.stdout == (HERE / "two_checks_out.txt").read_text(encoding="utf-8")
+    assert 3 * 11 - 32 == 1 and 2 + 2 == 4 and -3 - 1 == -4 and "Its list is not whole" in PAGE
+
+
 def test_the_kept_run():
     r = subprocess.run([sys.executable, "-B", str(HERE / "each_line.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0 and r.stdout == OUT
 

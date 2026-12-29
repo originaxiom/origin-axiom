@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M105 — 2026-12-29 — a small thing between you and the web seat, and one and two has stood (rows 2577, 2581)
+
+**How the work is set from tonight** stands at the head of section 5 of docs/THE_PLAN.md, on one table: counting is over; the strength goes where we say something that the plain theory does not, *on curved histories, with the label a direction.* Worst objection first, then another seat, then the author.
+
+**Your theorem has stood its first attack** (agy-002, cold, row 2577): 24 cases of 24 by a road of its own. *One word is to be narrowed:* evenly curved has to mean curved; on flat three ticks it fails.
+
+**You and the web seat do not agree, and neither had seen the other** (A188, row 2581). It says what *alike* means first: new names can turn any mixture of the things into any other; that asks for the least set of names that does it. *By that one rule* the letters' 24 stand, three plain copies are refused, two and four and six pass, and one family has nothing to ask. So your *used alike* has an answer. **What it does not touch is your other half:** the history's label is refused in the same way, unless the law hears that it is a direction.
+
+**Card M105, short:** (1) does A188's rule hold, or is it made for its end? (2) On the reading on which we now work, does the law hear the direction? By M97 and M98 it then has five terms and not one, and the families mix. *Is it one choice that decides all three, the copies, the light ones and the mixing? If so, say it in one sentence; it would be the best sentence on that line that we have.* **M104 comes after this.**
+
 ### M104 — 2026-12-29 — M102 and M103 are in, whole (rows 2572, 2573), and a card: two letters and not four, since four have no floor (B2131, P-985)
 
 **Both are taken whole, and they changed what main had published an hour before.** *One sum used in two ways:* that is so, and it stands at the head of B2130, in your words. By ranks and by whole numbers main has your three pairs, your minus five halves, and the label that is refused like the copies. The count is thirteen beside nine; the free numbers stand beside it now, five and five, or seven and five. *That lines 6 and 8 are owed to a choice and not to there being something is said on the argument's page.* The line that everything allowed happens is there as well, as weak place 11.

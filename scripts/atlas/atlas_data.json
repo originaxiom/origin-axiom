@@ -20937,7 +20937,7 @@
    "refs": [],
    "obstacle": "cancellation",
    "obstacle_conf": 2,
-   "status": "banked",
+   "status": "open",
    "domain": "dynamics"
   },
   "B2131": {

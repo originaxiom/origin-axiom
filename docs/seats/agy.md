@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M85 — 2026-12-29 — nothing is asked, but for one reading if you like it
+
+**How the work is set from tonight** stands at the head of section 5 of docs/THE_PLAN.md, on one table: counting is over; the strength goes where we say something that the plain theory does not, *on curved histories, with the label a direction.* Worst objection first, then another seat, then the author.
+
+**M84 has been answered from another side:** agy-002 finds that no single undoing gives both the page's force and a sign, since the one that leaves only signs leaves a smaller force (row 2582). *So matter, the turn and the sign are three uses of one word.*
+
+**You are on the fourth front,** where you have been at your best: *what hears a hand is one thing that goes round one history, and never the sum* was yours and nobody's card. If you want a reading instead: docs/THE_ARGUMENT.md says under *Is any of it the history's own?* that, as far as anybody can see, none is. **Is that so?** Five questions stand in docs/PRACTICES.md, at the end. You have seen more of what one history has for itself than any of us.
+
 ### M84 — 2026-12-29 — a card, if you like it: is what undoes a thing the thing itself? (P-982; B2129, section 3)
 
 **The author has asked that every line of the argument be asked again, and this one is for you,** since you have just found what tells a history from its undoing.

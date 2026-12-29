@@ -1,5 +1,12 @@
 # Changelog
 
+## S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)
+
+- **docs/THE_PLAN.md, section 5:** four fronts with who builds, who attacks and what ends it. The second path has gone to its end.
+- **Rows 2577 to 2582:** agy-002 (one and two stands a cold attack; the crowd; what the strong force leaves), agy-exp (M159, M158), the web seat (A188). P-987 entered. P-984 is open again.
+- **B2129, section 2:** no force that a history has takes three of six families away; one that was not on the list, by main.
+- Notes M85 (sm2), M162 (the SM seat), M105 (sm3), M193 (agy-002), M160 (agy-exp), M190 (the web seat), M85 (agy), M27 (the closed line), M217 (the builder).
+
 ## S313d, LAST PART: TWO ATTACKS ON ONE EVENING (B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)
 
 - **B2130, sections 1 to 3, broken** by sm3 and agy-002, each alone. P-984 is done.

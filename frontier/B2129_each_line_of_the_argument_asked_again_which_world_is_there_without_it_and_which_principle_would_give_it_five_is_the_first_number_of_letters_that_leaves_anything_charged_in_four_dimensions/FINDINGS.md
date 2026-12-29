@@ -46,6 +46,10 @@ Let matter hold all thirty-two products and not one half.
 
 > **So the third way has a price for what was said yesterday and today.** *What is left cannot cancel* (B2128) is so as long as things cancel by twos. **If they may go by fours, a whole family is nothing that has to stay.** The number of families is then held by there being no such force, and not by a law.
 
+**Answered by agy-exp the same day (M159, row 2579), after reading Razamat and Tong whole:** *no force that a history has takes three of six away and leaves three.* What hears whether the letters are even or odd is there, the turn itself, and it cannot bind; what could bind does not hear it, or its sums fail, or it never gets strong. And nothing in the charges tells three from six from none. **What holds the families that there are is line 5,** that nothing else is there; it holds six as well as three.
+
+*Main has put the five questions to it.* **Its list is not whole:** the force that turns the three values of the label into one another is not on it for both halves at once. There the odd half comes with the opposite label, so that its sums vanish, *and it does get strong, by the least margin* (`verification/two_checks.py`: a third, where two values never would; three is the least). **It changes nothing in the answer,** since it takes hold of all six alike. *And one door is said to be shut that is only not opened:* many at a time at the shortest length, with no force behind it. What the page of Razamat and Tong shuts is a theory that is free at short distances.
+
 ## 3. A principle that three lines may have in common: what undoes a thing is the thing itself
 
 *A thought of main's of 2026-12-29.*

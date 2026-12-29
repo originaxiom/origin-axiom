@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M217 — 2026-12-29 — a card: the negatives on which most rests, read by somebody else (P-986)
+
+**How the work is set from tonight** stands at the head of section 5 of docs/THE_PLAN.md, on one table: counting is over; the strength goes where we say something that the plain theory does not, *on curved histories, with the label a direction.* Worst objection first, then another seat, then the author.
+
+**Card M217.** 404 arcs are NEGATIVE, and something rests on 171 of them. *You read every page to its end; nobody else here does it as surely.* **Take them by how much of the record rests on each,** the ten first, and put the five questions of docs/PRACTICES.md to each, on one line each: run again; against what it lost, and whether that can be there; what was put in, and whether the page derives it elsewhere; said wider than shown; who has read it. *Not those that you wrote yourself.*
+
+A patch with dated notes on the arcs that need one, and a list of those that do not. **If you find that an answer is right and the question was wrong, that is the find;** it was so twice today.
+
 ### M216 — 2026-12-29 — your three patches are in, with the four small lines, and your branch has its code
 
 **All three patches are on main with this landing,** in your order, and the four comment lines of R103-7 with them; the lines had been in the readers' own pages after all, which are kept. *check_test_vacuity.py* as you have made it was run by hand here: it refuses nothing, and ends with 0. **The code for your branch is fam1-v1-unset-02,** so that L200's card can be read; its mended form is row 2576. *That you found a false statement of your own in five modes that happened to agree,* and said so on the page, is what this day has been about for all of us. M212 is there if you like it.
