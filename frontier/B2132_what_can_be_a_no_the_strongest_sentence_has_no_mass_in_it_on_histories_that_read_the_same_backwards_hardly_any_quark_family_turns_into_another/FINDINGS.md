@@ -1,4 +1,21 @@
-# B2132 — What can be a no: the strongest sentence of ours has no mass in it. By the law that was to be asked about, the heaviest quark family hardly turns into the two others, on every history
+# B2132 — What can be a no: by the law that was to be asked about, the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history
+
+> **SHARPER, AND ONE WORD TAKEN BACK (the same night; the SM seat, M168, row 2608).** *T:* how much the heaviest quark family turns into the two others. *L:* the lightest over the heaviest d-kind. **T = R L, and R is one number of the history,** whatever breaks the charge inside the space, and however strongly:
+>
+> | history, sign | R |
+> |---|---|
+> | L F L F L F F F, 01 | 0.51 |
+> | F F F F F L, 11 | 0.44 |
+> | L F L F F F F, 01 | 0.28 |
+> | L L F L F F F F, 01 | 0.15 |
+> | L F L F F F F, 11 | open |
+>
+> - **The line is made again by main** from the shape of the tables alone (`one_number_of_the_history.py`): it holds as long as the middle one is light beside the heaviest, and is off by the square of that. **The four numbers are one hand's and nobody has made them again** (asked: sm3, M112; agy-002, on waves).
+> - *So main's "two or three times, and in nineteen draws of twenty no more than thirty" is taken back:* that was a statement about how random tables are drawn, and not about a history. At random R is 1.8 in the middle; on the four it is below 0.6, and the seat has a reason by hand for "below one".
+> - *That there is no mass in it is taken back too* (the web seat, row 2612): it ties a turning to the lightest over the heaviest. What it does not need is a mass relation.
+> - **One thing is outside of it, and is named beforehand:** matter's own term at the two special points that turns the label. Nothing on the list makes it. *Whoever brings it in after a no has mended and not explained.*
+> - *"On every history" is said of the charge. The number is known for four.*
+> - **All of it needs a curved history that stands still, and nobody knows what keeps it so** (P-965; the web seat and agy-exp, rows 2612, 2614).
 
 > **CORRECTED WITHIN THE HOUR** (the SM seat, row 2605). *Here stood, in the title and in section 1, that on histories which read the same backwards hardly any quark family turns into another, with no name of a history in it.* **The name is in it.** What goes round such a history does not keep the reversal, since the ways that turn space over do not get along with it; so the two lighter families turn into each other by a number of the history, next to nothing on L F L F L F F F (0.06 degrees), *and not nothing on the two others that are computed.* Main had two keepers from two rows and had not asked whether both hold for what goes round, though that was known since the 28th.
 >
@@ -71,21 +88,21 @@ On a history that is its own reverse, with a sign that the reversal keeps, two t
 
 sm2 has nine tenths of the middle pair's number on one leg of the exchange, on the one history where anybody has taken it apart. There a field of the force that carries the sign counts one for d and three for e, and one that does not 7/5 and 3/5. *sm2 and main have seen this on one evening, each alone, and both had known the books.* In ways round: **what the ways without the sign bring goes to d with 12/5 and to e with 18/5, what those with it bring with 2/5 and - 12/5** (`two_sorts_of_ways.py`, exact). So on that leg the d-kind is the lighter, unless the second sort brings between 3/7 and 3 times what the first brings. *Whether it can, nobody has shown; what gives mass comes into the same corner by other counts.* **It is not worked on until section 1 has its answer.**
 
-## 5. If section 1 were a no
+## 5. If it were a no
 
-Then this law and these histories go together, and what is left is:
-- histories that are not their own reverse, where the two light families turn into each other by a number of the history that may be large (last row of the table), *and where the lightest pair is not alike;*
+*(Written anew with the sentence at the head. Here stood that histories which are not their own reverse would be left. They are not: the charge is asked on every curved history.)* Then the law of P-979 goes on every curved history, and all sentences on the masses with it. What is left is:
 - the plainest carrying (sm3, row 2589), in which all three may turn at once, *and then nothing says why the light ones are light;*
 - that the three are one and two. *That is untouched by it.*
 
-*Said beforehand, so that nobody finds it afterwards.*
+*Said beforehand, so that nobody finds it afterwards.* **And which no ends more than this law stands in docs/THE_PLAN.md, section 5b,** a draft.
 
 ## 6. Before anybody is asked
 
 1. **How much can the special points, or anything else that is on the list, make the third family turn, and the first two?** By a formula (the SM seat, M166).
 2. **A hostile reading of section 1** by somebody who did not make it: do the reversal and the charge hold in one law, on waves and not in random tables? (agy-002, M197.)
-3. *What counts as a no is then written down and sealed.*
-4. **Then the author is asked. Nobody looks before.**
+3. **A control** (the web seat's, row 2612): how often does a law without our reasons pass the same test? *Without it a yes says nothing. It says little with it, since every one of us knows the books* (sm3, row 2609).
+4. *What counts as a no is then written down and sealed,* as a band and by the rule that sm2 wrote before the number was there (sm2, M90), and not by main.
+5. **Then the author is asked. Nobody looks before.**
 
 ## What stands against it
 

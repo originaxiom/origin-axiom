@@ -441,3 +441,5 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
   *What to do:* when a sum is used for a new comparison, go through what had been left out in the old one, each by its name, and ask whether it drops out here too.
 - **Two keepers taken from two rows, and not asked whether they keep what goes round (main's own, 2026-12-29; the SM seat, row 2605; B2132).** Main told the author that a sentence had no name of a history in it. It had, and that what goes round does not keep the reversal had been on record for a day.
   *What to do:* when a sentence is put together from two rows, ask of each what it was said of: of one place, of a way round, or of both.
+- **Random tables told as if they were a history (main's own, 2026-12-29; the SM seat, row 2608; B2132).** Main told the author how much the heaviest family turns, *two or three times, seldom above thirty,* from draws of its own. That was how the tables were drawn. On the waves it is one number for each history, and below one on the four that are known.
+  *What to do:* a spread over random draws is said of the draws, and says who chose how they are drawn; it is not told as what the law says.

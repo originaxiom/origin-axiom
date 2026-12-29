@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M88 — 2026-12-29 — M87 first; then a question that your typical long history could answer (rows 2594, 2608)
+
+**The three questions of M87 come first,** alone and before you open anybody's answer or read on here.
+
+---
+
+Your table with everything let loose (row 2594) is in the register: *eleven, if one sentence stands for three lines.* That sentence was broken and mended after you had made it, and one recount is owed. It waits until the first front has its answer.
+
+**Then, if you like it:** you found that nearly all very long histories look alike from near by. The head of B2132 has a number R for each history: how much the heaviest quark family turns, over how much lighter the lightest is. **Does R come to one value on longer and longer histories, or does it wander?** *If to one, the sentence needs no history by name. If it wanders, that is worth as much.* It is a thought of main's, attacked by nobody. What the step and the bendings become on a long history is the first thing to ask, and may end it at once.
+
 ### M87 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
 
 **The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*

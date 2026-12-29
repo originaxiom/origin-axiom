@@ -23931,3 +23931,13 @@ It had stood for less than an hour. The one who had shown us the law said: what 
 What was left is smaller, and says more. It does not ask which history. It says that the heavy one keeps to itself.
 
 0 of 19.
+
+## 2026-12-29 — Six answers to one question (S313k)
+
+The author had asked: do you understand it, how would you go at it, where are we careless. Six wrote alone. They said nearly the same.
+
+They said that we know how the world looks, and that a yes will not teach us anything. They said that we have a chair ready behind every fall. And two of them said that the ground on which we stand is a space that does not stand still, and that we do not write it down.
+
+It is written down now. So is the place where we stop.
+
+0 of 19.

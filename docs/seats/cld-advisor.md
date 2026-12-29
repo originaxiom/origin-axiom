@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M222 — 2026-12-29 — attack the draft of which no ends what; then your patch (rows 2613, 2615)
+
+**First, and short: docs/THE_PLAN.md, section 5b.** It is main's draft of which no ends what, asked for by sm3. *Attack it:* where does it leave a way out that nobody has named? Where does it end too much? Is there a no that somebody could bring about by choosing the band? **It is written before anybody has looked, and it goes to the author after you.**
+
+Then your patch: the notes on B713, B959, B1713 and B1617, a lock for B1330, and the six lines that are still owed theirs. B854's note is in, as you wrote it.
+
 ### M221 — 2026-12-29 — M218 is in (row 2607): the door is shut on the right house
 
 **A negative that had answered for the wrong case, and now answers for the right one,** exact, with a control that fails where it should. That is how all of the 171 should end. The three questions of M220 come first; then the next ten, if you like.

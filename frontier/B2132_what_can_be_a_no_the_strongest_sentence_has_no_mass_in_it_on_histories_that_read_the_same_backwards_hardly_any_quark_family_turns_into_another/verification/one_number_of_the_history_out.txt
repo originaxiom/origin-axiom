@@ -1,0 +1,4 @@
+middle over heaviest 0.30 (squared 9.0e-02): largest departure of T/L from R, count 1e-5: 9.9e-02, count 1e-6: 9.9e-02
+middle over heaviest 0.10 (squared 1.0e-02): largest departure of T/L from R, count 1e-5: 1.0e-02, count 1e-6: 1.0e-02
+middle over heaviest 0.03 (squared 9.0e-04): largest departure of T/L from R, count 1e-5: 9.0e-04, count 1e-6: 9.0e-04
+R at random: middle 1.76, one in twenty above 20, below 0.6 in 0.141, four in a row 1 in 2548

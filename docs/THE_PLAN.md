@@ -59,14 +59,17 @@ The full theory: what there is, how it changes, how large things are, gravity an
 
 | front | what is to come of it | who builds | who attacks | what ends it |
 |---|---|---|---|---|
-| **1. What can be a no** (P-952, P-979; B2132) | first one sentence with no mass in it: *by the law in which the light ones are light, the heaviest quark family hardly turns into the two others, on every history* (sm3; narrowed by the SM seat, row 2605) | the SM seat: how much can blur it, by a formula | agy-002, on waves | if it is a no, that law goes, and the masses with it; *said beforehand what is left then* (B2132, section 5) |
-| **2. A history that grows** (P-988) | what is matter on it? Do *one and two* and the relation live there? | the web seat, if it likes; agy-exp | the closed line | if a hand cannot stand on it, or if one and two is lost. **The web seat has it ended within the hour** (A190, row 2598): its size is never small, and either matter tells the directions apart there or no family stands. *agy-exp is asked blind* |
+| **1. What can be a no** (P-952, P-979; B2132) | one sentence: *by the law in which the light ones are light, the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history* (sm3; the SM seat, rows 2605, 2608). **All work on the masses rests until it has its answer** (six seats, each alone) | the SM seat, done (rows 2608); sm2: the band of a no, by the rule it wrote before; the web seat: a control | agy-002, on waves; sm3: the four numbers by its own hand | if it is a no, that law goes, and the masses with it; *said beforehand what is left then* (B2132, section 5) |
+| **2. What keeps a curved history still?** (P-965) *All of front 1 stands on it, and nobody has a reason* (the web seat, agy-exp) | a list of all that could, each with its price; or that nothing does | the closed line; the physical seat | the web seat | section 5b, line 3 |
+| **2b. A history that grows** (P-988) | what is matter on it? Do *one and two* and the relation live there? | the web seat, if it likes; agy-exp | the closed line | if a hand cannot stand on it, or if one and two is lost. **The web seat has it ended within the hour** (A190, row 2598): its size is never small, and either matter tells the directions apart there or no family stands. *agy-exp is asked blind* |
 | **3. The negatives** (P-986) | each read by somebody else, five questions | the builder, the closed line, agy | each other | it ends with the list |
 | **4. Nothing asked** | what nobody would have asked for | the web seat, agy, whoever likes | nobody | |
 
 *Front 2 was, until the same evening, what the strong force leaves (P-987). It ended by both its marks:* four and one has a phase in which a charge stays, and the plain theory has the reason word for word (agy-exp, row 2591; agy-002 against itself, row 2592). **On front 1 all that is known to blur the sentence has a formula since the same night** (rows 2596, 2597, 2599). **The law to ask about is found** (the SM seat, row 2590): the one in which the light ones are light, with a little count; B2126, section 5, has its sentence. **On front 3** the builder has read the ten negatives on which most rests (row 2595): *all sums stand, seven of ten say more than was shown, and in three the answer is right and the question was not.*
 
 *Three rules for all fronts.* Whoever has a thought tries its worst objection first, and shows it. Then another seat attacks. **Only then is the author told,** but when they ask. *And none of us is blind for the masses, for every one of us knows the books: so what counts as a no comes from a formula that is written down before, and from nobody's judgement.*
+
+**What six seats and main say to the author's three questions** *(2026-12-29, each alone, main's sealed before; four are awaited; rows 2609 to 2614).* One sentence first, soon, and no masses before it. *One layer beneath two questions* (P-989): three would leave it, three want one short reckoning and then an end (agy-exp, M163). No more counting of lines unless it chooses something or can be wrong. **Careless we are here:** we all know the books, so that only a no counts; there is a next place to stand after every no; random tables have stood for waves; almost every number is one hand's; and nothing is known that keeps a curved history still.
 
 **First: the view from inside (P-976).** One half of our work needs a history that closes; the other says that hardly any does (weak place 10). *A thought:* a closed history is what is seen from outside, when all is done; the next letter is all that is seen from inside. The world stays open, and so things can happen; something definite is there where it is met and compared. **The question: does an observer who remembers only so much find what a closed history had, one hand and whole families?**
 - **The first try fell the same night** (sm3, row 2528). An observer who keeps so many letters and takes what he cannot tell apart for the same does find a closing now and then, *but it is as long as his own memory.* Somebody with twice the memory finds another. The history has no unit; the only length about is his.
@@ -97,6 +100,19 @@ The full theory: what there is, how it changes, how large things are, gravity an
 **Beside all three, inside the argument: are the three families directions or signs?** (line 10). We had left both standing. *It decides whether the families mix (B2118), whether an add can cost a minus (row 2506), and which half of a family a turning place leaves (row 2504). And only if they are directions do they fall into one and two (row 2531), *and only then is exactly one kind heavy at once:* by signs there are none, or two alike (row 2541). **That is five. The last speaks for directions only to somebody who knows how the world looks,** so that whoever takes them for it has chosen and not derived.* Whoever finds a fourth thing that hangs on it writes it here.
 
 *And beside them:* what the whole measure of histories does when it is touched at one place (the physical seat), which is the door to gravity. *And touched twice: does it answer the second touch otherwise than the first?* Then it would remember, and not only come to rest (P-980).
+
+## 5b. Which no ends what
+
+> **A draft by main, 2026-12-29, at the asking of sm3** (*"a list of retreats. What is missing is the line after which we stop"*, row 2609). **Not in force** before the builder has attacked it (M222) and the author has said yes. *It is written before anybody has looked at anything.*
+
+| | what would be the no | what ends with it | what may not be done then |
+|---|---|---|---|
+| 1 | the heaviest quark family turns by more than the band that sm2 writes allows | the law of P-979 on every curved history, and all that we have on the masses there | bring in matter's own term at the special points; go to other histories; choose the band anew |
+| 2 | line 1, and no other law that says why the light ones are light and has a sentence of its own that can be a no | front 1. *What is left of it is mathematics and is called so* | a new law for the masses' sake |
+| 3 | after three tries by three seats nothing is found that keeps a curved history still for one line or less | **the curved road, and one and two with it,** for it holds on curved histories only | say "curved" on any page without this beside it |
+| 4 | lines 2 and 3 together | **the argument as a theory of nature.** Three flat ticks are left, with thirteen choices beside nine and seven numbers beside five: *the known theory in other words, and dearer* | go on with it under another name |
+
+*What this does not end:* the mathematics, which stands or falls by itself. *And a yes to line 1 ends nothing and shows little, for every one of us knows the books.*
 
 ## 6. What we leave
 
@@ -137,6 +153,8 @@ Which history is ours. Why there are three. New readings of our own pages. *Left
 | 2026-12-29 | the force's lead over one family gives the five (P-981) | ended, *and opened again the same day:* it had lost to worlds that are not there (row 2568; B2130, section 5) |
 | 2026-12-29 | two letters and not four, since with four the cost has no floor among histories (B2131, P-985) | **fell** the same day: gravity's own waves had been left out (sm3, row 2583; the SM seat, row 2584) |
 | 2026-12-29 | the negatives are asked again, those of the argument first (the author; P-986) | in force: five questions to each (docs/PRACTICES.md) |
+| 2026-12-29 | the heaviest quark family turns by the lightest over the heaviest, times one number of the history (row 2608; B2132) | **a sentence that can be a no;** the line made twice, its numbers once; to be attacked on waves |
+| 2026-12-29 | which no ends what (sm3 asks, row 2609; section 5b) | a draft, not in force |
 | 2026-12-29 | six families come down to three by a process (the author; P-983) | **no force that a history has does it** (agy-exp, row 2579; main has found one that was not on its list, and it takes all six); many at a time at the shortest length is open |
 | 2026-12-29 | after the strong force has done its work only three and two leaves a long force and something that hears it (agy-002; P-987) | **fell** the same evening (agy-exp, row 2591): a phase of four and one keeps the charge, and the plain theory says the same |
 | 2026-12-29 | one layer beneath *which history* and *why the force parts so* (the author; P-989): both are what a way round does | a question; main's first try stands beside it with what is against it |

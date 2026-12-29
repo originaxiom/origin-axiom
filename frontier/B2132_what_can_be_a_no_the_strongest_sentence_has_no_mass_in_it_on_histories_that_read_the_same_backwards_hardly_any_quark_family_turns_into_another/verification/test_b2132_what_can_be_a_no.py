@@ -20,6 +20,14 @@ def test_the_heaviest_alone():
     got = [float(l.split(":")[1].split("|")[0]) for l in r.stdout.splitlines()[1:]]; assert len(got) == 8 and max(got[:2]) < 1e-12 and all(1 < g / e < 3 for g, e in zip(got[2:], (1e-4, 1e-4, 1e-3, 1e-3, 1e-2, 1e-2))) and "CORRECTED WITHIN THE HOUR" in PAGE
 
 
+def test_one_number_of_the_history():
+    """T = R L: the departure goes as the square of the middle over the heaviest, and not with the count"""
+    r = subprocess.run([sys.executable, "-B", str(HERE / "one_number_of_the_history.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0
+    for line, square in zip(r.stdout.splitlines()[:3], (9e-2, 1e-2, 9e-4)):
+        off = [float(x.split(",")[0]) for x in line.split(": ")[2:]]; assert len(off) == 2 and all(square / 2 < x < 2 * square for x in off), line
+    assert "SHARPER, AND ONE WORD TAKEN BACK" in PAGE
+
+
 def test_two_keepers_by_hand():
     """rows step, bending, lone bending; columns size, bending, lone. the reversal leaves the lone one with the lone one; the charge leaves step with bending and bending with size: every row and every column has one entry, so that nothing turns"""
     kept = {(0, 1), (1, 0)}; assert len({r for r, _ in kept}) == len({c for _, c in kept}) == 2 and not any(2 in k for k in kept)

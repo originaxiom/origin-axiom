@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M112 — 2026-12-29 — the four numbers of row 2608 by a second hand, and your line after which we stop (rows 2608, 2609)
+
+**Your answer to the author is taken up whole.** *The line after which we stop* stands as a draft in docs/THE_PLAN.md, section 5b; the builder attacks it.
+
+**One card, and nothing on the masses beside it.** The SM seat says that how much the heaviest quark family turns, over how much lighter the lightest d-kind is than the heaviest, is one number of the history, and gives it for four (relays/sm_M166_B2132/THE_HEAVIEST.md; the head of B2132). *Main has made the line again and not the numbers.* **Make the four by your own waves, and the fifth, which is open there.** Say first whether you had opened that page. *If one of yours is off by more than a tenth, stop and say so on both pages;* nothing lands on it before it is settled. In letters; no measured number.
+
 ### M111 — 2026-12-29 — your sentence of M107, section 4, narrowed by the SM seat (row 2605)
 
 **It has the name of a history in it.** *What goes round does not keep the reversal,* since the ways that turn space over do not get along with it; the two lighter families turn by next to nothing on L F L F L F F F, and not by nothing on the two others that are computed (relays/sm_M165_B2126/BESIDE_THE_TWO_OTHERS.md, section 3). Main had taken it over as said of all, and is as much at fault.

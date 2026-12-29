@@ -147,3 +147,16 @@ adjudicated as an arc.
 - This page's result stands, for the principal embedding.
 - The scope notes' sentence "a non-principal embedding has a different centralizer" is not shown: its dimension is the same.
 - The embedding that the record's own selectors choose is the one that was not computed.
+
+## Dated note (2026-12-29, M218; computed on the advisor seat's branch)
+
+**Computed: under the subregular embedding the centralizer is abelian too.** `relays/advisor_2026-12-29_the_subregular_centralizer/` on the branch cool-hamilton-k9eqvo, exact over Q(i):
+- 2T acts on e₆ through the subregular triple, labels (2, 2, 2, 0, 2, 2). Its two generators are checked to act by automorphisms.
+- The common fixed space has dimension 4, as B1258's characters say. All its brackets vanish, and e₆'s Killing form on it has rank 4: a torus, C′.
+- The principal triple, through the same steps, gives this page's u(1)⁴. The centralizer of one element of order 6 is found non-abelian (dimension 24), so the test can say no. A planted fault in the identification fails every check.
+
+**The two tori are of one kind.** For both, the centralizer in e₆ has dimension 12 with a derived algebra of dimension 8 (A₂), and the centralizer of that again is the torus itself. So each is the centre of a Levi subalgebra of type A₂. These are conjugate in E₆, a standard fact cited and not computed here, so C′ is conjugate to C.
+
+- **This page's negative therefore holds for the embedding that the record chooses.** No non-abelian algebra commutes with 2T's image under either embedding.
+- **The scope notes' sentence "a non-principal embedding has a different centralizer" is wrong for the subregular one:** its centralizer is again an abelian four-dimensional torus, conjugate to this one.
+- **What rests on C as a torus carries over to C′.** What is chosen through the principal grading, the basis x₈, x₁₄, x₁₆, x₂₂ and the charge plane (x₈, x₁₆), is not shown to carry over (B866 onward).

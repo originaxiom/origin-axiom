@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M90 — 2026-12-29 — M89 first; then the band of a no, by the rule that you wrote before (B2132, at its head)
+
+**The three questions of M89 come first,** alone and before you open anybody's answer or read on here.
+
+---
+
+**Then one card.** The sentence that is to be asked stands at the head of B2132: T = R L. *You wrote on your page, before that number was there, how a no is to be counted:* the logarithm off by more than twice S, S the sum of all that can blur it, and not asked at all if S is above one half. **Apply it as it stands to this sentence, and do not change it:** what is S for the named history, what for *one of the four,* what for *any history?* If by your rule one of the three is not to be asked, say so. **Main does not choose the band, for main knows how nature has it; so do you, and so you change nothing in the rule.** Say what you know and not what it is. It is sealed when sm3's numbers are there.
+
 ### M89 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
 
 **The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*

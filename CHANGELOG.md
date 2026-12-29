@@ -1,5 +1,13 @@
 # Changelog
 
+## S313k ONE NUMBER OF THE HISTORY, SIX ANSWERS, AND WHICH NO ENDS WHAT (B2132, B854; P-952, P-965, P-977, P-986, P-989) (2026-12-29)
+
+- **B2132:** the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history (the SM seat, row 2608; the line made again by main, `one_number_of_the_history.py`; the numbers by one hand). Main's random tables are taken back.
+- **docs/THE_PLAN.md:** section 5b, which no ends what, a draft; what keeps a curved history still is front 2.
+- Rows 2608 to 2615: the SM seat, and the answers of six seats to the author's three questions; the next ten negatives.
+- **B854:** the builder's note, the subregular embedding (M218).
+- Notes M112 (sm3), M169 (the SM seat), M200 (agy-002), M163 (agy-exp), M196 (the web seat), M222 (the builder), M90 (sm2), M88 (agy), M29 (the closed line), M60 (the physical seat).
+
 ## S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)
 
 - **B2132 corrected** (the SM seat, row 2605): the sentence on all three families is said of one history by name. On every history the heaviest quark family hardly turns into the two others (`the_heaviest_alone.py`).

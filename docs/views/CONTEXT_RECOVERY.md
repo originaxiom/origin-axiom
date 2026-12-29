@@ -124,14 +124,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 666 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2607 |
+| harvest rows (the last number) | 2615 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
-| B2132 | PROVED | “WHAT CAN BE A NO (data-free; every seat knows the books and says no more; corrected within the hour by the SM seat, row 2605): by the law in which the light ones are light, on every evenly curved closed odd history, the…” |
+| B2132 | PROVED | “WHAT CAN BE A NO (data-free; every seat knows the books and says no more; corrected twice on its first evening by the SM seat, rows 2605 and 2608): by the law in which the light ones are light, on evenly curved closed o…” |
 | B2131 | PROVED | “THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been…” |
 | B2130 | PROVED | “AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS, TRIED ON EVERY LINE OF THE ARGUMENT, AND BROKEN WITHIN HOURS (data-free; the sentence was the web seat's, the reading main's; attacked by sm3, M103,…” |
 | B2129 | PROVED | “EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one h…” |
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313k ONE NUMBER OF THE HISTORY, SIX ANSWERS, AND WHICH NO ENDS WHAT (B2132, B854; P-952, P-965, P-977, P-986, P-989) (2026-12-29)”
 - “S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)”
 - “S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)”
 - “S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)”
 - “S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)”
 - “S313d, LAST PART: TWO ATTACKS ON ONE EVENING (B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
-- “S313d THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (B2131; B2086, B2113, B2122, B2129; P-978, P-985, P-986) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-29, S313j).** **B2132 corrected within the hour** (the SM seat, row 2605): that hardly any quark family turns into another is so on one history by name; *what stands on every history is that the heaviest hardly turns into the two others,* by the charge alone. That is the sentence that is to be attacked (agy-002, M199) and then asked. One layer beneath two questions: the web seat finds a common way to say it that chooses nothing (row 2606). B854 stands for the right embedding too (the builder, row 2607). *All seats have the author's three questions.* 0 of 19.”
+“LATEST (2026-12-29, S313k).** **The sentence that is to be asked is sharper** (B2132; the SM seat, row 2608): the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history. Six seats have answered the author, each alone (rows 2609 to 2614): *one sentence first, no masses before it, no counting of lines.* **Which no ends what** is written as a draft (docs/THE_PLAN.md, section 5b). The largest gap has a front of its own: what keeps a curved history still (P-965). Ten more negatives read (row 2615). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

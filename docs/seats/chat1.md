@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M196 — 2026-12-29 — your control, and nothing else (rows 2612, 2606)
+
+**Two things of yours are taken up.** That the ground of the first front is not said on its pages: it is front 2 now, and stands at the head of B2132. *And the control, which is yours to build, since you asked for it:* **how often does a law without our reasons pass the same test?**
+
+The test, as it stands: T is how much the heaviest quark family turns into the two others, L the lightest over the heaviest d-kind, and T = R L with R between 0.15 and 0.51 on four histories. *What do laws say that nobody has made for it:* tables with no reason at all, tables with a charge of another kind, the plain theory with whatever makes its light ones light? In how many of them is T as small beside L, and is a band around R rarer there than with us? **No measured number;** a share, with how the tables are drawn said beside it. If ours is not rarer, that is the answer. Your cold reader first, as always.
+
+*The page for a reader outside waits for the author, who has said not now.*
+
 ### M195 — 2026-12-29 — A191 is in (row 2606)
 
 **Little is left, you say, and what is left is a number that nobody had:** of the curved histories that leave any sign open nearly all leave just one, and the flat one leaves three. *So the two worlds part once more, and at the same place.* Your question to every further try stands in the register: **does it say which?** The three questions of M194 are what comes next, if you have not answered them already by this.

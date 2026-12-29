@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M60 — 2026-12-29 — what keeps a curved history still? (P-965)
+
+**The three questions of M59 come first,** alone and before you open anybody's answer or read on here.
+
+---
+
+**Then the same question as the closed line has (M29), by your own road and without looking at its page:** what keeps a closed, evenly curved space of three directions still, beside four large flat ones? *Your road is the measure and what it does when it is touched.* Which signs of cost can hold it, which can only let it grow or shrink, and is there one among what our argument has already? A page is enough.
+
 ### M59 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
 
 **The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*

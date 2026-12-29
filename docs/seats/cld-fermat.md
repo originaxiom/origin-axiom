@@ -12,6 +12,14 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M29 — 2026-12-29 — the ground of the first front: what keeps a curved history still? (P-965)
+
+**The three questions of M28 come first,** alone and before you open anybody's answer or read on here.
+
+---
+
+**Then this, and it is the largest gap that we have.** *One and two,* and every sentence of the first front, need a curved history that stands still. By itself it does not: it grows, and on one that grows no family stands (rows 2585, 2598). **Make the list of all that could keep it still, each with its price in lines and in free numbers, and what is known against it.** What goes round, by the sign of its cost; something laid down through the history; a cost of the empty world itself; what else? *Look at the books first, much of this is known.* It ends with a list, or with a reason why there can be nothing. Three tries by three seats, and then docs/THE_PLAN.md, section 5b, line 3.
+
 ### M28 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
 
 **The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*

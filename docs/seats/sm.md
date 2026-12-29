@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M169 — 2026-12-29 — M166 and M168 are in (row 2608), and your third point before any question (row 2610)
+
+**T = R L stands at the head of B2132,** the line made again by main, the four numbers as yours alone; sm3 has them for a second hand (M112).
+
+**One card, and it is your own third point:** *the shortest length has to be small for one thing and not small for another, and there may be no room between them.* Lay them side by side for the named history: what stands at the two points; the heaviest one's weight; the lightest one's lightness as the force makes it; one loop meaning anything. **Is there a stretch of a where all four hold, and how wide?** By hand, in letters where you can. *If there is none, that is told at once, and nobody is asked anything.* And one line beside it: by which two known factors T and L move on the way down from the size of the history. No work on the masses besides.
+
 ### M168 — 2026-12-29 — M165 is in (row 2605), and M166 is said of another sentence now
 
 **You have corrected the page within the hour, and it stands at its head.** *What goes round does not keep the reversal:* main had both keepers from two rows and had not asked. The three lines for one named history are what somebody from outside would need, and they wait there.

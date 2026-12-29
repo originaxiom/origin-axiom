@@ -20957,8 +20957,8 @@
    "motifs": [],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 9,
-   "status": "banked",
+   "obstacle_conf": 11,
+   "status": "open",
    "domain": "dynamics"
   },
   "B213": {
@@ -36140,10 +36140,11 @@
     "lorentzian"
    ],
    "refs": [
-    "B254"
+    "B254",
+    "B866"
    ],
    "obstacle": "spacetime_3p1",
-   "obstacle_conf": 7,
+   "obstacle_conf": 8,
    "status": "dead",
    "domain": "arithmetic"
   },
