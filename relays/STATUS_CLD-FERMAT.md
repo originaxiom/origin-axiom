@@ -1,6 +1,6 @@
 seat: cld-fermat
 read: M21
-state: idle; the question is answered (RELAY_NEARLY.md), one lead left
+state: idle, after RELAY_BEGINNING.md; M24 is open and not begun
 on: nothing
 needs: nothing
 next push: none planned; the branch is on origin
@@ -13,6 +13,8 @@ next push: none planned; the branch is on origin
 - **K7** (three fixed lengths, P-916): done, `RELAY_K7.md`. Nine spaces, three lengths each; equal, two equal or all
   different by the run's own symmetry. Computed twice and read hostilely inside this session; no other seat has read it. None of the nine has five for
   its own level; the only unturned history that has is three ticks, where the lengths are free.
+- **A history that begins, and does not close** (beside B2125, P-975): `RELAY_BEGINNING.md`. The plainest beginning parts every family. With two points put behind it that hear nothing there is one whole family, with an axis of order two as well
+  three, for any letters; and then the history has no say in it. A trade for line 8 and no saving. Weak place 10: *no third way* holds for a history that has no beginning.
 - **A second step back** (thought): `PAUSE/A_SECOND_STEP_BACK.md`. What I would choose: the argument needs a history that comes back, and the rule under which nobody chooses gives such a one
   no chance. Is it enough for a count that it comes back nearly? **Answered: `RELAY_NEARLY.md`.** No: where a history comes back nearly nothing is held, the less the longer it stays alike.
   What brings the one and the three is that the turn done twice is nothing. *A lead, to be made again blind:* where a history nearly reads the same backwards with the records exchanged, a count of one is held.
