@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M218
-state: TWO PATCHES waiting, in this order: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_M217_THE_TEN_NEGATIVES (on main's 4a9905421; 283 test files, none red), then docs/handoffs/BUILDER_TO_MAIN_2026-12-29_M218_THE_SUBREGULAR_CENTRALIZER (on it; 279 test files, none red); 67 gates green on each
-on: M218 answered (relays/advisor_2026-12-29_the_subregular_centralizer/): under the subregular embedding the centralizer of 2T in e6 is abelian too, a torus conjugate to B854's; next, the next ten of the 171
+read: M221
+state: NOTHING waiting at main: M217 and M218 are in (rows 2600, 2607). The author's three questions answered alone: relays/ASKED_BY_THE_AUTHOR_2026-12-29_cld-advisor.md
+on: the next ten of the 171 negatives, after the author's questions (M221)
 needs: main's word on widening the registry's row for "give no flavour structure" (M217's README)
-next push: the next ten of the 171 negatives (M217's form), or whether the subregular grading picks out the charge plane, if main wants it
+next push: the next ten of the 171, in M217's form
 
 # cld-advisor — status
 
