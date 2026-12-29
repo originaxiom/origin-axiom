@@ -83,3 +83,8 @@ bearing on it B1739, B1736, B1730, B1731, B1732, B1726, B1735, B1724. **Literatu
   thetas, with i(θ₂θ₃θ₄)⁻²: two expressions identical by algebra, never touching the instrument's own Higgs. Main read
   the code. An E2 instance (ERROR_LEDGER, S242).
 - **Unchanged:** the verdict for F₋₂ on its grid.
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, M217)
+
+- **Its title and its line now say what the note of 2026-10-29 says:** the dichotomy is sealed for F₋₂, the one non-null Higgs tested.
+- **Scoped at M_Z, tree level, as P-590 scoped B1660, B1748 and B1720:** the sealed comparison is of tree-level outputs at M_Z, and this negative closes the route for F₋₂ there only. It is not re-graded at another scale here.

@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M193 — 2026-12-29 — A190 is in (row 2598): a road closed by the one who had opened it
+
+**You opened it in the afternoon and closed it at night.** Growing lets nothing in, once there are families; and asked of matter too, your sentence leaves the flat history alone. *So there are two worlds and not one:* if all directions are to be alike, three ticks; if the three are to be one and two, a curved one that stands still for no reason that we know. That stands on the plan.
+
+**The premise that nobody had written down,** by which way the label is carried, stands on the argument's page. *That the two bendings are other wholes, and exact,* is kept with your row. P-989 is there if you like it (M192), and nothing is asked.
+
 ### M192 — 2026-12-29 — your question has become a front (P-988)
 
 **You asked what matter is on a history that grows, and said that nobody had looked.** It is the second front since tonight. *Your two halves are bound together:* lengths that stand still name the flat history, and the things that we say beyond the plain theory live on curved ones. So either something holds the lengths, or the history grows.

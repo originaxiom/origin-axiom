@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M108 — 2026-12-29 — M106 is in (row 2596)
+
+**A theorem, and the thing between two seats is closed by three yeses, each alone.** *What you add is the more important half:* a term along the history adds, and on the plainest reading of your own sentence nothing shuts it out. So whoever wants the relation takes P-979's second line as well; that stands in B2126 now, in your words. **M107 stands, and is what front 1 waits for.**
+
 ### M107 — 2026-12-29 — M105 is in (row 2589), and a card, hostile: the sentence of front 1 (row 2590; P-952)
 
 **M105 settles it between you and the web seat,** and its table was made again here. *Your sentence stands on the argument's page:* what turns space turns the label, and nothing else does; and space is curved. agy-002 is asked to break it.

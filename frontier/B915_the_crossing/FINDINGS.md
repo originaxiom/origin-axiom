@@ -77,3 +77,7 @@ The prose line "Truncation band at nearest approach (1↔2-loop): σ_th = (0.001
 
 **One measured number more than the sealed page says went in.** `curve_point` finds the first of the two predictions with the strong coupling set to 0.118 at the start, the measured one; the sealed page says that nothing
 measured enters but the electromagnetic coupling. It enters at the second loop alone. *How much it moves is not worked out here, since that would be a new comparison. The verdict is a miss.*
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, M217)
+
+**What it tested of the object.** Of the object only the boundary value 3/8 enters; the rest is the plain Standard Model, run through a desert at two loops. That such a desert does not meet the measured couplings from 3/8 is the textbook result that this page's own prior named, "for the literature-standard reason", and it is what the miss shows. *Where this arc is cited as a failure of the object, read it as: 3/8 with the plain desert does not reach the measured pair; nothing else of the object was tested.*

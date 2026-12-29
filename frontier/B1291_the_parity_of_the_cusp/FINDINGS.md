@@ -123,3 +123,7 @@ The absence sweep found this ground is **not virgin**, and the pieces were banke
    affine maps); §1's algebraic half is exhaustive given it.
 4. **This does not pay I-26.** Fourth restatement of its price, still **UNEARNED**.
 5. **No identification is asserted between any computed number and a generation count.**
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, M217)
+
+**What the theorem excludes, and what it does not.** The theorem shows that an orientation-preserving isometry of finite order cannot have three fixed points on the one cusp's torus. The line says more: "3 IS EXCLUDED", and "the generation count 3 can NEVER come from m004's cusp". That needs the count of generations to be such a fixed-point count, which the record has not shown (I-26 stays unearned, § 7, fence 4); and B1292 found the binding wall elsewhere, in flatness, at every cusp count. *Read the line as: three fixed points on m004's cusp torus are excluded.*

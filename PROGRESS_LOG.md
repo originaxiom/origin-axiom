@@ -23905,3 +23905,11 @@ In one evening a thought of main's and one of agy-002's have fallen, and each wa
 And at the end there is a sentence of three clauses, which could be wrong in each.
 
 0 of 19.
+
+## 2026-12-29 — Two worlds (S313h)
+
+If no direction is to be told from another, the history is the flat one. If the three are to be one and two, it is a curved one, and nothing says why it stands still.
+
+The seat that is asked nothing had hoped for a third, a history that grows, and had shown us the door in the afternoon. At night it went through, looked round, and came back to say that nobody lives there.
+
+0 of 19.

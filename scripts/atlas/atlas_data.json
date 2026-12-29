@@ -6639,7 +6639,7 @@
     "B727",
     "B749"
    ],
-   "obstacle": "bridge_construction",
+   "obstacle": "particle_dict",
    "obstacle_conf": 4,
    "status": "banked",
    "domain": "topology"
@@ -11781,7 +11781,7 @@
     "S275"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 23,
+   "obstacle_conf": 24,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -12939,7 +12939,8 @@
     "coupling",
     "z3_generation",
     "torsion",
-    "lorentzian"
+    "lorentzian",
+    "firewall"
    ],
    "refs": [
     "B489",
@@ -33112,7 +33113,8 @@
    "refs": [
     "B266",
     "B282",
-    "B724"
+    "B724",
+    "B855"
    ],
    "obstacle": "measure",
    "obstacle_conf": 2,
@@ -37473,7 +37475,7 @@
     "S9"
    ],
    "obstacle": "measure",
-   "obstacle_conf": 8,
+   "obstacle_conf": 11,
    "status": "dead",
    "domain": "physics"
   },

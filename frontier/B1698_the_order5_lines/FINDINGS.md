@@ -70,3 +70,7 @@ order-5 lines against masses. **Literature:** none beyond the cited arcs.
   `the_order5_lines_run.txt`; `verification/compare.py` → `comparison.json`, `compare_run.txt`; `verification/b1656_funcs.py`.
 - After the seal: `verification/after_the_seal/the_d_e_criterion.py` → `the_d_e_criterion.json`, `the_d_e_criterion_run.txt`.
 - The lock: `tests/test_b1698_the_order5_lines.py`.
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, M217)
+
+**Scoped at M_Z, tree level, as P-590 scoped B1660, B1748 and B1720.** The sealed comparison is of tree-level ratios at M_Z (Huang–Zhou 2021), and the record cites this arc as closing a route (B1944, B1945). A frame whose values hold at another scale moves the target by a fixed vector (P-590), so the comparison half of this negative closes the route at M_Z and tree level only. It is not re-graded at another scale here. *The statement that on the order-5 lines the down quarks and the leptons have one spectrum is about the lines, and needs no scale.*

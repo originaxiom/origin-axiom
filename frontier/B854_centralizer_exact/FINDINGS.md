@@ -139,3 +139,11 @@ adjudicated as an arc.
    fitting it would be DOF-0.
 
 `tests/test_b854_centralizer.py`
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, M217)
+
+**Which embedding the record has chosen since.** The embedding computed here, the principal one, was put in. B1256 found that it was never derived, and the two selectors that the record has since joined (B1257's Brieskorn–Slodowy criterion and B1256's addendum; B1274) choose the subregular orbit E₆(a₁) instead. B1258 shows that 2T's characters on the 27 and on the 78 are the same for both embeddings, so the centralizer is four-dimensional for the subregular one too. *Whether it is abelian there has not been computed on the record.*
+
+- This page's result stands, for the principal embedding.
+- The scope notes' sentence "a non-principal embedding has a different centralizer" is not shown: its dimension is the same.
+- The embedding that the record's own selectors choose is the one that was not computed.

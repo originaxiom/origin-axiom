@@ -1,5 +1,12 @@
 # Changelog
 
+## S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)
+
+- **B2126, sections 4 and 5:** a weight at the special points multiplies (three seats); the corner that the letter fills, with the right sign.
+- **P-988:** a history that grows is no way out (the web seat, A190). The argument says by which way the label is carried.
+- **P-986:** the builder's dated notes on seven of the ten negatives on which most rests: B727, B854, B915, B1291, B1642 and B1643, B1698, B1740.
+- Rows 2596 to 2600. Notes M108 (sm3), M165 (the SM seat), M193 (the web seat), M196 (agy-002), M219 (the builder).
+
 ## S313g A LAW TO ASK ABOUT, A FRONT THAT ENDED, AND TEN NEGATIVES READ (B2126, B2130; P-952, P-977, P-979, P-982, P-984, P-986, P-987, P-988) (2026-12-29)
 
 - **B2126, section 5:** which law is to be asked about, and its sentence (the SM seat, row 2590). B2130: the web seat's rule holds and the history's three are no copies (sm3, row 2589; `carried.py`).

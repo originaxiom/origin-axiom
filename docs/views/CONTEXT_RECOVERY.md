@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 666 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2595 |
+| harvest rows (the last number) | 2600 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)”
 - “S313g A LAW TO ASK ABOUT, A FRONT THAT ENDED, AND TEN NEGATIVES READ (B2126, B2130; P-952, P-977, P-979, P-982, P-984, P-986, P-987, P-988) (2026-12-29)”
 - “S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)”
 - “S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313d THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (B2131; B2086, B2113, B2122, B2129; P-978, P-985, P-986) (2026-12-29)”
 - “S313d, FIRST PART: THE LAST OF THE STALE VERDICTS, AND REVIEW 103 IN THE TOOLS (P-334; M213) (2026-12-29)”
 - “S313b THE BLIND COUNT, AND ONE SENTENCE UNDER SEVERAL LINES (B2087, B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
-- “S313a CORRECTED: LINE 12 HAS A JOB (B2119, B2128, B2129; P-977) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-29, S313g).** **Front 1 has its law and a sharper sentence** (the SM seat, M162, row 2590): the law in which the light ones are light, with a little count; on histories that are their own reverse the heaviest weigh alike, the lightest weigh alike, and the middle ones by a number of the history. *Read by nobody else; sm3 asked to break it (M107); how it comes out nobody says.* **One sentence for the three** (sm3, M105, row 2589): what turns space turns the label, and nothing else does, and space is curved; **main has attacked it at the author's word:** *one and two* and *no copies* stand on evenly curved histories; that nothing keeps them all apart fails on those that are the…”
+“LATEST (2026-12-29, S313h).** **On front 1 a thing between two seats is settled by three, each alone:** a weight of matter at the special points multiplies and harms little (rows 2596, 2597, 2599); *for a named history all that is known to blur the sentence has a formula.* **A history that grows is no way out** (the web seat, A190, row 2598): with families on it the directions are told apart, or no family stands. *So there are two worlds:* all directions alike, and the flat history; or one and two, and a curved one that stands still for no reason that we know. The builder's notes on seven old negatives are in (row 2600). Waited for: sm3 (M107), agy-002 (M195), sm2 (M87). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

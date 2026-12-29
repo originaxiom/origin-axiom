@@ -73,3 +73,9 @@ Logged **E20** (structure-skepticism lagged number-skepticism). B282's "generic"
 verdict holds). **Nothing to CLAIMS; no SM value; the atom (B266) stands.** Credit cc2 (the naivety
 review, the odds-measurement, the m003 control). Whether the program now states the bottom line
 plainly at the top level is the **owner's call** — this arc supplies the earned computed basis for it.
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, M217)
+
+**Its decisive control is a member of the family.** B855 (PROVED) found that m003, the control this page calls decisive, is commensurable with m004 (index 12 in PSL(2, O₋₃)), so it is of the same family and not a null. B855 asked first of all that this arc's verdict be re-run against a null outside both of the family's rows. *No page has done it.* The three probes do not use m003.
+
+**And the bottom line says more than the probes.** They show that E₆'s recurrence across three faces is no evidence. "An honest closing of the specific hope that this object encodes the SM" is not shown by them. The quoted mismatch "m004 is abelian" is not explained on this page; π₁(m004) is not abelian.

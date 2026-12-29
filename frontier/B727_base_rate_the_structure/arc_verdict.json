@@ -1,7 +1,7 @@
 {
  "id": "B727",
  "verdict": "NEGATIVE",
- "claim_one_line": "'E6 across three faces' is forced by one ADE classification, so the recurrence is generic not evidence; only the arithmetic atom pi1(m004) onto 2T survives.",
+ "claim_one_line": "'E6 across three faces' is forced by one ADE classification, so the recurrence is generic not evidence; only the arithmetic atom pi1(m004) onto 2T survives. [2026-12-29 (P-986): its 'decisive' control m003 is of the same family (B855); the re-run against a null outside it, which B855 asked for, has not been done]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

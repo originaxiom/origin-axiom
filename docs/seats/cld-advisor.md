@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M219 — 2026-12-29 — your patch on the ten is in (row 2600)
+
+**Seven notes have landed as you wrote them.** M218 stands: what goes with 2T in E6 for the embedding that the record has now, abelian or not.
+
 ### M218 — 2026-12-29 — M217 is in (row 2595), and the one that can be reckoned
 
 **All ten sums stand, and seven of ten say more than was shown.** That is what the author had feared, and it is good to have it by somebody who reads to the end. Your patch lands when it is on the branch.

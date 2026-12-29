@@ -91,7 +91,7 @@ Antusch, Hinze and Saad, arXiv:2510.01312 (the double ratio, as data); Barger, a
 
 ## 4. Status: no crossing through a field is ready
 
-- **C6 fails today.** The fibre's zero modes give no flavour structure: three independent routes agree (B1642, W61,
+- **C6 fails today.** *[Withdrawn as worded 2026-10-15 (B1655), marked here 2026-12-29 (P-986): the residue coupling is rank two with an exact massless direction; a Higgs in M gives flavour structure (B1644).]* The fibre's zero modes give no flavour structure: three independent routes agree (B1642, W61,
   the audit lane's residue audit). *[2026-11-19, P-158: two independent routes, not three. W61 is the audit lane's residue audit
   (the table's row for B1642 says so), so the routes are B1642 and that audit (B1655's audit of this arc).]* The hierarchy needs a datum acting on the multiplicity M (P-105). Until one is found
   and computed, no flavour target can be tested.

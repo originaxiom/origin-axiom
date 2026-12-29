@@ -20,5 +20,5 @@ moment of a seal, not from an earlier pin (an E54-adjacent miss).
   published at 23:16): the literal raw tensor is skew, of rank at most 2, with spectrum 1 : 1 : 0 — B1642's R4 failure,
   predicted independently.
 
-Three routes agree: the fibre's zero modes give no flavour structure by themselves; the hierarchy needs a datum acting
+*[Withdrawn 2026-10-15 (B1655), marked here 2026-12-29 (P-986): "give no flavour structure" was this addendum's widening of a failed symmetric assumption. The residue coupling is rank two with an exact massless direction along the theta triplet; it gives no 2–3 hierarchy and no golden pattern.]* Three routes agree: the fibre's zero modes give no flavour structure by themselves; the hierarchy needs a datum acting
 on the multiplicity M (the SM seat's reading).
