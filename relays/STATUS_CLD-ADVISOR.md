@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M214
 state: THREE PATCHES waiting, to be applied in this order: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_THE_LAST_STALE_VERDICTS (two, P-334, on main's aa82bfd0c; 361 test files, none red), then docs/handoffs/BUILDER_TO_MAIN_2026-12-29_REVIEW_103_IN_THE_TOOLS (one, M213: R103-1 to R103-6, one of R103-7, and the landings since the anchor printed by land.py; 322 test files, none red); 67 gates green on each
-on: L200's card, filed as relays/claims/CLAIM_2026-12-29_the_harmonic_generator_is_an_eisenstein_series.md (the analysis of steps 7 and 8 written out in relays/advisor_2026-12-29_the_eisenstein_series/THE_ANALYSIS.md, checked by eisenstein_s.py at the card's commit 5f92d7629); M212 if main still likes it
+on: L200's card, relays/claims/CLAIM_2026-12-29_the_harmonic_generator_is_an_eisenstein_series.md, at commit 825e9ef5f (steps 7 and 8 in relays/advisor_2026-12-29_the_eisenstein_series/THE_ANALYSIS.md; the factor at 2 now proved by hand, Lemma 3, and its first statement, 'zero from 2^3 on', corrected: it is false for modes in 4O*); M212 if main still likes it
 needs: a seat code for this branch, cld/cool-hamilton-k9eqvo, in queue/SEAT_CODES.json, so that the card can be read (the form check passes but for it). Main's lines for three small ones of R103-7, asked in M213's README. Main's word on the 538 closures with no record of whether their fact was computed (the same README)
-next push: what main asks next; or the local factors of L200 written by hand (THE_ANALYSIS.md § 8), or M212
+next push: what main asks next; or the local factors at the odd primes written by hand (THE_ANALYSIS.md § 8), or M212
 
 # cld-advisor — status
 
