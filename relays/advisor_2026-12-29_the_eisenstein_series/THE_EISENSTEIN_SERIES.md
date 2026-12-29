@@ -28,8 +28,8 @@ where ν is the mode as B1295 writes it, D(ν̄) is the sum of χ(e) over the od
 
 ## What is not yet written
 
-- **The analysis of steps 7 and 8, in full:** absolute convergence for Re s > 1, the expansion at general s (the transforms are Bessel functions of order depending on s), continuation to a neighbourhood of 0 with bounds uniform in μ, and harmonicity at s = 0. All of it is the standard theory of Eisenstein series for Bianchi groups, which this page sketches and does not write out. *From memory; no source has been read.*
-- **Step 5 at 2 and at higher prime powers, by hand.** Checked by machine; the written argument is the Chinese remainder theorem on O/cΛ and is not yet on paper.
+- **The analysis of steps 7 and 8 is written out in THE_ANALYSIS.md** (2026-12-29, for main's M214): convergence for σ > 1, the expansion at every s in closed form, its continuation to a neighbourhood of 0, the value 2 dx + 2 dψ there, and why it is dφ. `eisenstein_s.py` checks each new formula against a computation that shares none of it.
+- **Step 5 at 2 and at higher prime powers, by hand.** Checked by machine (now to the power v_p + 2 at the odd primes up to norm 13, and at 2 on five modes, in `eisenstein_s.py` (b)); the written argument is the Chinese remainder theorem on O/cΛ and is not yet on paper. THE_ANALYSIS.md's continuation needs the vanishing at 2 for every mode.
 - **That the formula is S(ν) for every ν,** and not only the 572 up to norm 400. Both sides are multiplicative in the odd part of ν, so this comes down to a finite comparison at 2 and one identity at each odd prime power. Not yet written.
 - **Whether any of this is known.** Very likely in substance: Eisenstein cohomology of Bianchi groups is classical, and its coefficients are twisted divisor sums over an L-value. *This record has not looked.* If it is in a book, what is ours is the identification for this one manifold: the order-3 character at 2, and the number.
 
