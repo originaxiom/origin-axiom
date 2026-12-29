@@ -39,3 +39,7 @@ Added up they are the 18/5, 12/5 and 9/5 that the points name.
 2. A sign between the pieces: a force that is a mere change of gauge has to give nothing in the sum.
 3. Long times: the ways are too many. There the kernel is to be done in steps with places drawn at random.
 4. **The formula itself.** Signs of the pieces from K and of the hand of matter are by hand and once. *If 2 fails I stop and say so.*
+
+## Changed after the first sums (2026-12-29), and why
+**The turned ways were missing.** The formula above sums over the group of N. But only waves that T gives back are there (point 3), so that the inner lines live on N folded by T, and the sum has to run over all g and over all g T: *the force may go out and come back turned.* On these it is carried as a true one-form, and as a number in space-time. The volume is then half that of N, for the coupling of the constant wave. So c = (V/2) x mean of (sum over g but one, and over all g T).
+*How I saw it:* without them R(T) grew toward short times as far down as I had looked. Before the change, with 96,000 places and T from 0.1 to 0.9: |c| over |p| = 5.5 for d and 13.1 for e. *These two are wrong by the formula and are kept here only so that nobody can say that I had looked for a value.*
