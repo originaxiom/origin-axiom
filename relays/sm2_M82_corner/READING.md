@@ -28,3 +28,6 @@ Nothing that holds me up. If the number comes, I shall give it for both readings
 
 ## What is not done
 The number. It needs the light waves on this space (the step and four bendings), the heavy ones or the closed ways, and the three pieces; I shall do it by a road of my own and say so if I cannot bring it to five in a hundred. The check of the root 0.585 comes first.
+
+## A correction, 2026-12-29
+*On point 7* I had written that the terms with two like labels are forbidden "if matter is one field". **That is not enough** (sm3's attack in B2126, section 5, which I had not read then): what is needed as well is that what gives mass does not count the letters. A letter whose strength hangs on how many there are goes from the ten to the five-bar otherwise than back, and then like labels are let in again. I had taken the plain letter without saying so. The rest of that paragraph was on main already, found by the SM seat.

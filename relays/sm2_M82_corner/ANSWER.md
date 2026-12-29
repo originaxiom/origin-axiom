@@ -40,3 +40,8 @@ They differ by less than their errors: 0.3 +- 0.3 for each. *So the open word in
 
 ## Which pieces carry it
 For both it is the leg of the constant wave, the size, and there the part of the force that *hears the hand* of the closed ways: it is more than half for d and three quarters for e. For e the ten sits on that leg, and the twelve with the sign count three there and one for d. **So the e-table is hit about twice as hard as the d-table,** and the letters are the reason.
+
+## Added after it was handed in (bb9e25809)
+- **Which piece:** I had put it too low and without reckoning. The leg of the size gives 5.2 of the 5.8 for d and 11.6 of the 12.7 for e, nine tenths of either; the other pieces largely undo each other.
+- **The second reading of point 6,** taken by itself from the same places: it adds 0.17 and - 0.22 (+- 0.15) for d and 0.05 and 0.08 (+- 0.07) for e, to the two bendings. That is sharper than the table: for e less than one in a hundred or about it.
+- I have opened B2126, section 5, and the rows from 2532 on. **The seat's two numbers are not on main,** and its pages on them lie on a branch that I do not read. *Main is to lay the two beside each other.*

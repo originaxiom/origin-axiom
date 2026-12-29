@@ -596,3 +596,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M82: relays/sm2_M82_corner/ROAD.md, the formula before the number; ground.py has the light waves (one step, two and two bendings; 0.582 against 0.585).
 - M82, 2026-12-29: kernels and sums written and tried (kern_test.py; one piece made in two forms, the same). My formula had left out the turned ways g T; said in ROAD.md. No number yet.
 - M82 answered: relays/sm2_M82_corner/ANSWER.md. |c|/|p| = 5.8 +- 0.2 for d, 12.7 +- 0.2 for e (draws alone; four to five in a hundred with the rest). The second reading of point 6 changes neither beyond the errors. The test by a change of gauge is by hand only. M80 answered: relays/sm2_M80_old/ANSWER.md.
+- M82, two corrections after handing in: the leg of the size carries nine tenths; point 7 needs the rule on the count as well (sm3 had it). The seat's numbers are not on main; I have not compared.
