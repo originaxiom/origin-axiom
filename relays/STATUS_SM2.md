@@ -1,9 +1,9 @@
 seat: sm2
 read: M82
-state: Q0258 and Q0283 sealed, wait for the round; M82: the sums run, no number to trust yet; then M80
+state: Q0258 and Q0283 sealed, wait for the round; M80 and M82 answered
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: the author's word whether the one line is laid beside what is known; main's word on Q0016, Q0099, Q0104, Q0186
-next push: opening Q0258 once both seals are sighted, or on a new message
+next push: on a new message, or when a verdict may be opened
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -595,3 +595,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M82, first part: relays/sm2_M82_corner/READING.md. On the right space (space.py). Point 7 is the only term if matter is one field and the spins of space are joined to nothing. Point 6 has two readings (- D D - 2, or d and d*). The number is not begun.
 - M82: relays/sm2_M82_corner/ROAD.md, the formula before the number; ground.py has the light waves (one step, two and two bendings; 0.582 against 0.585).
 - M82, 2026-12-29: kernels and sums written and tried (kern_test.py; one piece made in two forms, the same). My formula had left out the turned ways g T; said in ROAD.md. No number yet.
+- M82 answered: relays/sm2_M82_corner/ANSWER.md. |c|/|p| = 5.8 +- 0.2 for d, 12.7 +- 0.2 for e (draws alone; four to five in a hundred with the rest). The second reading of point 6 changes neither beyond the errors. The test by a change of gauge is by hand only. M80 answered: relays/sm2_M80_old/ANSWER.md.
