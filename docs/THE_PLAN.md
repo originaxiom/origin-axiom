@@ -72,6 +72,7 @@ The full theory: what there is, how it changes, how large things are, gravity an
 **Second: fewer lines (P-977).** Go through the fourteen: which follows from others, which can go?
 - **Begun** (B2128): three lines had been saying one thing, that what is left does not cancel. *A first count by the five rules, main's own and a draft: thirteen beside ten, where it was fourteen beside nine. (For some hours it was twelve, with line 12 as following from others. The web seat broke that the same day: it is line 12 that brings the four with the five; row 2565.)* sm3 has made the pass apart and agrees in the main (row 2561), *and says why no such pass can bring us below the plain theory: all of its lines but one are in ours. Only a history that gives the five, the sign, or that it is two letters, for nothing, could do it.*
 - **Each line asked again, at the author's word** (B2129): which world is there without it, and which principle would give it? *A principle is tried on every line and not only where it helps.* Two are being followed: that a thing and what undoes it are one (P-982), and whether six families may come down to three (P-983).
+- **A blind count** (agy-002, row 2567) comes to the same thirteen, once the four is not taken for given. **And one sentence may lie under four lines** (the web seat; B2130, P-984): *at no place can one of several that are alike be told from the others.* Where there is one force it refuses three families that are plain copies (known), and lets a direction pass. *Attacked by nobody yet.*
 - *It gains something* if the count comes below the plain theory's, by the same rules (nine by the old, ten by the new).
 - *It fails* if a whole pass takes away none. **Then we say in the first line of the argument that it tells the known theory in other words and does not explain it.**
 
@@ -123,3 +124,6 @@ Which history is ours. Why there are three. New readings of our own pages. *Left
 | 2026-12-29 | that there is something and not nothing is one line and is counted once (the author; B2128) | in force; the count is with others |
 | 2026-12-29 | matter, the turn and the sign may all be things that undo themselves (B2129, P-982) | **a thought** |
 | 2026-12-29 | six families may have come down to three (the author; P-983) | a question; no weight does it, a strong force might |
+| 2026-12-29 | at no place can one of several that are alike be told from the others (the web seat; B2130, P-984) | **a thought;** sm3 asked to break it |
+| 2026-12-29 | five and four are the first pair that leaves anything, by letters or by dimensions, so that neither need be put in (B2130, section 5) | a thought; the same |
+| 2026-12-29 | the force's lead over one family gives the five (P-981) | ended, *and opened again the same day:* it had lost to worlds that are not there (row 2568; B2130, section 5) |

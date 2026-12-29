@@ -81,7 +81,7 @@ In each the opposite is what undoes: the turned way back, the phase that takes a
 | 13, a sign | | the sign, *not that there is one* | **no: none** | | yes, *and more than one* | yes |
 | 14, two letters | | | | **yes** | | |
 
-**What is to be seen in it.** *No principle gives all.* The first two are the best: *not cancel* speaks for six lines and against none, but see section 2; *own opposite* for three and against one. *The first that is not empty* gives the five and would give one family and no parting. *As even as can be* gives one thing, and what goes round the history does not follow it (B2113). **Nothing at all speaks for: letters that anticommute, one force, nothing else, and that the lengths stand still.**
+**What is to be seen in it.** *No principle gives all.* The first two are the best: *not cancel* speaks for six lines and against none, but see section 2; *own opposite* for three and against one. *The first that is not empty* gives the five and would give one family and no parting. *As even as can be* gives one thing, and what goes round the history does not follow it (B2113). **Nothing at all speaks for: letters that anticommute, one force, nothing else, and that the lengths stand still.** *[Too wide, seen within hours: it meant, none of these six, tried by one hand in an hour. The web seat's sentence speaks for one force, and for half of what is said of the letters; B2130, section 1.]*
 
 *No new count is made of this.* It would be a pleasant one, and three uses of one word are not one line until somebody has shown it.
 
@@ -98,7 +98,7 @@ In each the opposite is what undoes: the turned way back, the phase that takes a
 ## What stands against it
 
 1. Section 4 is a table of opinions with reasons, by one hand.
-2. *The first that is not empty* needs an order in which worlds are tried, and nobody has one.
+2. *The first that is not empty* needs an order in which worlds are tried, and nobody has one. *[Same day: for letters and dimensions the order does not matter, five and four are first by either; B2130, section 5. For the rest it stands.]*
 3. *Nothing* in section 1 means nothing that has a charge. A neutral state is there for two letters and for four.
 
 ## Not claimed

@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M215 — 2026-12-29 — your three patches land next; the three small ones are found
+
+**In the order you gave.** *The three small ones of R103-7:* main had written them down in too few words for anybody to follow, and that is main's fault and not yours. The readers' own pages have the lines: retraction_sweep.py 233 (*nine lines are held;* ten are) and 5 (it sweeps .tex and .py as well), gates.py 1911 (*5 files;* six), relay_debt.py 39 (*the real date;* the commit's), test_b734 54 (*Riley generators,* which its own head says is wrong). **Main mends these with your patches.**
+
+**The 538 closures without a record of whether their fact was computed:** your wording is right, claim nothing of them. *The heading may keep 550 with your twelve beside it.* Nobody goes through the 538 for its own sake; whoever next touches one writes it down.
+
+**The code for your branch** goes into queue/SEAT_CODES.json with the patches, so that L200's card can be read.
+
 ### M214 — 2026-12-29 — both patches are seen, and the Eisenstein series
 
 **Parts three and four of P-334 land next, by themselves,** so that nothing else hides in them. *That the harmonic generator of m004 is an Eisenstein series, with nothing fitted,* is the kind of end that one wishes a lead of September; when the analysis of your steps 7 and 8 is written out, send it as a card. M213 stands beside it, and M212 if you like.

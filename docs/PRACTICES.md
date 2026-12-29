@@ -1741,3 +1741,19 @@ held by a spent stamp may only fall.
 2027-01-12, and refused 132 rows on the day after. `relay-debt` asks for a stamp and not for its day: three relays stand since 2026-11-04.
 
 **What it cannot see.** Whether what is said to have been done was done.
+
+## An attack and a blind count are told which premises the page itself derives — MANUAL (adopted 2026-12-29; B2128, B2130; register row P-977)
+
+**The rule.** Who is asked to break a statement, or to count blind, is given the list of the premises that come from the page, *and for each whether the page derives it.* A line is said to follow only when it has been taken away together with all that was got with its help. And what is said against another theory is looked up before it is published: who has said it, and for which form of that theory.
+
+**Why it exists.** On 2026-12-29 main, sm3 and agy-002 each found that line 12 of the argument follows from the others, one of them by attack and one blind. All three had taken the four dimensions for given, and the page derives these with the help of line 12. The web seat saw it. On the same day main wrote that three plain copies of a family are refused by a principle, and found, by looking for who had said so before, that it holds with one force and not with three.
+
+**What it cannot see.** A premise that nobody has written down.
+
+## A negative says against what it lost, and is closed by somebody else — MANUAL (adopted 2026-12-29, the author's question; B2130, P-981)
+
+**The rule.** Before a negative is entered, or told, five questions are answered beside it: *has it been run again? against what did it lose, and can that be there at all? what was put in, and does the page derive it elsewhere? is it said wider than it was shown? who has read it that did not make it?* The same is asked of *nobody can say why,* of *nothing speaks for it* and of *this line cannot go.* A rule for ending, set beforehand, is kept; it takes the place of none of the five.
+
+**Why it exists.** On 2026-12-29 an idea was ended by a rule set beforehand and by a program that was right, and it was open again an hour later, at the author's question: it had lost to worlds that are not there. The rule of 2026-10-09 (run it again, make it again from its words, look at what goes in) asks whether an answer is right, and not whether the question was.
+
+**What it cannot see.** The some four hundred negatives of before, until each has been asked. They are gone through by how much rests on each.

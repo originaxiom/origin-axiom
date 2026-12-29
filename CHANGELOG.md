@@ -1,5 +1,12 @@
 # Changelog
 
+## S313b THE BLIND COUNT, AND ONE SENTENCE UNDER SEVERAL LINES (B2087, B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)
+
+- **B2130, new:** the web seat's sentence tried on every line; the sums for a force that counts letters, for families that are plain copies, and the first pair of letters and dimensions. P-984 entered.
+- **Rows 2566 to 2571:** sm3 (M101), agy-002 (M190, P-981, its theorem mended), the web seat (before it looked).
+- **P-981 was ended and is open again:** a false negative, seen at the author's question (`among_sound_worlds.py`). One clause of B2128 corrected; and of B2129, that nothing speaks for one force and for letters that anticommute. A premise less in B2087.
+- Notes M103 (sm3), M191 (agy-002), M188 (the web seat), M215 (the builder).
+
 ## S313a CORRECTED: LINE 12 HAS A JOB (B2119, B2128, B2129; P-977) (2026-12-29)
 
 - **Corrected:** B2128 had said that line 12 of the argument follows for five letters. It does not: with one letter told from the others five do in two further dimensions as well (the web seat, A186, row 2565; `two_dimensions.py`). The count is thirteen beside ten.

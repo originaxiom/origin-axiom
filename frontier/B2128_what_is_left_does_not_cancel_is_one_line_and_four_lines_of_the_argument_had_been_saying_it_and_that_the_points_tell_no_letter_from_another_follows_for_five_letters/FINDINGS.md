@@ -2,7 +2,7 @@
 
 > **CORRECTED on the day on which it was written.** *Here stood, in the title, in section 1 and in the count: line 12 follows for five letters and need not be put in.* **The web seat has broken it within hours** (A186, row 2565; its card was public before its run, and it had not seen this page): main had taken the four dimensions for given, and the argument *derives* them from the five. Without line 12 five letters do in two dimensions as well. So the line stays, and the count has one line more. *(The folder keeps the name of the first hours.)*
 
-**Verdict: PROVED** for section 1 (whole numbers, every case; by main); **a draft** for sections 2 and 3, a count of our own lines by the one who wrote them. *sm3 has gone through the same lines on the same day without having seen this, and agrees in the main (section 4); one more is asked to count blind.* Data-free. **0 of 19.**
+**Verdict: PROVED** for section 1 (whole numbers, every case; by main); **a draft** for sections 2 and 3, a count of our own lines by the one who wrote them. *sm3 has gone through the same lines on the same day without having seen this, and agrees in the main (section 4); agy-002 has counted blind, and has thirteen beside nine or ten once four is not taken for given.* Data-free. **0 of 19.**
 
 ## The question
 
@@ -18,7 +18,7 @@ The author has said two things on 2026-12-29. *A choice between ways of which al
 
 Line 12: *at the special points nothing tells one letter from another.* Let it go. So let the turn take k of the five letters over and leave the others, and let it have a sign of its own on each of the three multiplets that an even number of letters makes. By line 4 the sums have to vanish, and they are asked at the points; by line 5 nothing else is there that could make them good.
 
-> **Theorem.** *For matter in the products of an even number of five letters, in four further dimensions, the sums at the points vanish just if the turn takes all five letters over or none, with one sign for all three multiplets.* *(And then sixteen states of one hand are left, a whole family.)*
+> **Theorem.** *For matter in the products of an even number of five letters, in four further dimensions, the sums at the points vanish just if the turn takes all five letters over or none, with one sign for two letters and for four.* *(The state without letters has no charge, and no sum hears its sign; here stood, for all three. The program had it right and the sentence did not; sm3, M101, row 2566. And then sixteen states of one hand are left, a whole family.)*
 
 *Proof.* With one sign for all, what counts is the sum of (- 1)^t e^(q.x) over the products, t the letters in it that are taken over. That is half of: the product of sinh over the k and cosh over the others, and the product of cosh over the k and sinh over the others. The one begins with the power k, the other with 5 - k. For k = 1 or 4 there is something at the first power, for k = 2 or 3 at the third, and also if the x add up to nothing; in four dimensions the first and the third are asked for. For k = 0 and 5 nothing stands below the fifth *(but an even part, which is not asked for).* With signs of their own all twenty-four cases are gone through, exactly (`verification/does_not_cancel.py`). QED
 
@@ -77,9 +77,13 @@ That is the principle, *existence is what remains when cancelling to nothing can
 
 It left line 12 as doubtful, and was right to. **The web seat has made a third pass on the same day, without having seen either** (row 2565): of the lines that it tried none falls whole, and only *odd* follows; of line 9 a part, that what matter carries has to have a half-whole spin. *It counts by the older rule and finds no gain.* **So three passes made apart have us dearer by five (the web seat, by the older cut), by three (this page) and by two and a half at the best (sm3). They agree on what follows, and not on how a half is counted; none has us cheaper.**
 
+**A fourth count, blind** (agy-002, M190, 2026-12-29, row 2567; its expectation public before it opened the page, and nothing of this seen). By the author's rules it has *twelve beside nine or ten,* if *nothing* means that no light thing with a hand is left, and thirteen beside nine if it means nothing at all. It finds the same one demand under lines 4, 6, 8 and 9. **And it has line 12 as a theorem, as main had, and as sm3 had when it tried to break it** (M101, row 2566, on the same day): *in four dimensions.* All three took the four for given. agy-002 has, in one table, that the four follows from the five at no cost and that line 12 follows at no cost; **one of the two has to be paid for,** and with that its count is thirteen, as here. *So three of us, and the web seat in its draft, went into the same hole without having heard of one another. That several agree who start from the same place is no test.*
+
+*From sm3's attack also:* a turn that takes every letter into its opposite makes the sums vanish and tells no letter from another; line 4 shuts it out, since it leaves no hand. And one doubt about the one demand: where a law keeps the number of letters, a state and its opposite may not join, and are left without a hand and light. **P-979 says that what gives mass does not count the letters, and so they may;** the two pages need that of each other.
+
 ## What stands against it
 
-1. **It is main's count of main's own list,** made in an hour after the author had said what would be good to see. sm3's stands beside it (section 4); one more is asked, who has seen neither.
+1. **It is main's count of main's own list,** made in an hour after the author had said what would be good to see. sm3's stands beside it (section 4); a third has counted without having seen either.
 2. *Nothing* has to be proved and not felt, and it has to be nothing and not *not our world.* In the table of section 2 it is *nothing with one hand.* A world with both hands is not empty of all: heavy things are there. Whoever says that this is something has lines 6, 8 and 9 back. **So the principle is used here in the sense of what cannot cancel, and that is a reading of it.**
 3. Lines 9 and 10 are one choice from a longer list. By the author's second rule the length of the list is to be told, and it has no end: every spin gives a number of families.
 4. That the sums are asked at the points and that nothing sits there is lines 4 and 5.

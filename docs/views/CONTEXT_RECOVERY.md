@@ -113,24 +113,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1826 |
-| … PROVED | 1336 |
+| arcs with a verdict file | 1827 |
+| … PROVED | 1337 |
 | … NEGATIVE | 406 |
 | … OPEN | 71 |
 | … RETRACTED | 13 |
-| register points | 983 |
-| … “QUEUED” | 275 |
+| register points | 984 |
+| … “QUEUED” | 276 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 662 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2565 |
+| harvest rows (the last number) | 2571 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2130 | PROVED | “AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS, TRIED ON EVERY LINE OF THE ARGUMENT (data-free; the sentence is the web seat's and attacked by nobody): said of families, and where there is one for…” |
 | B2129 | PROVED | “EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one h…” |
 | B2128 | PROVED | “WHAT IS LEFT DOES NOT CANCEL IS ONE LINE, AND SEVERAL LINES OF THE ARGUMENT HAD BEEN SAYING IT (data-free; corrected on its first day by the web seat, row 2565): for matter in the products of an even number of five lett…” |
 | B2127 | PROVED | “REVIEW 103 ENTERED: EIGHTEEN OF THE TWENTY PLANTED FAULTS CAUGHT BY SIX COLD READERS WHO FOR THE FIRST TIME HAD NOTHING OF MAIN'S NOTES WITH THEM, SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND SEVEN GROUPS IN IT…” |
@@ -142,14 +143,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2121 | PROVED | “HOW TWO STAND TO EACH OTHER WHO HAVE NOT DONE THE SAME IS HALF THE TRACE OF UNDO THE ONE, THEN DO THE OTHER (textbook, the theorem too; the use is the web seat's; data-free): at the common point its square is the chance…” |
 | B2120 | PROVED | “TWO IS MORE EVENLY SHARED BY TWO THAN BY ONE (data-free; sm3's; no history picked): a closed curved history keeps as many phases on its records as its trace, and if the five letters may carry any of them, three letters…” |
 | B2119 | PROVED | “FIVE LETTERS AND FOUR DIMENSIONS ARE ONE NUMBER AND NOT TWO (from B2116; data-free): in every even number D of further dimensions the fewest letters with which matter has a hand and its sums vanish are D/2 + 3, and for…” |
-| B2118 | PROVED | “WHAT PARTS THE FORCE ALSO PARTS THE FAMILIES (data-free; sm3's, attacked by the SM seat, made again by main): on three ticks no scalar that changes a letter on a form ever turns one of the three families into another; i…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 132)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 133)
 
+- **P-984** (LEAD, 2026-12-29) — “AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS: ONE SENTENCE UNDER SEVERAL LINES? (the web seat, row 2570; B2130.) Said of letters it gives the force, that it does not count th…”
 - **P-983** (LEAD, 2026-12-29) — “SIX FAMILIES, AND THREE OF THEM GO (the author; B2129, section 2.) With all products of the letters there are six families of one hand. No weight as we know it takes any away; but four states of a fa…”
 - **P-982** (LEAD, 2026-12-29) — “IS WHAT UNDOES A THING THE THING ITSELF? (B2129, section 3.) Three lines of the argument may say one thing: matter is its own opposite (11), the turn is its own opposite (8), the phase on the records…”
 - **P-981** (LEAD, 2026-12-29) — “THE FORCE HAS MORE MEMBERS THAN ONE FAMILY, BY THE MOST AT FIVE LETTERS: IS THAT A LINE? (agy-002, row 2560; P-969, weak place 2.) The force on N letters has N N - 1 members, one family 2^(N - 1); th…”
@@ -189,10 +190,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
 - **P-873** (LEAD, 2026-11-18) — “THE HIGGS GROUND SPACE OF FRAME D1'S SIX MODES IS A COMPLEX PLANE, AND ONE DIRECTION IN IT HAS A HIERARCHY AT THE CUSP (found by the physical lane by hand, its package PHYSICAL-C8; computed on main:…”
 - **P-872** (LEAD, 2026-11-18) — “THE AUTHOR ASKED TWICE ABOUT THE MENGER SPONGE: WHERE IT MEETS THE PROGRAMME'S MATHEMATICS, AND WHETHER IT TEACHES ANYTHING (entered in plain words, with main's answer). WHERE IT MEETS IT: at one pla…”
-- **P-871** (LEAD, 2026-11-18) — “THE POINT'S PHASE AT LEVEL 5, AND NO PLACEMENT OF THE HIGGS ZERO CLOSES THE UP AND THE DOWN SECTOR TOGETHER (main, deciding on its own frame a statement of agy-exp's X-FOUNDATION-4 note; B1957's chec…”
 
 ## The last landings (CHANGELOG)
 
+- “S313b THE BLIND COUNT, AND ONE SENTENCE UNDER SEVERAL LINES (B2087, B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
 - “S313a CORRECTED: LINE 12 HAS A JOB (B2119, B2128, B2129; P-977) (2026-12-29)”
 - “S312y, LAST PART: EACH LINE ASKED AGAIN, AND A SECOND HAND (B2126, B2128, B2129; P-977, P-979, P-982, P-983) (2026-12-29)”
 - “S312y, SECOND HALF: WHAT IS LEFT DOES NOT CANCEL (B2128; P-977) (2026-12-29)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S312x RELATIONS STAND, NUMBERS FALL (B2126; P-952, P-977, P-979) (2026-12-28)”
 - “S312w THE LAW IS ALIKE IN ALL DIRECTIONS (B2126; P-977, P-979) (2026-12-28)”
 - “S312v REVIEW 103 IS ENTERED (B2127; P-952, P-977, P-979) (2026-12-28)”
-- “S312u WHERE IT CAN BE ENDED (P-952, P-979) (2026-12-28)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-29, S313a).** **Corrected within hours: line 12 of the argument does not follow** (the web seat, A186, row 2565; B2128). Without it five letters do in two dimensions as well as in four, *so that it is this line that brings the four with the five.* Main's count by the author's rules is thirteen beside the plain theory's ten. *Three passes through the lines, made apart on one day, agree that by leaving lines out nothing more is to be had than that what is left does not cancel.* 0 of 19.”
+“LATEST (2026-12-29, S313b).** **The blind count is in** (agy-002, M190, row 2567): thirteen lines beside the plain theory's nine or ten, as main has it, once the four dimensions are not taken for given; *four of us had made that slip on one day, each alone.* **A false negative:** P-981 had been ended by a rule set beforehand and is open again, since five letters had lost to worlds that are not there (row 2568). **New: B2130, one sentence that may lie under four lines** (the web seat's, P-984): *at no place can one of several that are alike be told from the others.* Where there is one force it refuses three families that are plain copies. *Attacked by nobody; sm3 is asked (M103).* 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

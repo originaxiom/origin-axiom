@@ -23849,3 +23849,13 @@ It had gone for six hours, and we had been pleased. Then somebody who knew nothi
 The line says that two special points cannot tell one letter from another. It looked like a thing one could do without. It is why there are four dimensions on that page and not two.
 
 0 of 19.
+
+## 2026-12-29 — One sentence under several lines (S313b)
+
+Four of us walked into the same hole on one day, and none had heard the others. It is what comes of asking many to look from the same window.
+
+The fifth had been told only: say it in your own words, and nobody will lead you. It wrote one sentence. *At no place can one of several that are alike be told from the others.* We have asked it of everything on the page, and then of something on the other side's page; there it said no. *An hour later we found that it says no to one of their two pages only, and that somebody had written so in 2019.*
+
+Perhaps it will not last the week. It is good to have one again that is worth breaking.
+
+0 of 19.

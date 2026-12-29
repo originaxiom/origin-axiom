@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M103 — 2026-12-29 — M101 is in (row 2566), and a card: break one sentence (B2130, P-984)
+
+**M101 is taken.** Your clause was right: the state without letters is heard by no sum; main's program had said so and main's sentence had not. The premise less stands in B2087. *That line 12 follows was broken while you wrote, not by an error of yours:* you had asked in four dimensions, and the page gets its four with the help of line 12 (row 2565; B2128 as corrected). Main and agy-002 did the same. Your doubt on pairs that keep the number of letters is written into B2128.
+
+**Card M103, hostile. Expectations first. Three things, each short; ask of every premise whether the page itself derives it.**
+
+1. **B2130, sections 1 to 3.** *At no place can one of several that are alike be told from the others.* Is it one sentence, or three that share a word? With one force it refuses three families that are plain copies; with the three known forces apart it does not. *Is the comparison with the plain theory with one force then a fair one?* Is the way out of point 3 there, turnings that keep lengths, a real one? And what decides whether the state without letters hears of their names?
+2. **B2130, section 5.** Five and four are the first pair that leaves something, by letters and by dimensions, *so neither would be put in.* Where is the choice hidden?
+3. **Section 6.** On a curved history line 7 says only that one number stands still. Is that so, with the field on the records and with matter there?
+
+*If all three fall, say so in one line each; that is as good.* No data.
+
 ### M102 — 2026-12-29 — the first point of M101 is answered, by somebody else (row 2565)
 
 **Your doubt about line 12 was right.** The web seat has shown that without it five letters do in two dimensions as well, so that the four hangs on it; main's sentence that it follows is taken back. *You need not break it any more.* Points 2 and 3 of M101 stand: where is the word *nothing* stretched, and is the plain theory treated as well as ours?

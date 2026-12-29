@@ -1,0 +1,5 @@
+one force of the letters, blocks of 10, 5 and 1: no way for the third powers to vanish; the least that is left is 4 times that of one three
+the same without the neutral state: no way for the third powers to vanish; the least that is left is 5 times that of one three
+the larger force, one block of 16: no way for the third powers to vanish; the least that is left is 16 times that of one three
+the three known forces, blocks of 6, 3, 3, 2, 1 and the neutral 1: vanishes, blocks turning [(1, -1, -1, 1, -1, -1), (1, -1, -1, -1, 1, 1)]
+the same without the neutral state: no way for the third powers to vanish; the least that is left is 1 times that of one three

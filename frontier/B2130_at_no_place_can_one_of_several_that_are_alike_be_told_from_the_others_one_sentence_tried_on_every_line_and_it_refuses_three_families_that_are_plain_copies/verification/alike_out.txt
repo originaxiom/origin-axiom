@@ -1,0 +1,9 @@
+1. five letters, four dimensions: (letters taken over, signs of none, two, four) for which the sums vanish, 8 of 48: [(0, 1, 1, 1), (0, 1, -1, -1), (0, -1, 1, 1), (0, -1, -1, -1), (5, 1, 1, 1), (5, 1, -1, -1), (5, -1, 1, 1), (5, -1, -1, -1)]
+2. names of letters with a phase for all at once, as one more force. The state without letters hears nothing of names (charge: how many letters): even products 40, 400; beside the letters' force not nothing and nothing; odd products 40, 400; beside the letters' force not nothing and nothing
+   the state without letters has half of all five with the other sign (charge: twice the letters less five): even products 0, 0; beside the letters' force nothing and nothing
+   the turnings among the letters themselves: nothing
+3. 2 families that are plain copies, all turnings among them as a force: third power nothing; only those that go with real lengths: nothing; the phase of all: 32
+3. 3 families that are plain copies, all turnings among them as a force: third power not nothing, as far as 288; only those that go with real lengths: nothing; the phase of all: 48
+3. 4 families that are plain copies, all turnings among them as a force: third power not nothing, as far as 384; only those that go with real lengths: nothing; the phase of all: 64
+4. letters and dimensions with something charged left and sums that vanish, up to nine and twelve: [(5, 4), (7, 4), (7, 8), (9, 4), (9, 8), (9, 12)]; first by letters (5, 4), first by dimensions (5, 4)
+5. rules between two letters that no change of names hears: [2, 2] parts for two and three letters; motions that leave a point and go with every turn: 1, a number; ways to be curved in three directions that tell no direction from another: 1 of 6

@@ -1,0 +1,46 @@
+{
+ "id": "B2130",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2087",
+  "B2116",
+  "B2128",
+  "B2129"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the web seat: the sentence, written before it had opened anything (row 2570)",
+  "agy-002: a force that counts the letters adds up if the state without letters has a charge (row 2567)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument, frame E: matter in products of five letters, four further dimensions",
+  "object": "the sentence that several alike cannot be told apart at a place, said of letters, of families, of directions",
+  "reach": "class",
+  "hypotheses": "nothing else is there that could make sums good; names are chosen anew by all turnings among what is alike; the state without letters hears nothing of their names, where that is said"
+ },
+ "claim_one_line": "AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS, TRIED ON EVERY LINE OF THE ARGUMENT (data-free; the sentence is the web seat's and attacked by nobody): said of families, and where there is one force, it refuses three that are plain copies, since all turnings among three copies, taken as a force, do not add up in four dimensions, whichever way the blocks of 10, 5 and 1 turn (known: Reig 2019), where with the three known forces apart they do if the neutral state is there (known: Kribs 2003), while for a label that is a direction of the history only turnings that keep lengths are there and add up; said of letters a force that counts them does not add up if the state without letters hears nothing of their names, first and third powers 40 and 400, and does if that state has half of all five with the other sign; said of directions a motion that leaves a place is all three turned over or nothing, and so has no axis; and the first pair of letters and dimensions with something charged left and sums that vanish is five and four, by either order, if matter holds one half of the products; no count is made, no line has gone, and 0 of 19.",
+ "weave_or_thread": "weave (no history picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that all turnings among three or more plain copies of a family do not add up as a force",
+   "scope": "four dimensions, one force of five letters or a larger one, one family of sixteen states of one hand, nothing else there",
+   "by": "section 3: no signs before 10, 5 and 1 add up to nothing",
+   "for": "any comparable object"
+  },
+  {
+   "label": "OTHER",
+   "of": "that the sentence is the source of several lines",
+   "scope": "docs/THE_ARGUMENT.md as it stands on this day",
+   "by": "section 1",
+   "why": "one seat's thought and main's reading of it, attacked by nobody"
+  }
+ ]
+}

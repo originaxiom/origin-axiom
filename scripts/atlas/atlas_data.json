@@ -20876,8 +20876,8 @@
     "wrt_quantum"
    ],
    "refs": [],
-   "obstacle": null,
-   "obstacle_conf": 0,
+   "obstacle": "particle_dict",
+   "obstacle_conf": 1,
    "status": "banked",
    "domain": "quantum"
   },
@@ -20921,6 +20921,15 @@
    "obstacle_conf": 2,
    "status": "banked",
    "domain": "arithmetic"
+  },
+  "B2130": {
+   "slug": "at no place can one of several that are alike be told from the others one sentence tried on every line and it refuses three families that are plain copies",
+   "motifs": [],
+   "refs": [],
+   "obstacle": "cancellation",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "dynamics"
   },
   "B213": {
    "slug": "higgs side periods",

@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1826** |
-| words of findings prose | **1,809,285** |
+| research arcs with findings | **1827** |
+| words of findings prose | **1,812,103** |
 | test lock files referenced | **955** |
-| arcs carrying an authored verdict | **1826** (100.0 %) |
+| arcs carrying an authored verdict | **1827** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1336 |
+| PROVED | 1337 |
 | NEGATIVE | 406 |
 | OPEN | 71 |
 | RETRACTED | 13 |
@@ -65,9 +65,9 @@ arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not truste
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2129`** (1873 words, 0 locks)  
-“EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one half of the products with sums that vanish, for the force that turns letters into letters and for the larger one that turns them into their opposites as well; with all products of five letters six families are left or nothing; they are three if a thing and its opposite are one, no weight as we know it takes three away, and four states of a family can make something without a charge, so that a strong force that joins four at a time could take whole families away, and then what is left does not cancel holds only for what cancels by twos; as a thought, that matter is its own opposite, that the turn done twice is nothing and that the phase on the records is a sign may be one principle, which said of the letters would give another force; six principles are tried on every line and none gives all; 0 of 19.”  
-`B2129_each_line_of_the_argument_asked_again_which_world_is_there_without_it_and_which_principle_would_give_it_five_is_the_first_number_of_letters_that_leaves_anything_charged_in_four_dimensions/FINDINGS.md`
+**PROVED — `B2130`** (2387 words, 0 locks)  
+“AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS, TRIED ON EVERY LINE OF THE ARGUMENT (data-free; the sentence is the web seat's and attacked by nobody): said of families, and where there is one force, it refuses three that are plain copies, since all turnings among three copies, taken as a force, do not add up in four dimensions, whichever way the blocks of 10, 5 and 1 turn (known: Reig 2019), where with the three known forces apart they do if the neutral state is there (known: Kribs 2003), while for a label that is a direction of the history only turnings that keep lengths are there and add up; said of letters a force that counts them does not add up if the state without letters hears nothing of their names, first and third powers 40 and 400, and does if that state has half of all five with the other sign; said of directions a motion that leaves a place is all three turned over or nothing, and so has no axis; and the first pair of letters and dimensions with something charged left and sums that vanish is five and four, by either order, if matter holds one half of the products; no count is made, no line has gone, and 0 of 19.”  
+`B2130_at_no_place_can_one_of_several_that_are_alike_be_told_from_the_others_one_sentence_tried_on_every_line_and_it_refuses_three_families_that_are_plain_copies/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2096 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
