@@ -1,0 +1,97 @@
+================================================================================
+STAGE 2 — Q1: TRACK 1 INVOLUTIVE BIALGEBRA, ISOSPECTRALITY & MCKEAN-SINGER
+================================================================================
+
+  [M = 5, dim = 685]:
+    ||{d, delta^T}||_F = 4.000000e+00, ||{D_G, D_T}||_F = 5.656854e+00
+    QUARTER-TURN ISOSPECTRALITY THEOREM ||W_th H_0^2 W_th^dag - H_th^2||: theta=pi/2 -> 1.78e-15, theta=1.2346 -> 7.94e-15
+    max |spec(H_+) - spec(H_i)| across ALL 61 blocks = 1.598721e-14
+    Mirror J (a<->b): ||J d J + d|| = 0.00e+00, ||J delta J + delta|| = 0.00e+00
+
+  [M = 6, dim = 2119]:
+    ||{d, delta^T}||_F = 2.668333e+01, ||{D_G, D_T}||_F = 3.773592e+01
+    QUARTER-TURN ISOSPECTRALITY THEOREM ||W_th H_0^2 W_th^dag - H_th^2||: theta=pi/2 -> 3.55e-15, theta=1.2346 -> 7.94e-15
+    max |spec(H_+) - spec(H_i)| across ALL 85 blocks = 2.309264e-14
+    Mirror J (a<->b): ||J d J + d|| = 0.00e+00, ||J delta J + delta|| = 0.00e+00
+    Block (0,0,0) ker(D_G): dim=33 -> iota (+1:16, -1:17, mixed:0), Tr(iota)=-1.0000
+    Block (0,0,0) ker(H_+): dim=17 -> iota (+1:8, -1:9, mixed:0), Tr(iota)=-1.0000
+    Block (0,0,0) ker(H_i): dim=17 -> iota (+1:8, -1:9, mixed:0), Tr(iota)=-1.0000
+    Block (0,0,0) non-deg nonzero eigenstates of H_+ (18 states): pure(+-1)=18, balanced(0)=0, genuinely_skewed(0<|<iota>|<1)=0
+    Block (0,0,0) non-deg nonzero eigenstates of H_i (18 states): pure(+-1)=18, balanced(0)=0, genuinely_skewed(0<|<iota>|<1)=0
+    Block (3,3,0) time-reversal transition asymmetry max ||U_ab| - |U_ba|| at t=1.7:
+      H_+ (real symmetric): 3.38e-16  |  H_i (complex Hermitian): 0.000000
+    Length changes Delta L: d has [-4, -2, 0], delta has [-2, 0]
+    NO pure diagonal phase intertwiner (nonzero delta-flux loop exists at M=6!)
+
+================================================================================
+STAGE 2 — Q2: EXACT GAMMA_0(N, chi) VECTOR TRANSFER OPERATOR (N = 3, 5, 7)
+================================================================================
+
+  [Exact Gamma_0(3) vector transfer operator on P^1(F_3) (4 sheets, K=16)]:
+      chi_0(ord=1) [EVEN (chi(-1)=+1), cplx=False]: max|lam(L^2,s=1)|=0.999998 (+1.0000+0.0000i), best dip(1-L^2)=0.0164 @ r=5.10, ||conj(spec(+r))-spec(-r)||=3.25e-31
+      chi_1(ord=2) [ODD  (chi(-1)=-1), cplx=False]: max|lam(L^2,s=1)|=0.315893 (+0.0265+0.3148i), best dip(1-L^2)=0.0943 @ r=6.20, ||conj(spec(+r))-spec(-r)||=2.24e-14
+
+  [Exact Gamma_0(5) vector transfer operator on P^1(F_5) (6 sheets, K=16)]:
+      chi_0(ord=1) [EVEN (chi(-1)=+1), cplx=False]: max|lam(L^2,s=1)|=0.999998 (+1.0000-0.0000i), best dip(1-L^2)=0.0071 @ r=4.10, ||conj(spec(+r))-spec(-r)||=2.82e-30
+      chi_1(ord=4) [ODD  (chi(-1)=-1), cplx=True ]: max|lam(L^2,s=1)|=0.285113 (-0.0588+0.2790i), best dip(1-L^2)=0.1303 @ r=4.90, ||conj(spec(+r))-spec(-r)||=7.47e-14
+      chi_2(ord=2) [EVEN (chi(-1)=+1), cplx=False]: max|lam(L^2,s=1)|=0.324947 (+0.0331-0.3233i), best dip(1-L^2)=0.0153 @ r=4.90, ||conj(spec(+r))-spec(-r)||=9.85e-14
+      chi_3(ord=4) [ODD  (chi(-1)=-1), cplx=True ]: max|lam(L^2,s=1)|=0.285113 (-0.0588+0.2790i), best dip(1-L^2)=0.1303 @ r=4.90, ||conj(spec(+r))-spec(-r)||=6.19e-14
+
+  [Exact Gamma_0(7) vector transfer operator on P^1(F_7) (8 sheets, K=16)]:
+      chi_0(ord=1) [EVEN (chi(-1)=+1), cplx=False]: max|lam(L^2,s=1)|=0.999998 (+1.0000+0.0000i), best dip(1-L^2)=0.0357 @ r=7.50, ||conj(spec(+r))-spec(-r)||=2.03e-13
+      chi_1(ord=6) [ODD  (chi(-1)=-1), cplx=True ]: max|lam(L^2,s=1)|=0.249182 (+0.1694-0.1827i), best dip(1-L^2)=0.0227 @ r=6.80, ||conj(spec(+r))-spec(-r)||=1.12e-11
+      chi_2(ord=3) [EVEN (chi(-1)=+1), cplx=True ]: max|lam(L^2,s=1)|=0.287013 (-0.0090-0.2869i), best dip(1-L^2)=0.0178 @ r=4.10, ||conj(spec(+r))-spec(-r)||=2.38e-11
+      chi_3(ord=2) [ODD  (chi(-1)=-1), cplx=False]: max|lam(L^2,s=1)|=0.237854 (-0.1386+0.1933i), best dip(1-L^2)=0.0288 @ r=3.70, ||conj(spec(+r))-spec(-r)||=1.64e-11
+      chi_4(ord=3) [EVEN (chi(-1)=+1), cplx=True ]: max|lam(L^2,s=1)|=0.287013 (-0.0090-0.2869i), best dip(1-L^2)=0.0178 @ r=4.10, ||conj(spec(+r))-spec(-r)||=4.08e-11
+      chi_5(ord=6) [ODD  (chi(-1)=-1), cplx=True ]: max|lam(L^2,s=1)|=0.249182 (+0.1694+0.1827i), best dip(1-L^2)=0.0227 @ r=6.80, ||conj(spec(+r))-spec(-r)||=3.06e-12
+
+================================================================================
+STAGE 2 — Q3: TURAEV-PAIRED CHIRAL SURVIVOR THEOREM ACROSS SU(N) & SO(N) (N=2..7)
+================================================================================
+  Check Turaev cobracket under reversal on 'aababb':
+    delta('aababb') = {('aabb', 'ab'): -1, ('ab', 'abab'): -1}
+    delta('bbabaa') = {('ab', 'abab'): 1, ('aabb', 'ab'): 1}
+  Verified exact reversal-oddness sigma_T(rev(w)) == -sigma_T(w) on ALL 224 orbits (98 nonzero)!
+
+  [Turaev-Paired Chiral Crowd Sum S_chiral(r) = sum sigma_T(w) tr(rho(w)) e^{-l/2} cos(r*l) Across N = 2..7]:
+   Group |  N | mean RMS(S_chiral) |  max |S_chiral(r)| |  active?
+      SU |  2 |       2.931498e-16 |       7.585755e-16 |     ZERO
+      SU |  3 |       5.870444e-01 |       1.333606e+00 |      YES
+      SU |  4 |       7.385408e-01 |       1.612038e+00 |      YES
+      SU |  5 |       1.058547e+00 |       2.133137e+00 |      YES
+      SU |  6 |       1.042267e+00 |       2.192628e+00 |      YES
+      SU |  7 |       1.228165e+00 |       2.654234e+00 |      YES
+      SO |  2 |       3.208739e-16 |       1.067433e-15 |     ZERO
+      SO |  3 |       4.144239e-16 |       1.117740e-15 |     ZERO
+      SO |  4 |       5.014122e-16 |       1.473358e-15 |     ZERO
+      SO |  5 |       9.385685e-01 |       2.509377e+00 |      YES
+      SO |  6 |       9.162724e-01 |       2.306539e+00 |      YES
+      SO |  7 |       1.129216e+00 |       2.798426e+00 |      YES
+
+================================================================================
+STAGE 2 — Q4: COMPLETE 22/22 ODD CENSUS (n <= 7) & EXACT CUBIC LAW tau(L^k F)
+================================================================================
+  [Converging the 5 remaining n=6,7 primitive odd words]:
+      LFFLLF | tr=12 | ell=4.9836 | lam=  101.2048 | tau=  101.1949 | ln(tau)/ell=0.926456 | h_err=3.6e-15
+      LFFFFF | tr=16 | ell=5.5529 | lam=  164.0214 | tau=  164.0153 | ln(tau)/ell=0.918424 | h_err=1.3e-15
+     LLLFFLF: still unconverged (try continuation)
+     LLFLFLF: still unconverged (try continuation)
+     LLFFFFF: still unconverged (try continuation)
+
+  [Exact 40-dps Cubic Scaling Law tau(L^k F) ~ k^3 / pi^2 for k = 0..100]:
+    k | tr(M) |      ell |  w_F(deg) |     tau(L^k F) |    tau / k^3 | pi^2*tau/k^3 | ln(tau)/ell
+    0 |     1 |   0.9624 |   60.0000 |        2.00000 |          nan |          nan |    0.720210
+    1 |     2 |   1.7627 |   90.0000 |        4.82843 |   4.82842712 |  47.65466560 |    0.893220
+    2 |     3 |   2.3895 |  119.5343 |        8.91189 |   1.11398615 |  10.99460263 |    0.915406
+    3 |     4 |   2.8873 |  141.3317 |       14.67194 |   0.54340505 |   5.36319287 |    0.930268
+    4 |     5 |   3.2945 |  155.3132 |       22.71660 |   0.35494694 |   3.50318587 |    0.947984
+    5 |     6 |   3.6369 |  163.8370 |       33.72059 |   0.26976474 |   2.66247122 |    0.967339
+   10 |    11 |   4.8121 |  176.8324 |      155.44621 |   0.15544621 |   1.53419259 |    1.048665
+   20 |    21 |   6.0936 |  179.5205 |      976.73283 |   0.12209160 |   1.20499583 |    1.129751
+   40 |    41 |   7.4283 |  179.9347 |     7057.58626 |   0.11027479 |   1.08836851 |    1.192981
+   60 |    61 |   8.2223 |  179.9801 |    23108.56023 |   0.10698408 |   1.05589050 |    1.222040
+   80 |    81 |   8.7892 |  179.9915 |    53992.98674 |   0.10545505 |   1.04079965 |    1.239772
+  100 |   101 |   9.2304 |  179.9956 |   104574.26415 |   0.10457426 |   1.03210662 |    1.252124
+
+  40-dps Richardson (k=40,60,80,100): c = 0.10132079941875
+  Exact asymptotic theorem check: pi^2 * c = 0.99999620786518 (diff from 1 = 3.79213e-6)

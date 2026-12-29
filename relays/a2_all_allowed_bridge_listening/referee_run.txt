@@ -1,0 +1,120 @@
+================================================================================================
+A2-ALL-ALLOWED-BRIDGE: COLD-ROOM ZERO-TRUST REFEREE RUN
+Disjoint standalone verification — zero producer imports, 0 of 19
+================================================================================================
+
+================================================================================================
+R1: Involutive Lie Bialgebra & Quarter-Turn Isospectrality on Sigma_{1,1} (M=5)
+================================================================================================
+  [PASS] R1a.1      | Dimension of Lambda^bullet(L)_{<=5} == 685       | dim=685, ||d||=54.589, ||delta||=4.899
+  [PASS] R1a.2      | Exact involutive Lie bialgebra (d^2, delta^2, {d,delta}) | ||d^2||=0.00e+00, ||del^2||=0.00e+00, ||{d,del}||=0.00e+00
+  [PASS] R1b        | Symmetry algebra [iota,d], {iota,delta}, JdJ+d, JdelJ+del | [io,d]=0.0e+00, {io,del}=0.0e+00, JdJ+d=0.0e+00, JdelJ+del=0.0e+00
+  [PASS] R1c(pi/2)  | Quarter-turn isospectrality at theta=pi/2        | ||W H0^2 W^dag - H_th^2||=5.04e-15, max|spec diff|=3.33e-14
+  [PASS] R1c(0.777) | Quarter-turn isospectrality at theta=0.777       | ||W H0^2 W^dag - H_th^2||=3.37e-14, max|spec diff|=3.11e-14
+  [PASS] R1d.1      | Exact kernel dims ker(d+d^T)==111, ker(H0)==95 (16 lifted) | ker(d+d^T)=111, ker(H0)=95, lifted=16
+  [PASS] R1d.2      | Exact Tr_{ker}(iota) invariance on (0,0,*) blocks | max|Delta Tr|=1.11e-15 (k=1:-0/+0, k=2:-4/-4, k=3:+1/+1, k=4:+0/+0)
+  [PASS] R1e        | Global Euler characteristic chi_chain == chi_hom == 9 | chi_chain=9, chi_hom(D0)=9.000000, chi_hom(H0)=9.000000
+
+================================================================================================
+R2: Level N=2..7 Congruence Chiral Blindness vs Gamma_0(N) Nebentypus & Cusp-Pole Killing
+================================================================================================
+  [PASS] R2.0       | Primitive chiral pairs (len 6..12) count == 241  | count=241
+  [PASS] R2a        | Gamma_0(N) cap J Gamma_0(N) J Nebentypus threshold at N=5 | N=2:no_nontriv; N=3 chi_1(ord=2):0/9; N=4 chi_1(ord=2):0/4; N=5 chi_1(ord=4):5/5; N=5 chi_2(ord=2):0/5; N=6 chi_1(ord=2):0/1; N=7 chi_1(ord=6):4/4; N=7 chi_2(ord=3):4/4; N=7 chi_3(ord=2):0/4
+  [PASS] R2b        | Ind_{Gamma_0(N)}^{SL_2(Z)}(chi) distinguishes 0/241 (N=3..7) | max|diff|=0.0e+00; N=3(4 cosets):0/241, N=4(6 cosets):0/241, N=5(6 cosets):0/241, N=6(12 cosets):0/241, N=7(8 cosets):0/241
+  [PASS] R2c.1      | Mayer-Gauss L_{s=1,chi} (N=1 triv)               | |lam1|=1.0000000000, |Q140-Q100|=3.1e-13, |Q140-mp55|=4.6e-13
+  [PASS] R2c.2      | Mayer-Gauss L_{s=1,chi} (N=5 chi_1(ord=4))       | |lam1|=0.3498125903, |Q140-Q100|=2.5e-13, |Q140-mp55|=7.9e-10
+  [PASS] R2c.3      | Mayer-Gauss L_{s=1,chi} (N=5 chi_2(ord=2))       | |lam1|=0.1576239211, |Q140-Q100|=4.0e-13, |Q140-mp55|=4.6e-11
+  [PASS] R2c.4      | Mayer-Gauss L_{s=1,chi} (N=7 chi_2(ord=3))       | |lam1|=0.2177986359, |Q140-Q100|=1.2e-11, |Q140-mp55|=7.3e-10
+
+================================================================================================
+R3: Universal Length-Only Chiral Cancellation & Turaev-Paired Survivor Thresholds
+================================================================================================
+  [PASS] R3.0       | Primitive hyperbolic orbits (len 2..10) == 224   | count=224
+  [PASS] R3b.0      | Disjoint Turaev scalar sigma_T(rev(w)) == -sigma_T(w) | max|sig(w)+sig(rev(w))|=0, nonzero=106/106 chiral orbits
+  [PASS] R3.G3      | Haar unitary basis-scrambling invariance (N=2..7, SU&SO) | max|tr(U rho U^dag) - tr(rho)|=9.11e-15
+  [PASS] R3a        | Universal length-only chiral cancellation (N=2..7, SU&SO) | max|S_len| SU=1.64e-16, SO=1.48e-16
+  [PASS] R3b.1      | Turaev-paired chiral threshold SU(2)=0, SU(3..7)=O(1) | SU(2):2.93e-16 SU(3):0.360 SU(4):0.585 SU(5):5.052 SU(6):1.513 SU(7):4.396
+  [PASS] R3b.2      | Turaev-paired chiral threshold SO(2..4)=0, SO(5..7)=O(1) | SO(2):5.55e-16 SO(3):2.22e-16 SO(4):5.52e-17 SO(5):0.235 SO(6):1.836 SO(7):2.068
+  [PASS] R3c        | Adjoint reflection partition p^2+q^2-1 == 2pq on su(N) | N=3(2,1):4==4, N=5(3,2):12==12, N=7(4,3):24==24
+
+================================================================================================
+R4: PGL_2(Z) Decomposition k_2 = 1 + chi_2 & 40-Digit Verification of tau(L^k F) ~ k^3/pi^2
+================================================================================================
+  [PASS] R4a        | k_2(M) == 1 + chi_2(M mod 2) on all PGL_2(Z) orbits (tr<=250) | total=6271 (det+1:3136, det-1:3135), hist={0: 2104, 1: 3148, 3: 1019}, errors=0
+
+  [R4b_or] 40-digit Markoff & K-recurrence table for orientable L^{k+1} R (det=+1):
+     k |       tau_or(L^{k+1}R) | pi^2 * tau / k^3 | Markoff res | Fox eig diff
+  ------------------------------------------------------------------------------
+     0 |           4.0000000000 |              N/A |    0.00e+00 |    2.665e-15
+     1 |           9.6568542495 |    95.3093312015 |    8.36e-41 |    5.329e-15
+     2 |          17.7707851189 |    21.9238273776 |    3.46e-41 |    3.553e-15
+     3 |          28.9345006781 |    10.5767435272 |    3.71e-40 |    7.105e-15
+     4 |          43.7437299336 |     6.7458329605 |    1.81e-40 |    --       
+     5 |          62.8002338868 |     4.9585077181 |    6.88e-40 |    --       
+    10 |         243.0364794990 |     2.3986739077 |    2.78e-39 |    --       
+    20 |        1271.7495142549 |     1.5689580754 |    7.67e-39 |    --       
+    40 |        8131.2311782141 |     1.2539380472 |    8.64e-38 |    --       
+    60 |       25446.8722331475 |     1.1627340842 |    6.82e-38 |    --       
+    80 |       58082.2214913803 |     1.1196260720 |    4.41e-37 |    --       
+   100 |      110900.7273013526 |     1.0945463063 |    1.26e-36 |    --       
+  [PASS] R4b_or.1   | Orientable L^{k+1}R 40-digit Markoff + conj (< 1e-34) | max Markoff=1.26e-36, max conj=3.07e-37
+  [PASS] R4b_or.2   | Orientable K-rec vs SO^+(3,1) Fox eigs (k=0..3)  | tau_or(0)=4.000000000000, max|tau_K - tau_Fox|=7.11e-15
+  [PASS] R4b_or.3   | Orientable 4-pt Richardson (k=40..100): |pi^2*c-1|<1e-5 | c=0.101321840593, pi^2*c=1.0000064838, |pi^2*c-1|=6.484e-06
+
+  [R4b_nonor] 55-digit Markoff & K-recurrence table for non-orientable L^k F (det=-1):
+     k |             tau(L^k F) | pi^2 * tau / k^3 | Markoff res | Fox eig diff
+  ------------------------------------------------------------------------------
+     0 |           2.0000000000 |              N/A |    0.00e+00 |    2.665e-15
+     1 |           4.8284271247 |    47.6546656007 |    5.77e-56 |    7.994e-15
+     2 |           8.9118892188 |    10.9946026320 |    1.82e-55 |    1.066e-14
+     3 |          14.6719363301 |     5.3631928658 |    1.82e-55 |    3.197e-14
+     4 |          22.7166041032 |     3.5031858724 |    7.12e-53 |    --       
+     5 |          33.7205919558 |     2.6624712222 |    8.66e-52 |    --       
+    10 |         155.4462086768 |     1.5341925853 |    7.76e-55 |    --       
+    20 |         976.7328329718 |     1.2049958334 |    6.76e-54 |    --       
+    40 |        7057.5862588788 |     1.0883685063 |    6.79e-53 |    --       
+    60 |       23108.5602343926 |     1.0558904990 |    2.03e-52 |    --       
+    80 |       53992.9867412179 |     1.0407996476 |    5.45e-52 |    --       
+   100 |      104574.2641514544 |     1.0321066177 |    1.21e-51 |    --       
+  [PASS] R4b_nr.1   | Non-orientable L^k F Markoff + anti-conj (< 1e-40) | max Markoff=1.21e-51, max conj=1.37e-51
+  [PASS] R4b_nr.2   | Non-orientable K-rec vs O^+(3,1) Fox eigs (k=0..3) | tau(0)=2.000000000000, max|tau_K - tau_Fox|=3.20e-14
+  [PASS] R4b_nr.3   | Non-orientable 4-pt Richardson (k=40..100): |pi^2*c-1|<1e-5 | c=0.101320799419, pi^2*c=0.9999962079, |pi^2*c-1|=3.792e-06
+
+================================================================================================
+COLD-ROOM ZERO-TRUST REFEREE SUMMARY TABLE (A2-ALL-ALLOWED-BRIDGE)
+================================================================================================
+Check      | Status | Description                                      | Metric
+------------------------------------------------------------------------------------------------
+R1a.1      | PASS   | Dimension of Lambda^bullet(L)_{<=5} == 685       | dim=685, ||d||=54.589, ||delta||=4.899
+R1a.2      | PASS   | Exact involutive Lie bialgebra (d^2, delta^2, {d,delta}) | ||d^2||=0.00e+00, ||del^2||=0.00e+00, ||{d,del}||=0.00e+00
+R1b        | PASS   | Symmetry algebra [iota,d], {iota,delta}, JdJ+d, JdelJ+del | [io,d]=0.0e+00, {io,del}=0.0e+00, JdJ+d=0.0e+00, JdelJ+del=0.0e+00
+R1c(pi/2)  | PASS   | Quarter-turn isospectrality at theta=pi/2        | ||W H0^2 W^dag - H_th^2||=5.04e-15, max|spec diff|=3.33e-14
+R1c(0.777) | PASS   | Quarter-turn isospectrality at theta=0.777       | ||W H0^2 W^dag - H_th^2||=3.37e-14, max|spec diff|=3.11e-14
+R1d.1      | PASS   | Exact kernel dims ker(d+d^T)==111, ker(H0)==95 (16 lifted) | ker(d+d^T)=111, ker(H0)=95, lifted=16
+R1d.2      | PASS   | Exact Tr_{ker}(iota) invariance on (0,0,*) blocks | max|Delta Tr|=1.11e-15 (k=1:-0/+0, k=2:-4/-4, k=3:+1/+1, k=4:+0/+0)
+R1e        | PASS   | Global Euler characteristic chi_chain == chi_hom == 9 | chi_chain=9, chi_hom(D0)=9.000000, chi_hom(H0)=9.000000
+R2.0       | PASS   | Primitive chiral pairs (len 6..12) count == 241  | count=241
+R2a        | PASS   | Gamma_0(N) cap J Gamma_0(N) J Nebentypus threshold at N=5 | N=2:no_nontriv; N=3 chi_1(ord=2):0/9; N=4 chi_1(ord=2):0/4; N=5 chi_1(ord=4):5/5; N=5 chi_2(ord=2):0/5; N=6 chi_1(ord=2):0/1; N=7 chi_1(ord=6):4/4; N=7 chi_2(ord=3):4/4; N=7 chi_3(ord=2):0/4
+R2b        | PASS   | Ind_{Gamma_0(N)}^{SL_2(Z)}(chi) distinguishes 0/241 (N=3..7) | max|diff|=0.0e+00; N=3(4 cosets):0/241, N=4(6 cosets):0/241, N=5(6 cosets):0/241, N=6(12 cosets):0/241, N=7(8 cosets):0/241
+R2c.1      | PASS   | Mayer-Gauss L_{s=1,chi} (N=1 triv)               | |lam1|=1.0000000000, |Q140-Q100|=3.1e-13, |Q140-mp55|=4.6e-13
+R2c.2      | PASS   | Mayer-Gauss L_{s=1,chi} (N=5 chi_1(ord=4))       | |lam1|=0.3498125903, |Q140-Q100|=2.5e-13, |Q140-mp55|=7.9e-10
+R2c.3      | PASS   | Mayer-Gauss L_{s=1,chi} (N=5 chi_2(ord=2))       | |lam1|=0.1576239211, |Q140-Q100|=4.0e-13, |Q140-mp55|=4.6e-11
+R2c.4      | PASS   | Mayer-Gauss L_{s=1,chi} (N=7 chi_2(ord=3))       | |lam1|=0.2177986359, |Q140-Q100|=1.2e-11, |Q140-mp55|=7.3e-10
+R3.0       | PASS   | Primitive hyperbolic orbits (len 2..10) == 224   | count=224
+R3b.0      | PASS   | Disjoint Turaev scalar sigma_T(rev(w)) == -sigma_T(w) | max|sig(w)+sig(rev(w))|=0, nonzero=106/106 chiral orbits
+R3.G3      | PASS   | Haar unitary basis-scrambling invariance (N=2..7, SU&SO) | max|tr(U rho U^dag) - tr(rho)|=9.11e-15
+R3a        | PASS   | Universal length-only chiral cancellation (N=2..7, SU&SO) | max|S_len| SU=1.64e-16, SO=1.48e-16
+R3b.1      | PASS   | Turaev-paired chiral threshold SU(2)=0, SU(3..7)=O(1) | SU(2):2.93e-16 SU(3):0.360 SU(4):0.585 SU(5):5.052 SU(6):1.513 SU(7):4.396
+R3b.2      | PASS   | Turaev-paired chiral threshold SO(2..4)=0, SO(5..7)=O(1) | SO(2):5.55e-16 SO(3):2.22e-16 SO(4):5.52e-17 SO(5):0.235 SO(6):1.836 SO(7):2.068
+R3c        | PASS   | Adjoint reflection partition p^2+q^2-1 == 2pq on su(N) | N=3(2,1):4==4, N=5(3,2):12==12, N=7(4,3):24==24
+R4a        | PASS   | k_2(M) == 1 + chi_2(M mod 2) on all PGL_2(Z) orbits (tr<=250) | total=6271 (det+1:3136, det-1:3135), hist={0: 2104, 1: 3148, 3: 1019}, errors=0
+R4b_or.1   | PASS   | Orientable L^{k+1}R 40-digit Markoff + conj (< 1e-34) | max Markoff=1.26e-36, max conj=3.07e-37
+R4b_or.2   | PASS   | Orientable K-rec vs SO^+(3,1) Fox eigs (k=0..3)  | tau_or(0)=4.000000000000, max|tau_K - tau_Fox|=7.11e-15
+R4b_or.3   | PASS   | Orientable 4-pt Richardson (k=40..100): |pi^2*c-1|<1e-5 | c=0.101321840593, pi^2*c=1.0000064838, |pi^2*c-1|=6.484e-06
+R4b_nr.1   | PASS   | Non-orientable L^k F Markoff + anti-conj (< 1e-40) | max Markoff=1.21e-51, max conj=1.37e-51
+R4b_nr.2   | PASS   | Non-orientable K-rec vs O^+(3,1) Fox eigs (k=0..3) | tau(0)=2.000000000000, max|tau_K - tau_Fox|=3.20e-14
+R4b_nr.3   | PASS   | Non-orientable 4-pt Richardson (k=40..100): |pi^2*c-1|<1e-5 | c=0.101320799419, pi^2*c=0.9999962079, |pi^2*c-1|=3.792e-06
+------------------------------------------------------------------------------------------------
+TOTAL CHECKS: 29   PASSED: 29   VIOLATIONS: 0
+================================================================================================
+Elapsed: 43.47 s

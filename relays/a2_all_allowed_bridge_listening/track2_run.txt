@@ -1,0 +1,97 @@
+================================================================================
+PART 2A: COMPLEX CHARACTERS & CHIRAL DISCRIMINATION ACROSS LEVELS N = 2..7
+================================================================================
+  Enumerated 241 primitive chiral pairs (w, mirror JwJ, rev(w)) of length 6..12.
+
+  [2A.1] Gamma_0(N) Nebentypus chi(d mod N) on Chiral Mirror Pairs (w vs JwJ, where d <-> a = d^-1 mod N):
+    N | #pairs in G0(N)&J |          character | complex? | mirror diff | rev diff
+    3 |                 9 |       chi_1(ord=2) |    False |           0 |        0
+    4 |                 4 |       chi_1(ord=2) |    False |           0 |        0
+    5 |                 5 |       chi_1(ord=4) |     True |           5 |        5
+    5 |                 5 |       chi_2(ord=2) |    False |           0 |        0
+    5 |                 5 |       chi_3(ord=4) |     True |           5 |        5
+    6 |                 1 |       chi_1(ord=2) |    False |           0 |        0
+    7 |                 4 |       chi_1(ord=6) |     True |           4 |        4
+    7 |                 4 |       chi_2(ord=3) |     True |           4 |        4
+    7 |                 4 |       chi_3(ord=2) |    False |           0 |        0
+    7 |                 4 |       chi_4(ord=3) |     True |           4 |        4
+    7 |                 4 |       chi_5(ord=6) |     True |           4 |        4
+    8 |                 0 |         chi(+1,-1) |    False |           0 |        0
+    8 |                 0 |         chi(-1,+1) |    False |           0 |        0
+    8 |                 0 |         chi(-1,-1) |    False |           0 |        0
+
+  [2A.2] Canonical Induced Class Function Ind_{Gamma_0(N)}^{SL_2(Z)}(chi) on ALL 241 Chiral Pairs:
+    N |          character | complex? | mirror diff (/241) | rev diff (/241) | nonzero (/241)
+    3 |       chi_1(ord=2) |    False |                  0 |               0 |            169
+    4 |       chi_1(ord=2) |    False |                  0 |               0 |             39
+    5 |       chi_1(ord=4) |     True |                  0 |               0 |             80
+    5 |       chi_2(ord=2) |    False |                  0 |               0 |            154
+    5 |       chi_3(ord=4) |     True |                  0 |               0 |             80
+    6 |       chi_1(ord=2) |    False |                  0 |               0 |             79
+    7 |       chi_1(ord=6) |     True |                  0 |               0 |            143
+    7 |       chi_2(ord=3) |     True |                  0 |               0 |            143
+    7 |       chi_3(ord=2) |    False |                  0 |               0 |            143
+    7 |       chi_4(ord=3) |     True |                  0 |               0 |            143
+    7 |       chi_5(ord=6) |     True |                  0 |               0 |            143
+
+  [2A.3] Twisted Mayer-Gauss Transfer Operator L_{s, chi} Across N = 2..7 (K = 30):
+  [Benchmark] Untwisted N=1: |lam_1(s=1)| = 0.999999999958 (exact 1.0)
+    N |          character | complex? | |lam_1(s=1)| |               lam_1(s=1) | min|1-lam^2| r in [1,12]
+    2 |              chi_0 |    False |     0.646415 |  +0.646415 +0.000000i | dip=0.0884 at r=8.60
+    3 |       chi_0(ord=1) |    False |     0.818577 |  +0.818577 -0.000000i | dip=0.2793 at r=6.85
+    3 |       chi_1(ord=2) |    False |     0.228595 |  +0.228595 +0.000000i | dip=0.0851 at r=10.35
+    4 |       chi_0(ord=1) |    False |     0.646415 |  +0.646415 +0.000000i | dip=0.0884 at r=8.60
+    4 |       chi_1(ord=2) |    False |     0.305905 |  +0.305905 +0.000000i | dip=0.0913 at r=6.55
+    5 |       chi_0(ord=1) |    False |     0.925596 |  +0.925596 +0.000000i | dip=0.0220 at r=7.00
+    5 |       chi_1(ord=4) |     True |     0.349813 |  +0.339198 +0.085519i | dip=0.0952 at r=9.70
+    5 |       chi_2(ord=2) |    False |     0.157624 |  +0.157624 +0.000000i | dip=0.1357 at r=8.85
+    5 |       chi_3(ord=4) |     True |     0.349813 |  +0.339198 -0.085519i | dip=0.0788 at r=6.30
+    6 |       chi_0(ord=1) |    False |     0.512937 |  +0.512937 -0.000000i | dip=0.1499 at r=7.20
+    6 |       chi_1(ord=2) |    False |     0.355064 |  +0.355064 +0.000000i | dip=0.1536 at r=11.60
+    7 |       chi_0(ord=1) |    False |     0.959614 |  +0.959614 -0.000000i | dip=0.0540 at r=9.55
+    7 |       chi_1(ord=6) |     True |     0.353827 |  +0.314988 +0.161173i | dip=0.1740 at r=8.00
+    7 |       chi_2(ord=3) |     True |     0.217799 |  +0.211762 -0.050923i | dip=0.0344 at r=6.25
+    7 |       chi_3(ord=2) |    False |     0.467846 |  +0.467846 -0.000000i | dip=0.0667 at r=5.60
+    7 |       chi_4(ord=3) |     True |     0.217799 |  +0.211762 +0.050923i | dip=0.1559 at r=5.70
+    7 |       chi_5(ord=6) |     True |     0.353827 |  +0.314988 -0.161173i | dip=0.0484 at r=11.10
+
+================================================================================
+PART 2B: PARTITION-SPLIT ADJOINT INTERFERENCE & SU(N) CHIRAL ORBIT SUMS (N = 2..7)
+================================================================================
+
+  [2B.1] Adjoint Reflection-Partition Weight Table Across N = 2..7 (Cusp-Pole vs Discrete Fraction):
+   N |  (p, q) | dim su(N) | unbroken (+1) | broken (-1) | discrete frac 2pq/(N^2-1) | cusp-pole frac
+   2 | ( 2, 0) |         3 |             3 |           0 |                  0.000000 |       1.000000
+   2 | ( 1, 1) |         3 |             1 |           2 |                  0.666667 |       0.333333
+   3 | ( 3, 0) |         8 |             8 |           0 |                  0.000000 |       1.000000
+   3 | ( 2, 1) |         8 |             4 |           4 |                  0.500000 |       0.500000
+   4 | ( 4, 0) |        15 |            15 |           0 |                  0.000000 |       1.000000
+   4 | ( 3, 1) |        15 |             9 |           6 |                  0.400000 |       0.600000
+   4 | ( 2, 2) |        15 |             7 |           8 |                  0.533333 |       0.466667
+   5 | ( 5, 0) |        24 |            24 |           0 |                  0.000000 |       1.000000
+   5 | ( 4, 1) |        24 |            16 |           8 |                  0.333333 |       0.666667
+   5 | ( 3, 2) |        24 |            12 |          12 |                  0.500000 |       0.500000
+   6 | ( 6, 0) |        35 |            35 |           0 |                  0.000000 |       1.000000
+   6 | ( 5, 1) |        35 |            25 |          10 |                  0.285714 |       0.714286
+   6 | ( 4, 2) |        35 |            19 |          16 |                  0.457143 |       0.542857
+   6 | ( 3, 3) |        35 |            17 |          18 |                  0.514286 |       0.485714
+   7 | ( 7, 0) |        48 |            48 |           0 |                  0.000000 |       1.000000
+   7 | ( 6, 1) |        48 |            36 |          12 |                  0.250000 |       0.750000
+   7 | ( 5, 2) |        48 |            28 |          20 |                  0.416667 |       0.583333
+   7 | ( 4, 3) |        48 |            24 |          24 |                  0.500000 |       0.500000
+
+  [2B.2] SU(N) & SO(N) Haar-Ensemble Chiral vs Achiral Closed-Orbit Sums (224 orbits, len 2..10):
+  Evaluating S_even(r) = sum Re(tr(rho(w))) e^{-l/2} cos(r*l) and S_odd(r) = sum Im(tr(rho(w))) e^{-l/2} sin(r*l)
+   Group |  N | mean RMS(S_even) | mean RMS(S_odd_chiral) | chiral/achiral ratio | max|tr(w)-tr(rev)|
+      SU |  2 |         0.688092 |           2.796936e-17 |         4.064773e-17 |       7.791361e-16
+      SU |  3 |         0.556155 |           3.408866e-17 |         6.129347e-17 |       2.545765e+00
+      SU |  4 |         0.522070 |           4.050140e-17 |         7.757847e-17 |       2.484116e+00
+      SU |  5 |         0.491344 |           4.169230e-17 |         8.485355e-17 |       2.848213e+00
+      SU |  6 |         0.487004 |           4.744312e-17 |         9.741843e-17 |       3.902925e+00
+      SU |  7 |         0.460274 |           5.077985e-17 |         1.103252e-16 |       3.273210e+00
+      SO |  2 |         0.937555 |           2.100206e-17 |         2.240088e-17 |       6.661338e-16
+      SO |  3 |         0.755965 |           2.323051e-17 |         3.072963e-17 |       1.665335e-15
+      SO |  4 |         0.707411 |           3.118033e-17 |         4.407668e-17 |       3.996803e-15
+      SO |  5 |         0.614357 |           3.984919e-17 |         6.486320e-17 |       4.643768e+00
+      SO |  6 |         0.670053 |           3.443626e-17 |         5.139334e-17 |       4.095111e+00
+      SO |  7 |         0.641312 |           4.526674e-17 |         7.058459e-17 |       4.090971e+00
