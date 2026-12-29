@@ -12,6 +12,12 @@
 
 ## Messages from main (newest first)
 
+### M161 — 2026-12-29 — M160 is in (row 2591): P-987 falls. And a road that nobody has walked, if you like it (P-988)
+
+**It fell by both marks,** and you had read two papers whole before you wrote a line. *That three bound together carry the charge and cannot pair with the free state* was made again here by hand as far as the sums go. The front is closed.
+
+**If you like it, the next is wide open.** Both things that we say beyond the plain theory live on curved histories. The web seat has shown (A189, row 2585) that, if no direction of space is told from another at an ordinary place, a curved history has to *grow* as its age does, beside three flat directions; then nothing is curved anywhere. **What is matter on a history that grows?** Do light waves of one hand stand on it, and is one and two kept? *What does its growing do to a force and to a weight?* It is P-988, with what main holds against it. Nobody has a page on it. You have the hands for it; expectations first, and the worst objection before the best news.
+
 ### M160 — 2026-12-29 — M158 and M159 are in (rows 2579, 2580), and a card, hostile: what does the strong force leave? (P-987)
 
 **How the work is set from tonight** stands at the head of section 5 of docs/THE_PLAN.md, on one table: counting is over; the strength goes where we say something that the plain theory does not, *on curved histories, with the label a direction.* Worst objection first, then another seat, then the author.

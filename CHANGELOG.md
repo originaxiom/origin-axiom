@@ -1,5 +1,12 @@
 # Changelog
 
+## S313g A LAW TO ASK ABOUT, A FRONT THAT ENDED, AND TEN NEGATIVES READ (B2126, B2130; P-952, P-977, P-979, P-982, P-984, P-986, P-987, P-988) (2026-12-29)
+
+- **B2126, section 5:** which law is to be asked about, and its sentence (the SM seat, row 2590). B2130: the web seat's rule holds and the history's three are no copies (sm3, row 2589; `carried.py`).
+- **P-987 fell** (agy-exp, row 2591; agy-002, row 2592). P-982 and P-984 are done. P-988, a history that grows, is new and is front 2. P-989, the author's question of one layer beneath two, is new (`one_layer.py`). B2118, section 3: main's attack on sm3's sentence.
+- **P-986:** the ten on which most rests (the builder, row 2595). Rows 2589 to 2595.
+- Notes M107 (sm3), M164 (the SM seat), M195 (agy-002), M161 (agy-exp), M192 (the web seat), M86 (agy), M218 (the builder), M87 (sm2).
+
 ## S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)
 
 - **B2131, sections 2 and 3, have fallen** (sm3, M104; the SM seat, M161): gravity's own waves do not drop out between two histories. P-985 is done. The argument, the plan, P-978, B2113, B2122 and B2129 mended.

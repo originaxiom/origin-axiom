@@ -1,0 +1,6 @@
+nothing carries it: plain copies                     9 free
+three ticks: half turns about three axes             3 free
+one tick with an axis: a third of a turn as well     3 free
+the half turns and the third together                1 free
+curved in one plane: every turn about one axis       3 free
+evenly curved: small squares in two planes           1 free

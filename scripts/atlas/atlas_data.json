@@ -20729,7 +20729,7 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 5,
+   "obstacle_conf": 6,
    "status": "banked",
    "domain": "topology"
   },
@@ -20860,7 +20860,7 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 31,
+   "obstacle_conf": 33,
    "status": "banked",
    "domain": "physics"
   },

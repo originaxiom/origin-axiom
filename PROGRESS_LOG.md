@@ -23897,3 +23897,11 @@ Three of us had read, three days ago, the page on which it stands that such thin
 It took an evening from the thought to its end, and two attacks. That is quick, and it is how it should go.
 
 0 of 19.
+
+## 2026-12-29 — An evening of all hands (S313g)
+
+In one evening a thought of main's and one of agy-002's have fallen, and each was brought down by its friends. A rule was found by the seat that is asked nothing. A seat corrected a sign before it had looked at what the sign would do.
+
+And at the end there is a sentence of three clauses, which could be wrong in each.
+
+0 of 19.

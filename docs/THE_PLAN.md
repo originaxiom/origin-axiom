@@ -60,9 +60,11 @@ The full theory: what there is, how it changes, how large things are, gravity an
 | front | what is to come of it | who builds | who attacks | what ends it |
 |---|---|---|---|---|
 | **1. The relation** (P-952, P-979) | one page: each sentence that can be a no, by which law, how far it is blurred, what a no would be | sm2 writes it; the SM seat reckons what the mass-giver adds in going round | sm3, then agy-002 | if that addition cannot be kept small without a number put in. *It is not exact on the page as it stands* (agy-002, row 2587); how much is lost is the question |
-| **2. What the strong force leaves** (P-987) | is three and two the only parting after which anything shines? | agy-002 | agy-exp | a phase of another parting that keeps a long force; *the same rule for the plain theory* |
+| **2. A history that grows** (P-988) | what is matter on it? Do *one and two* and the relation live there? | the web seat, if it likes; agy-exp | the closed line | if a hand cannot stand on it, or if one and two is lost |
 | **3. The negatives** (P-986) | each read by somebody else, five questions | the builder, the closed line, agy | each other | it ends with the list |
 | **4. Nothing asked** | what nobody would have asked for | the web seat, agy, whoever likes | nobody | |
+
+*Front 2 was, until the same evening, what the strong force leaves (P-987). It ended by both its marks:* four and one has a phase in which a charge stays, and the plain theory has the reason word for word (agy-exp, row 2591; agy-002 against itself, row 2592). **On front 1 the law to ask about is found** (the SM seat, row 2590): the one in which the light ones are light, with a little count; B2126, section 5, has its sentence. **On front 3** the builder has read the ten negatives on which most rests (row 2595): *all sums stand, seven of ten say more than was shown, and in three the answer is right and the question was not.*
 
 *Three rules for all fronts.* Whoever has a thought tries its worst objection first, and shows it. Then another seat attacks. **Only then is the author told,** but when they ask. *And none of us is blind for the masses, for every one of us knows the books: so what counts as a no comes from a formula that is written down before, and from nobody's judgement.*
 
@@ -136,4 +138,7 @@ Which history is ours. Why there are three. New readings of our own pages. *Left
 | 2026-12-29 | two letters and not four, since with four the cost has no floor among histories (B2131, P-985) | **fell** the same day: gravity's own waves had been left out (sm3, row 2583; the SM seat, row 2584) |
 | 2026-12-29 | the negatives are asked again, those of the argument first (the author; P-986) | in force: five questions to each (docs/PRACTICES.md) |
 | 2026-12-29 | six families come down to three by a process (the author; P-983) | **no force that a history has does it** (agy-exp, row 2579; main has found one that was not on its list, and it takes all six); many at a time at the shortest length is open |
-| 2026-12-29 | after the strong force has done its work only three and two leaves a long force and something that hears it (agy-002; P-987) | **a thought,** by a rule of thumb for strong forces; agy-exp is asked to break it |
+| 2026-12-29 | after the strong force has done its work only three and two leaves a long force and something that hears it (agy-002; P-987) | **fell** the same evening (agy-exp, row 2591): a phase of four and one keeps the charge, and the plain theory says the same |
+| 2026-12-29 | one layer beneath *which history* and *why the force parts so* (the author; P-989): both are what a way round does | a question; main's first try stands beside it with what is against it |
+| 2026-12-29 | what turns space turns the label, and nothing else does; and space is curved: then no copies, one and two, and all three mix (sm3, row 2589) | attacked by main at the author's word: the first two stand on evenly curved histories, *the third fails on those that are their own reverse* (B2118, section 3); agy-002 asked as well |
+| 2026-12-29 | heaviest alike, lightest alike, the middle ones by a number of the history: the sentence to be made ready (the SM seat, row 2590) | **a thought;** sm3 asked to break it. *Nobody says how it comes out* |

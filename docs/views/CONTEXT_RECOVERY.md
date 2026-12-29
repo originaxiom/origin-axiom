@@ -118,13 +118,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 987 |
-| … “QUEUED” | 278 |
+| register points | 989 |
+| … “QUEUED” | 277 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 663 |
+| … “DONE” | 666 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2588 |
+| harvest rows (the last number) | 2595 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -148,13 +148,12 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 135)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 134)
 
-- **P-987** (LEAD, 2026-12-29) — “AFTER THE STRONG FORCE HAS DONE ITS WORK, IS THREE AND TWO THE ONLY PARTING THAT LEAVES ANYTHING THAT SHINES? (agy-002, row 2582; the charges made again by main, B2129, `two_checks.py`.) With four le…”
+- **P-989** (LEAD, 2026-12-29) — “ONE LAYER BENEATH TWO QUESTIONS? (the author.) *Which history,* and *why does the force part as it does,* have been asked apart. Both are the same kind of thing: **what a way round does.** What it do…”
+- **P-988** (LEAD, 2026-12-29) — “WHAT IS MATTER ON A HISTORY THAT GROWS? (the web seat, A189, row 2585; P-972; B1708.) Both sentences that the plain theory does not have, *one and two* and the relation, live on curved histories only…”
 - **P-986** (LEAD, 2026-12-29) — “THE NEGATIVES ARE GONE THROUGH, THOSE OF THE ARGUMENT FIRST (the author; B2131.) Five questions to each: run again? against what did it lose, and can that be there? what was put in, and is that deriv…”
-- **P-984** (LEAD, 2026-12-29) — “AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS: ONE SENTENCE UNDER SEVERAL LINES? (the web seat, row 2570; B2130.) Said of letters it gives the force, that it does not count th…”
 - **P-983** (LEAD, 2026-12-29) — “SIX FAMILIES, AND THREE OF THEM GO (the author; B2129, section 2.) With all products of the letters there are six families of one hand. No weight as we know it takes any away; but four states of a fa…”
-- **P-982** (LEAD, 2026-12-29) — “IS WHAT UNDOES A THING THE THING ITSELF? (B2129, section 3.) Three lines of the argument may say one thing: matter is its own opposite (11), the turn is its own opposite (8), the phase on the records…”
 - **P-981** (LEAD, 2026-12-29) — “THE FORCE HAS MORE MEMBERS THAN ONE FAMILY, BY THE MOST AT FIVE LETTERS: IS THAT A LINE? (agy-002, row 2560; P-969, weak place 2.) The force on N letters has N N - 1 members, one family 2^(N - 1); th…”
 - **P-979** (LEAD, 2026-12-28) — “WHY ARE THE LIGHT ONES LIGHT? (docs/THE_PLAN.md, the third path; row 2527.) The SM seat has four phases that would each keep the light pairs light, and picks none. *The author asked whether all could…”
 - **P-978** (LEAD, 2026-12-28) — “DOES WHAT HOLDS ALWAYS HOLD BY A CANCELLING? (docs/THE_PLAN.md, section 4.) Laid side by side: a crowd in which a meeting only costs tears its surface open (B2111) and one whose rings carry phases do…”
@@ -190,9 +189,11 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
 - **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
+- **P-873** (LEAD, 2026-11-18) — “THE HIGGS GROUND SPACE OF FRAME D1'S SIX MODES IS A COMPLEX PLANE, AND ONE DIRECTION IN IT HAS A HIERARCHY AT THE CUSP (found by the physical lane by hand, its package PHYSICAL-C8; computed on main:…”
 
 ## The last landings (CHANGELOG)
 
+- “S313g A LAW TO ASK ABOUT, A FRONT THAT ENDED, AND TEN NEGATIVES READ (B2126, B2130; P-952, P-977, P-979, P-982, P-984, P-986, P-987, P-988) (2026-12-29)”
 - “S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)”
 - “S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)”
 - “S313d, LAST PART: TWO ATTACKS ON ONE EVENING (B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313d, FIRST PART: THE LAST OF THE STALE VERDICTS, AND REVIEW 103 IN THE TOOLS (P-334; M213) (2026-12-29)”
 - “S313b THE BLIND COUNT, AND ONE SENTENCE UNDER SEVERAL LINES (B2087, B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
 - “S313a CORRECTED: LINE 12 HAS A JOB (B2119, B2128, B2129; P-977) (2026-12-29)”
-- “S312y, LAST PART: EACH LINE ASKED AGAIN, AND A SECOND HAND (B2126, B2128, B2129; P-977, P-979, P-982, P-983) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-29, S313f).** **The reason for two letters and not four has fallen** (P-985; sm3, M104, row 2583; the SM seat, against its own page, row 2584): gravity's own waves had been left out. *Nobody can say, as before.* **The relation among the masses is not exact on the argument's page** (agy-002, strict, row 2587) and needs four things that are not there; how much is lost is a part of the term at the points, however light the lightest is (main, B2126, section 4; both seats asked). *Which history and why the lengths stand still are one question* (the web seat, row 2585). 0 of 19.”
+“LATEST (2026-12-29, S313g).** **Front 1 has its law and a sharper sentence** (the SM seat, M162, row 2590): the law in which the light ones are light, with a little count; on histories that are their own reverse the heaviest weigh alike, the lightest weigh alike, and the middle ones by a number of the history. *Read by nobody else; sm3 asked to break it (M107); how it comes out nobody says.* **One sentence for the three** (sm3, M105, row 2589): what turns space turns the label, and nothing else does, and space is curved; **main has attacked it at the author's word:** *one and two* and *no copies* stand on evenly curved histories; that nothing keeps them all apart fails on those that are the…”
 
 ## Completeness (nothing skipped silently)
 

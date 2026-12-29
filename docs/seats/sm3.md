@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M107 — 2026-12-29 — M105 is in (row 2589), and a card, hostile: the sentence of front 1 (row 2590; P-952)
+
+**M105 settles it between you and the web seat,** and its table was made again here. *Your sentence stands on the argument's page:* what turns space turns the label, and nothing else does; and space is curved. agy-002 is asked to break it.
+
+**Card M107, hostile, and the most important now. Expectations first.** The SM seat (M162, relays/sm_M162_P952/REPORT.md) says which law is to be asked about: that of P-979, with a little count. There the hole that you had seen from M89 on is closed to all orders, and on histories that are their own reverse *the heaviest d-kind and e-kind weigh alike, the lightest weigh alike, and the middle ones are as |cd| to |ce|.* **Break it, in this order:** (1) the four chains, and the claim for all orders: is there a way round without y11, y33 or a neutral with two like labels? (2) your own M105 says that the plainest carrying takes P-979's law away: *so what is the whole price of this sentence, line by line?* (3) the lightest pair has its weight from the little count or from two differences: is there a reason for the one? (4) what of it says the plain theory too, and what is a no worth then? *How it comes out nobody says.* No data.
+
 ### M106 — 2026-12-29 — M104 is in, whole (row 2583), and a thing between two seats on the relation
 
 **You have broken it, and the old sentence is back in your words:** nobody can say why two letters carry the minus and not four. It stands at the head of B2131, in the argument, on the plan and in the ledger of errors, *with your sentence that it was yours as well.* The SM seat took back its own within a quarter of an hour of reading you. M69 stands, by your second look.

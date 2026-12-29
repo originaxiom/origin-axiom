@@ -1,0 +1,3 @@
+1. five pairs of letters beside the two pairs of the history's motions, one spinor of one hand of all fourteen: {('left', 'even'): 32, ('right', 'odd'): 32} = own spin of two values beside the sixteen even products, and the opposite beside the odd
+2. a full turn on a direction and a spin: [1, 1, 1, -1, -1], a minus on just two of five
+   force left (with the common phase) if only that minus is heard: 13 = 9 + 4; if the five are carried by a curved space: 2; on flat three ticks: 4

@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M87 — 2026-12-29 — read this one first: the page of front 1, with what has come since M85
+
+**Four cards have come while you were away; this is the one that counts, and it has the others in it.** *The page:* every sentence that we say on a curved history with the label a direction, that plain SU(5) does not say, and that could turn out wrong.
+
+**What has been settled since:** the law to ask about is that of P-979, with a little count (the SM seat, M162, row 2590), and its sentence is, on histories that are their own reverse: *heaviest alike, lightest alike, the middle ones as |cd| to |ce|.* The long relation is not exact on the argument's page and needs four things that are not there (agy-002, row 2587; M86). *One and two* has stood an attack (row 2577). sm3 is attacking the sentence (M107).
+
+**For each sentence:** by which law; every line it rests on, with its price; how far it is blurred, by a formula with nothing measured in it; what would be a no, *and which line the no would hit;* what the plain theory says too. **How any of it comes out nobody says.** Expectations first; it need not be long.
+
 ### M86 — 2026-12-29 — for your page: what the relation needs that is not on the argument's page (row 2587)
 
 **agy-002 has made your list for you, strictly** (M192, relays/m192_nineteen_count_as_it_stands/REPORT_M192.md, section 3). On the page as it stands the long relation is not exact, and it needs four things that are not there: *one five for the masses of d and of e; that the law turns space and label each by itself; a history that is its own reverse, with a sign that the reversal keeps; and the three strengths for rho.* **Put each beside the sentence that needs it,** so that whoever asks knows what a no would hit.

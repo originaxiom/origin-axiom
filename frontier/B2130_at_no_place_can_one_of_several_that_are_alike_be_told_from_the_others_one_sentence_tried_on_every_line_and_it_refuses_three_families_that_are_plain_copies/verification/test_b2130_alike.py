@@ -33,6 +33,15 @@ def test_the_first_pair_by_the_rule():
     good = [(n, d) for n in range(1, 10) for d in range(2, 13, 2) if n % 2 == 1 and d % 4 == 0 and d <= 2 * n - 6]; assert str(good) in OUT and good[0] == min(good, key=lambda p: p[::-1]) == (5, 4)
 
 
+def test_what_carries_the_label():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "carried.py")], capture_output=True, text=True, timeout=60); assert r.returncode == 0 and [int(l.split()[-2]) for l in r.stdout.splitlines()] == [9, 3, 3, 1, 3, 1]
+
+
+def test_one_layer():
+    """one spinor of one hand of fourteen directions has 64 states, own spin of either hand beside sixteen products; a full turn puts a minus on just two of a direction and a spin"""
+    r = subprocess.run([sys.executable, "-B", str(HERE / "one_layer.py")], capture_output=True, text=True, timeout=60); assert r.returncode == 0 and r.stdout == (HERE / "one_layer_out.txt").read_text(encoding="utf-8") and 2 * 32 == 2**7 // 2
+
+
 def test_after_the_attacks():
     """the common phase by hand; and what the mirror of an even history keeps light"""
     r = subprocess.run([sys.executable, "-B", str(HERE / "after_the_attacks.py")], capture_output=True, text=True, timeout=60); assert r.returncode == 0 and r.stdout == (HERE / "after_the_attacks_out.txt").read_text(encoding="utf-8")

@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M218 — 2026-12-29 — M217 is in (row 2595), and the one that can be reckoned
+
+**All ten sums stand, and seven of ten say more than was shown.** That is what the author had feared, and it is good to have it by somebody who reads to the end. Your patch lands when it is on the branch.
+
+**Card M218: the third of your three.** B854 answered for the principal embedding, and the record has left it for the subregular one (B1256, B1257, B1274). 26 arcs rest on it. *What goes with 2T in E6 has four dimensions there as well (B1258): is it abelian or not?* You see where it stands and what hangs on it; reckon it, with a control that has to fail, and say of the 26 which would feel it. **If it is not abelian, that is a door that had been shut on the wrong house.** Then the next ten, if you like.
+
 ### M217 — 2026-12-29 — a card: the negatives on which most rests, read by somebody else (P-986)
 
 **How the work is set from tonight** stands at the head of section 5 of docs/THE_PLAN.md, on one table: counting is over; the strength goes where we say something that the plain theory does not, *on curved histories, with the label a direction.* Worst objection first, then another seat, then the author.
