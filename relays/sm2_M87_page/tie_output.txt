@@ -1,0 +1,5 @@
+the little count b, X = 0.01; middle one of the tables, and eight in ten between
+b = 1e-03, c' along c (its own reverse): heaviest d/e 1.000 (1.000 to 1.000) | lightest d/e 0.999 (0.987 to 1.000) | middle d/e over |c|/|c'| 1.001 (1.000 to 1.013) | root(t1 + t2) m3/m1 over |M p|/|M n x c| 1.003 (0.992 to 1.026)
+b = 1e-03, c' any way                  : heaviest d/e 1.000 (1.000 to 1.000) | lightest d/e 1.000 (0.236 to 4.162) | middle d/e over |c|/|c'| 1.000 (0.985 to 1.010) | root(t1 + t2) m3/m1 over |M p|/|M n x c| 1.003 (0.992 to 1.026)
+b = 1e-04, c' along c (its own reverse): heaviest d/e 1.000 (1.000 to 1.000) | lightest d/e 1.000 (1.000 to 1.000) | middle d/e over |c|/|c'| 1.000 (1.000 to 1.000) | root(t1 + t2) m3/m1 over |M p|/|M n x c| 1.000 (0.990 to 1.010)
+b = 1e-04, c' any way                  : heaviest d/e 1.000 (1.000 to 1.000) | lightest d/e 1.000 (0.241 to 3.988) | middle d/e over |c|/|c'| 1.000 (1.000 to 1.000) | root(t1 + t2) m3/m1 over |M p|/|M n x c| 1.000 (0.990 to 1.010)
