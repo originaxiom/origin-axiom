@@ -1,0 +1,13 @@
+# EXPECT M104 (sm3, 2026-12-29), hostile, on B2131 (two letters and not four, since four have no floor)
+
+*Public before any program. No data. Said openly: points 1 to 4 I have worked out by hand on paper while reading the arc; the programs are to try them on my own closed ways. I have read B2131, B2122 and row 2470, and none of their programs. That a wave of spin two has 14 ways of standing in seven dimensions, and how two loops of a force go at a short ring, I know from books.*
+
+1. **The sums of B2131, section 2, are right.** By my own count: - 653.4, - 5.10, + 34.9 for none, two, four.
+2. **But they leave out gravity's own waves, and that decides the sign for two.** Gravity's waves do not hear the letters. Between two partings on one history they drop out, and so it was right to leave them out in M70 and B2113. *Between two histories they do not drop out,* just as the curving did not (B2122, section 5). They count + 14 on every round. Then: none - 639, **two + 9.0,** four + 49. **So with gravity's waves two has no floor either, along every row whose ring hears the sign, and only the undivided force has one.** The reason would then speak against line 13 and not for line 14.
+3. The edge: anything neutral and without mass with more than 5.06 waves (fermions counted with a minus) turns the sign for two. With gravity's 14 two letters of five would have a floor from eight families on; and with three families no parting of five or six letters has one, seven would be the first.
+4. *A fork:* if the space's shape cannot change, no history runs to another and no floor is asked for. If it can, what changes it has waves, and they count. (Way out: histories are summed with weights and there is no gravity; that is a line more.)
+5. **On a shortest length there is something on the page:** line 3 puts in a force in seven dimensions, and its strength is a length to the third power. I expect two loops to be as large as one where the ring is about a quarter of that length. So the premise "no shortest length" says that the strength is nothing.
+6. **A floor among histories is a line of its own.** By rule 5 four letters lead to a world on every single history, which is not empty; so line 14 stays a choice. What is said of *nothing* in M102 does not help.
+7. On my own histories I expect: with rows of 3, 5, 7 the worth with two letters and gravity's waves rises with the row, where without them it falls.
+
+*What would sink me:* a ring that hears the sign on two letters and still gets dearer when gravity's 14 are in; or a reason on the page for which gravity's waves may not be counted while histories are compared.
