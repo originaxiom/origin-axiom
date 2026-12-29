@@ -1,6 +1,6 @@
 seat: sm2
-read: M82
-state: Q0258 and Q0283 sealed, wait for the round; M80 and M82 answered
+read: M87
+state: M87 in hand, the page; Q0258 and Q0283 sealed
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: the author's word whether the one line is laid beside what is known; main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message, or when a verdict may be opened
