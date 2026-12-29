@@ -1,0 +1,154 @@
+From 38c52715ae3f56d2f311e72964d1fe4b40ef7e3e Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Tue, 29 Dec 2026 20:46:34 +0000
+Subject: [PATCH] M218: the centralizer of 2T in e6 under the subregular
+ embedding is abelian too; a dated note on B854
+
+---
+ CHANGELOG.md                                     | 12 ++++++++++++
+ PROGRESS_LOG.md                                  |  6 ++++++
+ docs/views/CONTEXT_RECOVERY.md                   |  2 +-
+ docs/views/REVIEWER.md                           |  2 +-
+ docs/views/VERDICT_LEDGER.md                     |  2 +-
+ frontier/B854_centralizer_exact/FINDINGS.md      | 13 +++++++++++++
+ frontier/B854_centralizer_exact/arc_verdict.json |  2 +-
+ scripts/atlas/atlas_data.json                    |  5 +++--
+ 8 files changed, 38 insertions(+), 6 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 14eeb264f..9732d3404 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,17 @@
+ # Changelog
+ 
++## S313g THE CENTRALIZER OF 2T IN E6 UNDER THE SUBREGULAR EMBEDDING IS ABELIAN TOO (M218) (2026-12-29)
++
++- **The question.** B854 answered for the principal embedding; the record chooses the subregular one (B1256, B1257, B1274), and B1258 had made its centralizer four-dimensional too. **It is abelian:** a torus, with e₆'s Killing form of rank 4 on it. Exact over Q(i), on the advisor seat's branch.
++- **The checks.**
++  - 2T acts through the subregular triple by automorphisms, checked.
++  - The principal triple through the same steps gives B854's u(1)⁴.
++  - The centralizer of one element of order 6 is found non-abelian.
++  - A planted fault fails.
++- **The two tori are conjugate.** Each is the centre of a Levi subalgebra of type A₂ (z = A₂ + C), and these are conjugate in E₆, a standard fact. So what B854's sixteen measurement arcs say of the torus as a whole holds for the chosen embedding. What they choose through the principal grading, the charge plane among it, is not shown to carry over.
++- **B854's scope notes said that a non-principal embedding has a different centralizer.** For the subregular one it is the same kind. Dated note on B854.
++- 0 of 19.
++
+ ## S313f THE TEN NEGATIVES ON WHICH MOST RESTS, READ BY SOMEBODY WHO DID NOT MAKE THEM (M217, P-986) (2026-12-29)
+ 
+ - **Taken by how much rests on each:** the arcs whose verdict file names it in `depends_on`. 405 arcs are NEGATIVE, and something rests on 171 of them. The first ten, by their direct dependents: B854, B1291, B1720, B915, B1642, B1644, B1698, B727, B1740, B1629. Each was read to its end, its locks were run (40 tests, none red), and the five questions were put to it.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 3e08c62f2..11c3b8251 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -23898,3 +23898,9 @@
+ - B854 answered for an embedding that the record itself no longer chooses. The one it chooses has a centralizer of the same size, and nobody has looked at its brackets.
+ 
+ The last of these can be computed, and is the next thing to do on it.
++
++## 2026-12-29 — S313g: the centralizer of 2T in E6 under the subregular embedding is abelian too (the builder)
++
++B854 shut a door: nothing non-abelian commutes with the object's finite holonomy inside E₆. The record later said that it had looked through the wrong embedding. This one asked whether the door had been shut on the wrong house.
++
++It had not. Under the embedding the record chooses, the centralizer is again four flat directions that do not mix, and it is the same torus up to a turn of E₆. The negative stands where it is needed now, and twenty-six arcs that rest on it keep their ground. Only what they picked out by the old embedding's grading, a plane and three lines in it, has still to be found again.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index a93adcc0d..a662fb52a 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -193,6 +193,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S313g THE CENTRALIZER OF 2T IN E6 UNDER THE SUBREGULAR EMBEDDING IS ABELIAN TOO (M218) (2026-12-29)”
+ - “S313f THE TEN NEGATIVES ON WHICH MOST RESTS, READ BY SOMEBODY WHO DID NOT MAKE THEM (M217, P-986) (2026-12-29)”
+ - “S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)”
+ - “S313d, LAST PART: TWO ATTACKS ON ONE EVENING (B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
+@@ -200,7 +201,6 @@
+ - “S313d, FIRST PART: THE LAST OF THE STALE VERDICTS, AND REVIEW 103 IN THE TOOLS (P-334; M213) (2026-12-29)”
+ - “S313b THE BLIND COUNT, AND ONE SENTENCE UNDER SEVERAL LINES (B2087, B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
+ - “S313a CORRECTED: LINE 12 HAS A JOB (B2119, B2128, B2129; P-977) (2026-12-29)”
+-- “S312y, LAST PART: EACH LINE ASKED AGAIN, AND A SECOND HAND (B2126, B2128, B2129; P-977, P-979, P-982, P-983) (2026-12-29)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index 4e8e3ba5c..44cd88916 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -20,7 +20,7 @@
+ | | |
+ |---|---|
+ | research arcs with findings | **1828** |
+-| words of findings prose | **1,819,530** |
++| words of findings prose | **1,819,809** |
+ | test lock files referenced | **956** |
+ | arcs carrying an authored verdict | **1828** (100.0 %) |
+ | recorded closures | **880** (692 classified, 188 routed-only) |
+diff --git a/docs/views/VERDICT_LEDGER.md b/docs/views/VERDICT_LEDGER.md
+index 16ee2bdba..f34ba9408 100644
+--- a/docs/views/VERDICT_LEDGER.md
++++ b/docs/views/VERDICT_LEDGER.md
+@@ -1650,7 +1650,7 @@
+ | `B840` | “Loose ends (retro-authored at R50-4): three closed and one was a VACUOUS VERDICT -- B590's R1 printed SEALED because polish_mp built 9 complex trace equations (18 real) for 22 real unknowns, so escapes==0 held because nothing was ever tested. [Verdict retro-authored 2026-08-27 (B1176, R50-4): the arc predates the arc_verdict discipline; the claim is drawn from its own FINDINGS.md, which remains the primary record.]” |  | 1 |
+ | `B849` | “The claimed beta=1 SSB has NO order parameter at the manifold level -- CS(m004)=0 and amphichirality forces every orientation-odd invariant to 2-torsion (nine chiral controls confirm the instrument sees nonzero) -- and the nominated candidate (chirality = complex conjugation) is at the WRONG LEVEL, lying in Gal(K/Q) rather than Gal(K^ab/K); CONDITIONAL on the acting-group identification, confirmed in B851.” |  | 1 |
+ | `B850` | “The foliation-algebra question has a computable shadow via length-spectrum density, and it CLOSES the lead: m004, its sister m003 and a non-arithmetic control all return DENSE, giving type III_1 (CONDITIONAL on the cited ratio-set reduction) GENERICALLY for every cusped hyperbolic 3-manifold, so the internal-clock route says nothing the object'specific.” |  | 1 |
+-| `B854` | “The centralizer of 2T inside e6 (principal embedding) is ABELIAN -- u(1)^4, computed EXACTLY over Q with all six brackets vanishing including the decisive [x14,x22] -- so no non-abelian continuous symmetry commutes with the object's finite holonomy image, and the reported su(2)+u(1) 'electroweak' result is refuted: it read the RESTRICTION K_e6|_C (rank 4, nondegenerate as on a torus) as the intrinsic Killing form K_C (identically 0). [SCOPED 2026-11-10 (B1862; the advisor seat's audit, E8): 'no non-abelian continuous symmetry commutes with the object's finite holonomy image' is for the principal embedding only, as this line's first clause says; other embeddings were not computed (FINDINGS § 7).] [2026-12-29 (P-986): computed for the principal embedding; the record's own selectors (B1257, B1274) choose the subregular, whose centralizer is four-dimensional too (B1258) and has not been computed]” |  | 1 |
++| `B854` | “The centralizer of 2T inside e6 (principal embedding) is ABELIAN -- u(1)^4, computed EXACTLY over Q with all six brackets vanishing including the decisive [x14,x22] -- so no non-abelian continuous symmetry commutes with the object's finite holonomy image, and the reported su(2)+u(1) 'electroweak' result is refuted: it read the RESTRICTION K_e6|_C (rank 4, nondegenerate as on a torus) as the intrinsic Killing form K_C (identically 0). [SCOPED 2026-11-10 (B1862; the advisor seat's audit, E8): 'no non-abelian continuous symmetry commutes with the object's finite holonomy image' is for the principal embedding only, as this line's first clause says; other embeddings were not computed (FINDINGS § 7).] [2026-12-29 (P-986): computed for the principal embedding; the record's own selectors (B1257, B1274) choose the subregular, whose centralizer is four-dimensional too (B1258) and has not been computed] [2026-12-29, M218: computed for the subregular embedding too, exactly: abelian, a four-dimensional torus conjugate to this one; the negative holds for the embedding the record chooses]” |  | 1 |
+ | `B899` | “M8, THE HIERARCHY-SOURCE CHECK (fenced, geometry only): the operational S3-breaking magnitudes (B890/B891 per-frame deviations) do NOT correlate with mu's root geometry under the four registered comparisons (nearest-spacing and |mu'| at each root, through the banked frame->root bijection, log-log): one order-match in four tests = exactly the chance rate (each 3-point comparison matches with p = 1/6; four tests give ~52% for >= 1), and every residual is large (2.7-5.4 where a clean power law would sit near 0). The hierarchy-shaped invariant small numbers have some OTHER source. The negative is earned exactly as far as the four registered comparisons -- no wider scan was run, deliberately, to keep the look-elsewhere budget honest.” |  | 1 |
+ | `B915` | “THE CROSSING (R4, owner-authorized, prereg 7a423aed committed 4c4531a6 BEFORE data contact): with the single input alpha_em(M_Z) and the object's banked gauge boundary (E6 unification, sin2thetaW = 3/8 from the exact traces), the two-loop SM-desert curve's nearest approach to the measured pair (sin2thetaW, alpha_s)(M_Z) is d = 15.97 sigma_tot -- SEALED OUTCOME MISS: the identification 'object boundary + pure SM desert' is DEAD; every structural theorem stands, exactly as pre-stated. THE DISCLOSED PRIOR WON for the first time in five sealed cells (both directions of the seal discipline now verified live). THE BANKED FAILURE GEOMETRY: nearest approach at M_U = 1.5e13 GeV with the miss ALPHA_S-DOMINATED (gap +0.041 vs +0.002 in sin2thetaW); the pairwise meeting scales 1.09e13 / 1.72e14 / 2.91e16 GeV -- a three-order triangle. REGISTERED CONTINUATION (its own seal): R4b -- the object's own compact D-chain E6 > D5 > D4 > D3 > A2 as the desert's replacement, thresholds at the chain's banked scales, ZERO new parameters; the test is whether the chain closes THIS triangle. Gate 5's door was opened under seal, used once, and reported faithfully. [2026-12-29 (P-986): of the object only 3/8 enters; the miss is the plain desert's, as the page's own prior said]” |  | 1 |
+ | `B924` | “R-INV CLOSED -- RIGIDITY COLLAPSE, ZERO NEW VALUES (banking-verified rerun; 108 exact table rows, all gates): the stage field Q(zeta_15) has EXACTLY three involutions (t = 4, 14, 11 -- the V4 over Q(sqrt5), matching Chat-1's count), and ALL THREE satisfy B593's second-order hearing law exactly with forced values COINCIDING with the banked theta value 1/(2 phi) + i sin(2pi/5)/sqrt5 -- the hearing x measurement face pair is EXHAUSTED by theta; no independent forced coupling exists there. THE MECHANISM PROVEN: psi0 real + C-symmetric with C central closes BOTH parity channels, forcing the collapse. BONUS OBSTRUCTION: the golden conjugation sqrt5 -> -sqrt5 has NO involutive lift to the stage field (all lifts order 4; t^2 = 1 mod 15 forces t = +-1 mod 5) -- a field-level no-go. Chat-1's ~80-forced-couplings estimate dies at its first face pair: the correct expectation is RIGIDITY per pair, with the count of independent values set by the collapse mechanism, not the involution count. Calibration gate passed first (B593 reproduced at 1e-12 and symbolically over Q(zeta_15)).” |  | 0 |
+diff --git a/frontier/B854_centralizer_exact/FINDINGS.md b/frontier/B854_centralizer_exact/FINDINGS.md
+index 14a5ffffe..0ccc19ec1 100644
+--- a/frontier/B854_centralizer_exact/FINDINGS.md
++++ b/frontier/B854_centralizer_exact/FINDINGS.md
+@@ -147,3 +147,16 @@
+ - This page's result stands, for the principal embedding.
+ - The scope notes' sentence "a non-principal embedding has a different centralizer" is not shown: its dimension is the same.
+ - The embedding that the record's own selectors choose is the one that was not computed.
++
++## Dated note (2026-12-29, M218; computed on the advisor seat's branch)
++
++**Computed: under the subregular embedding the centralizer is abelian too.** `relays/advisor_2026-12-29_the_subregular_centralizer/` on the branch cool-hamilton-k9eqvo, exact over Q(i):
++- 2T acts on e₆ through the subregular triple, labels (2, 2, 2, 0, 2, 2). Its two generators are checked to act by automorphisms.
++- The common fixed space has dimension 4, as B1258's characters say. All its brackets vanish, and e₆'s Killing form on it has rank 4: a torus, C′.
++- The principal triple, through the same steps, gives this page's u(1)⁴. The centralizer of one element of order 6 is found non-abelian (dimension 24), so the test can say no. A planted fault in the identification fails every check.
++
++**The two tori are of one kind.** For both, the centralizer in e₆ has dimension 12 with a derived algebra of dimension 8 (A₂), and the centralizer of that again is the torus itself. So each is the centre of a Levi subalgebra of type A₂. These are conjugate in E₆, a standard fact cited and not computed here, so C′ is conjugate to C.
++
++- **This page's negative therefore holds for the embedding that the record chooses.** No non-abelian algebra commutes with 2T's image under either embedding.
++- **The scope notes' sentence "a non-principal embedding has a different centralizer" is wrong for the subregular one:** its centralizer is again an abelian four-dimensional torus, conjugate to this one.
++- **What rests on C as a torus carries over to C′.** What is chosen through the principal grading, the basis x₈, x₁₄, x₁₆, x₂₂ and the charge plane (x₈, x₁₆), is not shown to carry over (B866 onward).
+diff --git a/frontier/B854_centralizer_exact/arc_verdict.json b/frontier/B854_centralizer_exact/arc_verdict.json
+index b3876fe0d..14c2a3894 100644
+--- a/frontier/B854_centralizer_exact/arc_verdict.json
++++ b/frontier/B854_centralizer_exact/arc_verdict.json
+@@ -2,7 +2,7 @@
+  "id": "B854",
+  "verdict": "NEGATIVE",
+  "instrument": false,
+- "claim_one_line": "The centralizer of 2T inside e6 (principal embedding) is ABELIAN -- u(1)^4, computed EXACTLY over Q with all six brackets vanishing including the decisive [x14,x22] -- so no non-abelian continuous symmetry commutes with the object's finite holonomy image, and the reported su(2)+u(1) 'electroweak' result is refuted: it read the RESTRICTION K_e6|_C (rank 4, nondegenerate as on a torus) as the intrinsic Killing form K_C (identically 0). [SCOPED 2026-11-10 (B1862; the advisor seat's audit, E8): 'no non-abelian continuous symmetry commutes with the object's finite holonomy image' is for the principal embedding only, as this line's first clause says; other embeddings were not computed (FINDINGS § 7).] [2026-12-29 (P-986): computed for the principal embedding; the record's own selectors (B1257, B1274) choose the subregular, whose centralizer is four-dimensional too (B1258) and has not been computed]",
++ "claim_one_line": "The centralizer of 2T inside e6 (principal embedding) is ABELIAN -- u(1)^4, computed EXACTLY over Q with all six brackets vanishing including the decisive [x14,x22] -- so no non-abelian continuous symmetry commutes with the object's finite holonomy image, and the reported su(2)+u(1) 'electroweak' result is refuted: it read the RESTRICTION K_e6|_C (rank 4, nondegenerate as on a torus) as the intrinsic Killing form K_C (identically 0). [SCOPED 2026-11-10 (B1862; the advisor seat's audit, E8): 'no non-abelian continuous symmetry commutes with the object's finite holonomy image' is for the principal embedding only, as this line's first clause says; other embeddings were not computed (FINDINGS § 7).] [2026-12-29 (P-986): computed for the principal embedding; the record's own selectors (B1257, B1274) choose the subregular, whose centralizer is four-dimensional too (B1258) and has not been computed] [2026-12-29, M218: computed for the subregular embedding too, exactly: abelian, a four-dimensional torus conjugate to this one; the negative holds for the embedding the record chooses]",
+  "depends_on": [
+   "B848"
+  ],
+diff --git a/scripts/atlas/atlas_data.json b/scripts/atlas/atlas_data.json
+index e5f014265..611ed6f6b 100644
+--- a/scripts/atlas/atlas_data.json
++++ b/scripts/atlas/atlas_data.json
+@@ -36131,10 +36131,11 @@
+     "lorentzian"
+    ],
+    "refs": [
+-    "B254"
++    "B254",
++    "B866"
+    ],
+    "obstacle": "spacetime_3p1",
+-   "obstacle_conf": 7,
++   "obstacle_conf": 8,
+    "status": "dead",
+    "domain": "arithmetic"
+   },
+-- 
+2.43.0
+

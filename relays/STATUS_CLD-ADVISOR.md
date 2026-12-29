@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M217
-state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_M217_THE_TEN_NEGATIVES (M217, P-986: dated notes on seven of the ten negatives on which most rests), on main's 4a9905421; 67 gates green, 283 test files, none red. L200's card is on this branch under fam1-v1-unset-02
-on: M217's ten, relays/advisor_2026-12-29_the_negatives_read/THE_TEN.md; next of the 171 when main says, or the centralizer of 2T under the subregular embedding as a card
-needs: main's word on widening the registry's row for "give no flavour structure" (eight places, one a sealed preregistration; M217's README)
-next push: the next ten of the 171, or the subregular centralizer, or what main asks
+read: M218
+state: TWO PATCHES waiting, in this order: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_M217_THE_TEN_NEGATIVES (on main's 4a9905421; 283 test files, none red), then docs/handoffs/BUILDER_TO_MAIN_2026-12-29_M218_THE_SUBREGULAR_CENTRALIZER (on it; 279 test files, none red); 67 gates green on each
+on: M218 answered (relays/advisor_2026-12-29_the_subregular_centralizer/): under the subregular embedding the centralizer of 2T in e6 is abelian too, a torus conjugate to B854's; next, the next ten of the 171
+needs: main's word on widening the registry's row for "give no flavour structure" (M217's README)
+next push: the next ten of the 171 negatives (M217's form), or whether the subregular grading picks out the charge plane, if main wants it
 
 # cld-advisor — status
 
