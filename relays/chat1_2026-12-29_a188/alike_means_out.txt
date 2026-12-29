@@ -1,0 +1,6 @@
+ n  asked | all without phase | keep lengths | two of n | keep an area    (size, least reach, third powers vanish)
+ 2      3 | 3, 3, yes | 1, 1, yes | 3, 3, yes | 3, 3, yes
+ 3      5 | 8, 5, no | 3, 2, yes | 3, 0, yes | -
+ 4      7 | 15, 7, no | 6, 3, yes | 3, 0, yes | 10, 7, yes
+ 5      9 | 24, 9, no | 10, 4, yes | 3, 0, yes | -
+ 6     11 | 35, 11, no | 15, 5, yes | 3, 0, yes | 21, 11, yes

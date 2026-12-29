@@ -1,0 +1,9 @@
+(1) c with all three sums nothing: ['-5/2']
+    c = 0: ['40', '400', '10']
+    first alone vanishes at c = -5/2 ; mixed alone at c = -5/2
+    index by weights: {0: Fraction(0, 1), 2: Fraction(3, 1), 4: Fraction(1, 1)}
+(2) one copy with a phase of its own: first power 16 third power 16
+(3) three copies, all turnings: 16 times the third power, largest seen 6144
+    keeping lengths (weights w, 0, -w): 0 ; two of three (w, -w, 0): 0
+    a phase for each copy, all q up to 9 that add up: True 10
+(4) c with (5 - k) + c = -(k + c) for every k: ['-5/2']
