@@ -1,0 +1,37 @@
+1. five letters, four dimensions, any number of each product: t letters turned at both points alike
+   t = 0: hands left 1; one letter -1, two letters 1; whole: True
+   t = 1: hands left 0
+   t = 2: hands left 0
+   t = 3: hands left 0
+   t = 4: hands left 0
+   t = 5: hands left 1; one letter -1, two letters 1; whole: True
+2. five letters, the two points not alike: all pairs up to a change of names
+   50 pairs; hands that are parted, or more than the whole family of a point that turns all alike: none
+3. as many letters as D/2 + 3, any number of each product: which t leave a hand
+   N = 4, D = 2: t = [0, 1, 2, 3, 4]
+   N = 5, D = 4: t = [0, 5]
+   N = 6, D = 6: t = [0, 1, 2, 3, 4, 5, 6]
+   N = 7, D = 8: t = [0, 7]
+   N = 8, D = 10: t = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+4. more letters than that, four dimensions (the line was needed there)
+   N = 6, D = 4: t = [0, 1, 5, 6]
+   N = 7, D = 4: t = [0, 1, 2, 5, 6, 7]
+   N = 8, D = 4: t = [0, 1, 2, 3, 5, 6, 7, 8]
+5. the even half alone, by its series: t passes just if the one of t, N - t that is odd is more than D/2 + 1
+   N = 3, D = 4: t = [] 
+   N = 3, D = 8: t = [] 
+   N = 3, D = 12: t = [] 
+   N = 5, D = 4: t = [0, 5] 
+   N = 5, D = 8: t = [] 
+   N = 5, D = 12: t = [] 
+   N = 7, D = 4: t = [0, 2, 5, 7] 
+   N = 7, D = 8: t = [0, 7] 
+   N = 7, D = 12: t = [] 
+   N = 9, D = 4: t = [0, 2, 4, 5, 7, 9] 
+   N = 9, D = 8: t = [0, 2, 7, 9] 
+   N = 9, D = 12: t = [0, 9] 
+   the rule holds: True
+6. control, has to fail: the sums not asked for, five letters, two turned
+   hands left: 2
+   only the first power asked for: 1
+   only the third power asked for: 0
