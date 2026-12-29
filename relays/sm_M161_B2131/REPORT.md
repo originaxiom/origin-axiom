@@ -43,7 +43,7 @@ c is B2131's count: 40 on odd rounds with four, nothing with two, and - 648 on e
 
 ## 3. Any number of ticks
 
-*By hand, for a short.* The ring where the hole was closed has no turning and hears no sign. As it gets shorter than a it costs 120/a^5 over its length, and its length is 10 to 21 over the number of ticks (row 2470). That is 6 to 12 over a^5 for each tick. A row brings at the most some 0.6 over a^5 (Im tau goes to 2 where there are many ticks; 1.99 by program). **So far out every history is dear, with four letters too: there is a floor.** *That no row brings more I have seen and not proved.*
+*By hand, for a short.* The ring where the hole was closed has no turning and hears no sign. As it gets shorter than a it costs 120/a^5 over its length, and its length is 10 to 21 over the number of ticks (row 2470). That is 6 to 12 over a^5 for each tick. A row brings at the most some 0.6 over a^5 (Im tau goes to 2 where there are many ticks; 1.99 by program). **So far out every history is dear, with four letters too: there is a floor.** *That no row brings more I have seen and not proved.* *With gravity's own waves a row brings 1.0 at the most, by hand, and the far end costs what it did: the floor stays (for the program below they are left out).*
 
 *By program,* one row and its tick done up to 301 times, rows up to 23 (`many_ticks.py`):
 
