@@ -1,0 +1,4 @@
+order 1: 32 kinds; pieces [16, 16] (sum 32); one half [16] = 16; pieces without their opposite [('1/2', 16)]
+order 2: 462 kinds; pieces [126, 210, 126] (sum 462); one half [126, 126] = 252; pieces without their opposite []
+order 3: 4224 kinds; pieces [672, 1440, 1440, 672] (sum 4224); one half [672, 1440] = 2112; pieces without their opposite [('3/2', 672), ('-1/2', 1440)]
+order 4: 28314 kinds; pieces [2772, 6930, 8910, 6930, 2772] (sum 28314); one half [2772, 8910, 2772] = 14454; pieces without their opposite []
