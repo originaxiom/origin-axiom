@@ -97,7 +97,6 @@ def Ksum(cx,cy,mus):
     return np.exp(2j*np.pi*(np.outer(w.real,mus.real)+np.outer(w.imag,mus.imag))).sum(0)
 
 # ---- step2.py
-#exec(open("/tmp/claude-0/s/391290570703/scratchpad/proof/step1b.py").read())
 import numpy as np
 F4=[(0,0),(1,0),(0,1),(1,1)]       # 0, 1, w, w^2 (= 1 + w mod 2)
 def m2(a): return (a[0]%2,a[1]%2)
