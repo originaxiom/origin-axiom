@@ -1,5 +1,7 @@
 # Point 6 in its other reading (the SM seat, 2026-12-28, 10:46 UTC; not for sm2 before it has answered)
 
+*(12-29, 13:53 UTC: the corners on this page are mended, relays/sm_thoughts_2026-12-24/for_the_corner/SIDE_BY_SIDE.md. On L F L F L F F F they are 6.0, 12.9 and 10.5 for d, e and u in the place of 6.3, 13.1 and 10.8, by two hands; on L L F L F F F F they are not known; the others stand there with their errors.)*
+
 *Expected before any run: OTHER_READING_EXPECT.md, d0c6c8037. In the histories' own numbers; no measured number. Thought, not banked. 0 of 19.*
 
 **sm2 is right that point 6 can be read in two ways** (5e2ff0392): the cost of what gives mass as - D D - 2, or as d d* + d* d of a one-form. *The two differ by one term with the force's field.* **I have made the second as well, and the corner hardly hangs on it.**

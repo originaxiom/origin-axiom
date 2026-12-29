@@ -1,5 +1,7 @@
 # The three u-kinds: one at once, one by going round, one not at all (the SM seat, 2026-12-27, 01:20 UTC)
 
+*(12-29, 13:53 UTC: the corners on this page are mended, relays/sm_thoughts_2026-12-24/for_the_corner/SIDE_BY_SIDE.md. On L F L F L F F F they are 6.0, 12.9 and 10.5 for d, e and u in the place of 6.3, 13.1 and 10.8, by two hands; on L L F L F F F F they are not known; the others stand there with their errors.)*
+
 *Out of "what do all histories say alike" (WHICH_HISTORY.md, section 5). Expectations public before any run (THE_THREE_U_KINDS_EXPECT.md, 27449b7e3). Thought, not banked; nobody else has gone through it. In letters and in the histories' own numbers; **laid beside nothing, and it says no word on how it looks.** *Mended by me at 01:46 UTC, and marked: a premise was not named, and half of the theorem was on an older page of mine that I had not named either.* 0 of 19. Programs, data and runs: `the_three_u_kinds/`.*
 
 **In short.** *For a law along the history without differences, that hears no turn of the label by itself, nor of space by itself* (premise 4 of WHAT_GIVES_MASS_ON_ONE_PAGE.md; not named here at first):

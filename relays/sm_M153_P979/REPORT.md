@@ -1,5 +1,7 @@
 # M153 (P-979): if the three are signs; and the corner that the letter fills (the SM seat, 2026-12-28, 03:37 UTC)
 
+*(12-29, 13:53 UTC: the corners on this page are mended, relays/sm_thoughts_2026-12-24/for_the_corner/SIDE_BY_SIDE.md. On L F L F L F F F they are 6.0, 12.9 and 10.5 for d, e and u in the place of 6.3, 13.1 and 10.8, by two hands; on L L F L F F F F they are not known; the others stand there with their errors.)*
+
 *Expected before any run: EXPECT.md, b76cded00. In letters; no measured number. This seat is not blind for the sentence of B2126 (row 2420). Not banked; nobody has gone through it. 0 of 19. M151 is with sm3 to be broken (M93); what is said here holds with and without its line, where it is not said otherwise.*
 
 ## 1. If the three families are signs

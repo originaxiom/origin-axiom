@@ -1,0 +1,40 @@
+LFLFFFF 11: places 7560, motions 2851, |p| 0.2055; the hand of the closed ways: mean and spread over the places at T 0.01: ['-0.000, 0.004', '0.000, 0.004']
+   T       without the sign: one place, sums over waves | with it: one place, sums
+   0.010   0.0004  nan | 0.0004  nan
+   0.020   0.0274  nan | 0.0257  nan
+   0.030   0.0872  nan | 0.0676  nan
+   0.040   0.1458  nan | 0.0896  nan
+   0.050   0.1893  nan | 0.0926  nan
+   0.060   0.2167  0.2214 | 0.0856  0.0789
+   0.075   0.2339  0.2375 | 0.0687  0.0645
+   0.090   0.2323  0.2348 | 0.0514  0.0493
+LFLFFFF 01: places 7560, motions 2851, |p| 0.2355; the hand of the closed ways: mean and spread over the places at T 0.01: ['-0.000, 0.004', '-0.001, 0.004']
+   T       without the sign: one place, sums over waves | with it: one place, sums
+   0.010   0.0008  nan | 0.0016  nan
+   0.020   0.0792  nan | 0.1401  nan
+   0.030   0.2879  nan | 0.4771  nan
+   0.040   0.4954  nan | 0.7828  nan
+   0.050   0.6434  nan | 0.9834  nan
+   0.060   0.7310  0.7404 | 1.0933  1.1699
+   0.075   0.7789  0.7913 | 1.1487  1.1833
+   0.090   0.7650  0.7759 | 1.1339  1.1495
+LLFLFFFF 01: places 7776, motions 3979, |p| 0.2696; the hand of the closed ways: mean and spread over the places at T 0.01: ['-0.097, 1.144', '-0.097, 1.144']
+   T       without the sign: one place, sums over waves | with it: one place, sums
+   0.010   0.1122  nan | 0.1123  nan
+   0.020   0.3246  nan | 0.3554  nan
+   0.030   0.2974  nan | 0.4638  nan
+   0.040   0.2876  nan | 0.5664  nan
+   0.050   0.3711  nan | 0.6580  nan
+   0.060   0.4633  0.3966 | 0.7210  0.7378
+   0.075   0.5514  0.5203 | 0.7626  0.7752
+   0.090   0.5824  0.5683 | 0.7613  0.7691
+FFFFFL 11: places 5832, motions 1831, |p| 0.1860; the hand of the closed ways: mean and spread over the places at T 0.01: ['-0.126, 1.223', '0.126, 1.223']
+   T       without the sign: one place, sums over waves | with it: one place, sums
+   0.010   0.5765  nan | 0.5765  nan
+   0.020   1.8264  nan | 1.8284  nan
+   0.030   2.0628  nan | 2.0848  nan
+   0.040   1.9221  nan | 1.9871  nan
+   0.050   1.7030  nan | 1.8190  nan
+   0.060   1.4910  1.3805 | 1.6544  1.5895
+   0.075   1.2208  1.1722 | 1.4415  1.4137
+   0.090   1.0036  0.9837 | 1.2670  1.2566

@@ -1,5 +1,7 @@
 # How the third kind gets its mass (the SM seat, 2026-12-28, 04:10 UTC)
 
+*(12-29, 13:53 UTC: the corners on this page are mended, relays/sm_thoughts_2026-12-24/for_the_corner/SIDE_BY_SIDE.md. On L F L F L F F F they are 6.0, 12.9 and 10.5 for d, e and u in the place of 6.3, 13.1 and 10.8, by two hands; on L L F L F F F F they are not known; the others stand there with their errors.)*
+
 *It goes on from sm3's M93, section 4 (d245588de), and gives the number that sm3 had not computed. Expected before any run: THE_THIRD_EXPECT.md, fa045d834. In letters and in the histories' own numbers; no measured number; this seat is not blind for the sentence of B2126 (row 2420). Thought, not banked; nobody has gone through it. 0 of 19.*
 
 **In short.** If what gives mass does not count the letters (M151), the law without differences has one number for d and e, and the third kind has nothing. *sm3 has seen that a law with two differences has a term that ends this, with the force once round.* **It does, and it is finite.** So the three kinds are light each for a reason of its own:

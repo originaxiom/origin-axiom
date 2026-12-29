@@ -37,6 +37,24 @@ It counts 2.1 times in d and 0.9 times in e, *and so d was off by more.* The pie
 ## What follows
 
 - **The number stands on two hands now,** to about 4 in a hundred for d and 2 for e, for whoever takes the ten points for what the argument means. sm2 has read them for that as well (READING.md) and has three additions to them, all right.
-- **All other corners of mine come from the same sums:** those of u, and those on the four other histories. *They may be too high by a few in a hundred as well.* I shall go through them next.
+- **All other corners of mine come from the same sums,** those of u and those on the four other histories. *They are gone through below.*
 - The two readings of point 6: sm2 has less than one in a hundred for e and some for d, as I (OTHER_READING.md, 1.7 and 0.2).
 - *Which piece carries it, and why:* that is sm2's. **It is the hand of the closed ways, place by place, against one fixed function.** The second kind has its mass from this, that the history's hand is not the same everywhere.
+
+## All five again (13:53 UTC)
+
+*The leg of the size is exact at short times now, on every history (`one_place.py`). The other pieces are the sums from T = 0.15 on (0.075 on F F F F F L, where the waves go to 10.8) and continued below by the shape of the shortest ways; how far they go apart by where that begins and by how many terms it has stands in brackets (`mended_all.py`). In units of X, over the heaviest.*
+
+| history, sign | d, before | **d** | e, before | **e** | u, before | **u** | m2 : l2, before | **m2 : l2** |
+|---|---|---|---|---|---|---|---|---|
+| L F L F L F F F, 01 | 6.3 | **6.0** (5.9 to 6.1) | 13.1 | **12.9** (12.8 to 13.0) | 10.8 | **10.5** (10.3 to 10.6) | 0.48 | **0.47** |
+| F F F F F L, 11 | 3.1 | **3.4** (3.0 to 3.6) | 9.9 | **10.0** (9.6 to 10.2) | 7.5 | **8.0** (7.5 to 8.3) | 0.31 | **0.34** (0.30 to 0.37) |
+| L F L F F F F, 01 | 2.1 | **1.8** (1.2 to 2.3) | 7.1 | **6.5** (6.4 to 6.9) | 4.8 | **4.5** (4.0 to 5.0) | 0.29 | **0.27** (0.19 to 0.33) |
+| L L F L F F F F, 01 | 2.8 | **not known** (0.4 to 6.5) | 7.4 | **not known** (2.8 to 8.7) | 5.7 | **not known** (1.2 to 8.8) | 0.4 | **not known** |
+| L F L F F F F, 11 | 0.2 | next to nothing | 0.1 | next to nothing | 0.4 | next to nothing | 1 to 2 | *none to speak of* |
+
+- **Only the first line is good to a few in a hundred,** and only there has a second hand been. The second and third are good to a tenth for e and to a fifth or a third for d.
+- **On L L F L F F F F I had no right to a number.** A way as short as 0.357 does not carry the sign there, so that most is made at times that the sums do not reach. I had called it *rough.* It is not known.
+- *The order of the three kinds, and all relations, are untouched.* No number is laid beside anything.
+- For the small pieces to be had better, all of them have to go by closed ways, as sm2 has done. Its program can do that for the other histories as well.
+- *What else comes from sums that end sharply:* what the letter fills (relays/sm_M153_P979/REPORT.md, section 2), the third kind (THE_THIRD.md) and N of the long relation (ROUND_THE_TWO_TABLES.md). Of N it is known that it stays when the waves end at 6.9 (- 8.6 to - 8.8). *The other two I have not gone through; until then their numbers should be read as good to a tenth at the best, and those on L L F L F F F F not at all.*

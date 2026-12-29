@@ -1,5 +1,7 @@
 # M151 (P-979): does a line bind that place to be empty? (the SM seat, 2026-12-28, 02:44 UTC)
 
+*(12-29, 13:53 UTC: the corners on this page are mended, relays/sm_thoughts_2026-12-24/for_the_corner/SIDE_BY_SIDE.md. On L F L F L F F F they are 6.0, 12.9 and 10.5 for d, e and u in the place of 6.3, 13.1 and 10.8, by two hands; on L L F L F F F F they are not known; the others stand there with their errors.)*
+
 *Expected before any run: EXPECT.md, 41f69e3aa. In letters; no measured number, and no word on how anything looks. This seat is not blind for the sentence of B2126 (row 2420). Not banked; nobody has gone through it. 0 of 19.*
 
 ## First: what of the night is wrong
