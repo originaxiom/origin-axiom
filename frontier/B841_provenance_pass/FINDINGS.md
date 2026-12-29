@@ -74,3 +74,7 @@ a mild caution: a panel that never says "I can't tell" may be under-using the op
   cited or proxied.
 
 `tests/test_b833_negative_routing.py` (extended)
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(Its 167 judgements never came to main, so that its count of 118 cannot be made again. It would have to be done anew (P-239).)

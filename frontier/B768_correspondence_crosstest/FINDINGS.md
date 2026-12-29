@@ -233,3 +233,7 @@ Close-out state: with this pass cc3's program is CLOSED (genesis P019/P020, B749
 B765/B767, the B766/B768/B769 audits, the stabilizations, this grading). The correspondence
 carries to Phase 3 with cc3's verdicts folded: θ VACANT (kill CONFIRMED), γ₅ SOFTENED-
 but-standing with K.C. open, c and chord UNDECIDED with live falsifiers.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(It was let in on conditions, and what it asked for, the list of the 18 assignments, has not come. What it says of experience is quarantined there by its own rules.)

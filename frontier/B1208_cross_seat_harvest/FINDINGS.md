@@ -252,3 +252,9 @@ correction to B1206 is a dated addendum, not an edit.
 - **codex R021's theorem holds in a stronger form** than it was stated in, and R020 is
   received-not-adopted with its verification named.
 - **Nothing weakens V-3**, and no value is claimed anywhere in this arc.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** Seven results of three seats were made again from main's own data; two of their derivations were mended, one was made general, and a candidate of B1206 was found to be empty.
+**UNSETTLED:** The fork on the lepton's place, which R024 and B1215 narrowed and nobody has decided. Its eighth part, not checked there, was run again in B1175.

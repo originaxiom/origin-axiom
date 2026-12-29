@@ -20,7 +20,7 @@ def test_the_first_powers():
 
 
 def test_the_page():
-    assert "The distance is three where it was five." in PAGE and "It is main's count of main's own list" in PAGE and "0 of 19" in PAGE and "| **together** | **13** | **10** |" in PAGE and "The web seat has broken it within hours" in PAGE
+    assert "The distance is four where it was five" in PAGE and "It is main's count of main's own list" in PAGE and "0 of 19" in PAGE and "| **together** | **13** | **9** |" in PAGE and "The web seat has broken it within hours" in PAGE
 
 
 def test_line_twelve_has_a_job():

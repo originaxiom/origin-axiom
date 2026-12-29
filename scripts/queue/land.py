@@ -671,7 +671,22 @@ def main(argv):
     status, report, _ = land(arg("--landing"), source=arg("--source"), work=arg("--work"), queue_dir=arg("--queue-dir"),
                              at=arg("--at"), suite=arg("--suite") or SUITE, lock=arg("--lock"))
     print("\n".join(report))
+    print(landings_since_anchor(_ or ROOT))
     return status
+
+
+def landings_since_anchor(tree):
+    """main's wish of 2026-12-28 (M213): the landings since the last review's anchor, counted as the review gates count them, in the tree landed in"""
+    code = ("import sys; sys.path.insert(0, 'scripts/gates'); import gates as g; n, _ = g.review_status(); "
+            "print(n, g.REVIEW_OPEN, g.REVIEW_HARD)")
+    r = subprocess.run([sys.executable, "-c", code], cwd=str(tree), capture_output=True, text=True, timeout=120)
+    try:
+        n, opens, fires = r.stdout.split()
+    except ValueError:
+        return "landings since the last review's anchor: not counted here (%s)" % (r.stderr.strip().splitlines() or ["no answer"])[-1]
+    if n == "None":
+        return "landings since the last review's anchor: no anchor yet"
+    return "landings since the last review's anchor: %s (a review is opened by %s, and fires at %s)" % (n, opens, fires)
 
 
 if __name__ == "__main__":

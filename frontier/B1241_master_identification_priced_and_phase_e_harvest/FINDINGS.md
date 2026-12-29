@@ -128,3 +128,9 @@ coefficient. Neither earns the row alone; each turns a name-match into a map or 
 `tests/test_b1241_master_identification_priced.py` · edits: `docs/IDENTIFICATION_LEDGER.md` (I-13…I-17),
 `docs/IDENTIFICATION_BASELINE.json` (raise 5 → 9), `docs/LAW_MAP.md:263`, `docs/ERROR_LEDGER.md`,
 `docs/OPEN_LEADS.md` (L199), B1235/B232/B167/B647 addenda and verdict files.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The step from a structure to a physical quantity stands in the register as unearned, with four more, and three verdict lines that said too much were mended.
+**UNSETTLED:** The five debts themselves; two were tried since and refuted (B1242).

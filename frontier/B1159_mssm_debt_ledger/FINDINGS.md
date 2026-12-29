@@ -82,3 +82,9 @@ flagged, not leaned on). SEAM-A's status is B1156's FLOOR (leaning wall); OA-C10
   bench step is a scoping/relay, not an in-sandbox close.
 - **The live cell:** replace C's P1/P2 with an object-intrinsic selection principle (the bypass door).
 - **Relay:** the provenance debt D1/D2/D3 → codex.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The chain from the object to the matter content of the supersymmetric Standard Model is not forced: its first link is brought in, one link is half paid, one is a wall, and one is withheld.
+**UNSETTLED:** The map from the finite phase to the volume (B1156), and whether the choice of the branch can come from the object, which B1161 then answered with no short of an archimedean marking.

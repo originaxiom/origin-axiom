@@ -53,3 +53,7 @@ verification: B296 — all probes survive, math classical/cited.)
 
 `wall_map_v4.py` · `tests/test_b297_consolidation_v4.py`. Supersedes `B278` (v3). Related: all of `B286`–`B296`,
 `P001`/`P011` (architecture/furniture), `S038`/`S043`/`S044` (firewalled physics).
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(It is a map of the walls and says itself that it settles nothing. Its question whether the two E6 are one is carried by P-302. Its gap of 122 orders of magnitude was withdrawn since (B980).)

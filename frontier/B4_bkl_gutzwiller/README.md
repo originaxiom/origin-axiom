@@ -50,3 +50,5 @@ So B4 is a bounded observation: the figure-eight orbit *is* the shortest
 primitive modular-billiard orbit and the leading Gutzwiller term, and `u = φ`
 gives golden Kasner exponents — all exact or cleanly computed. But none of it
 derives a physical selection principle. **No claim promoted; O1–O5 remain `open`.**
+
+> *2026-12-27 (P-334): three sentences above are mended in `FINDINGS.md`: the shortest orbit on a billiard, the share of 37.8 %, and the progression, which is one of sizes.*

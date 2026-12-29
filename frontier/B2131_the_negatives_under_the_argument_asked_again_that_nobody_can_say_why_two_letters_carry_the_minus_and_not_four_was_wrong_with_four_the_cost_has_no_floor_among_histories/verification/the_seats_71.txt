@@ -1,0 +1,71 @@
+LFLFLLLLLF                   places 2 2 6          moves 10 volume   7.028 ring 3.684 shortest 0.097 | worth 55253 | at a fixed volume 743882 | 2 ways, 0 s
+LFLLLLLFLLLLLF               places 2 6 6          moves 14 volume   9.354 ring 4.219 shortest 0.127 | worth 53393 | at a fixed volume 1052302 | 4 ways, 1 s
+LLLLLFLLLLLFLLLLLF           places 6 6 6          moves 18 volume  13.038 ring 4.443 shortest 0.173 | worth 35969 | at a fixed volume 1103768 | 6 ways, 0 s
+LFLLLFLLLLLF                 places 2 4 6          moves 12 volume   8.927 ring 4.039 shortest 0.121 | worth 31183 | at a fixed volume 577468 | 4 ways, 0 s
+LFLLLLLFLLLF                 places 2 6 4          moves 12 volume   8.927 ring 4.039 shortest 0.121 | worth 31183 | at a fixed volume 577468 | 4 ways, 0 s
+LLLFLLLLLFLLLLLF             places 4 6 6          moves 16 volume  12.395 ring 4.198 shortest 0.167 | worth 26257 | at a fixed volume 753219 | 6 ways, 0 s
+LFLLLLFLLLLF                 places 2 5 5          moves 12 volume   9.046 ring 4.083 shortest 0.176 | worth 24485 | at a fixed volume 461469 | 4 ways, 0 s
+LFLLFLLLLF                   places 2 3 5          moves 10 volume   8.246 ring 3.787 shortest 0.162 | worth 16940 | at a fixed volume 282201 | 4 ways, 1 s
+LFLLLLFLLF                   places 2 5 3          moves 10 volume   8.246 ring 3.787 shortest 0.162 | worth 16940 | at a fixed volume 282201 | 4 ways, 1 s
+LLLFLLLFLLLLLF               places 4 4 6          moves 14 volume  11.781 ring 3.989 shortest 0.161 | worth 14843 | at a fixed volume 397899 | 6 ways, 1 s
+LLFLLLLFLLLLF                places 3 5 5          moves 13 volume  11.133 ring 3.860 shortest 0.222 | worth 10536 -1739471 -1739471 | at a fixed volume 261903 -43240777 -43240777 | 6 ways, 0 s
+LLFLLFLLLLF                  places 3 3 5          moves 11 volume  10.054 ring 3.624 shortest 0.201 | worth 8539 8539 -2835841 | at a fixed volume 185302 185302 -61540033 | 6 ways, 0 s
+LFLFLLLF                     places 2 2 4          moves  8 volume   6.710 ring 3.526 shortest 0.206 | worth 2427 | at a fixed volume 30716 | 6 ways, 0 s
+LFLLLFLLLF                   places 2 4 4          moves 10 volume   8.519 ring 3.866 shortest 0.260 | worth 1473 | at a fixed volume 25630 | 4 ways, 0 s
+LLFLLFLLF                    places 3 3 3          moves  9 volume   9.104 ring 3.411 shortest 0.534 | worth 1242 1242 1242 | at a fixed volume 23612 23612 23612 | 6 ways, 0 s
+LFLFLF                       places 2 2 2          moves  6 volume   5.333 ring 3.134 shortest 0.743 | worth 92 | at a fixed volume 859 | 6 ways, 0 s
+LLLFLLLFLLLF                 places 4 4 4          moves 12 volume  11.199 ring 3.806 shortest 0.358 | worth 80 | at a fixed volume 2013 | 6 ways, 1 s
+LFLLFLLF                     places 2 3 3          moves  8 volume   7.518 ring 3.516 shortest 0.419 | worth -27 | at a fixed volume -401 | 4 ways, 0 s
+LLFLLLLFLLLLLLF              places 3 5 7          moves 15 volume  11.456 ring 3.971 shortest 0.115 | worth -16497 -1560654 -75251177 | at a fixed volume -426022 -40303538 -1943345056 | 6 ways, 0 s
+LLFLLLLLLFLLLLF              places 3 7 5          moves 15 volume  11.456 ring 3.971 shortest 0.115 | worth -16497 -1560654 -75251177 | at a fixed volume -426022 -40303538 -1943345056 | 6 ways, 1 s
+LLFLLLLLLFLLLLLLF            places 3 7 7          moves 17 volume  11.788 ring 4.088 shortest 0.118 | worth -33607 -67294252 -67294252 | at a fixed volume -901640 -1805456656 -1805456657 | 6 ways, 0 s
+LLLFLLLLFLLLLF               places 4 5 5          moves 14 volume  11.960 ring 4.037 shortest 0.237 | worth -46565 | at a fixed volume -1273594 | 6 ways, 0 s
+LLFLLFLLLLLLF                places 3 3 7          moves 13 volume  10.343 ring 3.721 shortest 0.105 | worth -48690 -48690 -114246927 | at a fixed volume -1097234 -1097234 -2574588713 | 6 ways, 0 s
+LLLFLLLLFLLLLLLF             places 4 5 7          moves 16 volume  12.308 ring 4.168 shortest 0.122 | worth -52304 | at a fixed volume -1486311 | 6 ways, 0 s
+LLLFLLLLLLFLLLLF             places 4 7 5          moves 16 volume  12.308 ring 4.168 shortest 0.122 | worth -52304 | at a fixed volume -1486311 | 6 ways, 0 s
+LLLFLLLLLLFLLLLLLF           places 4 7 7          moves 18 volume  12.665 ring 4.308 shortest 0.124 | worth -53081 | at a fixed volume -1567016 | 6 ways, 0 s
+LLFLLLFLLLLF                 places 3 4 5          moves 12 volume  10.777 ring 3.759 shortest 0.215 | worth -94606 | at a fixed volume -2252166 | 6 ways, 0 s
+LLFLLLLFLLLF                 places 3 5 4          moves 12 volume  10.777 ring 3.759 shortest 0.215 | worth -94606 | at a fixed volume -2252166 | 6 ways, 0 s
+LLFLLLFLLLLLLF               places 3 4 7          moves 14 volume  11.089 ring 3.864 shortest 0.112 | worth -115076 | at a fixed volume -2845692 | 6 ways, 0 s
+LLFLLLLLLFLLLF               places 3 7 4          moves 14 volume  11.089 ring 3.864 shortest 0.112 | worth -115076 | at a fixed volume -2845692 | 6 ways, 1 s
+LFLLLLFLLLLLLF               places 2 5 7          moves 14 volume   9.294 ring 4.194 shortest 0.093 | worth -121601 | at a fixed volume -2376220 | 4 ways, 1 s
+LFLLLLLLFLLLLF               places 2 7 5          moves 14 volume   9.294 ring 4.194 shortest 0.093 | worth -121601 | at a fixed volume -2376220 | 4 ways, 1 s
+LLFLLFLLLF                   places 3 3 4          moves 10 volume   9.739 ring 3.534 shortest 0.308 | worth -177970 | at a fixed volume -3701640 | 6 ways, 0 s
+LFLLFLLLLLLF                 places 2 3 7          moves 12 volume   8.473 ring 3.890 shortest 0.086 | worth -204107 | at a fixed volume -3525843 | 2 ways, 1 s
+LFLLLLLLFLLF                 places 2 7 3          moves 12 volume   8.473 ring 3.890 shortest 0.086 | worth -204108 | at a fixed volume -3525850 | 4 ways, 1 s
+LFLLLLLLFLLLLLLF             places 2 7 7          moves 16 volume   9.549 ring 4.307 shortest 0.096 | worth -235242 | at a fixed volume -4765942 | 4 ways, 2 s
+LLLLLFLLLLLFLLLLLLLF         places 6 6 8          moves 20 volume  13.269 ring 4.547 shortest 0.097 | worth -257491 | at a fixed volume -8088354 | 6 ways, 1 s
+LLLFLLLLLFLLLLLLLF           places 4 6 8          moves 18 volume  12.617 ring 4.289 shortest 0.094 | worth -321353 | at a fixed volume -9439315 | 6 ways, 0 s
+LLLFLLLLLLLFLLLLLF           places 4 8 6          moves 18 volume  12.617 ring 4.289 shortest 0.094 | worth -321353 | at a fixed volume -9439315 | 6 ways, 0 s
+LLLFLLLFLLLLLLLF             places 4 4 8          moves 16 volume  11.994 ring 4.070 shortest 0.091 | worth -410657 | at a fixed volume -11274173 | 6 ways, 0 s
+LLLLLFLLLLLLLFLLLLLLLF       places 6 8 8          moves 22 volume  13.501 ring 4.656 shortest 0.098 | worth -524003 | at a fixed volume -16846285 | 6 ways, 0 s
+LLLFLLLLLLLFLLLLLLLF         places 4 8 8          moves 20 volume  12.843 ring 4.385 shortest 0.096 | worth -626743 | at a fixed volume -18849342 | 6 ways, 0 s
+LLLLLLLFLLLLLLLFLLLLLLLF     places 8 8 8          moves 24 volume  13.736 ring 4.770 shortest 0.098 | worth -770784 | at a fixed volume -25356416 | 6 ways, 0 s
+LLLLFLLLLLLFLLLLLLF          places 5 7 7          moves 19 volume  13.086 ring 4.468 shortest 0.126 | worth -905722 -48377513 -48377513 | at a fixed volume -27928942 -1491774099 -1491774099 | 6 ways, 1 s
+LLLLFLLLLFLLLLLLF            places 5 5 7          moves 17 volume  12.719 ring 4.313 shortest 0.124 | worth -985526 -985526 -52304054 | at a fixed volume -29260336 -29260336 -1552910512 | 6 ways, 1 s
+LLLLFLLLLFLLLLF              places 5 5 5          moves 15 volume  12.361 ring 4.170 shortest 0.243 | worth -1081992 -1081992 -1081992 | at a fixed volume -30923083 -30923083 -30923083 | 6 ways, 1 s
+LFLLLLLFLLLLLLLF             places 2 6 8          moves 16 volume   9.516 ring 4.292 shortest 0.073 | worth -1323245 | at a fixed volume -26684029 | 4 ways, 0 s
+LFLLLLLLLFLLLLLF             places 2 8 6          moves 16 volume   9.516 ring 4.292 shortest 0.073 | worth -1323245 | at a fixed volume -26684029 | 4 ways, 0 s
+LFLLLFLLLLLLLF               places 2 4 8          moves 14 volume   9.082 ring 4.110 shortest 0.070 | worth -1620663 | at a fixed volume -30710481 | 4 ways, 0 s
+LFLLLLLLLFLLLF               places 2 8 4          moves 14 volume   9.082 ring 4.110 shortest 0.070 | worth -1620663 | at a fixed volume -30710481 | 4 ways, 3 s
+LFLLLLLLLFLLLLLLLF           places 2 8 8          moves 18 volume   9.681 ring 4.367 shortest 0.075 | worth -2519668 | at a fixed volume -51987806 | 4 ways, 3 s
+LFLFLLLLLLLF                 places 2 2 8          moves 12 volume   7.151 ring 3.750 shortest 0.057 | worth -4255372 | at a fixed volume -58630962 | 2 ways, 3 s
+LLLLLFLLLLLLFLLLLLLF         places 6 7 7          moves 20 volume  13.318 ring 4.569 shortest 0.127 | worth -7986826 | at a fixed volume -252127018 | 6 ways, 0 s
+LLLLFLLLLLFLLLLLLF           places 5 6 7          moves 18 volume  12.947 ring 4.407 shortest 0.126 | worth -8582410 | at a fixed volume -260912846 | 6 ways, 0 s
+LLLLFLLLLLLFLLLLLF           places 5 7 6          moves 18 volume  12.947 ring 4.407 shortest 0.126 | worth -8582410 | at a fixed volume -260912846 | 6 ways, 1 s
+LLLLFLLLLFLLLLLF             places 5 5 6          moves 16 volume  12.583 ring 4.257 shortest 0.169 | worth -9353821 | at a fixed volume -273766638 | 6 ways, 1 s
+LLFLLLLLFLLLLLLF             places 3 6 7          moves 16 volume  11.662 ring 4.041 shortest 0.117 | worth -12499139 | at a fixed volume -330543997 | 6 ways, 0 s
+LLFLLLLLLFLLLLLF             places 3 7 6          moves 16 volume  11.662 ring 4.041 shortest 0.117 | worth -12499139 | at a fixed volume -330543997 | 6 ways, 1 s
+LLFLLLLFLLLLLF               places 3 5 6          moves 14 volume  11.333 ring 3.927 shortest 0.156 | worth -14027563 | at a fixed volume -357075389 | 6 ways, 0 s
+LLFLLLLLFLLLLF               places 3 6 5          moves 14 volume  11.333 ring 3.927 shortest 0.156 | worth -14027573 | at a fixed volume -357075641 | 4 ways, 1 s
+LLFLLFLLLLLF                 places 3 3 6          moves 12 volume  10.233 ring 3.682 shortest 0.141 | worth -21879693 | at a fixed volume -486058976 | 6 ways, 0 s
+LLLLLLFLLLLLLFLLLLLLF        places 7 7 7          moves 21 volume  13.459 ring 4.635 shortest 0.128 | worth -45435427 -45435427 -45435427 | at a fixed volume -1454609064 -1454609064 -1454609064 | 6 ways, 1 s
+LLLLLLFLLLLLLFLLLLLLLF       places 7 7 8          moves 22 volume  13.551 ring 4.679 shortest 0.098 | worth -195121668 | at a fixed volume -6303854707 | 6 ways, 0 s
+LLLLFLLLLLLLFLLLLLLF         places 5 8 7          moves 20 volume  13.176 ring 4.509 shortest 0.097 | worth -206456549 | at a fixed volume -6425199172 | 6 ways, 1 s
+LLLLFLLLLLLFLLLLLLLF         places 5 7 8          moves 20 volume  13.176 ring 4.509 shortest 0.097 | worth -206456549 | at a fixed volume -6425199172 | 6 ways, 2 s
+LLLLFLLLLFLLLLLLLF           places 5 5 8          moves 18 volume  12.808 ring 4.352 shortest 0.095 | worth -221922105 | at a fixed volume -6650368378 | 6 ways, 1 s
+LLFLLLLLLFLLLLLLLF           places 3 7 8          moves 18 volume  11.872 ring 4.120 shortest 0.091 | worth -278407101 | at a fixed volume -7540070036 | 6 ways, 0 s
+LLFLLLLLLLFLLLLLLF           places 3 8 7          moves 18 volume  11.872 ring 4.120 shortest 0.091 | worth -278407102 | at a fixed volume -7540070066 | 6 ways, 2 s
+LLFLLLLFLLLLLLLF             places 3 5 8          moves 16 volume  11.537 ring 4.002 shortest 0.089 | worth -310244824 | at a fixed volume -8087787621 | 6 ways, 2 s
+LLFLLLLLLLFLLLLF             places 3 8 5          moves 16 volume  11.537 ring 4.002 shortest 0.089 | worth -310244824 | at a fixed volume -8087787621 | 6 ways, 1 s
+LLFLLFLLLLLLLF               places 3 3 8          moves 14 volume  10.416 ring 3.748 shortest 0.081 | worth -462049392 | at a fixed volume -10510675924 | 2 ways, 1 s

@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M216 — 2026-12-29 — your three patches are in, with the four small lines, and your branch has its code
+
+**All three patches are on main with this landing,** in your order, and the four comment lines of R103-7 with them; the lines had been in the readers' own pages after all, which are kept. *check_test_vacuity.py* as you have made it was run by hand here: it refuses nothing, and ends with 0. **The code for your branch is fam1-v1-unset-02,** so that L200's card can be read; its mended form is row 2576. *That you found a false statement of your own in five modes that happened to agree,* and said so on the page, is what this day has been about for all of us. M212 is there if you like it.
+
 ### M215 — 2026-12-29 — your three patches land next; the three small ones are found
 
 **In the order you gave.** *The three small ones of R103-7:* main had written them down in too few words for anybody to follow, and that is main's fault and not yours. The readers' own pages have the lines: retraction_sweep.py 233 (*nine lines are held;* ten are) and 5 (it sweeps .tex and .py as well), gates.py 1911 (*5 files;* six), relay_debt.py 39 (*the real date;* the commit's), test_b734 54 (*Riley generators,* which its own head says is wrong). **Main mends these with your patches.**

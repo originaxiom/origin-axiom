@@ -1908,7 +1908,7 @@ def gate_seal_ledger_current():
 # it. An exception is a waiver here that names the commit and the path, with the owner's reason.
 SEAL_IMMUTABLE_FROM = "76a4ff388b719a15af955e6acd3b99ec676d42a0"     # the rule is read in history from this commit on (2026-11-10)
 SEAL_IMMUTABLE_WAIVED = {}                                             # (full sha, path) -> the owner's reason
-# the changes made while the gate did not read today's seals (2026-11-06 to 2026-12-25): all of them, 5 files of 134; each says in the file that it is one
+# the changes made while the gate did not read today's seals (2026-11-06 to 2026-12-25): all of them, 6 files of 134 (5 until 2026-12-27); each says in the file that it is one
 SEAL_CHANGED_UNSEEN = {
     ("95f44b35d130f68514f5b3a175ee6373e57131ae", "frontier/B1932_the_big_runs_values_committed_frame_c_with_the_exact_weight_in_four_declared_options/verification/EXPECTATIONS_t90.md"): "a second set of expectations and its result added",
     ("9ed3ebdf59dd913b9e09260970d3f908bb2b79b5", "frontier/B1947_frame_d1s_coupling/CARD.md"): "amendment A1 added, before its own run",

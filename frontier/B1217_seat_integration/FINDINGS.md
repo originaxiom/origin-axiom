@@ -99,3 +99,9 @@ self-documenting-instrument class** this week, after `already_banked.py` and B12
 literal; and **`docs/THEOREM_REGISTRY.md`**, which B1214's re-audit populated with theorem rows that
 name the partition function and the boundary. **A registration surface is the last place that lock
 should be barring discussion.**
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** What could be checked of nineteen commits was checked, and the determinant frame's characters were made again and cancel.
+**UNSETTLED:** The run behind the seat's headline on the volume, which was never committed; and it leans on B1137, whose search was found too blunt (P-317).

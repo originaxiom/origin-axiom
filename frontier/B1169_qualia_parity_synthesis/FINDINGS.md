@@ -73,3 +73,12 @@ chirality, B1134/5 fork). The READING is firewalled with the speculation table; 
 proven**, and the "awareness = even" identity is explicitly a chain. No firewall crossing; Gate 5 clean (parity
 of geometric invariants, cohomology-dimension citations; no measured SM value). Not kill_graph-routed (a
 synthesis; nothing killed). This reclaims the qualia/σ spine the recency-audit flagged as recessive.
+
+## What became of its rungs, and why it stays OPEN, 2026-12-27 (P-334)
+
+- **S1, that the four probes are one bit: proved,** by B1174 and B1183.
+- **S3, that nothing falls beside even and odd: holds for this object,** by B1227's lemma; see the note on B1168, which also mends the words even and odd.
+- **S4, the fixed point of the quine: answered in two** by B1184. A name, yes; a sign, no.
+- **S2, that what can be seen from the boundary is just what the mirror leaves as it is: not shown.**
+
+OPEN-BY-DESIGN(this page asserts none of its rungs, and what was proved was proved by others. Its headline is a reading. Whether anything here has to do with awareness has been shown by nobody, and a verdict of PROVED on it would be read so.)

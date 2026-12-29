@@ -220,7 +220,8 @@ DATED = {"lead-debt": "OA_LEAD_TODAY", "point-debt": "OA_POINT_TODAY", "relay-de
 def test_a_debt_gate_answers_the_same_whatever_day_the_environment_names(monkeypatch):
     """PV15.  The planted case set the day through the checkers' own seam, to the commit's date and to sixty days on."""
     g = _gates()
-    head = datetime.date.fromisoformat(_git(ROOT, "log", "-1", "--format=%cs", "HEAD"))
+    spec = importlib.util.spec_from_file_location("commit_day_for_the_day", ROOT / "scripts" / "checks" / "commit_day.py"); cd_ = importlib.util.module_from_spec(spec); spec.loader.exec_module(cd_)
+    head = cd_.later(*_git(ROOT, "log", "-1", "--format=%cs %ct", "HEAD").split())     # Review 103, R103-7: it was %cs alone, and near midnight that is not the gate's day
     answers = {}
     for days in (0, 60, 600):
         for env in DATED.values():

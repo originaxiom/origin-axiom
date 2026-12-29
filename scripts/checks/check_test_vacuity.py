@@ -427,13 +427,31 @@ def main():
     print(f"TAUTOLOGY: {len(tautology)}")
     for x in tautology:
         print("   ", x)
+    print(f"SWITCHED-OFF (the gate refuses every one): {len(r['SWITCHED-OFF'])}")
+    for x in r["SWITCHED-OFF"]:
+        print("   ", x)
     print(f"BOTH-LITERAL (review queue, NOT a defect list -- see module docstring): "
           f"{len(both_lit)}")
     if "--both-literal" in sys.argv:
         for x in both_lit:
             print("   ", x)
-    # only the two hard classes gate; BOTH-LITERAL needs human judgement
-    return 1 if (no_assert or tautology) else 0
+    # CHANGED 2026-12-29 (Review 103, R103-1): it read "only the two hard classes gate", and a run by hand ended with 0 on what the gate
+    # refuses. It ends with 1 on each of them now: NO-ASSERT, TAUTOLOGY, SWITCHED-OFF, and a CANNOT-FAIL or READS-NOTHING not held by name in
+    # the gate's tables. BOTH-LITERAL and WORKS-OUT are reported and refuse nothing.
+    held_cf, held_rn = _held()
+    refused = no_assert or tautology or r["SWITCHED-OFF"] or [t for t in r["CANNOT-FAIL"] if t not in held_cf] or [t for t in r["READS-NOTHING"] if t not in held_rn]
+    print("what the gate refuses:", "nothing" if not refused else "see above")
+    return 1 if refused else 0
+
+
+def _held():
+    """the gate's tables of what was found and is held by name (scripts/gates/gates.py), so that a run by hand refuses what the gate refuses"""
+    sys.path.insert(0, os.path.join(ROOT, "scripts", "gates"))
+    try:
+        import gates
+        return gates.CANNOT_FAIL_AS_FOUND, gates.READS_NOTHING_AS_FOUND
+    finally:
+        sys.path.pop(0)
 
 
 if __name__ == "__main__":

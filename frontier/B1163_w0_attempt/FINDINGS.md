@@ -85,3 +85,7 @@ does not rest on it.
   ratios-vs-scale).
 - **This is the honest end of the compute-all-we-can frontier on W₀:** the object's side is exhausted; what
   remains is a decision about what "the object" includes.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(the word that its own grammar gave is PARTIAL, and that is its result.) What it asks for, a map from the finite phase to the volume or a marking at the infinite place, has been made by nobody since. *It is a question for a specialist or for a new idea, and no work that was forgotten.*

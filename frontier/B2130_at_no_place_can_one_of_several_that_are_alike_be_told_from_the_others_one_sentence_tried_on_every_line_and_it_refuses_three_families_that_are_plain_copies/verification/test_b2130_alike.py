@@ -33,5 +33,11 @@ def test_the_first_pair_by_the_rule():
     good = [(n, d) for n in range(1, 10) for d in range(2, 13, 2) if n % 2 == 1 and d % 4 == 0 and d <= 2 * n - 6]; assert str(good) in OUT and good[0] == min(good, key=lambda p: p[::-1]) == (5, 4)
 
 
+def test_after_the_attacks():
+    """the common phase by hand; and what the mirror of an even history keeps light"""
+    r = subprocess.run([sys.executable, "-B", str(HERE / "after_the_attacks.py")], capture_output=True, text=True, timeout=60); assert r.returncode == 0 and r.stdout == (HERE / "after_the_attacks_out.txt").read_text(encoding="utf-8")
+    assert [16 * c + 40 for c in (0, -2.5)] == [40, 0] and 16 * (-2.5)**3 + 120 * 2.5**2 - 360 * 2.5 + 400 == 0
+
+
 def test_the_page():
-    for s in ("**40 and 400: it does not add up**", "It does not give three.", "attacked by nobody", "No new count is made", "0 of 19", "**five and four;** seven with four or eight; nine with four, eight or twelve."): assert s in PAGE, s
+    for s in ("**40 and 400: it does not add up**", "It does not give three.", "ATTACKED WITHIN HOURS, AND ITS MIDDLE HAS FALLEN", "**Struck** (sm3)", "No new count is made", "0 of 19", "**five and four;** seven with four or eight; nine with four, eight or twelve."): assert s in PAGE, s

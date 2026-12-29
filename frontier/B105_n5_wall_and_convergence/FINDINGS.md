@@ -113,3 +113,7 @@ python frontier/B105_n5_wall_and_convergence/probe.py
 python -m pytest tests/test_b105_n5_wall_and_convergence.py -q
 ```
 No physics claim; no `CLAIMS.md` promotion; proven core P1–P16 untouched; physics chapter stays CLOSED.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(It holds a real problem: three of the 24 factors at n = 5 are not resolved. B522 has reduced the whole tower to that place, and nobody has gone past it.)

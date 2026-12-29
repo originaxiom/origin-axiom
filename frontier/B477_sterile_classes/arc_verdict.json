@@ -1,7 +1,7 @@
 {
  "id": "B477",
- "verdict": "OPEN",
- "claim_one_line": "A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked.",
+ "verdict": "NEGATIVE",
+ "claim_one_line": "A sterile/fertile obstruction-class table over three manifolds; the one-Z/2 sterility hint fails at s776 and no law is banked. [LABELLED ANEW 2026-12-27 (P-334, the rule for mixed arcs in docs/PRACTICES.md), OPEN until this day. ESTABLISHED: of the eight classes of s776 three carry representations; three is no power of two, so that they are no subgroup and no shift of one, and no linear law holds. UNSETTLED: that there is no law at all; and the pairing seen on the Borromean rings, which stands as an observation.]",
  "instrument": true,
  "depends_on": [],
  "supersedes": null,

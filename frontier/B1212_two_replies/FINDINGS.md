@@ -108,3 +108,9 @@ the owner — confirm / reverse / stop asking — rather than by reading a conti
 That is the exact failure this thread was opened to correct, and the correction held on the second
 occasion as well as the first. **Scope**: this lifts the flag on main; the owner is handling the
 cloud seat's own record directly.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The record does not hold the datum that decides the fork, and the page says what would supply it.
+**UNSETTLED:** The fork itself; and that the ladder of fillings is a history that happened, which was paid as a premise and not shown.

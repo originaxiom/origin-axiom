@@ -111,3 +111,9 @@ leg's conclusion, *the lepton leg has strictly fewer surviving pure-tail pairs*,
 What is corrected is the enumeration, not the finding. Recorded because an incomplete list that
 happens to reach the right answer is exactly the kind of thing that is quoted later for a different
 purpose, where it would not.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** B1182 is not refuted by the seat's certificate, which is about another pair; four runners that could not fail are mended.
+**UNSETTLED:** Whether the leptons sit in the leg that the last part supposes.

@@ -1,0 +1,48 @@
+{
+ "id": "B2131",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2059",
+  "B2066",
+  "B2086",
+  "B2113",
+  "B2122",
+  "B2130"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat: with a sign on two letters, or none, cost has a floor among all odd histories closed without an axis, and with a sign on four none (row 2470)",
+  "agy-002: the heads weighed as a loop weighs them (row 2568)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument, frame E: five letters with a sign on the two records, matter with a direction, curved histories",
+  "object": "what four negatives had been taken to say; the worth at one loop of a history with a minus on none, two or four letters",
+  "reach": "class",
+  "hypotheses": "one loop, everything without mass, a fixed curving, gravity left out; section 3 puts in that a parting has to have a floor among histories"
+ },
+ "claim_one_line": "THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right, and twice more had been taken from them than they say; along ever longer rows of one add the worth at one loop of a curved history goes to that of one ring, which is dear without end if no letter carries a minus or two do, and cheap without end if four do, for any matter from half a family to twenty, so that among histories cost has a floor with two and none with four; on 71 curved histories of three ticks, the same by two programs, four is the cheapest on 88 of 93 signs and gets better with every row, and of the two that have a floor two is the cheaper on 84; so if a parting has to have a floor among histories the page's sign on two letters is the only one left, where the page had said that nobody can say why two and not four; against it, and computed: with a shortest length of a tenth of the history's curving or more four has a floor as well and is the cheapest, or the undivided force is, and two never; attacked by nobody else, no line has gone, and 0 of 19.",
+ "weave_or_thread": "weave (no history picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that with a minus on four of five letters cost has no floor along ever longer rows, and with a minus on two it has",
+   "scope": "one loop, a fixed curving, rows whose ring hears the sign, matter from half a family to twenty",
+   "by": "section 2 and B2122's theorem",
+   "for": "any comparable object"
+  },
+  {
+   "label": "OTHER",
+   "of": "that line 14 is then no choice",
+   "scope": "docs/THE_ARGUMENT.md as it stands on this day",
+   "by": "section 3",
+   "why": "it puts in that a world has to have a floor among histories, and has been attacked by nobody"
+  }
+ ]
+}

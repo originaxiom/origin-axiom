@@ -22,3 +22,9 @@ the per-cusp evaluation test. Recon only — nothing banked as law; scripts:
 `sterile_law.py` (introspection), B461 `rung3_sl2_log.txt` (the exact dims).
 
 **Receipt note (2026-10-02, B1449).** `context_log.txt` is a `FileNotFoundError`: `sterile_scan.py` was run from a directory in which its relative input path does not resolve. Nothing in this document rests on that run.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is NEGATIVE from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** Of the eight classes of s776 three carry representations; three is no power of two, so that they are no subgroup and no shift of one, and no linear law holds.
+**UNSETTLED:** That there is no law at all; and the pairing seen on the Borromean rings, which stands as an observation.

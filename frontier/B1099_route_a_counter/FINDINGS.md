@@ -61,3 +61,7 @@ not a computation, and is locked as the dated record.
 **"The pair is the object" is to be read of the space and not of one pair in it. And the pair of the cascade, the singlet of the first step and the pure spinor of the second, is not the pair that gives K in B969.** B969 takes two vectors of the vacuum block and reads K from the cubic N(sA + tB), which has no
 rational root. For the cascade's pair that cubic is nought for every s and t: under SO(10) the 27 is 1 + 10 + 16, its cubic has the terms 1 10 10 and 16 16 10 and no others, and each needs a part in the 10, which neither
 of the two has. So no cubic field belongs to it.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(One half was decided from the literature. The other, the count that knows the field, is mathematics that nobody has done, and L176 carries it.)

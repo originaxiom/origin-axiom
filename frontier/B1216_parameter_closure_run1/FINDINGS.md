@@ -151,3 +151,9 @@ vacuous** (§1), so it is retained as *true and non-discriminating*. C3's "sympy
 shape-generic" framing is confirmed as dressing — the transpose-determinant identity is fully
 generic. The workflow's own outputs are archived verbatim; where this arc states a fact, it was
 re-derived on this bench.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** No free parameter went away; one of them has a test that a candidate can pass or fail; a supporting clause of B1192 was empty; and an exhaustion for another did not stand its own check.
+**UNSETTLED:** The test for the second of them, and the one lookup on which the Higgs line hangs.

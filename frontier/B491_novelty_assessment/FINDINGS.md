@@ -85,3 +85,7 @@ less-indexed literature (theses, proceedings, Markoff-dynamics preprints) not ex
 Reproducer: deep-research run wf_bfe715db-e53 (this session). Sources: Goldman math/0305096; Cantat
 Duke 149 (2009); BGMW 1707.00071; Kurlberg–Rudnick chao-dyn/9901031; Ladisch 2303.09676; Dong–Lin–Ng
 1201.6644; Porti math/0306181.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(Of its three questions two are answered, R1 as a corollary (B494) and R3 as classical. R2, the selection rule of the seam, is a question for a specialist, and this record cannot answer whether something is new.)

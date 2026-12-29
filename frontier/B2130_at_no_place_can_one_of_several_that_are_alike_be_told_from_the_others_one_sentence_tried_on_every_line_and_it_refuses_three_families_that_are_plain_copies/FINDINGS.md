@@ -1,6 +1,8 @@
-# B2130 — *At no place can one of several that are alike be told from the others:* one sentence tried on every line; and where there is one force, it refuses three families that are plain copies
+# B2130 — *At no place can one of several that are alike be told from the others:* one sentence tried on every line; it is two sentences, and that it refuses three plain copies was main's mistake
 
-**Verdict: PROVED** for the sums (sections 2, 3 and 5; whole numbers, by main); **a thought** for the sentence itself and for what it gives (section 1), *which is the web seat's and has been attacked by nobody.* Data-free. **0 of 19.**
+> **ATTACKED WITHIN HOURS, AND ITS MIDDLE HAS FALLEN** (sm3, M103, row 2573; agy-002, of its own accord, row 2574; neither had seen the other's; the reckoning made again by main, `verification/after_the_attacks.py`). *Main had used one sum in two ways:* where it does not vanish for the phase of the letters the **force** was let go and the world kept (section 2), and where it does not vanish for three copies the **world** was refused (section 3). **By one rule for both nothing is left of the difference:** if the world is refused, then one single family is refused as well, by its own phase, and so are the history's three, whose label the turn leaves alike at the points; if the force is let go, three copies pass. *So section 3 speaks for nothing, and section 2 does not give the other half of line 3:* the sums single out one way of writing, in which no letter and all five are treated alike, and there is a force more in it. The sums themselves stand, and so do sections 5 and 6, each with what sm3 found hidden in it. **The web seat had taken back its own sentence for the families that afternoon, before anybody had attacked it** (A187, row 2575).
+
+**Verdict: PROVED** for the sums (sections 2, 3 and 5; whole numbers, by main); **a thought** for the sentence itself and for what it gives (section 1), *which was the web seat's. Here stood: attacked by nobody. It has been since; see above.* Data-free. **0 of 19.**
 
 ## The question
 
@@ -32,7 +34,7 @@ It is tried here as B2129 asks: **on every line, and not only where it helps.** 
 
 **What it does not give:** five, two, three; that matter has a hand; which history; the sign on two letters; that nothing else is there. *(The web seat's own list.)*
 
-## 2. Does it give one force too many? Only if the state without letters is heard
+## 2. Does it give one force too many? *(Yes. Here stood: only if the state without letters is heard.)*
 
 Letters may be named anew with a phase as well, all by the same. That would be one more force, and its charge is how many letters there are.
 
@@ -41,7 +43,7 @@ Letters may be named anew with a phase as well, all by the same. That would be o
 | hears nothing of the names of letters | **40 and 400: it does not add up** |
 | has half of all five letters, with the other sign | 0 and 0: it does, *and then there is a force more* (agy-002, `VERIF 4` of row 2567) |
 
-**So the sentence gives the force of 24 and no other, if what has no letters hears nothing of them.** *That seems to be what the words say; but the other way of writing is an old and good one, in which no letter and all five are treated alike, and whoever writes so has a force that counts.* Main does not know what decides between the two. It is the one place at which the sentence hangs.
+**So the sentence gives the force of 24 and no other, if what has no letters hears nothing of them.** *That seems to be what the words say; but the other way of writing is an old and good one, in which no letter and all five are treated alike, and whoever writes so has a force that counts.* Main does not know what decides between the two. It is the one place at which the sentence hangs. *[The same evening: agy-002 and sm3 do. A field that is its own opposite, as the argument has it, needs the charges of a state and its opposite to be opposite, and that is minus five halves for the state without letters; and of all numbers this alone makes the sums vanish. So the sentence asks for the force of 25, and that the count is no name has to be said, as line 3 says it.]*
 
 ## 3. Where there is one force, three families that are plain copies are refused
 
@@ -53,7 +55,7 @@ The plain theory with one force puts in: *there are three copies of a family.* C
 
 So under this sentence, with one force and with nothing else there (line 5), **three plain copies are not a sound world.** *The history's three are no plain copies:* the label is a direction of the history, what turns the label is what turns space, only turnings that keep lengths are among these, their third powers vanish, *and what compares one place with the next is the history's own way of carrying a direction along. Nothing is added.*
 
-**So where there is one force, something speaks for line 10's word *a direction* and against *a number of copies*.**
+~~So where there is one force, something speaks for line 10's word *a direction* and against *a number of copies*.~~ **Struck** (sm3): at each of the two points the turn does the same to the three values of the label, so that all turnings of the label have there the same sum as those of three copies. *That only turnings which keep lengths are among them is the word that line 10 puts in,* and the page's law does not hear it.
 
 **Against it, by main:**
 1. *It does not give three.* Any spin of the history would pass in the same way (row 2551), and two plain copies pass as well.
@@ -74,7 +76,7 @@ The author asked on 2026-12-29 why four dimensions are still on the list, if onl
 
 > **five and four;** seven with four or eight; nine with four, eight or twelve.
 
-**The first of them is five and four, whether one goes by the letters or by the dimensions.** So whoever says *the smallest that is not empty* need say neither. *Against it:* it is a wish and no reason; the same wish gives one family and no parting (B2129, section 4); and it needs the half to be put in, since a field that holds all products and is its own opposite has four letters and two dimensions first (B2116). **It is a thought, and sm3 is asked to break it (M103).**
+**The first of them is five and four, whether one goes by the letters or by the dimensions.** So whoever says *the smallest that is not empty* need say neither. *Against it:* it is a wish and no reason; the same wish gives one family and no parting (B2129, section 4); and it needs the half to be put in, since a field that holds all products and is its own opposite has four letters and two dimensions first (B2116). **It was a thought, and sm3 has broken it (M103, row 2573):** *they are first only after three choices, one half of the products, line 12 (without it five and two come first), and that* not empty *means with a hand. What stands is B2129's sentence: with four dimensions, one half and a hand, five is the first.*
 
 **Is there a reason for *the smallest*? A false negative of the same day** (P-981). agy-002 had found that the force outweighs one family by the most at five letters, had asked whether that stays if the heads are weighed as one round of a loop weighs them, and had ended it by a rule set beforehand: it does not stay. Main took that over after two numbers by hand. *The author asked whether it had been done properly.* The program had; run again it gives the same, line for line. **The question had not:** five had lost to two, three, four, six and eight letters, *and these are no worlds at all in four dimensions:* they leave nothing with a charge, or their sums do not vanish (B2129, section 1). By the author's own fifth rule nothing can lose to them.
 
@@ -90,14 +92,14 @@ The author asked on 2026-12-29 why four dimensions are still on the list, if onl
 
 ## 6. The size
 
-*Line 7: a closed history is a space, with lengths that stand still.* On three ticks there are three lengths that could move, on a curved history one: its size (B2073, B2080). So there the line says only that **one** number stands still. **That it does is not gained:** a world in which it moves, slowly or not, is sound, and has one light thing without a charge more. *What it moves is known:* the strength of the force, which on a larger history is the weaker.
+*Line 7: a closed history is a space, with lengths that stand still.* On three ticks there are three lengths that could move, on a curved history one: its size (B2073, B2080). So there the line says only that **one** number stands still. **That it does is not gained:** a world in which it moves, slowly or not, is sound, and has one light thing without a charge more. *What it moves is known:* the strength of the force, which on a larger history is the weaker. *[sm3, M103: one number and no other, right; the sign on the records cannot be moved (7,188 odd runs, none with a step that the turn leaves alone and that hears it). But* evenly curved *is a thing said and not a gift, since such a shape can be bent into uneven ones in endless ways, and what goes round pulls unlike at unlike places. So line 7 says two things and one number: evenly curved, and the size stands still.]*
 
 ## What stands against it
 
-1. The sentence is one seat's, and the table of section 1 is main's reading of it. Nobody has attacked either.
+1. The sentence is one seat's, and the table of section 1 is main's reading of it. *Both have been, the same evening; see the head of this page.*
 2. *Alike* is used in three ways: letters, directions, families. For each it is the largest set of new names that is meant, and why the largest is not said.
 3. The sums are those of four dimensions. In section 3 nothing is asked of the further ones.
 
 ## Not claimed
 
-That a line has gone. No new count is made. That families of the known world are the waves of a history.
+That a line has gone. No new count is made. *What sm3 would keep:* the sentence as a taste and not as a source, since one has to say each time where it holds; and the line that is on no list, that everything allowed happens. That families of the known world are the waves of a history.

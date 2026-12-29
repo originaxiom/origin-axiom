@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1827** |
-| words of findings prose | **1,812,103** |
-| test lock files referenced | **955** |
-| arcs carrying an authored verdict | **1827** (100.0 %) |
+| research arcs with findings | **1828** |
+| words of findings prose | **1,818,419** |
+| test lock files referenced | **956** |
+| arcs carrying an authored verdict | **1828** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,9 +33,9 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1337 |
-| NEGATIVE | 406 |
-| OPEN | 71 |
+| PROVED | 1358 |
+| NEGATIVE | 407 |
+| OPEN | 50 |
 | RETRACTED | 13 |
 
 ## How the doors were shut
@@ -57,19 +57,17 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 ### The quality signal a reviewer should check first
 
 **550 closures** were classified as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
-**All were resolved in `frontier/B799_uncomputed_doors/`**: 2 computed here in exact
-arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not trusted), and
-5 relabelled honestly as uncomputed with the reason stated.
+**`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them. Of the 550 counted above, 538 have no record either way of whether the fact was computed, and nothing here says that they were resolved.
 
 ## Worked exemplars
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2130`** (2387 words, 0 locks)  
-“AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS, TRIED ON EVERY LINE OF THE ARGUMENT (data-free; the sentence is the web seat's and attacked by nobody): said of families, and where there is one force, it refuses three that are plain copies, since all turnings among three copies, taken as a force, do not add up in four dimensions, whichever way the blocks of 10, 5 and 1 turn (known: Reig 2019), where with the three known forces apart they do if the neutral state is there (known: Kribs 2003), while for a label that is a direction of the history only turnings that keep lengths are there and add up; said of letters a force that counts them does not add up if the state without letters hears nothing of their names, first and third powers 40 and 400, and does if that state has half of all five with the other sign; said of directions a motion that leaves a place is all three turned over or nothing, and so has no axis; and the first pair of letters and dimensions with something charged left and sums that vanish is five and four, by either order, if matter holds one half of the products; no count is made, no line has gone, and 0 of 19.”  
-`B2130_at_no_place_can_one_of_several_that_are_alike_be_told_from_the_others_one_sentence_tried_on_every_line_and_it_refuses_three_families_that_are_plain_copies/FINDINGS.md`
+**PROVED — `B2131`** (2180 words, 0 locks)  
+“THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right, and twice more had been taken from them than they say; along ever longer rows of one add the worth at one loop of a curved history goes to that of one ring, which is dear without end if no letter carries a minus or two do, and cheap without end if four do, for any matter from half a family to twenty, so that among histories cost has a floor with two and none with four; on 71 curved histories of three ticks, the same by two programs, four is the cheapest on 88 of 93 signs and gets better with every row, and of the two that have a floor two is the cheaper on 84; so if a parting has to have a floor among histories the page's sign on two letters is the only one left, where the page had said that nobody can say why two and not four; against it, and computed: with a shortest length of a tenth of the history's curving or more four has a floor as well and is the cheapest, or the undivided force is, and two never; attacked by nobody else, no line has gone, and 0 of 19.”  
+`B2131_the_negatives_under_the_argument_asked_again_that_nobody_can_say_why_two_letters_carry_the_minus_and_not_four_was_wrong_with_four_the_cost_has_no_floor_among_histories/FINDINGS.md`
 
-**NEGATIVE — `B2113`** (2096 words, 0 locks)  
+**NEGATIVE — `B2113`** (2126 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
 `B2113_what_goes_round_a_curved_history_never_speaks_for_three_and_two_it_is_the_whole_force_where_the_short_ways_turn_far_and_four_letters_and_one_where_they_turn_little/FINDINGS.md`
 

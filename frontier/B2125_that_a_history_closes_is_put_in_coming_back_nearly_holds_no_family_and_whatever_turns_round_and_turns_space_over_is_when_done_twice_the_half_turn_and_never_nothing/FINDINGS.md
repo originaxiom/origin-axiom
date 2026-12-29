@@ -60,7 +60,7 @@ Its reader found another *nearly:* a place at which the history nearly reads the
 
 ## 4. What it says
 
-> **That a history closes is put in, and so is that the turn done twice is nothing.** A history whose letters nobody chooses has no chance to close; a stretch at which it nearly does holds no family; and a place where it turns round, and turns the space over, has a turn that is not nothing when done twice, parts every family, and leaves one where there were three.
+> **That a history closes is put in, and so is that the turn done twice is nothing.** A history whose letters nobody chooses has no chance to close *(to say the same for ever, that is; of joining the ends of a stretch the rule says nothing, B2131, section 5)*; a stretch at which it nearly does holds no family; and a place where it turns round, and turns the space over, has a turn that is not nothing when done twice, parts every family, and leaves one where there were three.
 
 *That is no fault in the argument, which says in line 8 what it puts in.*
 

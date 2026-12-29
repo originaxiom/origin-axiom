@@ -66,7 +66,8 @@ def test_the_baseline_was_raised_by_hand_and_equals_the_live_count():
 
 def test_the_arc_declares_exactly_the_five_rows():
     d = json.loads((ARC / "arc_verdict.json").read_text(encoding="utf-8"))
-    assert d["id"] == "B1241" and d["verdict"] == "OPEN" and d["instrument"] is False and d["creates_law"] is False
+    # CHANGED 2026-12-27 (P-334): it read OPEN here; labelled by what it established
+    assert d["id"] == "B1241" and d["verdict"] == "PROVED" and d["instrument"] is False and d["creates_law"] is False
     decl = {i["row"]: i["status"] for i in d["identifications"]}
     assert decl == {"I-13": "UNEARNED", "I-14": "UNEARNED", "I-15": "UNEARNED", "I-16": "UNEARNED", "I-17": "REFUTED"}
     assert {"date", "arc", "was", "decision", "class", "basis"} <= set(d["creates_law_reviewed"])

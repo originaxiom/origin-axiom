@@ -1,0 +1,5 @@
+sectors of the lock: 24 and 30
+A. odd maps that commute with the holonomy: 0 and 0; the control, even maps: 72 and 225
+B. maps of the 27 that commute with E6: 1 (the multiples of 1); the meridian on the 27 differs from 1 in 6 places
+C. the beat with its conjugate gives the meridian: True; it is even: True
+no supercharge in any of the three senses

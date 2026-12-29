@@ -105,3 +105,9 @@ NEEDS_VALIDATION
 
 PC12 is stronger after B49: the proof architecture is now explicit and partly
 machine-checked. It is still not promoted to a proven claim or marked draftable.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** When the quartic splits is a criterion that follows by multiplying out, and the step by which a gap between squares carries on is shown.
+**UNSETTLED:** The cases c from 15 on and from - 12 down, which are not written out; until they are, the classification may be cited as an exact check of the cases that were run.

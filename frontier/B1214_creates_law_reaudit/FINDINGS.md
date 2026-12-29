@@ -77,3 +77,9 @@ uniqueness that survives them (B997).
 and the audit deliberately did not touch them — mass-setting a field on 828 unadjudicated arcs would
 be the over-declaration flood in reverse. **B1213's union criterion stands as the base.** The field
 is now honest where it has been examined, and honestly blank where it has not.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** Thirteen laws were found among 116 arcs that had not said so, each read in full.
+**UNSETTLED:** 828 arcs that were not looked at; and five of the thirteen had no lock of their own.

@@ -79,6 +79,31 @@ def collect():
     return arcs, kills
 
 
+def earned_count():
+    """how many of the nineteen are earned, as the total-inputs scoreboard keeps it (Review 103, R103-3: the view had a typed 0)"""
+    return int(json.load(open(os.path.join(ROOT, "docs", "total_inputs_scoreboard.json"), encoding="utf-8"))["earned"])
+
+
+def b799_note(unc):
+    """what B799 did with the closures whose fact was not computed, read from its own file and set against the ones counted now
+    (Review 103, R103-3: 2, 5 and 5 were typed beside a count that is computed, and 'all' was said of a list it did not read)"""
+    same = lambda s: re.sub(r"\s*[\u2014\u2013-]+\s*", " - ", str(s)).strip()
+    p = os.path.join(ROOT, "frontier", "B799_uncomputed_doors", "kill_graph_patch.json")
+    rows = json.load(open(p, encoding="utf-8")) if os.path.isfile(p) else []
+    by = Counter(r["disposition"] for r in rows); theirs = {same(r["id"]) for r in rows}
+    now = [same(r["id"]) for r in unc if r.get("fact_computed") is False]; inside = [i for i in now if i in theirs]; outside = [i for i in now if i not in theirs]
+    blank = sum(1 for r in unc if r.get("fact_computed") is None)          # no record either way: counted above, not said to be resolved
+    words = {"COMPUTED": "computed in exact arithmetic", "IN-REPO-CITED": "shown to rest on locks in other arcs (each lock re-run, not trusted)",
+             "HONEST-DOWNGRADE": "relabelled honestly as uncomputed with the reason stated"}
+    text = ("**`frontier/B799_uncomputed_doors/` resolved %d** of them: %s. " % (len(rows), "; ".join("%d %s" % (by[k], words.get(k, k.lower())) for k in by))
+            + ("All %d recorded here as not computed are among them." % len(now) if not outside else
+               "%d of the %d recorded here as not computed are among them; %s %s not." % (len(inside), len(now), ", ".join("`%s`" % x for x in outside), "is" if len(outside) == 1 else "are")))
+    if blank:
+        text += " Of the %d counted above, %d %s no record either way of whether the fact was computed, and nothing here says that %s resolved." % (
+            len(unc), blank, "has" if blank == 1 else "have", "it was" if blank == 1 else "they were")
+    return text
+
+
 def view_coverage(arcs, kills):
     """The view that must exist first: how much of the record is actually projected."""
     n = len(arcs)
@@ -202,8 +227,7 @@ def view_closed_doors(arcs, kills):
     unc = [r for r in kills if not r["fact_computed"]]
     L += ["", f"## Closures whose discriminating fact was not computed ({len(unc)})\n",
           "The standing rule is that a negative is only as sound as the in-sandbox computation of\n"
-          "its discriminating fact. **B799 resolved all of these** — see "
-          "`frontier/B799_uncomputed_doors/`.\n",
+          "its discriminating fact. " + b799_note(unc) + "\n",
           "| arc | claim killed | mechanism |", "|---|---|---|"]
     for r in unc:
         L.append(f"| `{r['id']}` | {quoted(clip(r['claim_killed'], 110))} | `{quoted(r['kill_form'])}` |")
@@ -258,10 +282,7 @@ def view_reviewer(arcs, kills):
     L += [f"| *(all {len(forms)} mechanisms in `CLOSED_DOORS.md`)* | |", "",
           "### The quality signal a reviewer should check first\n",
           f"**{len(unc)} closures** were classified as having had their discriminating fact *not* "
-          "computed in-sandbox -- a violation of the programme's own standing rule.\n"
-          "**All were resolved in `frontier/B799_uncomputed_doors/`**: 2 computed here in exact\n"
-          "arithmetic, 5 shown to rest on locks in other arcs (each lock re-run, not trusted), and\n"
-          "5 relabelled honestly as uncomputed with the reason stated.\n",
+          "computed in-sandbox -- a violation of the programme's own standing rule.\n" + b799_note(unc) + "\n",
           "## Worked exemplars\n",
           "One of each disposition, so the ledger's vocabulary can be checked against real arcs.\n"]
     for kind in ("PROVED", "NEGATIVE", "RETRACTED"):
@@ -328,7 +349,7 @@ def view_context_recovery(arcs, kills):
     for k in ("QUEUED", "LEAD", "OWNER", "DONE", "DECLINED"):     # the register's own labels, quoted (C14, patch 9)
         out.append("| … %s | %d |" % (quoted(k), sum(v for d, v in disp.items() if d.startswith(k))))
     out.append("| harvest rows (the last number) | %d |" % last_h)
-    out.append("| the Standard Model's 19 derived | 0 |\n")
+    out.append("| the Standard Model's 19 derived | %d |\n" % earned_count())   # Review 103, R103-3: it was a typed 0
 
     # ---- the newest arcs
     out.append("## The newest arcs\n")
@@ -340,7 +361,7 @@ def view_context_recovery(arcs, kills):
     # ---- what waits for the owner, and the queue's head
     owner = [c for c in cells if len(c) == 7 and c[4].startswith("OWNER")]
     out.append("## Awaiting a decision (register rows whose disposition is %s)\n" % quoted("OWNER"))
-    out.extend("- **%s** — %s → *%s*" % (c[0], quoted(clip(c[3], 220)), quoted(clip(c[5], 160))) for c in owner) if owner else out.append("- none")
+    out.extend("- **%s** — %s → *%s*" % (c[0].strip(), quoted(clip(c[3], 220)), quoted(clip(c[5], 160))) for c in owner) if owner else out.append("- none")   # R103-3: no blank inside the bold
     out.append("")
     # MENDED 2026-12-22 (the full read; docs/THE_PATH.md): the slot is written after its tag, "[LEAD] Q1", so a match on "Q1" at
     # the start found nothing and this list stood empty from the tags' adoption on. The tag is read; leads come first; what is

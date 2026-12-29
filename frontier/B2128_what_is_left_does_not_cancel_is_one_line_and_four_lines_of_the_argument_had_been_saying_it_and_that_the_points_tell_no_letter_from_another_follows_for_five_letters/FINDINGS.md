@@ -38,7 +38,7 @@ Line 12: *at the special points nothing tells one letter from another.* Let it g
 
 > **What is left, counted with its hand, is not nothing.** *A wave and its opposite of the other hand cancel; what has no such partner cannot.*
 
-That is the principle, *existence is what remains when cancelling to nothing cannot complete,* said of waves; that the two are one is a reading and no theorem. **What stands on the record of what is there without a line:**
+That is the principle, *existence is what remains when cancelling to nothing cannot complete,* said of waves; that the two are one is a reading and no theorem. **And it is stretched here** (sm3, M102, row 2572): *an even history that is its own mirror is not empty.* Three whole families and three of the other hand stay light in it, and no term that the mirror allows can make them heavy (made again by main, by ranks; B2130, `after_the_attacks.py`). So lines 6 and 8, first half, follow from line 4, *matter has a hand,* which is a choice, **and not from there being something.** What is left of the principle is smaller: a hand is what makes light matter certain without any mirror. **What stands on the record of what is there without a line:**
 
 | the line | without it | so |
 |---|---|---|
@@ -55,15 +55,16 @@ That is the principle, *existence is what remains when cancelling to nothing can
 | | ours | the plain theory |
 |---|---|---|
 | there is a law in further dimensions, letters, one force, which letters and how many, nothing else, one half of the products (lines 1 to 5, 11) | 6 | 6 |
-| **what is left does not cancel** | 1, *for lines 6, 8 (half) and 9* | 1, *for its one hand* |
+| **what is left does not cancel** | *nothing: it is line 4's hand, and had been counted twice* | *nothing: the same* |
+| there are two records (6, the other half) | 1: three records, or any space, are other worlds | |
 | a closed history is a space with lengths that stand still (7) | 1 | |
 | the turn done twice is nothing, and no axis (8, the other half) | 1: with an axis there is one family | |
 | what matter carries beside (9 and 10) | 1: a spin of 1/2, 3/2, 5/2 gives one, two, three families, a direction with a spin one and two | 1: there are three copies |
 | the points tell no letter from another (12) | 1 | *it has no points* |
 | a sign on the records, and that two letters carry it (13, 14) | 2 | 2 |
-| **together** | **13** | **10** |
+| **together** | **13** | **9** |
 
-*Before: fourteen beside nine; and for some hours twelve beside ten.* **The distance is three where it was five.** And neither side has a line less that says how large anything is; there are none.
+*Before: fourteen beside nine; and for some hours twelve beside ten.* **The distance is four where it was five** *(three stood here until sm3's second attack, M102: the hand had been counted twice on both sides, and that there are two records not at all on ours).* **And the author's first rule asks for the free numbers beside, which had been left out:** the strength of the one force and three weights of the neutral ones on both sides; beside that ours has the lengths of its space, one if it is evenly curved and three on three ticks, and the plain theory the value of what parts its force. *Five beside five, or seven beside five.* **So ours has more choices and saves no number.**
 
 **What does not fall by this rule,** since other ways lead to other worlds that are quite sound: five letters; that matter holds one half; a direction and not a spin; the sign, and two letters and not four; no axis; the lengths that stand still.
 
@@ -92,4 +93,4 @@ It left line 12 as doubtful, and was right to. **The web seat has made a third p
 
 ## Not claimed
 
-That the distance is three. That fewer lines make a theory true.
+That the distance is four. That fewer lines make a theory true.

@@ -83,3 +83,7 @@ The margin is stated as what it is: a small, clean, conservative floor — the c
 claim "cannot be coincidence" is now a *number with declared classes*, not a feeling.
 
 Gate 5 untouched. No SM value appears anywhere in this arc.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(Main took its number back on 2026-11-11 and said what is not priced. What the freedom of the chain costs is open.)

@@ -87,3 +87,7 @@ against our own e₆ rather than assumed.
 repo turns out to lack an independent M12 construction at all; and the honest next step is
 **L135 — build the frame here**, which is worth doing whatever the presence side turns out
 to be.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(It put a check off, for want of a construction on this bench. That was made since, modulo two primes (B961, B973, B978); over the numbers themselves it is not.)

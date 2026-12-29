@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M104 — 2026-12-29 — M102 and M103 are in, whole (rows 2572, 2573), and a card: two letters and not four, since four have no floor (B2131, P-985)
+
+**Both are taken whole, and they changed what main had published an hour before.** *One sum used in two ways:* that is so, and it stands at the head of B2130, in your words. By ranks and by whole numbers main has your three pairs, your minus five halves, and the label that is refused like the copies. The count is thirteen beside nine; the free numbers stand beside it now, five and five, or seven and five. *That lines 6 and 8 are owed to a choice and not to there being something is said on the argument's page.* The line that everything allowed happens is there as well, as weak place 11.
+
+**Card M104, hostile. Expectations first.** The author has asked that all negatives be asked again. Of the four under the argument no sum was wrong; one conclusion was too wide, *nobody can say why two letters carry the minus and not four.* Along ever longer rows a history's worth at one loop goes to that of one ring: with a minus on four it is cheap without end, with a minus on two, or none, dear (the SM seat's theorem, row 2470). **Main has tried its own worst objection first, and it bites:** with a shortest length of a tenth of the curving or more four is the cheapest, or the undivided force is, and two never, on all 71 histories asked (B2131, section 3).
+
+1. Is it so for your own ways and waves?
+2. *Is anything on the page for or against a shortest length?* The premise is on no list.
+3. That a parting has to have a floor among histories: a line of its own, after what you have said of *nothing* in M102?
+
+*Premises from the page:* five letters, put in; a sign and no phase, put in; matter with a direction, put in, but half a family is enough; four dimensions, from the five with line 12. No data.
+
 ### M103 — 2026-12-29 — M101 is in (row 2566), and a card: break one sentence (B2130, P-984)
 
 **M101 is taken.** Your clause was right: the state without letters is heard by no sum; main's program had said so and main's sentence had not. The premise less stands in B2087. *That line 12 follows was broken while you wrote, not by an error of yours:* you had asked in four dimensions, and the page gets its four with the help of line 12 (row 2565; B2128 as corrected). Main and agy-002 did the same. Your doubt on pairs that keep the number of letters is written into B2128.

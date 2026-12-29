@@ -146,7 +146,7 @@ number. A programme whose firewall works is mostly negatives; this is the shape 
 ## Closures whose discriminating fact was not computed (550)
 
 The standing rule is that a negative is only as sound as the in-sandbox computation of
-its discriminating fact. **B799 resolved all of these** — see `frontier/B799_uncomputed_doors/`.
+its discriminating fact. **`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them. Of the 550 counted above, 538 have no record either way of whether the fact was computed, and nothing here says that they were resolved.
 
 | arc | claim killed | mechanism |
 |---|---|---|

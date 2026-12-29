@@ -2,7 +2,7 @@
 """L139 — the retraction sweep.
 
 Retracting a claim does not retract its instances (B965: a retracted error survived
-one hour in a row written the same day). This sweeps every tracked .md file for
+one hour in a row written the same day). This sweeps every tracked .md, .tex and .py file for
 registered retracted phrases used as LIVE CLAIMS, while allowing them as MENTIONS
 inside retraction records, correction banners, quotations of former claims, and the
 tests that enforce their absence.
@@ -230,7 +230,7 @@ def _flatten(line):
 # candidate claims that showed the first words of B1632's claim line, is mended.  The claim line leads with its correction and
 # the row carries it.  Eleven lines are held.
 # SHORTENED 2026-11-13 by main (B1914's landing): the two relays as sent left the tree with docs/handoffs/ (P-838 (f),
-# docs/REORGANIZATIONS.md, at 578e2d898); git's history keeps them.  Nine lines are held.
+# docs/REORGANIZATIONS.md, at 578e2d898); git's history keeps them.  Ten lines are held (nine until 2026-12-27).
 STANDS_AS_FOUND = {        # (file, phrase) -> what the instance is
     ("docs/ERROR_LEDGER.md", "every coupling is degenerate at \u03c9"): "the error ledger's row (E53, instance 31) quotes the sentence it records",
     ("frontier/B1635_couplings_on_the_ruled_branch/ADDENDUM_2026-10-13_omega_and_the_ansatz.md", "every coupling is degenerate at \u03c9"):

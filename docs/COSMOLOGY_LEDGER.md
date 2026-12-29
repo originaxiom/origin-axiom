@@ -98,7 +98,7 @@ each smuggling exactly the structure it claims to derive):**
   trace 3) is the shortest primitive periodic orbit of the modular billiard, length `4·log φ`; at
   BKL parameter u = φ the three Kasner exponents `p₁ = −1/(2φ), p₂ = 1/2, p₃ = φ/2` form a geometric
   progression — the *unique* u with this property — and in a Gutzwiller sum over orbits to trace 17
-  it contributes 37.8% (first-among-equals, ratio ~1.13 to the runner-up, **not dominant**). B23's
+  it contributes 37.8% (first-among-equals, ratio ~1.13 to the runner-up, **not dominant**). *[2026-12-27, P-334: on the billiard, which has mirrors, the shortest orbit is the golden step, `2·log φ`, and `LR` is that one run twice; on the modular surface the sentence holds. The share is 36.8 % and runs to about 34 %; the ratio of 1.13 is by another weight. See B4's page.]* B23's
   trace-map perturbation at (1,1,1) gives the exact nonlinear term `2uw`, structurally bounce-like,
   but **no explicit dictionary to Misner/Kasner variables is derived**. Both verdicts: **STALLED**
   — "the nonlinear term is isolated; the gravity dictionary is missing," and every Kasner solution

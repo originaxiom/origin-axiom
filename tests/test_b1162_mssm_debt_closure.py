@@ -14,7 +14,8 @@ def _d():
 
 def test_arc_verdict_open():
     d = json.loads((ARC / "arc_verdict.json").read_text(encoding="utf-8"))
-    assert d["id"] == "B1162" and d["verdict"] == "OPEN"
+    # CHANGED 2026-12-27 (P-334): it read OPEN here; labelled by what it established
+    assert d["id"] == "B1162" and d["verdict"] == "PROVED"
     assert d["instrument"] is False and d["creates_law"] is False
 
 

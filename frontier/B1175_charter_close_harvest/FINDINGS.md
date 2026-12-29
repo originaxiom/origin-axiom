@@ -59,3 +59,9 @@ their adjudication (C4's author-refutation is *theirs* to make, per the charter'
 duplicated). R021's non-identification residual is honored — nothing spin-payment-related is claimed beyond
 the restriction fact. No firewall crossing; Gate 5 clean. Not kill_graph-routed (an integration harvest;
 the C4-as-stated kill is recorded in cloud's addendum and B1174's entry already).
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** Each row of the charter on gravity has its state after three seats had read it; one was refuted as it stood, and the pair that took its place was then proved (B1182).
+**UNSETTLED:** Which lift of the sign the Gieseking space gives, for which a convention has to be compared (L198). Its runner makes nothing again, and says so since B1215.

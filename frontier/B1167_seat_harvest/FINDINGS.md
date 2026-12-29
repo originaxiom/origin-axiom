@@ -70,3 +70,9 @@ arithmetic, cusp moduli, Galois — no measured SM value). Not kill_graph-routed
   stands with a two-entry route list, both closed. Relayed.
 - **C5 (owner-directed investigation, task #299):** the object supplies a canonical archimedean *modulus*
   (2√3 i, √3-flavored) but not the orientation — the seed for probing object-vs-observer at the ∞-place.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The character sums that let the up coupling pass were made again, and the certificates run to the same bytes.
+**UNSETTLED:** The cohomology behind the vanishing, which was taken over and not made again; and its second part no longer stands as a separator: B1180 withdrew that, and left that the cusp's shape is blind to the orientation.

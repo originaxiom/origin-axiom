@@ -69,3 +69,7 @@ anchors (B1117 Vol, B1120 C₁, B1067 disc H). "MATCH gets cc3's third opinion" 
 (INDETERMINATE, not MATCH). **No firewall crossing** — the finite/archimedean pairing is a structural
 adelic fact, not a physics bridge. Gate 5 untouched. **Provenance debt:** codex's construction should be
 committed to `origin/codex/seat-r001`.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(the word that its own grammar gave is INDETERMINATE, and that is its result.) What it asks for, a map from the finite phase to the volume or a marking at the infinite place, has been made by nobody since. *It is a question for a specialist or for a new idea, and no work that was forgotten.*

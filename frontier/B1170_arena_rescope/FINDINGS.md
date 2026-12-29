@@ -76,3 +76,9 @@ arithmetic; the hypercharge ratios are derived structure per B950; no measured v
 - **The arena as the object's contribution** is now the sharp question: what exactly prices "supplies a
   rank-3 abelian sector with an SM-shaped 15-plet available"? — the residue of the whole anomaly lane,
   folded into the standing arena/content template.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** That the anomalies force the charges is arithmetic without any part of the object in it: of 252 contents two are left, the Standard Model's and its mirror. What the object brings is the place for them.
+**UNSETTLED:** What it is worth that the object brings that place.

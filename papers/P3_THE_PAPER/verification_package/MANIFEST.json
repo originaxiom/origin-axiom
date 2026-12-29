@@ -1,6 +1,6 @@
 {
  "paper": "papers/P3_THE_PAPER/main.tex",
- "built": "2026-12-27T13:04:41Z",
+ "built": "2026-12-29T17:55:09Z",
  "environment": {
   "python": "3.12.1",
   "platform": "macOS-15.1-x86_64-i386-64bit",
@@ -9,10 +9,10 @@
   "mpmath": "1.3.0",
   "numpy": "2.4.0",
   "flint": "0.9.0",
-  "git_head": "1765405d1",
+  "git_head": "9e8a0d849",
   "git_tree_clean": false,
   "git_head_published": true,
-  "git_commits": 5031,
+  "git_commits": 5054,
   "git_shallow": false
  },
  "claims": [
@@ -212,12 +212,12 @@
   },
   {
    "claim": "252 SM-visible contents, 222 killed by the colour cubic alone, exactly two survivors",
-   "support": "computed",
+   "support": "settled",
    "records": [
     {
      "arc": "B1170",
      "dir": "frontier/B1170_arena_rescope",
-     "verdict": "OPEN",
+     "verdict": "PROVED",
      "claim_one_line": "THE ARENA RESCOPE (three-seat reconciliation harvest; the lose-nothing sweep's highest-risk item). cc3's B8143 (4-commit chain with an honest mid-chain CORRECTION -- the omitted [SU(3)]^3 condition killed their own 13-state counter-witness and made B1160 STRONGER) + codex's R019 both post-date the B",
      "seals": [],
      "reproduce_sh": true,
@@ -230,7 +230,8 @@
      ],
      "locks": [
       "tests/test_b1165_gravity_terminal.py",
-      "tests/test_b1170_arena_rescope.py"
+      "tests/test_b1170_arena_rescope.py",
+      "tests/test_stale_open_verdicts_third_part.py"
      ],
      "primary_locks": [
       "tests/test_b1170_arena_rescope.py"
@@ -240,12 +241,12 @@
   },
   {
    "claim": "the forcing package is arena-generic: no object token appears in it",
-   "support": "computed",
+   "support": "settled",
    "records": [
     {
      "arc": "B1170",
      "dir": "frontier/B1170_arena_rescope",
-     "verdict": "OPEN",
+     "verdict": "PROVED",
      "claim_one_line": "THE ARENA RESCOPE (three-seat reconciliation harvest; the lose-nothing sweep's highest-risk item). cc3's B8143 (4-commit chain with an honest mid-chain CORRECTION -- the omitted [SU(3)]^3 condition killed their own 13-state counter-witness and made B1160 STRONGER) + codex's R019 both post-date the B",
      "seals": [],
      "reproduce_sh": true,
@@ -258,7 +259,8 @@
      ],
      "locks": [
       "tests/test_b1165_gravity_terminal.py",
-      "tests/test_b1170_arena_rescope.py"
+      "tests/test_b1170_arena_rescope.py",
+      "tests/test_stale_open_verdicts_third_part.py"
      ],
      "primary_locks": [
       "tests/test_b1170_arena_rescope.py"
@@ -414,12 +416,12 @@
   },
   {
    "claim": "...and that closure is hardened by an independent second pass",
-   "support": "computed",
+   "support": "settled",
    "records": [
     {
      "arc": "B1208",
      "dir": "frontier/B1208_cross_seat_harvest",
-     "verdict": "OPEN",
+     "verdict": "PROVED",
      "claim_one_line": "THE CROSS-SEAT HARVEST (R52-2's head; seven results from three seats verified on this bench FROM MAIN'S OWN DATA, two of their derivations corrected, one of my own candidates convicted of vacuity). (1) MEMO 128, the lambda-term's rank: CONFIRMED (their cert re-run green here, its three-deep dependen",
      "seals": [],
      "reproduce_sh": true,
@@ -436,7 +438,9 @@
      "results": [],
      "locks": [
       "tests/test_b1208_harvest.py",
-      "tests/test_b1215_codex_harvest.py"
+      "tests/test_b1215_codex_harvest.py",
+      "tests/test_stale_open_verdicts_fourth_part.py",
+      "tests/test_stale_open_verdicts_third_part.py"
      ],
      "primary_locks": [
       "tests/test_b1208_harvest.py"
@@ -1377,24 +1381,27 @@
   },
   {
    "claim": "the object's carrier admits no supercharge (no pi_1-equivariant, no gauge-equivariant, the beat squares to the meridian): the closing's supersymmetry is the model's assumption",
-   "support": "computed",
+   "support": "settled",
    "records": [
     {
      "arc": "B1162",
      "dir": "frontier/B1162_mssm_debt_closure",
-     "verdict": "OPEN",
+     "verdict": "PROVED",
      "claim_one_line": "The MSSM-debt closure (cloud memos 71-75, D1-D5) + codex's height-308 MSSM witness VERIFIED on our own bench -- finishing WF-3's second half (the witness was single-homed; B1159 relayed it). THE WITNESS (sage-verified on-bench, witness_sage.txt): H0(Y,V)=0 (augmented-kernel dim 6), the Phi-induced C",
      "seals": [],
      "reproduce_sh": true,
      "scripts": [
+      "frontier/B1162_mssm_debt_closure/verification/no_supercharge.py",
       "frontier/B1162_mssm_debt_closure/verification/reproduce.sh"
      ],
      "results": [
       "frontier/B1162_mssm_debt_closure/verification/closure_checks.txt",
+      "frontier/B1162_mssm_debt_closure/verification/no_supercharge.txt",
       "frontier/B1162_mssm_debt_closure/verification/witness_sage.txt"
      ],
      "locks": [
-      "tests/test_b1162_mssm_debt_closure.py"
+      "tests/test_b1162_mssm_debt_closure.py",
+      "tests/test_stale_open_verdicts_third_part.py"
      ],
      "primary_locks": [
       "tests/test_b1162_mssm_debt_closure.py"
@@ -1609,12 +1616,12 @@
   },
   {
    "claim": "within the in-frame anomaly system (hypercharges assigned in a fixed colour frame on the 27's states) the grav^2 Y condition is load-bearing (dropping it: 36 solutions plus solution planes) and there the cubic adds nothing to the three linear conditions",
-   "support": "computed",
+   "support": "settled",
    "records": [
     {
      "arc": "B1170",
      "dir": "frontier/B1170_arena_rescope",
-     "verdict": "OPEN",
+     "verdict": "PROVED",
      "claim_one_line": "THE ARENA RESCOPE (three-seat reconciliation harvest; the lose-nothing sweep's highest-risk item). cc3's B8143 (4-commit chain with an honest mid-chain CORRECTION -- the omitted [SU(3)]^3 condition killed their own 13-state counter-witness and made B1160 STRONGER) + codex's R019 both post-date the B",
      "seals": [],
      "reproduce_sh": true,
@@ -1627,7 +1634,8 @@
      ],
      "locks": [
       "tests/test_b1165_gravity_terminal.py",
-      "tests/test_b1170_arena_rescope.py"
+      "tests/test_b1170_arena_rescope.py",
+      "tests/test_stale_open_verdicts_third_part.py"
      ],
      "primary_locks": [
       "tests/test_b1170_arena_rescope.py"
@@ -2810,7 +2818,7 @@
   "claims": 67,
   "records": 95,
   "seals": 21,
-  "locks": 165,
+  "locks": 167,
   "records_with_a_primary_lock": 95
  }
 }

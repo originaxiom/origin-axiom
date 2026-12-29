@@ -35,3 +35,7 @@ python frontier/B115_higher_generality/probe.py
 python -m pytest tests/test_b115_higher_generality.py -q
 ```
 No physics claim; the `ρ_n` catalog proof stays the central target; proven core P1–P16 untouched.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(Both of its questions need what does not exist: a classification of the SL(4) characters of the figure-eight group, and the edge of a surface of genus two. The second lies outside this programme's object.)

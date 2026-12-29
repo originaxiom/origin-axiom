@@ -72,7 +72,7 @@ In the end the way has no length, and the space is open there. *Round the openin
 
 ## What stands against it
 
-1. **One loop.** Where the way is shorter than what a force in seven dimensions needs behind it the count means nothing.
+1. **One loop.** Where the way is shorter than what a force in seven dimensions needs behind it the count means nothing. *(What section 2 says of line 14 of the argument nobody had drawn from it for three days: B2131.)*
 2. The size is held by hand. Along a row it makes no difference whether the curving or the volume is held; between histories it does.
 3. *That one history could turn into another is said by nobody.* It is a comparison, and not something that happens.
 4. Longer rows only. That there is a cheapest one for the argument's sign, or for none, is not shown: long histories without long rows are not looked at.

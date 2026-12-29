@@ -181,3 +181,4 @@ on no synthesis surface, **0 untriaged**. So every substantial arc of the window
 has a row above. What this read did not do: read those surfaces for what they say of each arc; the sweep sees a
 citation and not its content. The PENDING rows above are unchanged, and each is still a debt.
 
+**Currency read 2026-12-29 (S313d, at B2131; the window B2071 to B2131).** `representation_sweep.py` at the corpus head B2131: 994 substantial arcs, 18 cited on no synthesis surface, **0 untriaged**. *The window brought no row to this page:* its arcs are on docs/THE_ARGUMENT.md, docs/THE_PLAN.md and CAMPAIGN_STATUS. **What the sweep cannot see is what B2131 found in this window:** B2086 was cited on the argument's page, for a version of it that the arc does not speak of, and B2122 was cited there without the one thing in it that bears on line 14. A citation is not a reading. The PENDING rows above are unchanged.

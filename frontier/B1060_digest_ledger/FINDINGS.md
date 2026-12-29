@@ -14,3 +14,7 @@ review-gets-reviewed row; the twelve leads. Vocabulary fixed: ACCEPTED requires
 REBUILT; ACCEPTED-WEAK marks RUN; COLLIDES escalates; NOT-REACHED is the honesty
 row. Triage on bodies, never verdict fields. The alias table is the resolver;
 q-citations throughout. Locks: `tests/test_b1060_digest.py`.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(It is a list with a fixed length, closed in part by B1173; its thirteen rows without an answer are carried by L185.)

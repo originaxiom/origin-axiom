@@ -83,3 +83,9 @@ It does not judge mathematics, only whether a reader was warned. It cannot catch
 its scope silently dropped where no banner exists (fc's B864 error) — that needs scope as a field on
 the arc, and is left named and unbuilt. And a pin is only worth what its target is worth: the
 coverage test therefore also asserts the genesis theorem's lock is green.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** A check at the place of use reads whether a reader was warned of a correction, and it found one in the chain itself.
+**UNSETTLED:** Claims without a banner, which it cannot see; and it reads the chain and not GENESIS.

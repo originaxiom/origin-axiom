@@ -23859,3 +23859,21 @@ The fifth had been told only: say it in your own words, and nobody will lead you
 Perhaps it will not last the week. It is good to have one again that is worth breaking.
 
 0 of 19.
+
+## 2026-12-29 — What the old arcs had settled (S313d, first part)
+
+Twenty-one pages of the summer had stood under the word *open* for having left something undone, and had said nowhere what they had done. The builder has read each to its end. Each now has two short sentences, one for what it settled and one for what it left.
+
+A page had said, too, that all of five hundred and fifty had been looked after. Twelve had been.
+
+0 of 19.
+
+## 2026-12-29 — What the walls had not said (S313d)
+
+We were asked whether we had looked properly. We had not.
+
+So we went back to the four walls against which the argument leans, and knocked. All four are sound. But on two of them somebody had written more than the wall says, and that somebody was main.
+
+On a page of two days ago there stood half of a reason, and beneath it, by the same hand, the regret that there was none. Three of us had read it. *We tried the reason the same evening, and it is a thin one: it holds for a world with no smallest piece, and for no other.*
+
+0 of 19.

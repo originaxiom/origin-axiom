@@ -91,3 +91,9 @@ fence) — CITED-ONLY. cloud/codex primary toolchains off-branch (provenance deb
 - **L182 / residue-2:** the Ruelle k=2 fault line is now a two-seat finding.
 - **Relay:** codex R010–R014 → cc3 (their papers, owner-gated). B1's falsification of B1151's surmise-error
   hatch noted (the hatch is closed; unfolding is the sole live suspect).
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The misfit of the spacing law does not come from Wigner's approximation; the charges of 16 + 10 + 1 cancel in all three channels, and the 16 alone does not; the germ of the Habiro element at the third root of unity is mended.
+**UNSETTLED:** That anything in the world carries this charge: the page itself forbids the step to a dark sector that is required.

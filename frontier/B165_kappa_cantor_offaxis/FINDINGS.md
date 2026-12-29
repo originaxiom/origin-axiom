@@ -50,3 +50,7 @@ horseshoe — the theorem whose off-axis analogue is the open hypothesis); compl
 ## Reproduction
 `python frontier/B165_kappa_cantor_offaxis/cantor_offaxis.py` — D0 (I conserved), D1 (seed-robust MST max-gap),
 the recorded failed-diagnostics note, the conditional theorem. Prints `ALL CHECKS PASS`.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(It reduces a theorem to a hypothesis, and a reduction is no proof (so B1241 judged on B232). B186 has three diagnostics for the hypothesis and no proof; it is a question for a specialist.)

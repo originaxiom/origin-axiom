@@ -1,0 +1,17 @@
+LFLFLFLFLF                 volume 14.603 shortest 0.8591 ring 2.233 | whole 2871 | two -8 | four 1163
+LFLFLFLFLFLFLF             volume 22.916 shortest 0.8750 ring 1.685 | whole 2128 | two -166 | four 1616
+LFLFLFLFLFLFLFLFLF no answer
+LLFLLFLLFLLFLLF no answer
+FFFFFLFFFFFLFFFFFL no answer
+LLFFFFFF                   volume 9.312 shortest 0.2737 ring 3.215 | whole -377310 | two 1783 | four 75836
+LLFFFFFF                   volume 9.312 shortest 0.2737 ring 3.215 | whole -377310 | two 1783 | four 75836
+LLFFFFFF                   volume 9.312 shortest 0.2737 ring 3.215 | whole -377310 | two -379276 | four -378728
+LFLFLFFF                   volume 10.455 shortest 0.7050 ring 2.619 | whole 3013 | two 2463 | four 2600
+FFFFF no answer
+FFFFFFF no answer
+FFFFFFFFF                  volume 14.747 shortest 0.0000 ring 2.082 | whole -30 | two -30 | four -30
+FFFFFFFFF                  volume 14.747 shortest 0.0000 ring 2.082 | whole -30 | two -30 | four -30
+FFFFFFFFF                  volume 14.747 shortest 0.0000 ring 2.082 | whole -30 | two -30 | four -30
+LFLFFFF                    volume 8.261 shortest 0.6513 ring 2.952 | whole 4540 | two 886 | four 2393
+LFLFFFF                    volume 8.261 shortest 0.6513 ring 2.952 | whole 4540 | two 1895 | four 2840
+LFLFFFF                    volume 8.261 shortest 0.6513 ring 2.952 | whole 4540 | two 1895 | four 2840

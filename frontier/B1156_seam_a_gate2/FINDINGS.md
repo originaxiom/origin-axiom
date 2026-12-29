@@ -97,3 +97,7 @@ pairing at √3 (B1155) is a structural adelic fact, not a physics bridge. Gate 
   as the named specialist computation.
 - **Relay:** the Gate-2 floor + the two sub-bars route to **cc3** (arithmetic-CS action) and note the
   codex-side W₀ gap (OA-C1045/C1053). Not a kill — the seam is open and sharpened.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(the word that its own grammar gave is FLOOR, and that is its result.) What it asks for, a map from the finite phase to the volume or a marking at the infinite place, has been made by nobody since. *It is a question for a specialist or for a new idea, and no work that was forgotten.*

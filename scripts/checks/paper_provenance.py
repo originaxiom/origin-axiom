@@ -38,8 +38,8 @@ SETTLED = {"PROVED", "NEGATIVE", "RESOLVED", "RESOLVED-A", "THEOREM",
 # SUPPORT TYPE is load-bearing and must be declared per claim, because "the arc's verdict" and
 # "is THIS computation verified" are DIFFERENT QUESTIONS and conflating them was this file's own
 # first defect. An arc can carry an independently re-derived, re-runnable computation while its
-# OWN question stays open -- B1170 is exactly that: verdict OPEN (the charter reconciliation is
-# open) over an `independent_enumeration.py` that confirms 252/222/2 on this bench.
+# OWN question stays open -- B1161 is exactly that. (B1170 was the example here until 2026-12-27, P-334:
+# it is labelled by what it established since, its `independent_enumeration.py` among it, and says what it left.)
 #   "settled"  -- the arc's verdict is itself settled; the claim rides on the verdict.
 #   "computed" -- the arc is OPEN, and the claim rides on a re-derived, re-runnable computation
 #                 inside it. This must be DECLARED, never inferred: an undeclared OPEN arc is a
@@ -60,9 +60,9 @@ CLAIMS = [
  ("3",  "the exceptional algebra is handed over at the hyperbolic end by McKay, not chosen",
         ["B981", "B248"], "settled"),
  ("4",  "252 SM-visible contents, 222 killed by the colour cubic alone, exactly two survivors",
-        ["B1170"], "computed"),
+        ["B1170"], "settled"),
  ("4",  "the forcing package is arena-generic: no object token appears in it",
-        ["B1170"], "computed"),
+        ["B1170"], "settled"),
  ("6",  "the hypercharge line is cut by three linear conditions, then the cubic fixes t = +-3",
         ["B1160"], "settled"),
  ("7",  "the landing stratum is selected, not chosen: A2 is the unique projective SM landing",
@@ -76,7 +76,7 @@ CLAIMS = [
  ("7",  "the P^3 is closed permanently, one condition short of a point set",
         ["B1196"], "settled"),
  ("7",  "...and that closure is hardened by an independent second pass",
-        ["B1208"], "computed"),
+        ["B1208"], "settled"),
  ("7",  "lambda is external by theorem: the object's own clock is tracial, trivial modular flow",
         ["B721"], "settled"),
  ("7",  "an external weight completes the tracial core to type III_lambda",
@@ -114,7 +114,7 @@ CLAIMS = [
  ("6",  "the exact half of the closing design, and only that half: the E7 apex cone's geometry (its count cited), the Z/3 = 2T/Q8 forcing b2 >= 2 for a symmetric triple, the Y3 breaking to SM x U(1)_eta by a Q8 line times an order-4 character (root-system facts), and the algebraic no-seesaw obstruction (equal eta charges on both charged singlets; no eta-neutral Majorana source in 27^3 or 78); the design as a whole is not a claim of this paper",
         ["B1411", "B1414", "B1415", "B1418"], "settled"),
  ("6",  "the object's carrier admits no supercharge (no pi_1-equivariant, no gauge-equivariant, the beat squares to the meridian): the closing's supersymmetry is the model's assumption",
-        ["B1162"], "computed"),
+        ["B1162"], "settled"),
  ("6",  "fork F9 is fragile past depth three: the three-record carrier m412 keeps Q(sqrt-3) and is chiral, at the price of the 2T door",
         ["B1414"], "settled"),
  ("6",  "the apex design's tree-level flavour: only 27_1 27_2 27_3 survives the apex U(1)^2, the mass matrices are hollow (sigma_1 = sigma_2 + sigma_3, against 273/50/17), the deck must be broken, and the U(1)^2-violating part is at least a third of the top Yukawa",
@@ -124,7 +124,7 @@ CLAIMS = [
  ("6",  "the second expectation value lies on the pure-spinor cone of the 16 (stabiliser 34, toral rank 4; a generic spinor is fatal): two selections, booked as two",
         ["B1092"], "settled"),
  ("6",  "within the in-frame anomaly system (hypercharges assigned in a fixed colour frame on the 27's states) the grav^2 Y condition is load-bearing (dropping it: 36 solutions plus solution planes) and there the cubic adds nothing to the three linear conditions",
-        ["B1170"], "computed"),
+        ["B1170"], "settled"),
  ("6",  "the tower's budget: at the chiral 5-cusped degree-10 cover the flat sl_3 deformation space has complex dimension 10 = k(n-1), twenty real parameters, all boundary data",
         ["B1409"], "settled"),
  ("6",  "under the Lorentz double the 27, the 78 and their tensor tower are integer-spin; the record's only half-integer object is the holonomy's C^2",
@@ -283,7 +283,8 @@ def selftest():
     for d in real:
         print(f"   DEFECT  §{d[0]}  {d[2]}: {d[3]}")
     print("CONTROLS", "PASS" if caught else "FAIL -- the generator certifies anything")
-    return 0 if caught else 1
+    # CHANGED 2026-12-29 (Review 103, R103-4): it ended with 0 when the plant was caught, whatever it had just listed of the live map
+    return 0 if caught and not real else 1
 
 
 if __name__ == "__main__":
@@ -293,13 +294,13 @@ if __name__ == "__main__":
     if "--tex" in sys.argv and defects:
         sys.exit("no table: %d defect(s), and the table says that there are none: " % len(defects) + "; ".join("%s: %s" % (d[2], d[3]) for d in defects[:6]))
     if "--tex" in sys.argv:
-        n_repro = sum(1 for r in rows if r[4])
+        n_repro = None                      # Review 103, R103-4: counted over the claims as the table shows them, below, and not over claim--record pairs
         print(r"\section*{Appendix: where each claim is verified}\label{sec:provenance}")
         print(r"""
 This paper names no internal identifiers in its body, so that it can be read as mathematics rather
 than as a report on a repository. That choice creates an obligation, and this appendix discharges
-it: every load-bearing claim above is listed here against the record that establishes it, together
-with \emph{how} it is checkable.
+it: every load-bearing claim above is listed here with the kind of backing it rests on and whether it re-runs by a script.
+The record that establishes each, its seals, scripts and locks are in the manifest of the verification package named below.
 
 Two kinds of backing appear, and we distinguish them rather than letting one pass for the other.
 \textbf{Settled} means the establishing result is itself closed --- proved, or a negative --- and
@@ -352,6 +353,7 @@ records can be re-run without depending on the live repository.
             c = claim.replace("&", "\\&").replace("_", "\\_").replace("^", "\\^{}")
             b = "settled" if support == "settled" else "computed (enquiry open)"
             how = "script + lock" if repro else "lock"
+            n_repro = (n_repro or 0) + bool(repro)
             print(f"{c} & {b} & {how} \\\\")
         print(r"\end{longtable}\endgroup")
         print(rf"""

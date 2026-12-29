@@ -51,7 +51,7 @@ def _image(m, cap=60000):
                 add(mul(X[2], Y[0]), mul(X[3], Y[2])), add(mul(X[2], Y[1]), mul(X[3], Y[3])))
     def inv(X): return (X[3], sub(Z, X[1]), sub(Z, X[2]), X[0])
     w = (0, 1)
-    A = (E, E, Z, E); B = (E, Z, sub(Z, add(E, w)), E)           # figure-eight Riley generators
+    A = (E, E, Z, E); B = (E, Z, sub(Z, add(E, w)), E)           # generators of the figure-eight's group (not Riley's pair: see the head of this file)
     gens = [A, inv(A), B, inv(B)]
     seen = {(E, Z, Z, E)}; fr = [(E, Z, Z, E)]
     while fr:

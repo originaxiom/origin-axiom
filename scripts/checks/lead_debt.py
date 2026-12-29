@@ -41,7 +41,7 @@ LEADS = ROOT / "docs" / "OPEN_LEADS.md"
 STALE_DAYS = 21
 # the ratchet: frozen 2026-10-01 at the counts the gate found on the day it was written. LOWER them when debt is paid.
 LEAD_STALE_BASELINE = 26                      # lowered 2026-11-06 (R76-1, B1850): 24 leads closed at their pointers, 42 -> 26 stale
-ARC_STALE_BASELINE = 43                       # lowered 2026-12-27 (P-334): 17 arcs closed by the arc that answered each, 18 labelled by what they established (two had a marker); 43 is every OPEN arc without a marker, old or not yet; was 76, lowered 2026-11-10 (S306n): B1664 and B1665 marked open by design (failed sealed gates, answered by B1666); was 77 (2026-10-24, S205)
+ARC_STALE_BASELINE = 4                        # lowered 2026-12-27 (P-334): 17 arcs closed by the arc that answered each, 39 labelled by what they established (two had a marker), 18 marked with the reason why they stay; 4 is every OPEN arc without a marker, old or not yet; was 76, lowered 2026-11-10 (S306n): B1664 and B1665 marked open by design (failed sealed gates, answered by B1666); was 77 (2026-10-24, S205)
 
 ESCALATED_RE = re.compile(r"ESCALATED\(\s*[0-9]{4}-[0-9]{2}-[0-9]{2}")
 BY_DESIGN_RE = re.compile(r"OPEN-BY-DESIGN\(")
@@ -59,6 +59,11 @@ import commit_day  # noqa: E402  (the day is the commit's: see that module)
 def _today() -> datetime.date:
     """the commit's day, never the wall clock (commit_day.py): --today, then the seam OA_LEAD_TODAY, then HEAD's date"""
     return commit_day.today("OA_LEAD_TODAY")
+
+
+def _title(rest):
+    """a lead's heading without its registration and what follows it: what tells two leads of one number apart"""
+    return re.split(r"\(registered", rest)[0].strip(" \u2014-").strip()
 
 
 def parse_leads(text: str) -> dict:
@@ -85,15 +90,18 @@ def parse_leads(text: str) -> dict:
         d["closed"] = any(CLOSED_RE.search(h[3]) for h in d["headings"])
         d["text"] = "\n".join(d["body"])
         d["escalated"] = bool(ESCALATED_RE.search(d["text"]))
-        # collision: two level-2 headings, neither closed, with DIFFERENT registered dates and different titles
+        # collision: two level-2 headings, neither closed, with different titles or different registered dates.
+        # CHANGED 2026-12-29 (Review 103, R103-2): it was keyed on the date alone, and two different open leads with one number and one
+        # date were no collision. Where the dates differ the list is of dates, as before; where only the titles do, of "date: title".
         regs = {}
         for (ln, level, _, rest) in d["headings"]:
             if level != 2 or CLOSED_RE.search(rest) or "as registered" in rest or "STATUS UPDATE" in rest:
                 continue
             r = REG_RE.search(rest)
             if r:
-                regs.setdefault(r.group(1), []).append(ln)
-        d["collision"] = sorted(regs) if len(regs) > 1 else []
+                regs.setdefault((r.group(1), _title(rest)), []).append(ln)
+        dates = sorted({k[0] for k in regs})
+        d["collision"] = (dates if len(dates) > 1 else ["%s: %s" % k for k in sorted(regs)]) if len(regs) > 1 else []
     return leads
 
 

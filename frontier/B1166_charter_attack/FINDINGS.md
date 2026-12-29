@@ -85,3 +85,9 @@ the kill_graph (C4 is a candidate pending cloud's adjudication, not a confirmed 
 
 **C3's reason needs a mend, and its conclusion does not.** "CS = 0 exactly (amphichirality)" is not what amphichirality gives: it gives that CS is 0 or 1/4 (B1224, B1226), and that it is 0 is a fact about m004 besides; the sister m003 has 1/4. Either way what is left of the phase is one of two values and no circle, so that no
 continuous second modulus comes from it.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** One of the two claims on the table holds, that the continuous freedom is a scale and no second modulus (its reason is mended, see the note above); the other, that three groups of four are one with their names, does not, since one has the root of 3 and one the root of 5.
+**UNSETTLED:** Nothing of these two; the pair that was left was then proved to be one (B1182).

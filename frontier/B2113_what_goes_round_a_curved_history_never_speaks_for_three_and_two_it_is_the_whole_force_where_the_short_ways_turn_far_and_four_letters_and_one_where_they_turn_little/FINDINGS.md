@@ -66,7 +66,7 @@ The closed ways are the SM seat's (row 2409); main has made the shortest ones of
 
 ## 5. What the wall teaches
 
-**The cost is no reason for line 14. It speaks against it, on every history looked at.** That does not take the line away: a sign does not change in small steps, so what a history has it keeps, unless something can jump. *But nobody can say any more that three and two is what is left if nothing is chosen.* B2066 said so for one closing; now it is said for the others. **And one thing is new against it:** with matter that carries a direction, cost can want a parting. On three ticks it never does.
+**The cost is no reason for line 14. It speaks against it, on every history looked at.** *[2026-12-29: on every one by itself. Among all histories four letters have no floor and two have one, so that it may be the other way round; B2131, section 2.]* That does not take the line away: a sign does not change in small steps, so what a history has it keeps, unless something can jump. *But nobody can say any more that three and two is what is left if nothing is chosen.* B2066 said so for one closing; now it is said for the others. **And one thing is new against it:** with matter that carries a direction, cost can want a parting. On three ticks it never does.
 
 ## What stands against it
 

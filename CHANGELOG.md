@@ -1,5 +1,26 @@
 # Changelog
 
+## S313d, LAST PART: TWO ATTACKS ON ONE EVENING (B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)
+
+- **B2130, sections 1 to 3, broken** by sm3 and agy-002, each alone. P-984 is done.
+- **The count is thirteen beside nine** (sm3, M102), with the free numbers beside: five and five, or seven and five. Weak place 11 of the argument is new.
+- Rows 2572 to 2576. Notes M104 (sm3), M192 (agy-002), M189 (the web seat), M216 (the builder).
+
+## S313d THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (B2131; B2086, B2113, B2122, B2129; P-978, P-985, P-986) (2026-12-29)
+
+- **B2131, new,** at the author's word: B2059, B2066, B2086 and B2113 with five questions each. Their sums stand. The argument quoted B2086 for the wrong page, and *nobody can say why two letters and not four* said too much: with four the cost has no floor among histories, as long as there is no shortest length.
+- P-985 (that reason, with what stands against it) and P-986 (the negatives are gone through) entered.
+- Mended: docs/THE_ARGUMENT.md, weak place 4 and a quotation; docs/THE_PLAN.md and P-978, that a cost without any sign has no floor.
+- *A history that never comes about by itself* is taken back: an endless row that repeats itself and a stretch whose ends are joined had had one name (B2123, B2125).
+- Notes M161 (the SM seat), M26 (the closed line).
+
+## S313d, FIRST PART: THE LAST OF THE STALE VERDICTS, AND REVIEW 103 IN THE TOOLS (P-334; M213) (2026-12-29)
+
+- **Twenty-one arcs that stood OPEN** are labelled by what they established, and each says what it left (the builder, P-334, parts three and four): twenty PROVED, B477 NEGATIVE. Eighteen more stay OPEN with the reason beside them.
+- **B1162:** that the carrier admits no supercharge is computed on main now (`no_supercharge.py`), where the arc had only cited it. **B4:** on a billiard the figure-eight's orbit is not the shortest; on the modular surface the old sentence holds.
+- **Review 103 in the tools:** R103-1 to R103-6 and one of R103-7 by the builder; the four other lines of R103-7, all comments, by main. A landing prints how many there have been since the last review's anchor.
+- Of the 550 closures counted as not computed 12 are recorded so, and B799 has resolved those; of the other 538 nothing is claimed.
+
 ## S313b THE BLIND COUNT, AND ONE SENTENCE UNDER SEVERAL LINES (B2087, B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)
 
 - **B2130, new:** the web seat's sentence tried on every line; the sums for a force that counts letters, for families that are plain copies, and the first pair of letters and dimensions. P-984 entered.

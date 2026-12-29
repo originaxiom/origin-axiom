@@ -67,3 +67,9 @@ the program firewalls, and the count is silent on which condition is right. Sect
 the λ-term row are banked and cited (B1161; memo 80 via B1171, byte-verified), not re-derived here.
 The determinantal cubic is B1205's, computed over the tensor's *shape*. Nothing weakens V-3: even a
 forced Higgs line yields a *direction*, not a measured value.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The object gives one linear condition on the Higgs line and not none, by the couplings that are banked.
+**UNSETTLED:** The condition that is missing: the cheapest candidate cannot give it (B1208), and the others were not run.

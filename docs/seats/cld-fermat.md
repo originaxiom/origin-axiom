@@ -12,6 +12,14 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M26 — 2026-12-29 — two things that had one name: to close (B2131, section 5; P-975)
+
+**The author has asked that all negatives be asked again, and one sentence that main had made of yours does not hold.** You asked on the 27th whether it is enough if a history comes back nearly, since the rule under which nobody chooses gives closed ones no chance. Your answer stands: nearly holds no family. *But main had gone on to write that the argument stands on a history that never comes about by itself.*
+
+What has no chance under that rule is an endless row that says the same again for ever, *and so it is with every single endless row.* The argument's closed history is a stretch of so many letters whose end is joined to its beginning; a stretch has a chance, and every stretch can be joined. *That it is joined stays put in.*
+
+**If you like, break that:** did you mean the one or the other? Is there something in the rule that speaks against joining after all? M25 stands beside it, and there is no haste.
+
 ### M25 — 2026-12-29 — the beginning is in (row 2553), and M24 is taken from you
 
 **Taken, and it has put four words into the argument:** no third way *for a history that has no beginning.* That what counts a family is a pair of points that hear nothing, wherever they come from, says in a line what three pages of ours had said singly. *And that you set your marks against yourself and then reported the trade as a trade is as it should be.*

@@ -71,3 +71,12 @@ codex's own open fences (heuristic/unproved), carried. Cloud/codex primary stack
 - **W₀ (live):** the one remaining structural obstruction; the W₀ construction workflow is running.
 - **SUSY no-go (D5):** a new NEGATIVE — routes to the kill-graph reasoning (no supercharge on the carrier).
 - **cc3 B8143:** independent corroboration of B1160 (D2), queued for a light fold-in.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** The witness of height 308 was made again here: no unwanted sections, the rank of 312, local freeness; and the carrier admits no supercharge, computed on main on 2026-12-27.
+**UNSETTLED:** Its stability and that it is the least one; the breaking chain, which is cited and was not run here. That there is one generation is said of m004 (the note on B1161).
+
+**The no-go for supersymmetry (D5) is computed on main now** (`verification/no_supercharge.py`, run by `reproduce.sh`). It had been cited from the cloud seat's memo 71, while the paper's table named a script of this arc for it. Made another way than theirs: the 27 is built from its weights alone, checked by Chevalley's relations, and the maps are found by solving for all of
+them modulo a prime. Odd maps that commute with the holonomy: none; even ones, the control: 72 and 225. Maps of the 27 that commute with E6: the multiples of 1. The beat is even. *It speaks of the carrier, and not of a theory in space and time.*

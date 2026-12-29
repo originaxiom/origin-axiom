@@ -50,3 +50,7 @@ each piece; no promotion to `CLAIMS.md` without the GOVERNANCE §5 gate; `EXPERT
 python frontier/B86_unification_synthesis/probe.py
 python -m pytest tests/test_b86_unification_synthesis.py -q
 ```
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(It is a plan for a paper, made of results that stand in their own arcs, and settles nothing itself. The check of the literature that it asks for was made for three of its results in B491.)

@@ -59,3 +59,7 @@ artifact was forced.
 B80/B103 (proved n≤4), B62 (structural n=5/6, θ=−w₀ opposition involution), B89-T (the two-sequence form + the
 foreclosed H¹ route), B121/B122 (`ρ_n=Sym^n(W)`, `W=V⊕1`), B84/B85 (the foreclosed numerics/Procesi routes),
 K008 (the tower conjecture home). Oracle reused: `frontier/B89T_tower_route/probe.py`.
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(It reduces the tower to one lemma, checked to n = 8, and the lemma is not proven. B522 carries it on. It is a question for a specialist, as the page says.)

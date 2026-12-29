@@ -16,15 +16,27 @@ def quoted(s):
     """an arc's own claim head, marked as a quotation (2026-11-13, C14, patch 9); the gate public-face empties it"""
     return "\u201c%s\u201d" % s
 
-def main(write=True):
-    out = subprocess.run(["git","log","--diff-filter=A","--format=%ad|%H","--date=short",
-                          "--name-only","--","tests/"], cwd=ROOT, capture_output=True, text=True).stdout
+def births(root):
+    """the day each test lock was first added, oldest first, a move keeping the day of the file it was moved from.
+    CHANGED 2026-12-29 (Review 103, R103-5): the log was read newest first and the first addition met was kept, so a lock added
+    twice had the later day; and a move is no addition, so a lock that was moved had the day of its move or none."""
+    out = subprocess.run(["git", "log", "--reverse", "--diff-filter=AR", "-M", "--format=%ad|%H", "--date=short",
+                          "--name-status", "--", "tests/"], cwd=root, capture_output=True, text=True).stdout
     born, cur = {}, None
     for line in out.splitlines():
-        if "|" in line and re.match(r"\d{4}-\d{2}-\d{2}\|", line):
+        if re.match(r"\d{4}-\d{2}-\d{2}\|", line):
             cur = line.split("|")[0]
-        elif line.startswith("tests/") and line.endswith(".py"):
-            born.setdefault(line, cur)
+            continue
+        parts = line.split("\t")
+        if parts[0] == "A" and len(parts) == 2:
+            born.setdefault(parts[1], cur)
+        elif parts[0].startswith("R") and len(parts) == 3:
+            born.setdefault(parts[2], born.get(parts[1], cur))
+    return {p: d for p, d in born.items() if p.startswith("tests/") and p.endswith(".py")}
+
+
+def main(write=True):
+    born = births(ROOT)
     verdicts = {}
     fdir = os.path.join(ROOT, "frontier")
     for d in sorted(os.listdir(fdir)):

@@ -36,7 +36,7 @@ artifact in the ledger stayed structurally invisible for 10 weeks).
 B1172'S FOUR REPAIRS (the sweep found this gate silently dead)
 --------------------------------------------------------------
 1. `_today()` read the ledger's own stamp — frozen at 2026-08-09 — so the gate believed
-   no time ever passed and the 21-day rule NEVER FIRED. Now: the real date, with the
+   no time ever passed and the 21-day rule NEVER FIRED. Now: the day of the commit (commit_day.py), with the
    `OA_RELAY_TODAY` env override for deterministic tests.
 2. Stale debts were PRINTED but never failed the gate. Now they fail (minus ESCALATED).
 3. `RELAY_RE` matched only the cc3 lane; `CC_TO_CODEX_*` / `CC_TO_CLOUD_*` /

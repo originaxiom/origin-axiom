@@ -40,3 +40,7 @@ Unsettled in-sandbox; needs a genuine `T[4₁;E₆]` computation or a specialist
 The figure-eight carries E₆ coherently and the flat connections **demonstrably exist** (proven, with a witness);
 the bridge to physics rests on **one unproven coincidence** (input = output E₆) and several inputs the object does
 not supply. (Novelty audit of B262–B277 in progress — separate bank.)
+
+## Why this arc stays OPEN, 2026-12-27 (P-334)
+
+OPEN-BY-DESIGN(It is a map of the walls and says itself that it settles nothing; B297 has taken its place. Its gap of 122 orders of magnitude was withdrawn since (B980).)

@@ -17,7 +17,8 @@ def test_the_cut_ledger_arithmetic():
 
 def test_verdict_fences_the_physics():
     d = json.loads((ARC / "arc_verdict.json").read_text(encoding="utf-8"))
-    assert d["verdict"] == "OPEN"
+    # CHANGED 2026-12-27 (P-334): it read OPEN here; labelled by what it established
+    assert d["verdict"] == "PROVED"
     c = d["claim_one_line"]
     assert "COUNT OF AVAILABLE STRUCTURE, not a physics claim" in c
     assert "nothing here says the lambda-term must vanish" in c

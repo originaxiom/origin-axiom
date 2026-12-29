@@ -337,6 +337,12 @@ import commit_day  # noqa: E402  (the day is the commit's: see that module)
 import relay_debt  # noqa: E402  (main's M86 point 3: the queue's record as the receipt, read the same way in both checks)
 
 
+def _utc_day(seconds):
+    """the day of a commit's time in UTC. CHANGED 2026-12-29 (Review 103, R103-6): it was datetime.date.fromtimestamp, the day by the
+    machine's own time zone, at four places, so that one commit had another age on another machine"""
+    return datetime.datetime.fromtimestamp(int(seconds), datetime.timezone.utc).date()
+
+
 def _today():
     """the commit's day, never the wall clock (commit_day.py): --today, then the seam OA_HARVEST_TODAY, then HEAD's date"""
     return commit_day.today("OA_HARVEST_TODAY")
@@ -664,7 +670,7 @@ def branch_age(commits, today):
     `commits` is [(commit time, [paths])]; a commit that changes no file, as a clean merge, does not wait. A banking branch is not asked in this way: each of its
     files grows old by itself (main's M156)"""
     waiting = [ct for ct, paths in commits if paths]
-    return len(waiting), max(((today - datetime.date.fromtimestamp(ct)).days for ct in waiting), default=0)
+    return len(waiting), max(((today - _utc_day(ct)).days for ct in waiting), default=0)
 
 
 def reconcile(index_ids, rows_ids, new_ids_age, today_days=None):
@@ -912,7 +918,7 @@ def run(fetch=False, strict=False):
         new_age, unmapped, cards_new = {}, [], {}
         for p, ct in age_by_path.items():
             ids = path_ids(seat, p, idx)
-            age = (today - datetime.date.fromtimestamp(ct)).days
+            age = (today - _utc_day(ct)).days
             if ids:
                 for i in ids:
                     new_age[i] = min(new_age.get(i, 10 ** 6), age)
@@ -948,7 +954,7 @@ def run(fetch=False, strict=False):
             own = {p: ct for p, ct in own.items() if not RELAY_FILE_RE.fullmatch(pathlib.Path(p).name)
                    and not bank_routine(p, seat["bank"])}
             items = bank_items(own, seat["bank"], _blobs(head, own), _held(main_ref))
-            ages = {"file:" + p: (today - datetime.date.fromtimestamp(ct)).days for p, ct in items.items()}
+            ages = {"file:" + p: (today - _utc_day(ct)).days for p, ct in items.items()}
             rec["new_unrowed"] += sorted(ages)
             rec["aged"] += sorted(i for i, a in ages.items() if a > STALE_DAYS)
             new_age.update(ages)
@@ -994,7 +1000,7 @@ def run(fetch=False, strict=False):
         if seat.get("bank"):                        # R102-1 b, 2026-12-26: such a relay never grew old here, and the branch was said to hold banking files only
             late = [p for p in unrowed_paths if p not in answered and p in all_own]
             s["bank_items"] += late
-            rec["aged"] += ["relay:" + p for p in late if (today - datetime.date.fromtimestamp(all_own[p])).days > STALE_DAYS]
+            rec["aged"] += ["relay:" + p for p in late if (today - _utc_day(all_own[p])).days > STALE_DAYS]
         s["relays_unrowed_named_on_main"] = sorted(n for n in s["relays_unrowed"] if n in named_on_main(s["relays_unrowed"]))
         # mirror lag
         if len(seat["remotes"]) > 1 and seat["remotes"][1] in remotes:

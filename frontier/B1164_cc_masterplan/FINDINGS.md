@@ -80,3 +80,9 @@ explicitly **unproven residues**, flagged, fed to the relevant seats — not ban
 - **Relays:** MD1 classifier → the corpus commitment (this arc pins it); ME3 → cloud (re-scope W₀ to
   modulus-only); the MA2 single-torsor residue → whichever seat chases the disc-144 isomorphism.
 - **cloud's five + codex MC1** still running; cc verifies as they land.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** What the outside gives is two signs and a scale, the second sign is that of the root of 3 and not of 5, and a marking without a phase picks no branch.
+**UNSETTLED:** That this freedom is the data of gravity: the page calls it a hypothesis, and B1165 found it generic.

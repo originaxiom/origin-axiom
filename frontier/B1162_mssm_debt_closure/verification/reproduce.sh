@@ -30,5 +30,7 @@ p = sp.Poly(sp.symbols('x')**2 - sp.symbols('x') + 1, sp.symbols('x'))
 print("   disc =", sp.discriminant(p), "degree", p.degree(), "=> multiplicities in {1,2}, never 3; one 27 = ONE generation.")
 print("   (cloud D4: the trinification Z/3 rotates quark->lepton->antiquark WITHIN a generation; the 3 lives in E8's (3,27).)")
 print()
-print("REPRODUCES")
 PY
+# 2026-12-27 (P-334): the no-go for supersymmetry, cited until this day
+python3 no_supercharge.py | tee no_supercharge.txt
+echo "REPRODUCES" | tee -a closure_checks.txt

@@ -101,3 +101,9 @@ The detector is **lexical**: it screens, it does not adjudicate. It caught 3 of 
 judged by reading (B1182/B1183/B1184) and missed B1192/B1196/B1200, whose claims state their results
 without the word *theorem*. **Coverage of the remaining unswept arcs as paper claim candidates is not
 claimed** — the deep sweep's ranked list is a screen for the editorial pass, not a disposition.
+
+## The label of this arc, 2026-12-27 (P-334; the rule for mixed arcs in docs/PRACTICES.md)
+
+**The verdict was OPEN and is PROVED from this day.** OPEN is for an arc that settled nothing; a mixed one is labelled by what it established, and says what it left.
+**ESTABLISHED:** Seven of the eight newest theorems stood on no surface, since the gate reads a field that the seat fills in itself; the seven are entered.
+**UNSETTLED:** The check that was set beside it is of words, and by the page's own count it finds three of six.

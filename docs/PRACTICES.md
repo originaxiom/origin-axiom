@@ -1752,7 +1752,7 @@ held by a spent stamp may only fall.
 
 ## A negative says against what it lost, and is closed by somebody else — MANUAL (adopted 2026-12-29, the author's question; B2130, P-981)
 
-**The rule.** Before a negative is entered, or told, five questions are answered beside it: *has it been run again? against what did it lose, and can that be there at all? what was put in, and does the page derive it elsewhere? is it said wider than it was shown? who has read it that did not make it?* The same is asked of *nobody can say why,* of *nothing speaks for it* and of *this line cannot go.* A rule for ending, set beforehand, is kept; it takes the place of none of the five.
+**The rule.** Before a negative is entered, or told, five questions are answered beside it: *has it been run again? against what did it lose, and can that be there at all? what was put in, and does the page derive it elsewhere? is it said wider than it was shown? who has read it that did not make it?* The same is asked of *nobody can say why,* of *nothing speaks for it* and of *this line cannot go.* A rule for ending, set beforehand, is kept; it takes the place of none of the five. **And what refuses something on the other side is first tried on ours, in the same words** (B2130: main had let a force go where a sum failed for us, and refused a world where the same sum failed for the others).
 
 **Why it exists.** On 2026-12-29 an idea was ended by a rule set beforehand and by a program that was right, and it was open again an hour later, at the author's question: it had lost to worlds that are not there. The rule of 2026-10-09 (run it again, make it again from its words, look at what goes in) asks whether an answer is right, and not whether the question was.
 
