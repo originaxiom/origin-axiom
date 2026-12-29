@@ -1,0 +1,28 @@
+1. five letters, even products
+   D=2: (letters over, signs of none, two, four): [(1, (1, 1, 1)), (4, (1, 1, 1))]
+   D=4: (letters over, signs of none, two, four): [(0, (1, 1, 1)), (0, (-1, 1, 1)), (5, (1, 1, 1)), (5, (-1, 1, 1))]
+   D=6: (letters over, signs of none, two, four): []
+   D=8: (letters over, signs of none, two, four): []
+ok    two dimensions: one letter or four, all signs alike
+ok    four dimensions: none or five, the neutral one's sign free
+ok    six and eight: never
+2. pairs of both hands on an even history that is its own mirror
+   waves +3 -0: light pairs that no allowed term takes away 3; families after folding 3
+ok    light pairs = families after folding (+3 -0)
+   waves +4 -1: light pairs that no allowed term takes away 3; families after folding 3
+ok    light pairs = families after folding (+4 -1)
+   waves +5 -2: light pairs that no allowed term takes away 3; families after folding 3
+ok    light pairs = families after folding (+5 -2)
+   waves +8 -5: light pairs that no allowed term takes away 3; families after folding 3
+ok    light pairs = families after folding (+8 -5)
+   waves +2 -2: light pairs that no allowed term takes away 0; families after folding 0
+ok    light pairs = families after folding (+2 -2)
+3. does the force keep the mirror?
+   five letters, 1 of the hand that changes sign: 4 waves at each twist
+ok    an even number, so the sign is kept (1)
+   five letters, 2 of the hand that changes sign: 8 waves at each twist
+ok    an even number, so the sign is kept (2)
+   five letters, 3 of the hand that changes sign: 12 waves at each twist
+ok    an even number, so the sign is kept (3)
+ok    so also for the strong and the weak one alone
+all as said

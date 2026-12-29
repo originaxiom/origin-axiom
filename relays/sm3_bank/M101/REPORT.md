@@ -1,5 +1,7 @@
 # Does line 12 follow, for five letters? (sm3, M101, hostile, on B2128 section 1; 2026-12-29)
 
+> **CORRECTED the same day (M102).** *That "line 12 can go from the list" is wrong.* I had taken the four dimensions as given, and it is line 12 that brings them with the five: with one letter told from the rest five letters do in two dimensions as well (the web seat, row 2565; my own program, relays/sm3_bank/M102). What is said here **of four dimensions** stands. The count is thirteen beside eight again. *The doubt at the end of section 4 is wrong too, for lines 6 and 8:* a pair there is kept by the mirror and not by the number of letters.
+
 *Expectation 9a3c3fd8b, public before the program. `line_twelve.py`, exact, with its control. Main's own program I have not opened. No data. 0 of 19.*
 
 **In four lines.** I could not break it: **line 12 follows, and I take back my "doubtful".** One clause of the theorem falls, the sign of the neutral one. The author's rule is not needed for it. What lives in all dimensions comes near in one case and misses by one number; so line 5 has to be there, *but against new things at the points and not against forms.*
