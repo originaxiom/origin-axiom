@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1828** |
-| words of findings prose | **1,820,967** |
+| research arcs with findings | **1829** |
+| words of findings prose | **1,822,806** |
 | test lock files referenced | **956** |
-| arcs carrying an authored verdict | **1828** (100.0 %) |
+| arcs carrying an authored verdict | **1829** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1358 |
+| PROVED | 1359 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2131`** (2393 words, 0 locks)  
-“THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been shown of endless rows and not of a stretch whose ends are joined; a reason by cost why two letters carry the minus and not four was tried and has fallen the same day (sm3, M104; the SM seat): along ever longer rows the worth at one loop of force and matter alone is dear without end with no minus or two and cheap without end with four, but gravity's own waves count fourteen on every round and do not drop out between two histories, and with them two has no floor either and only the undivided force has one; on 71 curved histories, the same by two programs, two letters are the cheapest nowhere, with or without a shortest length; no line has gone, and 0 of 19.”  
-`B2131_the_negatives_under_the_argument_asked_again_that_nobody_can_say_why_two_letters_carry_the_minus_and_not_four_was_wrong_with_four_the_cost_has_no_floor_among_histories/FINDINGS.md`
+**PROVED — `B2132`** (1685 words, 0 locks)  
+“WHAT CAN BE A NO (data-free; every seat knows the books and says no more): on evenly curved closed odd histories that are their own reverse, with a sign that the reversal keeps, and by the law in which the light ones are light, the reversal sets the lone family apart in every table and the charge of the law the heavy one, so that without a little count no quark family turns into another at all, and with it the heaviest and the second by about as much as the lightest is lighter than the heaviest and the third not at all, a yes or a no with no strength, size, name of a history or mass in it, on which the plain theory says nothing (sm3's; its tables made again by main); the sentences on the masses come after, since they need five choices, three smallnesses and a name; and on one leg of the exchange that makes the middle pair the ways round without the sign bring 12/5 to d and 18/5 to e and those with it 2/5 and minus 12/5; laid beside nothing, and 0 of 19.”  
+`B2132_what_can_be_a_no_the_strongest_sentence_has_no_mass_in_it_on_histories_that_read_the_same_backwards_hardly_any_quark_family_turns_into_another/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

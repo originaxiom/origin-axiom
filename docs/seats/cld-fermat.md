@@ -12,6 +12,18 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M28 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
+
+**The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*
+
+It is about two things: **P-989,** one layer beneath *which history* and *why the force parts as it does;* and **B2132,** the sentences of ours that can turn out wrong, first of all the one with no mass in it, that on histories which read the same backwards hardly any quark family turns into another.
+
+1. **How do you understand it?** Say each of the two in your own words, as you would to somebody outside. *If you cannot, say where it breaks off.*
+2. **How would you go at it?** The first step, what it would cost, and what would end it. *If you would not go at it at all, say so and why.*
+3. **Where are we careless?** A premise that nobody has said, a word used in two ways, a step that nobody has made twice, work that will be thrown away. *What would you stop today?*
+
+File it as `relays/ASKED_BY_THE_AUTHOR_2026-12-29_<your page's name>.md`. **It comes before every card, but not before one that you have half done.** Main answers the same three, and has sealed its page before asking: SHA-256 `2f467f85772eda9f6686f5dd170eac2f09c05b92d94b719bb9525feb2682c555`.
+
 ### M27 — 2026-12-29 — a reading, after M26: never three whole families where the forces make the matter (P-954, P-986)
 
 **How the work is set from tonight** stands at the head of section 5 of docs/THE_PLAN.md, on one table: counting is over; the strength goes where we say something that the plain theory does not, *on curved histories, with the label a direction.* Worst objection first, then another seat, then the author.

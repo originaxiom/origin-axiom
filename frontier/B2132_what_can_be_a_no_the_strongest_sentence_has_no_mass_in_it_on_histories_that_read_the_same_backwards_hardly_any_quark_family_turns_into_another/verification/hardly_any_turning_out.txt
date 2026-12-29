@@ -1,0 +1,7 @@
+X = 0.1.  middle of 4,000 draws (nine in ten below): heaviest with second, heaviest with third, second with third by weight; the lightest d over the heaviest
+   its own reverse, no like labels at all                 0.0e+00 (0.0e+00)  0.0e+00 (0.0e+00)  0.0e+00 (0.0e+00)  0.0e+00 (0.0e+00)
+   its own reverse, eps 0.001                             1.1e-03 (2.8e-03)  0.0e+00 (0.0e+00)  0.0e+00 (0.0e+00)  7.2e-04 (1.9e-03)
+   its own reverse, eps 0.01                              1.1e-02 (2.7e-02)  0.0e+00 (0.0e+00)  0.0e+00 (0.0e+00)  6.8e-03 (1.9e-02)
+   the same as the second, a weight of 0.01 at the points 1.1e-03 (2.8e-03)  5.3e-06 (1.8e-05)  3.4e-07 (2.8e-06)  7.1e-04 (1.9e-03)
+   the same, a weight of 0.1                              1.1e-03 (2.8e-03)  5.6e-05 (1.8e-04)  3.5e-06 (2.9e-05)  7.1e-04 (1.9e-03)
+   not its own reverse, eps 0.001                         1.0e-03 (2.7e-03)  1.1e-03 (2.8e-03)  7.1e-01 (9.9e-01)  6.7e-04 (1.9e-03)

@@ -23913,3 +23913,13 @@ If no direction is to be told from another, the history is the flat one. If the 
 The seat that is asked nothing had hoped for a third, a history that grows, and had shown us the door in the afternoon. At night it went through, looked round, and came back to say that nobody lives there.
 
 0 of 19.
+
+## 2026-12-29 — No mass in it (S313i)
+
+We had looked for a week for an equation among the weights that could be wrong. The one who was asked to break it broke it, and laid beside the pieces a sentence of seven words that had been there all the time.
+
+Two things keep the families apart, each in its own way, and with three there is nobody left to turn into.
+
+It can be wrong. Everybody here knows whether it is. Nobody says it, until it is written down what would count.
+
+0 of 19.

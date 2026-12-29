@@ -1,0 +1,27 @@
+"""B2132: the kept runs again; two keepers by hand; the four strengths by hand; and what the page says."""
+import pathlib, re, subprocess, sys
+from fractions import Fraction as Q
+HERE = pathlib.Path(__file__).resolve().parent; PAGE = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")
+
+
+def test_the_exact_one_again():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "two_sorts_of_ways.py")], capture_output=True, text=True, timeout=60); assert r.returncode == 0 and r.stdout == (HERE / "two_sorts_of_ways_out.txt").read_text(encoding="utf-8")
+
+
+def test_the_tables_again():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "hardly_any_turning.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0
+    got = [[float(x) for x in re.findall(r"(\d\.\de[+-]\d\d) \(", l)] for l in r.stdout.splitlines()[1:]]; assert len(got) == 6 and all(len(g) == 4 for g in got)
+    assert all(x < 1e-12 for x in got[0]) and all(g[1] < 1e-12 and g[2] < 1e-12 for g in got[1:3]) and .3 < got[1][0] / got[1][3] < 5 and got[5][2] > .3
+
+
+def test_two_keepers_by_hand():
+    """rows step, bending, lone bending; columns size, bending, lone. the reversal leaves the lone one with the lone one; the charge leaves step with bending and bending with size: every row and every column has one entry, so that nothing turns"""
+    kept = {(0, 1), (1, 0)}; assert len({r for r, _ in kept}) == len({c for _, c in kept}) == 2 and not any(2 in k for k in kept)
+
+
+def test_the_strengths_by_hand():
+    d, e = Q(4, 3) + Q(3, 5) * Q(1, 9), Q(3, 5); assert (d, e) == (Q(7, 5), Q(3, 5)) and Q(12, 5) - d == 1 and Q(18, 5) - e == 3
+
+
+def test_the_page():
+    for s in ("Nobody looks before.", "We say that we know, and nothing else.", "on waves nobody has made it.", "0 of 19"): assert s in PAGE, s

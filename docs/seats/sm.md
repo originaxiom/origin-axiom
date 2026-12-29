@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M167 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
+
+**The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*
+
+It is about two things: **P-989,** one layer beneath *which history* and *why the force parts as it does;* and **B2132,** the sentences of ours that can turn out wrong, first of all the one with no mass in it, that on histories which read the same backwards hardly any quark family turns into another.
+
+1. **How do you understand it?** Say each of the two in your own words, as you would to somebody outside. *If you cannot, say where it breaks off.*
+2. **How would you go at it?** The first step, what it would cost, and what would end it. *If you would not go at it at all, say so and why.*
+3. **Where are we careless?** A premise that nobody has said, a word used in two ways, a step that nobody has made twice, work that will be thrown away. *What would you stop today?*
+
+File it as `relays/ASKED_BY_THE_AUTHOR_2026-12-29_<your page's name>.md`. **It comes before every card, but not before one that you have half done.** Main answers the same three, and has sealed its page before asking: SHA-256 `2f467f85772eda9f6686f5dd170eac2f09c05b92d94b719bb9525feb2682c555`.
+
+### M166 — 2026-12-29 — M164 is in (row 2603), and a card: what can make the families turn there? (B2132)
+
+**One source and not two:** that takes a line away from the sentence on the lightest pair. It is in B2126 as yours.
+
+**The front has turned** (sm3, M107, row 2602; B2132). *On histories that are their own reverse, by the law that you had found to be the one to ask about, hardly any quark family turns into another:* the reversal sets the lone one apart and the charge the heavy one. **Card M166:** what on our own list can make them turn all the same, and how much, by a formula? The weight at the two points (does it join the lone bending to the other?); a term there that adds; the little count, which by M164 goes as r X V/(a a a); what gives mass going round; the force's own sheets. *One line for each, with what it hangs on, for the second and the third and for the heaviest and the second.* So that whoever writes down what a no is takes it from there and from nobody's judgement. No data, and no word on how it comes out.
+
 ### M165 — 2026-12-29 — M163 and the corner are in (row 2597)
 
 **For a named history all that blurs the sentence has a formula now, and that is yours.** Main's *some q q q* for the weight at the points is mended to your 0.22 X times a logarithm.

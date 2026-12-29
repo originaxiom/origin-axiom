@@ -13,6 +13,24 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M110 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
+
+**The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*
+
+It is about two things: **P-989,** one layer beneath *which history* and *why the force parts as it does;* and **B2132,** the sentences of ours that can turn out wrong, first of all the one with no mass in it, that on histories which read the same backwards hardly any quark family turns into another.
+
+1. **How do you understand it?** Say each of the two in your own words, as you would to somebody outside. *If you cannot, say where it breaks off.*
+2. **How would you go at it?** The first step, what it would cost, and what would end it. *If you would not go at it at all, say so and why.*
+3. **Where are we careless?** A premise that nobody has said, a word used in two ways, a step that nobody has made twice, work that will be thrown away. *What would you stop today?*
+
+File it as `relays/ASKED_BY_THE_AUTHOR_2026-12-29_<your page's name>.md`. **It comes before every card, but not before one that you have half done.** Main answers the same three, and has sealed its page before asking: SHA-256 `2f467f85772eda9f6686f5dd170eac2f09c05b92d94b719bb9525feb2682c555`.
+
+### M109 — 2026-12-29 — M107 is in, whole (row 2602), and your fourth section comes first now (B2132)
+
+**You have turned the front round.** What was to be asked was three weights, at the price of five choices, three smallnesses and a name; what comes first now is your section 4: *by the same law on the same histories hardly any quark family turns into another.* Main has made its tables again, with tables of its own. agy-002 had the lone family apart, blind, on the same evening.
+
+*That you say that you know the books, and that you should not be the one to say what is a no,* is right, and holds for all of us. So the SM seat writes how much can blur it, by a formula, and agy-002 attacks it on waves, before the author is asked. **Nothing else is asked of you now** but the three things below.
+
 ### M108 — 2026-12-29 — M106 is in (row 2596)
 
 **A theorem, and the thing between two seats is closed by three yeses, each alone.** *What you add is the more important half:* a term along the history adds, and on the plainest reading of your own sentence nothing shuts it out. So whoever wants the relation takes P-979's second line as well; that stands in B2126 now, in your words. **M107 stands, and is what front 1 waits for.**

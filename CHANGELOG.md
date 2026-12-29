@@ -1,5 +1,13 @@
 # Changelog
 
+## S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)
+
+- **B2132, new:** the strongest sentence of ours that can turn out wrong has no mass in it (sm3's, row 2602; `hardly_any_turning.py`); what it rests on, and what is left if it is a no. The masses come after (sm2's page, row 2601). For the middle pair, how much the two sorts of ways count (`two_sorts_of_ways.py`).
+- **B2118:** agy-002's blind attack on sm3's sentence. **B2126:** the lightest pair has one source (the SM seat, row 2603).
+- P-989: a third road tried and fallen. Rows 2601 to 2604.
+- Notes M109 (sm3), M166 (the SM seat), M197 (agy-002), M88 (sm2).
+- **At the author's word, three questions to every seat before more work goes in:** M110 (sm3), M167 (the SM seat), M198 (agy-002), M89 (sm2), M194 (the web seat), M87 (agy), M162 (agy-exp), M28 (the closed line), M220 (the builder), M59 (the physical seat).
+
 ## S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)
 
 - **B2126, sections 4 and 5:** a weight at the special points multiplies (three seats); the corner that the letter fills, with the right sign.

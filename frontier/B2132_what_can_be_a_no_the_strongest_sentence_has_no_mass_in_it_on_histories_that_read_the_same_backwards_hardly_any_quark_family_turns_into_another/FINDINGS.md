@@ -1,0 +1,94 @@
+# B2132 — What can be a no: the strongest sentence of ours has no mass in it. On histories that read the same backwards, by the law that was to be asked about, hardly any quark family turns into another
+
+**Verdict: PROVED** given what is put in, for section 1 (sm3's, by two reasons that are on record; its tables made again by main, by tables of its own) and for section 4 (exact); **a list by three hands** for the rest. Data-free. **0 of 19.**
+
+*Every seat here knows from books how the families turn and how the masses come out, main among them. We say that we know, and nothing else. The first page of this arc was main's and was never published: on the same evening sm2 had written a better one and sm3 had found something stronger* (rows 2601, 2602).
+
+## The question
+
+*Do we tell anything more than the textbook?* (the author, 2026-12-29.) **Which sentence of ours can turn out wrong, by which law, and at what price?**
+
+## Seen first
+
+- **Swept** (2026-12-29): `VERDICT topic-sweep /middle (pair|d-kind|ones).{0,60}(every|all) histor/: 0 of 1872 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /ways? (that carry|with) the sign.{0,80}(count|bring)/: 0 of 1872 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /what (can|would) be a no/: 0 of 1872 arcs on main match (none); 0 register rows match (none)`.
+- *On record:* B2118 (section 3, one family alone), B2126 (the relation; the law in which the light ones are light), rows 2427, 2542, 2543, 2587, 2590, 2597.
+- **Literature** (from memory): plain SU(5) with one five has each d-kind weigh what its e-kind weighs (1974 and 1978); with a 45 beside, whole numbers (Georgi and Jarlskog 1979). A charge that is nearly kept keeps small what it forbids ('t Hooft 1980).
+
+## 1. The sentence that comes first (sm3's)
+
+On a history that is its own reverse, with a sign that the reversal keeps, two things keep families apart, and each a different one:
+
+- **the reversal** sets the lone family apart, in every table (B2118, section 3);
+- **the charge** of the law of P-979, + 1 for a label 1/2 and - 1 for 3/2, sets the heavy one apart, in every table (row 2542).
+
+*With three families that leaves nobody for the third to turn into.*
+
+> **Without a little count no quark family turns into another at all. With it the heaviest and the second turn into each other by about as much as the lightest is lighter than the heaviest, and the third not at all.**
+
+| main's tables *(4,000 draws; nine in ten below)* | heaviest with second | heaviest with third | second with third | the lightest d over the heaviest |
+|---|---|---|---|---|
+| its own reverse, no like labels at all | **0** | **0** | **0** | **0** |
+| its own reverse, eps 0.001 | 1.1 x 10^-3 (2.8 x 10^-3) | **0** | **0** | 7.2 x 10^-4 (1.9 x 10^-3) |
+| its own reverse, eps 0.01 | 1.1 x 10^-2 (2.7 x 10^-2) | **0** | **0** | 6.8 x 10^-3 (1.9 x 10^-2) |
+| the same as the second, a weight of 0.01 at the points | 1.1 x 10^-3 (2.8 x 10^-3) | 5.3 x 10^-6 (1.8 x 10^-5) | 3.4 x 10^-7 (2.8 x 10^-6) | 7.1 x 10^-4 (1.9 x 10^-3) |
+| the same, a weight of 0.1 | 1.1 x 10^-3 (2.8 x 10^-3) | 5.6 x 10^-5 (1.8 x 10^-4) | 3.5 x 10^-6 (2.9 x 10^-5) | 7.1 x 10^-4 (1.9 x 10^-3) |
+| not its own reverse, eps 0.001 | 1.0 x 10^-3 (2.7 x 10^-3) | 1.1 x 10^-3 (2.8 x 10^-3) | 7.1 x 10^-1 (9.9 x 10^-1) | 6.7 x 10^-4 (1.9 x 10^-3) |
+
+*(`hardly_any_turning.py`; sm3's say the same. A weight at the points multiplies, and does next to nothing here; a term there that adds, of 0.01, makes the second and the third turn by 0.012, sm3. It is asked that what is there at once is the heavier one, for the u-kinds and the d-kinds alike.)*
+
+**It is a yes or a no.** No strength, no size, no name of a history and no rho stands in it, and the plain theory says nothing here: *so a no would be a no to ours alone.* It would end this law on these histories, **and with it the sentences on the masses that were to be asked about,** for they stand on the same two.
+
+**Two seats have it from two sides.** agy-002, blind, has the lone family apart on every history that reads the same backwards, *and an arrow that vanishes there;* and on histories that are a shorter run done five, seven or nine times it has **all three apart,** with the sign or without (row 2604).
+
+## 2. What it rests on, and what blurs it
+
+| the line | |
+|---|---|
+| the history is closed, odd, evenly curved | on the argument's page |
+| it is its own reverse, with a sign that the reversal keeps | **a choice** |
+| one five gives mass, with a direction, on the step | **a choice** |
+| the charge is kept but for a little, *by the terms with differences too* | **a choice, and a small number** (sm3; the SM seat, row 2603) |
+| the label has a turning of its own, or is carried by something laid down; or the law begins without what joins unlike kinds | **a choice** |
+
+*That what gives mass does not count is not needed for it.* **What blurs it is known by name:** the little number; what stands at the two special points, by as much as that is; and a second doublet, or a value that is not on the step alone, which would be a line more. *How large the points can make it nobody has written as a formula yet.*
+
+## 3. The masses, and why they come after (sm2's page, and sm3's attack)
+
+| | the sentence | the plain theory | since the attack |
+|---|---|---|---|
+| | the heaviest pair alike | says so too | **kept by nothing:** what gives mass, going round, takes them apart if u- and d-kinds are given theirs by unlike strengths; and the heavy u-kind has a hold on the one and not on the other on the way down |
+| | the lightest pair alike | says so too | has a reason if the charge is the line; and the little count need not be put in, *the force makes it out of the two differences, at one place, since it feels a ten more than a five-bar* (row 2603) |
+| | **the middle pair by the two corners** | says alike | a number of the history: **no no before a history is named** |
+| | **the small shares and the lightest weight come from one small number** (sm2, new) | nothing | needs no rho; needs a name, and a table that nobody has reckoned |
+
+*What a no would hit cannot be told by one sentence alone; by pairs a little* (sm2). **The price of the three weights is five choices, three smallnesses and a name** (sm3). *So one does not send them out first.*
+
+## 4. The middle pair without a name
+
+sm2 has nine tenths of the middle pair's number on one leg of the exchange, on the one history where anybody has taken it apart. There a field of the force that carries the sign counts one for d and three for e, and one that does not 7/5 and 3/5. *sm2 and main have seen this on one evening, each alone, and both had known the books.* In ways round: **what the ways without the sign bring goes to d with 12/5 and to e with 18/5, what those with it bring with 2/5 and - 12/5** (`two_sorts_of_ways.py`, exact). So on that leg the d-kind is the lighter, unless the second sort brings between 3/7 and 3 times what the first brings. *Whether it can, nobody has shown; what gives mass comes into the same corner by other counts.* **It is not worked on until section 1 has its answer.**
+
+## 5. If section 1 were a no
+
+Then this law and these histories go together, and what is left is:
+- histories that are not their own reverse, where the two light families turn into each other by a number of the history that may be large (last row of the table), *and where the lightest pair is not alike;*
+- the plainest carrying (sm3, row 2589), in which all three may turn at once, *and then nothing says why the light ones are light;*
+- that the three are one and two. *That is untouched by it.*
+
+*Said beforehand, so that nobody finds it afterwards.*
+
+## 6. Before anybody is asked
+
+1. **How much can the special points, or anything else that is on the list, make the third family turn, and the first two?** By a formula (the SM seat, M166).
+2. **A hostile reading of section 1** by somebody who did not make it: do the reversal and the charge hold in one law, on waves and not in random tables? (agy-002, M197.)
+3. *What counts as a no is then written down and sealed.*
+4. **Then the author is asked. Nobody looks before.**
+
+## What stands against it
+
+1. That both keepers hold at once is put together from two rows; on waves nobody has made it.
+2. It speaks of histories that read the same backwards. *They are chosen, and for the masses' sake.*
+3. Somebody who knows the books will say that such a sentence is easy to test. *That is why it comes first.*
+
+## Not claimed
+
+That any of it is true. How any of it comes out.

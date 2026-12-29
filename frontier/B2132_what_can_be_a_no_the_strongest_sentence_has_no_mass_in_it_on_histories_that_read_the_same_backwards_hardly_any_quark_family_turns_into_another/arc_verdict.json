@@ -1,0 +1,46 @@
+{
+ "id": "B2132",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2118",
+  "B2126"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm3: by the law that was to be asked about hardly any quark family turns into another on histories that are their own reverse (row 2602)",
+  "sm2: the page of all sentences that can be a no (row 2601)",
+  "agy-002: one family alone there, and all three apart on histories done several times over (row 2604)",
+  "the SM seat: the lightest pair has one source (row 2603)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument, frame E: evenly curved closed odd histories that are their own reverse, the label a direction, the law of P-979",
+  "object": "how much of one family is in another, for the quark kinds",
+  "reach": "class",
+  "hypotheses": "the reversal keeps the sign; the charge of the law is kept but for a small number; one five on the step gives mass; what is there at once is the heavier for both kinds; terms at the special points small"
+ },
+ "claim_one_line": "WHAT CAN BE A NO (data-free; every seat knows the books and says no more): on evenly curved closed odd histories that are their own reverse, with a sign that the reversal keeps, and by the law in which the light ones are light, the reversal sets the lone family apart in every table and the charge of the law the heavy one, so that without a little count no quark family turns into another at all, and with it the heaviest and the second by about as much as the lightest is lighter than the heaviest and the third not at all, a yes or a no with no strength, size, name of a history or mass in it, on which the plain theory says nothing (sm3's; its tables made again by main); the sentences on the masses come after, since they need five choices, three smallnesses and a name; and on one leg of the exchange that makes the middle pair the ways round without the sign bring 12/5 to d and 18/5 to e and those with it 2/5 and minus 12/5; laid beside nothing, and 0 of 19.",
+ "weave_or_thread": "weave (no history picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that no quark family turns into another without a little count",
+   "scope": "own reverses with a kept sign, the law of P-979, one five on the step, nothing that adds at the special points",
+   "by": "section 1: the reversal and the charge, each in every table",
+   "for": "this object"
+  },
+  {
+   "label": "OTHER",
+   "of": "which sentences are ours and what each rests on",
+   "scope": "the pages as they stand on this day",
+   "by": "sections 2 and 3",
+   "why": "a list by three hands"
+  }
+ ]
+}

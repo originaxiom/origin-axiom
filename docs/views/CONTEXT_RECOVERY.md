@@ -113,8 +113,8 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1828 |
-| … PROVED | 1358 |
+| arcs with a verdict file | 1829 |
+| … PROVED | 1359 |
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
@@ -124,13 +124,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 666 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2600 |
+| harvest rows (the last number) | 2604 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2132 | PROVED | “WHAT CAN BE A NO (data-free; every seat knows the books and says no more): on evenly curved closed odd histories that are their own reverse, with a sign that the reversal keeps, and by the law in which the light ones ar…” |
 | B2131 | PROVED | “THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been…” |
 | B2130 | PROVED | “AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS, TRIED ON EVERY LINE OF THE ARGUMENT, AND BROKEN WITHIN HOURS (data-free; the sentence was the web seat's, the reading main's; attacked by sm3, M103,…” |
 | B2129 | PROVED | “EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one h…” |
@@ -142,7 +143,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2123 | PROVED | “WHICH LETTER COMES NEXT: IF THE RECORDS ARE TO SAY BY THEMSELVES HOW LIKELY THEIR HISTORY WAS, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): if how likely a stretch of history was ca…” |
 | B2122 | PROVED | “WITH PHASES FREE ONE LOOP HAS NO FLOOR AMONG HISTORIES, WITH THE ARGUMENT'S SIGN ON TWO LETTERS IT HAS ONE, AND THE CURVING OF SPACE COUNTS BEFORE EITHER (data-free; no history picked): the more often a closed curved hi…” |
 | B2121 | PROVED | “HOW TWO STAND TO EACH OTHER WHO HAVE NOT DONE THE SAME IS HALF THE TRACE OF UNDO THE ONE, THEN DO THE OTHER (textbook, the theorem too; the use is the web seat's; data-free): at the common point its square is the chance…” |
-| B2120 | PROVED | “TWO IS MORE EVENLY SHARED BY TWO THAN BY ONE (data-free; sm3's; no history picked): a closed curved history keeps as many phases on its records as its trace, and if the five letters may carry any of them, three letters…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)”
 - “S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)”
 - “S313g A LAW TO ASK ABOUT, A FRONT THAT ENDED, AND TEN NEGATIVES READ (B2126, B2130; P-952, P-977, P-979, P-982, P-984, P-986, P-987, P-988) (2026-12-29)”
 - “S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313d, LAST PART: TWO ATTACKS ON ONE EVENING (B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
 - “S313d THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (B2131; B2086, B2113, B2122, B2129; P-978, P-985, P-986) (2026-12-29)”
 - “S313d, FIRST PART: THE LAST OF THE STALE VERDICTS, AND REVIEW 103 IN THE TOOLS (P-334; M213) (2026-12-29)”
-- “S313b THE BLIND COUNT, AND ONE SENTENCE UNDER SEVERAL LINES (B2087, B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-29, S313h).** **On front 1 a thing between two seats is settled by three, each alone:** a weight of matter at the special points multiplies and harms little (rows 2596, 2597, 2599); *for a named history all that is known to blur the sentence has a formula.* **A history that grows is no way out** (the web seat, A190, row 2598): with families on it the directions are told apart, or no family stands. *So there are two worlds:* all directions alike, and the flat history; or one and two, and a curved one that stands still for no reason that we know. The builder's notes on seven old negatives are in (row 2600). Waited for: sm3 (M107), agy-002 (M195), sm2 (M87). 0 of 19.”
+“LATEST (2026-12-29, S313i).** **The front has turned** (B2132): the three weights that were to be asked about need five choices, three smallnesses and a name (sm3, M107, row 2602; sm2's page, row 2601), *and the same law on the same histories has a sentence with no mass and no number in it:* where a history reads the same backwards hardly any quark family turns into another. The plain theory says nothing there. *Its tables were made again by main; agy-002 had half of it blind* (row 2604). **Before the author is asked:** how much can blur it (the SM seat, M166), and an attack on waves (agy-002, M197). *Nobody says how it comes out.* **At the author's word every seat is asked three things fir…”
 
 ## Completeness (nothing skipped silently)
 

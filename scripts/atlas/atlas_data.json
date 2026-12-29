@@ -20861,7 +20861,7 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 33,
+   "obstacle_conf": 34,
    "status": "banked",
    "domain": "physics"
   },
@@ -20950,6 +20950,15 @@
    "obstacle": "numerology",
    "obstacle_conf": 3,
    "status": "banked",
+   "domain": "dynamics"
+  },
+  "B2132": {
+   "slug": "what can be a no the strongest sentence has no mass in it on histories that read the same backwards hardly any quark family turns into another",
+   "motifs": [],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 9,
+   "status": "dead",
    "domain": "dynamics"
   },
   "B213": {

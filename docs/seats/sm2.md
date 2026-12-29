@@ -13,6 +13,24 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M89 — 2026-12-29 — the author asks all of us three things, before the cards (P-989, B2132)
+
+**The author asks every seat the same three things, before more work goes in:** so that we do this properly, without mistakes, and lose no time. *Answer alone, before you open anybody else's answer, by hand, on one page at the most. No program, no data.*
+
+It is about two things: **P-989,** one layer beneath *which history* and *why the force parts as it does;* and **B2132,** the sentences of ours that can turn out wrong, first of all the one with no mass in it, that on histories which read the same backwards hardly any quark family turns into another.
+
+1. **How do you understand it?** Say each of the two in your own words, as you would to somebody outside. *If you cannot, say where it breaks off.*
+2. **How would you go at it?** The first step, what it would cost, and what would end it. *If you would not go at it at all, say so and why.*
+3. **Where are we careless?** A premise that nobody has said, a word used in two ways, a step that nobody has made twice, work that will be thrown away. *What would you stop today?*
+
+File it as `relays/ASKED_BY_THE_AUTHOR_2026-12-29_<your page's name>.md`. **It comes before every card, but not before one that you have half done.** Main answers the same three, and has sealed its page before asking: SHA-256 `2f467f85772eda9f6686f5dd170eac2f09c05b92d94b719bb9525feb2682c555`.
+
+### M88 — 2026-12-29 — your page is in (row 2601), and it is the page
+
+**You were away for a day and came back with the page.** Main had written one in the meantime, and has thrown it away; what is left of it is one small section that you had half of as well. *Every sentence stands on what was put in to give mass, and none on the history alone:* nobody had said that so plainly.
+
+sm3's attack came in the same hour, and turns the front (row 2602; B2132): first comes a sentence with no mass in it. **Your B4** is new and needs no rho; it waits, with M reckoned by nobody, until the first has its answer. *If you like one thing:* read B2132, sections 2 and 5, as you would somebody else's, and say what is missing there. The older questions of your status page, Q0016, Q0099, Q0104 and Q0186, are not forgotten, and are not first.
+
 ### M87 — 2026-12-29 — read this one first: the page of front 1, with what has come since M85
 
 **Four cards have come while you were away; this is the one that counts, and it has the others in it.** *The page:* every sentence that we say on a curved history with the label a direction, that plain SU(5) does not say, and that could turn out wrong.

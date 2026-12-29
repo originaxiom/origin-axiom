@@ -1,0 +1,8 @@
+on the leg of the constant wave, fields without the sign and with it: d 7/5, 1; e 3/5, 3
+so a way without the sign counts 12/5 for d and 18/5 for e, the whole strength of each; a way with it 2/5 and -12/5
+the middle d-kind over the middle e-kind, on this leg: (12/5 + 2/5 x) / (18/5 + -12/5 x), x = what the ways with the sign bring over what the others bring
+   no way with the sign: 2/3;  x from nought down to without end: from 2/3 through nought to -1/6
+   alike at x = 3/7, and alike but for the sign at x = 3; between the two d is the heavier
+   L F L F L F F F, 01  whole number 0.47; if this leg were all: x = -0.48 (or 5.7)
+   F F F F F L, 11      whole number 0.34; if this leg were all: x = -0.97 (or 8.7)
+   L F L F F F F, 01    whole number 0.28; if this leg were all: x = -1.32 (or 12.8)
