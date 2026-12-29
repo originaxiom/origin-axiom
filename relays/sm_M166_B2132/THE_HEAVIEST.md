@@ -14,7 +14,7 @@
 | L L F L F F F F, 01 | **0.15** (0.14 to 0.40) | 0.16 |
 | L F L F F F F, 11 | open: its corner is next to nothing | open |
 
-**So on the four the heaviest turns by less than the lightest is lighter,** and not by two or three times as much, as main's random tables have it. *Drawn at random R is 1.7 in the middle and above 20 in one draw of twenty; all four below 0.6 by luck once in 2,500.* **The reason, by hand:** the bending that the row picks out is the one nearest to the closed step taken twice, and the step crossed with itself is nothing. So C p is only what is left over. *It says small and not how small, and it holds for every history.*
+**So on the four the heaviest turns by less than the lightest is lighter,** and not by two or three times as much, as main's random tables have it. *Drawn at random R is 1.7 in the middle and above 20 in one draw of twenty; all four below 0.6 by luck once in 2,500.* **The reason, by hand:** the bending that the row picks out is the one nearest to the closed step taken twice, and the step crossed with itself is nothing. So C p is only what is left over. *Tried on the waves* (`why_below_one.py`): that bending is 0.45, 0.29, 0.58 and 0.76 of the step taken twice on the four; the crossing is nothing at every place, to 1e-14; and C p comes out of the rest alone, to the digit. *Where the part is largest R is smallest. The reason holds for every history; how large the part is, it does not say.*
 
 ## What breaks it, one line for each
 
