@@ -2,7 +2,7 @@
 """M82: the pieces of the corner by closed ways, as in ROAD.md. python3 corner.py [places] [seed] [reach of the list]"""
 import sys, ctypes, os, subprocess, tempfile, time; from kern import *; from ground import *
 LET = {"d": {"a": (1.3, .5), "C": (2.1, 1.5), "z": (.8, 1.), "y": (-.1, -.5)}, "e": {"a": (.3, 1.5), "C": (.9, 1.5), "z": (.6, 0.), "y": (-.3, -1.5)}}
-TS = np.array([.02, .035, .06, .1, .15, .22, .3, .45, .6, .9]); SX, SW = np.polynomial.legendre.leggauss(6); SX, SW = (SX + 1) / 2, SW / 2; DR = .004; NR = 1900; RT = np.maximum(np.arange(NR) * DR, 1e-4)
+LONG = os.environ.get("TIMES") == "long"; TS = np.array([.3, .45, .6, .9, 1.2, 1.6]) if LONG else np.array([.02, .035, .06, .1, .15, .22, .3, .45, .6, .9]); PART = os.environ.get("PART", "both"); SX, SW = np.polynomial.legendre.leggauss(6); SX, SW = (SX + 1) / 2, SW / 2; DR = .004; NR = 1900; RT = np.maximum(np.arange(NR) * DR, 1e-4)
 def lib():
     so = os.path.join(tempfile.mkdtemp(), "s.so"); subprocess.run(["gcc", "-O3", "-march=native", "-fopenmp", "-shared", "-fPIC", "-o", so, os.path.join(os.path.dirname(os.path.abspath(__file__)), "sum.c"), "-lm"], check=True); return ctypes.CDLL(so)
 grad = lambda u: np.gradient(u, RT, edge_order=2)
@@ -43,14 +43,14 @@ def run(n, seed, L, chi, big, bchi, N, C, S, reach=7.5):
         res[:, t] *= wg[:, None, None, None]
     return res * (len(SX) * SW[si])[:, None, None, None, None] * VOL
 BETA = np.sqrt(np.einsum("pab,bai,pcd,dci->", S5, WSS.conj(), S5, WSS).real / 5); VOL = 10.392 / 2   # that of N folded by T
-_f = "/tmp/claude-0/s/976328245882/scratchpad/tables2.npz"
+_f = "/tmp/claude-0/s/976328245882/scratchpad/tables2%s.npz" % ("_long" if LONG else "")
 if not os.path.exists(_f): np.savez(_f, F=np.array([force_table(s * T) for T in TS for s in SX]), M=np.array([matter_table((1 - s) * T) for T in TS for s in SX]), V=np.array([F(1, RT, (1 - s) * T) * np.exp(2 * (1 - s) * T) for T in TS for s in SX]), P=np.array([force_table(T) for T in TS]))
 _t = np.load(_f); FORCE, MATTER, VEC, POINT = _t["F"], _t["M"], _t["V"], _t["P"]
 def ready(rad, S_="/tmp/claude-0/s/976328245882/scratchpad/"):  # the ground, kept on disk
     f1, f2 = S_ + "ground20.npz", S_ + "list_%.1f.npz" % rad
     if not os.path.exists(f1): rng = np.random.default_rng(77); L, chi, T = build(4.2, (0, 0, 0), 1.2); N, C, p = waves_ready(L, chi, T, rng); np.savez(f1, L=L, chi=chi, T=T, N=N, C0=C[0], C1=C[1], C2=C[2], p=p)
     if not os.path.exists(f2): big, bchi, _ = build(rad, (0, 0, 0), .4); np.savez(f2, big=big, bchi=bchi)
-    a, b = np.load(f1), np.load(f2); g, c = b["big"], b["bchi"]; g = np.concatenate([g, g @ a["T"]]); c = np.concatenate([c, c]); return a["L"], a["chi"], a["T"], a["N"], [a["C0"], a["C1"], a["C2"]], a["p"], g, c      # the ways g, and the turned ways g T
+    a, b = np.load(f1), np.load(f2); g, c = b["big"], b["bchi"]; one = np.eye(4)[None]; h = g @ a["T"]; g, c = {"both": (np.concatenate([g, h]), np.concatenate([c, c])), "plain": (g, c), "turned": (np.concatenate([one, h]), np.concatenate([[1.], c]))}[PART]; return a["L"], a["chi"], a["T"], a["N"], [a["C0"], a["C1"], a["C2"]], a["p"], g, c      # the ways g, and the turned ways g T
 FAR = [0.]
 def leg_phi(n, seed, L, chi, big, bchi, N, C, S, reach=7.5, tmax=2.5):
     """the last piece: i beta V mean of chi_T(x) u(x), - lap u = b'.(D f); u by places drawn from the heat kernel at eight times"""
@@ -65,5 +65,5 @@ if __name__ == "__main__":
     n = int(sys.argv[1]); seed = int(sys.argv[2]); rad = float(sys.argv[3]); L, chi, T, N, C, p, big, bchi = ready(rad); S = lib(); P = BETA * np.sqrt(p @ p); t0 = time.time(); acc = []; m = 1000
     for i in range(n // m):
         R = run(m, seed * 1000 + i, L, chi, big, bchi, N, C, S); Q = leg_phi(m, seed * 1000 + i, L, chi, big, bchi, N, C, S); acc.append(np.concatenate([R, Q[:, :, :, None]], 3).mean(0) / P)
-        np.save("/tmp/claude-0/s/976328245882/scratchpad/blocks_%d_%.1f.npy" % (seed, rad), np.array(acc))
+        np.save("/tmp/claude-0/s/976328245882/scratchpad/blocks_%s%s_%d_%.1f.npy" % (PART, "_long" if LONG else "", seed, rad), np.array(acc))
     acc = np.array(acc); print("places %d, list %.1f (%d) [%.0fs]; greatest real part %.0e; farthest place of the walks %.2f" % (len(acc) * m, rad, len(big), time.time() - t0, abs(acc.mean(0).real).max(), FAR[0]))
