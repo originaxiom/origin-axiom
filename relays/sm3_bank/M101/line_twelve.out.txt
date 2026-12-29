@@ -1,0 +1,64 @@
+1. five letters, even products, all k and all signs (none, two, four)
+   pass: [(0, (1, 1, 1)), (0, (1, -1, -1)), (0, (-1, 1, 1)), (0, (-1, -1, -1)), (5, (1, 1, 1)), (5, (1, -1, -1)), (5, (-1, 1, 1)), (5, (-1, -1, -1))]
+ok    only none or all five letters pass
+ok    of two and of four the signs are alike
+ok    the sign of the neutral one is free: 8 of 48 (4 of 24)
+   if the force counted the letters: [(0, (1, 1, 1)), (0, (-1, -1, -1)), (5, (1, 1, 1)), (5, (-1, -1, -1))]
+ok    then the neutral one is heard: 4 of 48 (2 of 24)
+2. what forms living in all dimensions can take away
+ok    k=1 signs (1, 1, 1): u P2 not enough
+ok    k=1 signs (1, 1, 1): u P2 and C3 not enough
+   k=1 signs (1, 1, 1): first power -8 u; third = (u P2, C3, u^3) x [(-6, 0, 4)]
+ok    k=1 signs (1, 1, 1): all goes but a cube of u
+ok    k=1 signs (1, 1, -1): u P2 not enough
+ok    k=1 signs (1, 1, -1): u P2 and C3 not enough
+   k=1 signs (1, 1, -1): first power -4 u; third = (u P2, C3, u^3) x [(-6, -2, 8)]
+ok    k=1 signs (1, 1, -1): all goes but a cube of u
+ok    k=2 signs (1, 1, 1): u P2 not enough
+ok    k=2 signs (1, 1, 1): u P2 and C3 not enough
+   k=2 signs (1, 1, 1): the three alike among themselves: -4 times one triplet
+ok    k=2 signs (1, 1, 1): the cube of the three alike is left
+ok    k=2 signs (1, 1, -1): u P2 not enough
+ok    k=2 signs (1, 1, -1): u P2 and C3 not enough
+   k=2 signs (1, 1, -1): the three alike among themselves: -2 times one triplet
+ok    k=2 signs (1, 1, -1): the cube of the three alike is left
+ok    k=3 signs (1, 1, 1): u P2 not enough
+ok    k=3 signs (1, 1, 1): u P2 and C3 not enough
+   k=3 signs (1, 1, 1): the three alike among themselves: -4 times one triplet
+ok    k=3 signs (1, 1, 1): the cube of the three alike is left
+ok    k=3 signs (1, 1, -1): u P2 not enough
+ok    k=3 signs (1, 1, -1): u P2 and C3 not enough
+   k=3 signs (1, 1, -1): the three alike among themselves: -2 times one triplet
+ok    k=3 signs (1, 1, -1): the cube of the three alike is left
+ok    k=4 signs (1, 1, 1): u P2 not enough
+ok    k=4 signs (1, 1, 1): u P2 and C3 not enough
+   k=4 signs (1, 1, 1): first power 8 u; third = (u P2, C3, u^3) x [(6, 0, -4)]
+ok    k=4 signs (1, 1, 1): all goes but a cube of u
+ok    k=4 signs (1, 1, -1): u P2 not enough
+ok    k=4 signs (1, 1, -1): u P2 and C3 not enough
+   k=4 signs (1, 1, -1): first power 4 u; third = (u P2, C3, u^3) x [(6, -2, -8)]
+ok    k=4 signs (1, 1, -1): all goes but a cube of u
+3. all thirty-two products, the field its own opposite
+   k=0: sums vanish True, a hand False
+ok    k=0: sums vanish and there is no hand
+   k=1: sums vanish False, a hand True
+ok    k=1: a hand, and the sums vanish only for five
+   k=2: sums vanish True, a hand False
+ok    k=2: sums vanish and there is no hand
+   k=3: sums vanish False, a hand True
+ok    k=3: a hand, and the sums vanish only for five
+   k=4: sums vanish True, a hand False
+ok    k=4: sums vanish and there is no hand
+   k=5: sums vanish True, a hand True
+ok    k=5: a hand, and the sums vanish only for five
+4. each letter into its own opposite: the force left is the turnings of five
+ok    sums vanish for each multiplet, and every charge has its opposite: no hand
+5. two letters as i and j: the turn takes none at one point, both at the other
+   k=0: vanish True
+ok    k=0 there vanishes
+   k=2: vanish False
+ok    k=2 there does not vanish
+6. seven letters, even products, four dimensions, one sign
+   pass: [0, 2, 5, 7]
+ok    two or five of seven pass as well
+all as said
