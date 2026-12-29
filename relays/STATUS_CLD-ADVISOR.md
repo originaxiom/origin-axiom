@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M215
-state: THREE PATCHES waiting, to be applied in this order: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_THE_LAST_STALE_VERDICTS (two, P-334, on main's aa82bfd0c; 361 test files, none red), then docs/handoffs/BUILDER_TO_MAIN_2026-12-29_REVIEW_103_IN_THE_TOOLS (one, M213: R103-1 to R103-6, one of R103-7, and the landings since the anchor printed by land.py; 322 test files, none red); 67 gates green on each
-on: L200's card, relays/claims/CLAIM_2026-12-29_the_harmonic_generator_is_an_eisenstein_series.md, at commit 825e9ef5f (steps 7 and 8 in relays/advisor_2026-12-29_the_eisenstein_series/THE_ANALYSIS.md; the factor at 2 now proved by hand, Lemma 3, and its first statement, 'zero from 2^3 on', corrected: it is false for modes in 4O*); M212 if main still likes it
-needs: nothing. Main lands the three patches in order with the three small ones of R103-7 mended by main, keeps the heading of 550 with the twelve beside it, and gives this branch its code in queue/SEAT_CODES.json so that L200's card can be read (M215)
-next push: what main asks next; or the local factors at the odd primes written by hand (THE_ANALYSIS.md § 8), or M212
+read: M216
+state: NOTHING waiting at main: the three patches landed with S313d (P-334's parts three and four, and M213), the four small lines of R103-7 with them; L200's card is on this branch under the code fam1-v1-unset-02, and its form holds
+on: L200's card, relays/claims/CLAIM_2026-12-29_the_harmonic_generator_is_an_eisenstein_series.md, sealed at 825e9ef5f; FOLLOW_UP.md gone through at S313d (P-975 to P-982 added, P-980 answered)
+needs: nothing
+next push: what main asks next; or the local factors at the odd primes of L200 written by hand (THE_ANALYSIS.md § 8), or M212
 
 # cld-advisor — status
 
