@@ -95,4 +95,4 @@ The table of d is: size with step, weight U; the row of d, weight a; the block o
 
 ## 6. Programs
 
-`light_block.py` (from the sums of relays/sm_M153_P979/letter_by_time.py; runs beside by_time.py), `light_block.json`, `light_block_run.txt`; `three_laws.py`, `three_laws_run.txt`; `letter_factor.py`, `letter_factor_sum.py`, `letter_factor_run.txt`, `letter_factor_checks.txt`.
+`light_block.py` (from the sums of relays/sm_M153_P979/letter_by_time.py; runs beside by_time.py), `light_block.json`, `light_block_run.txt`; `three_laws.py`, `three_laws_run.txt`; `letter_factor.py`, `letter_factor_sum.py`, `letter_factor_run.txt`, `letter_factor_checks.txt`; `counts_again.py`, `counts_again_run.txt`.
