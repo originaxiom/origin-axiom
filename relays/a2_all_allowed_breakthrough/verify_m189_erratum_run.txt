@@ -1,0 +1,34 @@
+==========================================================================================
+CHECK 1: UNITARY REPRESENTATIONS OF PGL_2(Z) (INNER MIRROR J = b) ACROSS DIMS 4..10
+==========================================================================================
+  dim= 4: max |chi(w)-chi(rev(w))| = 6.1455e-16 (shape=(0, 0, 2, 1, 1), mir_err=0.0e+00, rev=conj(mir) err=6.4e-16)
+  dim= 5: max |chi(w)-chi(rev(w))| = 1.1287e-15 (shape=(1, 2, 1, 1, 2), mir_err=0.0e+00, rev=conj(mir) err=1.1e-15)
+  dim= 6: max |chi(w)-chi(rev(w))| = 1.6829e-15 (shape=(1, 1, 2, 1, 2), mir_err=0.0e+00, rev=conj(mir) err=3.9e-16)
+  dim= 7: max |chi(w)-chi(rev(w))| = 3.7250e-15 (shape=(2, 1, 2, 1, 2), mir_err=0.0e+00, rev=conj(mir) err=4.6e-16)
+  dim= 8: max |chi(w)-chi(rev(w))| = 1.6164e+00 (shape=(1, 1, 3, 2, 2), mir_err=0.0e+00, rev=conj(mir) err=2.2e-16)
+  dim= 9: max |chi(w)-chi(rev(w))| = 2.3170e+00 (shape=(1, 2, 3, 2, 3), mir_err=0.0e+00, rev=conj(mir) err=6.0e-16)
+  dim=10: max |chi(w)-chi(rev(w))| = 5.5847e+00 (shape=(3, 1, 3, 2, 2), mir_err=0.0e+00, rev=conj(mir) err=9.2e-16)
+
+  [dim=8 PGL_2(Z) Crowd Sum Check Across ALL 224 Primitive Orbits (len 2..10)]:
+    Max individual |Im(chi(w))| on chiral words:        1.334948 (NONZERO!)
+    Length-only sum max |Im(Z_len(r))|:                 2.33e-16 (EXACT ZERO!)
+    Reversal-odd paired sum max |Im(Z_rev_odd(r))|:     0.019588 (NONZERO!)
+
+==========================================================================================
+CHECK 2: EXPLICIT FINITE QUOTIENT OF PGL_2(Z) ON 13 POINTS (A_13, INNER EVEN MIRROR b)
+==========================================================================================
+  Explicit even permutations in A_13:
+    a = (9, 10, 8, 6, 7, 12, 3, 4, 2, 0, 1, 11, 5)
+    b = (1, 0, 2, 4, 3, 5, 7, 6, 8, 10, 9, 11, 12)  (INNER mirror exchange in A_13: b L b = R, parity=EVEN)
+    c = (0, 2, 1, 3, 5, 4, 6, 8, 7, 9, 11, 10, 12)
+    S = ab (order 2), U = bc (order 3), <S,U> transitive on prime 13 pts => PRIMITIVE!
+    Jordan's Theorem witness: pure 3-cycle (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3) inside <S, U> => <S, U> == ALL OF A_13!
+  Witness word w = 'LLLRLRR':
+    cycles(M(w)) = (1, 3, 9) (distinct odd parts 1, 3, 9; reversal parity = (0+1+4) = 5 ODD!)
+    Because b in A_13 is INNER: M(w) and M(mirror(w)) = b M(w) b^-1 are CONJUGATE in A_13.
+    Because b*S in A_13 is EVEN: M(rev(w)) = (bS) M(w)^-1 (bS)^-1 is conjugate to M(w)^-1 in A_13,
+      which lies in the OPPOSITE split conjugacy class of (1,3,9) in A_13!
+    Exact Frobenius split-character values on A_13 complex irreps for partition (5,4,2,1,1) [hooks 9,3,1]:
+      chi(w) = chi(mirror(w)) = (1 +/- i*sqrt(27))/2,  chi(rev(w)) = (1 -/+ i*sqrt(27))/2 = conj(chi(w))!
+      |chi(w) - chi(rev(w))| = 3*sqrt(3) = 5.196152 != 0  (while S^2 = U^3 = id EXACTLY!)
+  >>> MENDED THEOREM 3.1 VERIFIED ON BOTH CONTINUOUS PGL_2(Z) (dim 8) AND FINITE A_13 (13 pts)!
