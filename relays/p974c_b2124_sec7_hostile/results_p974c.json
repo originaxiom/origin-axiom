@@ -1,0 +1,1304 @@
+{
+  "campaign": "P-974c",
+  "target": "origin/main:B2124 Section 7 (what_two_records_make.py, row 2506)",
+  "part_1_representations": {
+    "composites_S3_x_Z2": {
+      "Lambda0_no_area": {
+        "dim": 1,
+        "dim_1d_sectors": 1,
+        "dim_v2_sectors": 0,
+        "v2_fraction": 0.0,
+        "mults": {
+          "(+,+)": 1,
+          "(+,-)": 0,
+          "(-,+)": 0,
+          "(-,-)": 0,
+          "(V2,+)": 0,
+          "(V2,-)": 0
+        }
+      },
+      "Lambda0_with_area": {
+        "dim": 1,
+        "dim_1d_sectors": 1,
+        "dim_v2_sectors": 0,
+        "v2_fraction": 0.0,
+        "mults": {
+          "(+,+)": 0,
+          "(+,-)": 1,
+          "(-,+)": 0,
+          "(-,-)": 0,
+          "(V2,+)": 0,
+          "(V2,-)": 0
+        }
+      },
+      "Lambda1_no_area": {
+        "dim": 3,
+        "dim_1d_sectors": 1,
+        "dim_v2_sectors": 2,
+        "v2_fraction": 0.6666666666666666,
+        "mults": {
+          "(+,+)": 1,
+          "(+,-)": 0,
+          "(-,+)": 0,
+          "(-,-)": 0,
+          "(V2,+)": 1,
+          "(V2,-)": 0
+        }
+      },
+      "Lambda1_with_area": {
+        "dim": 3,
+        "dim_1d_sectors": 1,
+        "dim_v2_sectors": 2,
+        "v2_fraction": 0.6666666666666666,
+        "mults": {
+          "(+,+)": 0,
+          "(+,-)": 1,
+          "(-,+)": 0,
+          "(-,-)": 0,
+          "(V2,+)": 0,
+          "(V2,-)": 1
+        }
+      },
+      "Lambda2_no_area": {
+        "dim": 3,
+        "dim_1d_sectors": 1,
+        "dim_v2_sectors": 2,
+        "v2_fraction": 0.6666666666666666,
+        "mults": {
+          "(+,+)": 0,
+          "(+,-)": 0,
+          "(-,+)": 0,
+          "(-,-)": 1,
+          "(V2,+)": 1,
+          "(V2,-)": 0
+        }
+      },
+      "Lambda2_with_area": {
+        "dim": 3,
+        "dim_1d_sectors": 1,
+        "dim_v2_sectors": 2,
+        "v2_fraction": 0.6666666666666666,
+        "mults": {
+          "(+,+)": 0,
+          "(+,-)": 0,
+          "(-,+)": 1,
+          "(-,-)": 0,
+          "(V2,+)": 0,
+          "(V2,-)": 1
+        }
+      },
+      "Lambda3_no_area": {
+        "dim": 1,
+        "dim_1d_sectors": 1,
+        "dim_v2_sectors": 0,
+        "v2_fraction": 0.0,
+        "mults": {
+          "(+,+)": 0,
+          "(+,-)": 0,
+          "(-,+)": 0,
+          "(-,-)": 1,
+          "(V2,+)": 0,
+          "(V2,-)": 0
+        }
+      },
+      "Lambda3_with_area": {
+        "dim": 1,
+        "dim_1d_sectors": 1,
+        "dim_v2_sectors": 0,
+        "v2_fraction": 0.0,
+        "mults": {
+          "(+,+)": 0,
+          "(+,-)": 0,
+          "(-,+)": 1,
+          "(-,-)": 0,
+          "(V2,+)": 0,
+          "(V2,-)": 0
+        }
+      },
+      "Sym2_no_area": {
+        "dim": 6,
+        "dim_1d_sectors": 2,
+        "dim_v2_sectors": 4,
+        "v2_fraction": 0.6666666666666666,
+        "mults": {
+          "(+,+)": 2,
+          "(+,-)": 0,
+          "(-,+)": 0,
+          "(-,-)": 0,
+          "(V2,+)": 2,
+          "(V2,-)": 0
+        }
+      },
+      "Sym2_with_area": {
+        "dim": 6,
+        "dim_1d_sectors": 2,
+        "dim_v2_sectors": 4,
+        "v2_fraction": 0.6666666666666666,
+        "mults": {
+          "(+,+)": 0,
+          "(+,-)": 2,
+          "(-,+)": 0,
+          "(-,-)": 0,
+          "(V2,+)": 0,
+          "(V2,-)": 2
+        }
+      },
+      "Sym3_no_area": {
+        "dim": 10,
+        "dim_1d_sectors": 4,
+        "dim_v2_sectors": 6,
+        "v2_fraction": 0.6,
+        "mults": {
+          "(+,+)": 3,
+          "(+,-)": 0,
+          "(-,+)": 0,
+          "(-,-)": 1,
+          "(V2,+)": 3,
+          "(V2,-)": 0
+        }
+      },
+      "Sym3_with_area": {
+        "dim": 10,
+        "dim_1d_sectors": 4,
+        "dim_v2_sectors": 6,
+        "v2_fraction": 0.6,
+        "mults": {
+          "(+,+)": 0,
+          "(+,-)": 3,
+          "(-,+)": 1,
+          "(-,-)": 0,
+          "(V2,+)": 0,
+          "(V2,-)": 3
+        }
+      }
+    },
+    "sym_C2_audit_k0_to_10": [
+      {
+        "k": 0,
+        "dim": 1,
+        "T_nilpotency_index": 1,
+        "common_1d_eigenspaces": 1,
+        "minus_I_sign": 1
+      },
+      {
+        "k": 1,
+        "dim": 2,
+        "T_nilpotency_index": 2,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": -1
+      },
+      {
+        "k": 2,
+        "dim": 3,
+        "T_nilpotency_index": 3,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": 1
+      },
+      {
+        "k": 3,
+        "dim": 4,
+        "T_nilpotency_index": 4,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": -1
+      },
+      {
+        "k": 4,
+        "dim": 5,
+        "T_nilpotency_index": 5,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": 1
+      },
+      {
+        "k": 5,
+        "dim": 6,
+        "T_nilpotency_index": 6,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": -1
+      },
+      {
+        "k": 6,
+        "dim": 7,
+        "T_nilpotency_index": 7,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": 1
+      },
+      {
+        "k": 7,
+        "dim": 8,
+        "T_nilpotency_index": 8,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": -1
+      },
+      {
+        "k": 8,
+        "dim": 9,
+        "T_nilpotency_index": 9,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": 1
+      },
+      {
+        "k": 9,
+        "dim": 10,
+        "T_nilpotency_index": 10,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": -1
+      },
+      {
+        "k": 10,
+        "dim": 11,
+        "T_nilpotency_index": 11,
+        "common_1d_eigenspaces": 0,
+        "minus_I_sign": 1
+      }
+    ]
+  },
+  "part_2_raw_mayer_composites": {
+    "max_factorization_rel_err": 1.0742119815347026e-14,
+    "irrep_table": {
+      "s1_chance": {
+        "(+,+)": 3.525044396905425e-15,
+        "(+,-)": 1.4925766536345133,
+        "(-,+)": 1.1552486578840118,
+        "(-,-)": 0.7931805360558475,
+        "(V2,+)": 1.7053177069933083,
+        "(V2,-)": 0.7855691860628969
+      },
+      "riemann_half_1": {
+        "(+,+)": 1.200747722800931e-13,
+        "(+,-)": 1.6810026508178648,
+        "(-,+)": 2.740533832758612,
+        "(-,-)": 2.3910609864747654,
+        "(V2,+)": 1.0917434911625655e-12,
+        "(V2,-)": 1.6819217330915102
+      },
+      "riemann_half_2": {
+        "(+,+)": 4.030679616225086e-12,
+        "(+,-)": 2.0510577805578216,
+        "(-,+)": 2.1558790497834064,
+        "(-,-)": 5.490093234560022,
+        "(V2,+)": 5.2402454327048825e-11,
+        "(V2,-)": 7.731691529165547
+      },
+      "riemann_half_3": {
+        "(+,+)": 3.8301557777176323e-11,
+        "(+,-)": 1.977764634366886,
+        "(-,+)": 9.254382658196393,
+        "(-,-)": 2.953470143731127,
+        "(V2,+)": 1.0420221009435816e-09,
+        "(V2,-)": 8.206684679137188
+      },
+      "riemann_half_4": {
+        "(+,+)": 9.591961620421834e-10,
+        "(+,-)": 4.158010793502697,
+        "(-,+)": 6.4633768924607535,
+        "(-,-)": 9.72797012301741,
+        "(V2,+)": 6.382764812201369e-09,
+        "(V2,-)": 16.100871167348682
+      },
+      "riemann_half_5": {
+        "(+,+)": 3.4301105239209123e-09,
+        "(+,-)": 1.054318150100878,
+        "(-,+)": 5.578914507890448,
+        "(-,-)": 9.881568957258517,
+        "(V2,+)": 1.883033387764999e-08,
+        "(V2,-)": 44.31107585963467
+      },
+      "tone_mp_3.7033": {
+        "(+,+)": 1.2180541121096677,
+        "(+,-)": 0.7583343766014907,
+        "(-,+)": 3.507333267961315e-14,
+        "(-,-)": 1.6507233380486694,
+        "(V2,+)": 0.746674672605008,
+        "(V2,-)": 1.7754680693770781
+      },
+      "tone_mm_5.8794": {
+        "(+,+)": 0.9581111907469537,
+        "(+,-)": 1.2373820255890708,
+        "(-,+)": 2.0498382534381885,
+        "(-,-)": 0.0001277701752104173,
+        "(V2,+)": 1.9015730396441222,
+        "(V2,-)": 1.0625231479314863
+      },
+      "tone_pm_9.5337": {
+        "(+,+)": 1.810765996680498,
+        "(+,-)": 6.902463577349023e-13,
+        "(-,+)": 1.283736723933743,
+        "(-,-)": 1.4626610858204188,
+        "(V2,+)": 1.2722914710827185,
+        "(V2,-)": 4.617304776787555e-12
+      },
+      "tone_pm_12.1730": {
+        "(+,+)": 0.9162498701867133,
+        "(+,-)": 9.713837885073717e-13,
+        "(-,+)": 1.5712648338452568,
+        "(-,-)": 1.8816843708221338,
+        "(V2,+)": 0.41462340401533093,
+        "(V2,-)": 1.5304737935457682e-12
+      },
+      "tone_pp_13.7798": {
+        "(+,+)": 5.646857559075459e-13,
+        "(+,-)": 2.1904844428565697,
+        "(-,+)": 2.1300230894147876,
+        "(-,-)": 2.212614583355532,
+        "(V2,+)": 4.2307804586533134e-12,
+        "(V2,-)": 2.0502862625912823
+      }
+    },
+    "composite_eval": {
+      "Lambda0_no_area": {
+        "s1_chance": {
+          "abs_det_raw": 3.525044396905425e-15,
+          "abs_det_prod": 3.525044396905425e-15,
+          "abs_diff": 0.0
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 1.200747722800931e-13,
+          "abs_det_prod": 1.200747722800931e-13,
+          "abs_diff": 0.0
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 4.030679616225086e-12,
+          "abs_det_prod": 4.030679616225086e-12,
+          "abs_diff": 0.0
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 3.8301557777176323e-11,
+          "abs_det_prod": 3.8301557777176323e-11,
+          "abs_diff": 0.0
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 9.591961620421834e-10,
+          "abs_det_prod": 9.591961620421834e-10,
+          "abs_diff": 0.0
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 3.4301105239209123e-09,
+          "abs_det_prod": 3.4301105239209123e-09,
+          "abs_diff": 0.0
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 1.2180541121096677,
+          "abs_det_prod": 1.2180541121096677,
+          "abs_diff": 0.0
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 0.9581111907469537,
+          "abs_det_prod": 0.9581111907469537,
+          "abs_diff": 0.0
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 1.810765996680498,
+          "abs_det_prod": 1.810765996680498,
+          "abs_diff": 0.0
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 0.9162498701867133,
+          "abs_det_prod": 0.9162498701867133,
+          "abs_diff": 0.0
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 5.646857559075459e-13,
+          "abs_det_prod": 5.646857559075459e-13,
+          "abs_diff": 0.0
+        }
+      },
+      "Lambda0_with_area": {
+        "s1_chance": {
+          "abs_det_raw": 1.4925766536345133,
+          "abs_det_prod": 1.4925766536345133,
+          "abs_diff": 0.0
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 1.6810026508178648,
+          "abs_det_prod": 1.6810026508178648,
+          "abs_diff": 0.0
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 2.0510577805578216,
+          "abs_det_prod": 2.0510577805578216,
+          "abs_diff": 0.0
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 1.977764634366886,
+          "abs_det_prod": 1.977764634366886,
+          "abs_diff": 0.0
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 4.158010793502697,
+          "abs_det_prod": 4.158010793502697,
+          "abs_diff": 0.0
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 1.054318150100878,
+          "abs_det_prod": 1.054318150100878,
+          "abs_diff": 0.0
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 0.7583343766014907,
+          "abs_det_prod": 0.7583343766014907,
+          "abs_diff": 0.0
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 1.2373820255890708,
+          "abs_det_prod": 1.2373820255890708,
+          "abs_diff": 0.0
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 6.902463577349023e-13,
+          "abs_det_prod": 6.902463577349023e-13,
+          "abs_diff": 0.0
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 9.713837885073717e-13,
+          "abs_det_prod": 9.713837885073717e-13,
+          "abs_diff": 0.0
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 2.1904844428565697,
+          "abs_det_prod": 2.1904844428565697,
+          "abs_diff": 0.0
+        }
+      },
+      "Lambda1_no_area": {
+        "s1_chance": {
+          "abs_det_raw": 5.975327373448607e-15,
+          "abs_det_prod": 6.011320627980369e-15,
+          "abs_diff": 3.5993254531762365e-17
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 1.3051200430244874e-25,
+          "abs_det_prod": 1.3109085108961888e-25,
+          "abs_diff": 6.683730503776049e-28
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 2.1110635980860982e-22,
+          "abs_det_prod": 2.1121750449620176e-22,
+          "abs_diff": 1.6908527163944307e-25
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 3.9912941506355453e-20,
+          "abs_det_prod": 3.9911069704385256e-20,
+          "abs_diff": 2.2787033153433022e-24
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 6.122323686459747e-18,
+          "abs_det_prod": 6.1223235110814514e-18,
+          "abs_diff": 2.509045195579654e-24
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 6.458982338693855e-17,
+          "abs_det_prod": 6.459012640267171e-17,
+          "abs_diff": 3.478524603519304e-22
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 0.9094901553746686,
+          "abs_det_prod": 0.9094901553746698,
+          "abs_diff": 1.6653345369377348e-15
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 1.821918409305734,
+          "abs_det_prod": 1.8219184093057341,
+          "abs_diff": 3.3306690738754696e-16
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 2.303822133703194,
+          "abs_det_prod": 2.3038221337031954,
+          "abs_diff": 1.7798229048217483e-15
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 0.3798986401054206,
+          "abs_det_prod": 0.3798986401054202,
+          "abs_diff": 4.965068306494546e-16
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 2.3893031435165938e-24,
+          "abs_det_prod": 2.38906146137352e-24,
+          "abs_diff": 1.1855698334392539e-27
+        }
+      },
+      "Lambda1_with_area": {
+        "s1_chance": {
+          "abs_det_raw": 1.1725222269321438,
+          "abs_det_prod": 1.1725222269321471,
+          "abs_diff": 3.3306690738754696e-15
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 2.8273148917949955,
+          "abs_det_prod": 2.827314891795006,
+          "abs_diff": 1.1166437517467072e-14
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 15.858146067768008,
+          "abs_det_prod": 15.858146067767994,
+          "abs_diff": 1.3148645529017556e-14
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 16.23089072379812,
+          "abs_det_prod": 16.23089072379809,
+          "abs_diff": 8.46525945664647e-14
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 66.9475960986325,
+          "abs_det_prod": 66.9475960986322,
+          "abs_diff": 3.1282042383907106e-13
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 46.717971529309814,
+          "abs_det_prod": 46.71797152930971,
+          "abs_diff": 1.156679772130055e-13
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 1.3463984715669193,
+          "abs_det_prod": 1.3463984715669188,
+          "abs_diff": 1.3668035872266427e-15
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 1.3147470450227416,
+          "abs_det_prod": 1.3147470450227388,
+          "abs_diff": 2.9310728916085627e-15
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 3.1874250814217677e-24,
+          "abs_det_prod": 3.187077804729576e-24,
+          "abs_diff": 3.576655312606109e-28
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 1.4860287115790502e-24,
+          "abs_det_prod": 1.4866774317857374e-24,
+          "abs_diff": 8.274255188643384e-28
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 4.49112016160875,
+          "abs_det_prod": 4.491120161608744,
+          "abs_diff": 6.169484474161015e-15
+        }
+      },
+      "Lambda2_no_area": {
+        "s1_chance": {
+          "abs_det_raw": 1.3526248129784781,
+          "abs_det_prod": 1.352624812978481,
+          "abs_diff": 2.886579864025407e-15
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 2.6105089127965327e-12,
+          "abs_det_prod": 2.610425268956568e-12,
+          "abs_diff": 3.833887405694906e-15
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 2.877289772758423e-10,
+          "abs_det_prod": 2.8769435997527133e-10,
+          "abs_diff": 3.476378128722963e-14
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 3.0774642340562686e-09,
+          "abs_det_prod": 3.0775811642448504e-09,
+          "abs_diff": 1.5727647119283358e-13
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 6.209122382140303e-08,
+          "abs_det_prod": 6.209134539534175e-08,
+          "abs_diff": 1.4016938837922135e-13
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 1.8607346862480073e-07,
+          "abs_det_prod": 1.8607324270019955e-07,
+          "abs_diff": 2.2606320576396692e-13
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 1.2325533079989355,
+          "abs_det_prod": 1.2325533079989361,
+          "abs_diff": 1.170021796579212e-15
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 0.0002429643204508043,
+          "abs_det_prod": 0.0002429643204507353,
+          "abs_diff": 6.938514349974262e-17
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 1.8609312245739014,
+          "abs_det_prod": 1.8609312245739067,
+          "abs_diff": 5.407210710868544e-15
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 0.7801903791127194,
+          "abs_det_prod": 0.7801903791127194,
+          "abs_diff": 1.0235750533041806e-15
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 9.360324009980944e-12,
+          "abs_det_prod": 9.36108654179193e-12,
+          "abs_diff": 1.9674517644200765e-15
+        }
+      },
+      "Lambda2_with_area": {
+        "s1_chance": {
+          "abs_det_raw": 0.9075277478741987,
+          "abs_det_prod": 0.9075277478741972,
+          "abs_diff": 1.4432899320127035e-15
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 4.609363413589281,
+          "abs_det_prod": 4.609363413589284,
+          "abs_diff": 3.1401849173675502e-15
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 16.668591787115872,
+          "abs_det_prod": 16.668591787115833,
+          "abs_diff": 5.4375092393193706e-14
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 75.94780037589338,
+          "abs_det_prod": 75.94780037589322,
+          "abs_diff": 1.56571521965676e-13
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 104.06599865152947,
+          "abs_det_prod": 104.06599865152907,
+          "abs_diff": 4.123597286862522e-13
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 247.20770397354946,
+          "abs_det_prod": 247.20770397355008,
+          "abs_diff": 6.445214052319311e-13
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 6.246277481363597e-14,
+          "abs_det_prod": 6.227158225929275e-14,
+          "abs_diff": 2.459067296747229e-16
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 2.178000593793525,
+          "abs_det_prod": 2.1780005937935236,
+          "abs_diff": 1.4895204919483639e-15
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 5.9277426246886075e-12,
+          "abs_det_prod": 5.927403707556878e-12,
+          "abs_diff": 5.295402224735268e-16
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 2.4040685148592587e-12,
+          "abs_det_prod": 2.404779650920211e-12,
+          "abs_diff": 1.1020842762210547e-15
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 4.367157079229385,
+          "abs_det_prod": 4.367157079229383,
+          "abs_diff": 4.782987168225453e-15
+        }
+      },
+      "Lambda3_no_area": {
+        "s1_chance": {
+          "abs_det_raw": 0.7931805360558475,
+          "abs_det_prod": 0.7931805360558475,
+          "abs_diff": 0.0
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 2.3910609864747654,
+          "abs_det_prod": 2.3910609864747654,
+          "abs_diff": 0.0
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 5.490093234560022,
+          "abs_det_prod": 5.490093234560022,
+          "abs_diff": 0.0
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 2.953470143731127,
+          "abs_det_prod": 2.953470143731127,
+          "abs_diff": 0.0
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 9.72797012301741,
+          "abs_det_prod": 9.72797012301741,
+          "abs_diff": 0.0
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 9.881568957258517,
+          "abs_det_prod": 9.881568957258517,
+          "abs_diff": 0.0
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 1.6507233380486694,
+          "abs_det_prod": 1.6507233380486694,
+          "abs_diff": 0.0
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 0.0001277701752104173,
+          "abs_det_prod": 0.0001277701752104173,
+          "abs_diff": 0.0
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 1.4626610858204188,
+          "abs_det_prod": 1.4626610858204188,
+          "abs_diff": 0.0
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 1.8816843708221338,
+          "abs_det_prod": 1.8816843708221338,
+          "abs_diff": 0.0
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 2.212614583355532,
+          "abs_det_prod": 2.212614583355532,
+          "abs_diff": 0.0
+        }
+      },
+      "Lambda3_with_area": {
+        "s1_chance": {
+          "abs_det_raw": 1.1552486578840118,
+          "abs_det_prod": 1.1552486578840118,
+          "abs_diff": 0.0
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 2.740533832758612,
+          "abs_det_prod": 2.740533832758612,
+          "abs_diff": 0.0
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 2.1558790497834064,
+          "abs_det_prod": 2.1558790497834064,
+          "abs_diff": 0.0
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 9.254382658196393,
+          "abs_det_prod": 9.254382658196393,
+          "abs_diff": 0.0
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 6.4633768924607535,
+          "abs_det_prod": 6.4633768924607535,
+          "abs_diff": 0.0
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 5.578914507890448,
+          "abs_det_prod": 5.578914507890448,
+          "abs_diff": 0.0
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 3.507333267961315e-14,
+          "abs_det_prod": 3.507333267961315e-14,
+          "abs_diff": 0.0
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 2.0498382534381885,
+          "abs_det_prod": 2.0498382534381885,
+          "abs_diff": 0.0
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 1.283736723933743,
+          "abs_det_prod": 1.283736723933743,
+          "abs_diff": 0.0
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 1.5712648338452568,
+          "abs_det_prod": 1.5712648338452568,
+          "abs_diff": 0.0
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 2.1300230894147876,
+          "abs_det_prod": 2.1300230894147876,
+          "abs_diff": 0.0
+        }
+      },
+      "Sym2_no_area": {
+        "s1_chance": {
+          "abs_det_raw": 3.615149947410186e-29,
+          "abs_det_prod": 3.61359756923823e-29,
+          "abs_diff": 1.5523781719559322e-32
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 1.6650915478895377e-50,
+          "abs_det_prod": 1.7184811239400631e-50,
+          "abs_diff": 6.335685136585934e-52
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 4.4621472681916e-44,
+          "abs_det_prod": 4.4612834205603007e-44,
+          "abs_diff": 5.489191140665445e-47
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 1.592857081152368e-39,
+          "abs_det_prod": 1.5928934849482983e-39,
+          "abs_diff": 2.2388926377282155e-43
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 3.748328003124565e-35,
+          "abs_det_prod": 3.748284517434071e-35,
+          "abs_diff": 4.752995499258008e-40
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 4.171856303715657e-33,
+          "abs_det_prod": 4.171884428713108e-33,
+          "abs_diff": 4.3326642807333674e-38
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 0.8271723427234347,
+          "abs_det_prod": 0.827172342723441,
+          "abs_diff": 6.3889090806915605e-15
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 3.3193866901671387,
+          "abs_det_prod": 3.3193866901671365,
+          "abs_diff": 3.8778423131653425e-15
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 5.307596423740722,
+          "abs_det_prod": 5.307596423740744,
+          "abs_diff": 2.3448583132868502e-14
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 0.1443229767539475,
+          "abs_det_prod": 0.14432297675394756,
+          "abs_diff": 9.298182559498294e-17
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 5.708714404213366e-48,
+          "abs_det_prod": 5.707614666220181e-48,
+          "abs_diff": 4.58754566013404e-51
+        }
+      },
+      "Sym2_with_area": {
+        "s1_chance": {
+          "abs_det_raw": 1.3748083726499154,
+          "abs_det_prod": 1.3748083726499214,
+          "abs_diff": 5.995204332975845e-15
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 7.993709497365789,
+          "abs_det_prod": 7.993709497365805,
+          "abs_diff": 3.68487019189505e-14
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 251.48079670666647,
+          "abs_det_prod": 251.4807967066656,
+          "abs_diff": 9.682578791477618e-13
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 263.4418136878738,
+          "abs_det_prod": 263.4418136878748,
+          "abs_diff": 1.799318833308719e-12
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 4481.98062338562,
+          "abs_det_prod": 4481.980623385594,
+          "abs_diff": 2.8760747774580334e-11
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 2182.5688638133915,
+          "abs_det_prod": 2182.5688638133925,
+          "abs_diff": 2.7754494148515964e-12
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 1.812788844237732,
+          "abs_det_prod": 1.8127888442377356,
+          "abs_diff": 5.226604091682146e-15
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 1.7285597923960256,
+          "abs_det_prod": 1.7285597923960228,
+          "abs_diff": 2.589462819655575e-15
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 1.01630835826856e-47,
+          "abs_det_prod": 1.0157464933399893e-47,
+          "abs_diff": 7.356896881053804e-51
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 2.208858604799587e-48,
+          "abs_det_prod": 2.2102097861810356e-48,
+          "abs_diff": 1.5680915846045255e-51
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 20.17016030600857,
+          "abs_det_prod": 20.17016030600854,
+          "abs_diff": 2.7114910356960115e-14
+        }
+      },
+      "Sym3_no_area": {
+        "s1_chance": {
+          "abs_det_raw": 1.7081233003507068e-43,
+          "abs_det_prod": 1.7229859125400296e-43,
+          "abs_diff": 1.486261218932282e-45
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 5.336901265472816e-75,
+          "abs_det_prod": 5.386514119663395e-75,
+          "abs_diff": 5.44961964608388e-77
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 5.16444371527301e-65,
+          "abs_det_prod": 5.173321173699446e-65,
+          "abs_diff": 8.957289411051758e-68
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 1.877741176882212e-58,
+          "abs_det_prod": 1.8776415578809666e-58,
+          "abs_diff": 2.6840537160866856e-62
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 2.2324242754361162e-51,
+          "abs_det_prod": 2.2323950541358056e-51,
+          "abs_diff": 4.661920151927062e-56
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 2.6626978235086877e-48,
+          "abs_det_prod": 2.6627126959807174e-48,
+          "abs_diff": 2.8010976886013026e-53
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 1.2418475900383774,
+          "abs_det_prod": 1.241847590038384,
+          "abs_diff": 6.9057300056503065e-15
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 0.0007727095196739299,
+          "abs_det_prod": 0.0007727095196740964,
+          "abs_diff": 1.6910287068738206e-16
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 17.885065965698292,
+          "abs_det_prod": 17.88506596569839,
+          "abs_diff": 1.013769198250733e-13
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 0.10316918375326682,
+          "abs_det_prod": 0.10316918375326727,
+          "abs_diff": 4.844104652717754e-16
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 3.018140823566594e-71,
+          "abs_det_prod": 3.017086338646303e-71,
+          "abs_diff": 2.6683053592452292e-74
+        }
+      },
+      "Sym3_with_area": {
+        "s1_chance": {
+          "abs_det_raw": 1.8622531826452273,
+          "abs_det_prod": 1.8622531826452313,
+          "abs_diff": 3.9968028886505635e-15
+        },
+        "riemann_half_1": {
+          "abs_det_raw": 61.93807590521033,
+          "abs_det_prod": 61.9380759052102,
+          "abs_diff": 3.1537213404209506e-13
+        },
+        "riemann_half_2": {
+          "abs_det_raw": 8597.687059395534,
+          "abs_det_prod": 8597.687059395452,
+          "abs_diff": 9.235738452688459e-11
+        },
+        "riemann_half_3": {
+          "abs_det_raw": 39570.77122047547,
+          "abs_det_prod": 39570.771220475246,
+          "abs_diff": 2.6145402238516473e-10
+        },
+        "riemann_half_4": {
+          "abs_det_raw": 1939386.8351050343,
+          "abs_det_prod": 1939386.8351050308,
+          "abs_diff": 8.028438151612257e-09
+        },
+        "riemann_half_5": {
+          "abs_det_raw": 568855.0780161507,
+          "abs_det_prod": 568855.0780161491,
+          "abs_diff": 1.7484112521488673e-09
+        },
+        "tone_mp_3.7033": {
+          "abs_det_raw": 8.570685241107024e-14,
+          "abs_det_prod": 8.560475024101328e-14,
+          "abs_diff": 4.689618462961608e-16
+        },
+        "tone_mm_5.8794": {
+          "abs_det_raw": 4.658501114065475,
+          "abs_det_prod": 4.658501114065449,
+          "abs_diff": 2.513030955710646e-14
+        },
+        "tone_pm_9.5337": {
+          "abs_det_raw": 4.159579283188822e-71,
+          "abs_det_prod": 4.155793531840517e-71,
+          "abs_diff": 5.047406531390717e-74
+        },
+        "tone_pm_12.1730": {
+          "abs_det_raw": 5.161098964559818e-72,
+          "abs_det_prod": 5.162970421878095e-72,
+          "abs_diff": 2.7640912151068116e-75
+        },
+        "tone_pp_13.7798": {
+          "abs_det_raw": 192.95157858800204,
+          "abs_det_prod": 192.95157858800204,
+          "abs_diff": 1.4210854715202004e-13
+        }
+      }
+    },
+    "riemann_zero_orders_at_s1": {
+      "Lambda0_no_area": {
+        "abs_det_at_deltas": [
+          0.012968485756476644,
+          0.0039090846351050226,
+          0.0013048011237072835
+        ],
+        "empirical_zero_order": 0.9973449473254526
+      },
+      "Lambda1_no_area": {
+        "abs_det_at_deltas": [
+          0.0006633352643387204,
+          6.0826567023987906e-05,
+          6.794773353611351e-06
+        ],
+        "empirical_zero_order": 1.9895581109590423
+      },
+      "Lambda2_no_area": {
+        "abs_det_at_deltas": [
+          0.1200892085796568,
+          0.03700166953441447,
+          0.012428669848711027
+        ],
+        "empirical_zero_order": 0.9850793310074478
+      },
+      "Lambda3_no_area": {
+        "abs_det_at_deltas": [
+          2.347794960854384,
+          2.3779520187783443,
+          2.3866789281800354
+        ],
+        "empirical_zero_order": -0.007133832627275035
+      }
+    }
+  },
+  "part_3_sym2_and_lam1_mayer": {
+    "max_sym2_factor_rel_err": 5.955044071901533e-07,
+    "max_lam1_factor_rel_err": 4.6089322807032555e-07,
+    "sym2_points": [
+      {
+        "label": "real_s_2.0_shifted_chance",
+        "s_re": 2.0,
+        "s_im": 0.0,
+        "abs_det_raw": 4.332245351327307e-15,
+        "abs_det_pred": 3.800894616266144e-15,
+        "abs_diff": 5.313507350611629e-16,
+        "rel_diff": 0.0005313507350611629
+      },
+      {
+        "label": "real_s_1.75",
+        "s_re": 1.75,
+        "s_im": 0.0,
+        "abs_det_raw": 1.6631950103051283,
+        "abs_det_pred": 1.6631960007456768,
+        "abs_diff": 9.90440548465088e-07,
+        "rel_diff": 5.955044071901533e-07
+      },
+      {
+        "label": "real_s_2.5",
+        "s_re": 2.5,
+        "s_im": 0.0,
+        "abs_det_raw": 0.6932103216932377,
+        "abs_det_pred": 0.6932106690341635,
+        "abs_diff": 3.4734092579924436e-07,
+        "rel_diff": 5.010611367006043e-07
+      },
+      {
+        "label": "area_tone_9.5337_on_half",
+        "s_re": 0.5,
+        "s_im": 9.533695261354,
+        "abs_det_raw": 1.6318418287781004e-11,
+        "abs_det_pred": 6.756933727813023e-12,
+        "abs_diff": 9.819255469445147e-12,
+        "rel_diff": 1.4532117473680308
+      },
+      {
+        "label": "area_tone_12.1730_on_half",
+        "s_re": 0.5,
+        "s_im": 12.17300832468,
+        "abs_det_raw": 1.1992736658752373e-10,
+        "abs_det_pred": 1.3830257574249855e-11,
+        "abs_diff": 1.1961555944032812e-10,
+        "rel_diff": 8.64883092727331
+      },
+      {
+        "label": "even_tone_13.7798_on_half",
+        "s_re": 0.5,
+        "s_im": 13.779751351891,
+        "abs_det_raw": 59.30890523288396,
+        "abs_det_pred": 59.213119043064225,
+        "abs_diff": 0.2680824233666118,
+        "rel_diff": 0.004527416013529741
+      },
+      {
+        "label": "even_tone_13.7798_shifted_3_2",
+        "s_re": 1.5,
+        "s_im": 13.779751351891,
+        "abs_det_raw": 6.656447649728829e-13,
+        "abs_det_pred": 6.250985988604856e-13,
+        "abs_diff": 1.0372109299755337e-13,
+        "rel_diff": 0.10372109299755337
+      },
+      {
+        "label": "riemann_1_shifted_5_4",
+        "s_re": 1.25,
+        "s_im": 7.067362570867346,
+        "abs_det_raw": 2.6292602992384546e-13,
+        "abs_det_pred": 1.3587824244030868e-13,
+        "abs_diff": 1.2718056204167978e-13,
+        "rel_diff": 0.1271805620416798
+      }
+    ],
+    "lam1_points": [
+      {
+        "label": "real_s_1.5_shifted_chance",
+        "s_re": 1.5,
+        "s_im": 0.0,
+        "abs_det_raw": 4.807071555370118e-15,
+        "abs_det_pred": 3.987949070664057e-15,
+        "abs_diff": 8.191224847060611e-16,
+        "rel_diff": 0.0008191224847060611
+      },
+      {
+        "label": "real_s_1.25",
+        "s_re": 1.25,
+        "s_im": 0.0,
+        "abs_det_raw": 1.7732535419689424,
+        "abs_det_pred": 1.7732543592498682,
+        "abs_diff": 8.172809258244484e-07,
+        "rel_diff": 4.6089322807032555e-07
+      },
+      {
+        "label": "real_s_2.0",
+        "s_re": 2.0,
+        "s_im": 0.0,
+        "abs_det_raw": 0.7127671124966004,
+        "abs_det_pred": 0.7127673392335732,
+        "abs_diff": 2.2673697275266136e-07,
+        "rel_diff": 3.181079719456111e-07
+      },
+      {
+        "label": "even_tone_13.7798_shifted_1",
+        "s_re": 1.0,
+        "s_im": 13.779751351891,
+        "abs_det_raw": 6.735637217708929e-13,
+        "abs_det_pred": 6.616523822874858e-13,
+        "abs_diff": 5.4281918388331345e-14,
+        "rel_diff": 0.054281918388331345
+      },
+      {
+        "label": "area_tone_9.5337_shifted_0",
+        "s_re": 0.0,
+        "s_im": 9.533695261354,
+        "abs_det_raw": 1.2474470817471511e-11,
+        "abs_det_pred": 5.666475097839215e-12,
+        "abs_diff": 6.874294767074449e-12,
+        "rel_diff": 1.2131518533798566
+      },
+      {
+        "label": "riemann_1_shifted_3_4",
+        "s_re": 0.75,
+        "s_im": 7.067362570867346,
+        "abs_det_raw": 2.989714912736992e-13,
+        "abs_det_pred": 1.4912290924165887e-13,
+        "abs_diff": 1.499015097606522e-13,
+        "rel_diff": 0.1499015097606522
+      }
+    ],
+    "word_trace_check": {
+      "n_words": 340,
+      "max_err_lam1": 5.684341886080802e-14,
+      "max_err_sym2": 2.9103830456733704e-11
+    }
+  },
+  "part_4_congruence_boundary": {
+    "congruence_levels_N2_to_7": [
+      {
+        "N": 2,
+        "GL2_order": 6,
+        "commutator_order": 3,
+        "abelianization_order": 2,
+        "units_order": 1,
+        "T_order_in_ab": 2,
+        "has_1d_char_T_eq_minus1": 1,
+        "P1_size": 3,
+        "P1_T_orbit_lengths": [
+          1,
+          2
+        ],
+        "P1_T_minus1_multiplicity": 1
+      },
+      {
+        "N": 3,
+        "GL2_order": 48,
+        "commutator_order": 24,
+        "abelianization_order": 2,
+        "units_order": 2,
+        "T_order_in_ab": 1,
+        "has_1d_char_T_eq_minus1": 0,
+        "P1_size": 4,
+        "P1_T_orbit_lengths": [
+          1,
+          3
+        ],
+        "P1_T_minus1_multiplicity": 0
+      },
+      {
+        "N": 4,
+        "GL2_order": 96,
+        "commutator_order": 24,
+        "abelianization_order": 4,
+        "units_order": 2,
+        "T_order_in_ab": 2,
+        "has_1d_char_T_eq_minus1": 1,
+        "P1_size": 6,
+        "P1_T_orbit_lengths": [
+          1,
+          1,
+          4
+        ],
+        "P1_T_minus1_multiplicity": 1
+      },
+      {
+        "N": 5,
+        "GL2_order": 480,
+        "commutator_order": 120,
+        "abelianization_order": 4,
+        "units_order": 4,
+        "T_order_in_ab": 1,
+        "has_1d_char_T_eq_minus1": 0,
+        "P1_size": 6,
+        "P1_T_orbit_lengths": [
+          1,
+          5
+        ],
+        "P1_T_minus1_multiplicity": 0
+      },
+      {
+        "N": 6,
+        "GL2_order": 288,
+        "commutator_order": 72,
+        "abelianization_order": 4,
+        "units_order": 2,
+        "T_order_in_ab": 2,
+        "has_1d_char_T_eq_minus1": 1,
+        "P1_size": 12,
+        "P1_T_orbit_lengths": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "P1_T_minus1_multiplicity": 2
+      },
+      {
+        "N": 7,
+        "GL2_order": 2016,
+        "commutator_order": 336,
+        "abelianization_order": 6,
+        "units_order": 6,
+        "T_order_in_ab": 1,
+        "has_1d_char_T_eq_minus1": 0,
+        "P1_size": 8,
+        "P1_T_orbit_lengths": [
+          1,
+          7
+        ],
+        "P1_T_minus1_multiplicity": 0
+      }
+    ]
+  }
+}
