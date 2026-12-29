@@ -1,0 +1,26 @@
+no_points_3 {'pieces': 3000, 'signs on the wall that go over: 1 (points 0)': 3000, 'pieces over which two signs go': 0, 'points: 0': 3000, 'wall is no torus': 2580}
+   signs on the wall that no point hears, by the number of points: {}
+   pieces over which two signs go, by the number of points: {}
+   broken: nothing
+two_10 {'pieces': 3000, 'signs on the wall that go over: 1 (points 2)': 3000, 'a sign on the wall heard at no point': 3000, 'pieces over which two signs go': 0, 'points: 2': 3000}
+   signs on the wall that no point hears, by the number of points: {2: 3000}
+   pieces over which two signs go, by the number of points: {}
+   broken: nothing
+two_20 {'pieces': 3000, 'signs on the wall that go over: 1 (points 2)': 3000, 'a sign on the wall heard at no point': 3251, 'pieces over which two signs go': 0, 'points: 2': 3000}
+   signs on the wall that no point hears, by the number of points: {2: 3251}
+   pieces over which two signs go, by the number of points: {}
+   broken: nothing
+four_or_more_14 {'pieces': 3000, 'signs on the wall that go over: 3 (points 4)': 1642, 'pieces over which two signs go': 1642, 'points: 4': 3000, 'signs on the wall that go over: 1 (points 4)': 1358, 'a sign on the wall heard at no point': 1358}
+   signs on the wall that no point hears, by the number of points: {4: 1358}
+   pieces over which two signs go, by the number of points: {4: 1642}
+   broken: nothing
+four_or_more_20 {'pieces': 3000, 'signs on the wall that go over: 1 (points 4)': 1415, 'a sign on the wall heard at no point': 1442, 'pieces over which two signs go': 1585, 'points: 4': 2991, 'signs on the wall that go over: 3 (points 4)': 1576, 'signs on the wall that go over: 3 (points 6)': 9, 'the same count if each label may go over in a way of its own': 9, '   and that count, in halves, may be: [2]': 9, 'points: 6': 9}
+   signs on the wall that no point hears, by the number of points: {4: 1442}
+   pieces over which two signs go, by the number of points: {4: 1576, 6: 9}
+   broken: nothing
+six_22 {'pieces': 700, 'signs on the wall that go over: 3 (points 6)': 266, 'the same count if each label may go over in a way of its own': 266, '   and that count, in halves, may be: [2]': 266, 'pieces over which two signs go': 266, 'points: 6': 700, 'signs on the wall that go over: 1 (points 6)': 434, 'a sign on the wall heard at no point': 434}
+   signs on the wall that no point hears, by the number of points: {6: 434}
+   pieces over which two signs go, by the number of points: {6: 266}
+   broken: nothing
+one point forgotten (has to break):
+   broken: {'1': 3200, '2': 12800}

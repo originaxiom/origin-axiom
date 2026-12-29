@@ -1,0 +1,2 @@
+two_10 tried 1500 ; different covers 197 ; evenly curved, by volume, ways round, walls, tetrahedra: none (0)
+two_20 tried 1500 ; different covers 485 ; evenly curved, by volume, ways round, walls, tetrahedra: none (0)
