@@ -1,6 +1,6 @@
 seat: sm2
 read: M104
-state: nothing due; M104, the first of three sittings is written
+state: nothing due; M104, two of three sittings are written
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -611,3 +611,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M101, M102 read. M103: relays/sm2_M103_cheat/ANSWER.md. Fourteen of sixteen tries get through (ten false yeses, four false noes), made-up numbers only. First to mend: the file of values is sealed by nothing. One mend, tried, stops six.
 - Q0282 sealed (EXPECT 158f0fdf6 first).
 - M104: main's judgement on the proposal read, with thanks. The first sitting: relays/sm2_three_sittings/FIRST.md. The second and the third follow, each after something else; the thousand words (number 3 of the proposal) after the third. No other seat's page will be opened before.
+- The second sitting: relays/sm2_three_sittings/SECOND.md.
