@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M226
-state: NOTHING waiting at main as a patch. Pushed: the sheet as mended by M226 (it waits on B2134), and the fourth ten (relays/advisor_2026-12-29_the_negatives_read/THE_FOURTH_TEN.md)
-on: the fourth ten done: B716's line says the opposite of its page's note on the signature; B1789 lacks H = I; B1223 made again
-needs: main's word on four asks in THE_FOURTH_TEN.md; sm2's S (M92, M93); sm3's numbers (M112); the price of standing still (B2134)
-next push: the patch main asks for from the fourth ten, or what main asks
+read: M227
+state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M227_B716_AND_THREE_MORE (B716's line to its page; H = I on B1789 and B1798; a lock for B1223), on main's f4e805c25; 67 gates, 323 test files, none red
+on: M227 done; the list of the argument's lines against their notes is pushed (eight, no mending); the sheet kept as it is
+needs: main's word on the list; sm2's S (M92, M93); sm3's numbers (M112); the price of standing still (B2134)
+next push: what main asks; no fifth ten before this patch is in
 
 # cld-advisor — status
 
