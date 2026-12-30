@@ -1,0 +1,20 @@
+closed histories up to ten adds: 251
+nothing                  comes back on 131 of 251; most of one hand 2; the two hands unlike on 0; on every way of laying at least one: False
+a direction              comes back on   0 of 251; most of one hand 0; the two hands unlike on 0; on every way of laying at least one: False
+own spin                 comes back on 251 of 251; most of one hand 4; the two hands unlike on 0; on every way of laying at least one: True
+own spin and direction   comes back on 251 of 251; most of one hand 12; the two hands unlike on 0; on every way of laying at least one: True
+main's twelve, one hand, over all ways of laying:
+   [1] {'nothing': [0], 'a direction': [0], 'own spin': [1], 'own spin and direction': [1]}
+   [2] {'nothing': [0, 1], 'a direction': [0], 'own spin': [0, 2], 'own spin and direction': [4, 6]}
+   [3] {'nothing': [0], 'a direction': [0], 'own spin': [1], 'own spin and direction': [1]}
+   [4] {'nothing': [0], 'a direction': [0], 'own spin': [0, 2], 'own spin and direction': [2, 4, 6]}
+   [2, 1, 1] {'nothing': [0], 'a direction': [0], 'own spin': [0, 2], 'own spin and direction': [4, 6]}
+   [1, 2, 2] {'nothing': [0], 'a direction': [0], 'own spin': [1], 'own spin and direction': [1]}
+   [3, 1, 1] {'nothing': [0], 'a direction': [0], 'own spin': [1, 3], 'own spin and direction': [1, 3]}
+   [2, 2, 1, 1, 1] {'nothing': [0], 'a direction': [0], 'own spin': [1, 3], 'own spin and direction': [1, 3]}
+   [1, 2] {'nothing': [0, 1], 'a direction': [0], 'own spin': [1, 3], 'own spin and direction': [1, 3]}
+   [2, 2] {'nothing': [0, 2], 'a direction': [0], 'own spin': [0, 2, 4], 'own spin and direction': [2, 4, 6, 8, 10]}
+   nothing                  states with spin and label together nothing: 0
+   a direction              states with spin and label together nothing: 0
+   own spin                 states with spin and label together nothing: 1; moved by the law, at ten random shapes, by 7e-17
+   own spin and direction   states with spin and label together nothing: 1; moved by the law, at ten random shapes, by 1e-15
