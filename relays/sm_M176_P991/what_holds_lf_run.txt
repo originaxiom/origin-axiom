@@ -1,0 +1,15 @@
+light on the sphere, by the shift 2 l: force 72, matter 640, what gives mass 10
+matter's heat at a short time beside 768/t: 0.998
+what goes round along the line, times l^4 (above nothing: it pushes), l in b: 0.3: 21.09; 0.5: 7.70; 1: 2.08; 2: 0.89; 3: 0.78; 6: 0.76; 12: 0.76
+by hand at long l: 0.76; force and matter alone 0.70
+heat of what turns the line round at time 0.004, 0.02: 3.102, 3.513 (3 at none, by hand: two points, 30 - 24, over 4)
+   the ends weigh, b = 4 a: -0.00248/a^4, of it by the leading power -0.00119
+   the ends weigh, b = 8 a: -0.00150/a^4, of it by the leading power -0.00119
+   the ends weigh, b = 16 a: -0.00126/a^4, of it by the leading power -0.00119
+   b =  3 a: the line rests at l = 6.1 a = 2.04 b, a valley; the label's own force holds the sphere there (l below pi b): True
+   b =  4 a: the line rests at l = 7.0 a = 1.74 b, a valley; the label's own force holds the sphere there (l below pi b): True
+   b =  6 a: the line rests at l = 8.2 a = 1.37 b, a valley; the label's own force holds the sphere there (l below pi b): True
+   b =  8 a: the line rests at l = 9.2 a = 1.15 b, a valley; the label's own force holds the sphere there (l below pi b): True
+   b = 12 a: the line rests at l = 10.7 a = 0.89 b, a valley; the label's own force holds the sphere there (l below pi b): True
+the sphere with a field through it, kk f f = 1/(b b), and the constant 1/(2 b b): the law holds along the four, the sphere, the line: True
+light matter that the records keep, turning number and what the turn does (+ one hand, - the other): 3/2: {1: 1, 0: -1, -1: 1} and {0: 1}; 1/2: {0: 1}; net 3
