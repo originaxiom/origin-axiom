@@ -1,61 +1,68 @@
-From 99fcf40c29a21e760c5d512629a0929ecb707071 Mon Sep 17 00:00:00 2001
+From ee383b5394a92aefc671b2e56b51805bef677bc3 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Wed, 30 Dec 2026 15:10:33 +0000
-Subject: [PATCH] M233, M234: two checks of mathematics, agy-exp's X-C3 of
- 2026-11-11 (literal-proof, producer-in-lock), with its twelve planted cases;
- what they found held by name (164 and 806 files)
+Date: Wed, 30 Dec 2026 18:57:03 +0000
+Subject: [PATCH] M233, M234, M238, X-C3: two checks of mathematics, not of
+ form (literal-proof, producer-in-lock), agy-exp's twelve planted cases as
+ written; M238: followed to the end of a comprehension over its own name, six
+ ways round refused, their honest neighbours passing; 163 and the locks held
+ by name
 
 ---
- CHANGELOG.md                       |  13 +
+ CHANGELOG.md                       |  18 +
  PROGRESS_LOG.md                    |   4 +
  docs/PRACTICES.md                  |  17 +
  docs/views/CONTEXT_RECOVERY.md     |   2 +-
  docs/views/THE_SPINE.md            |   3 +-
- scripts/checks/math_checks.py      | 441 +++++++++++++
+ scripts/checks/math_checks.py      | 529 +++++++++++++++
  scripts/checks/math_checks_held.py | 989 +++++++++++++++++++++++++++++
  scripts/gates/gates.py             |  45 +-
  tests/GATE_CONTROLS.json           |   4 +-
- tests/test_math_checks.py          | 176 +++++
- 10 files changed, 1690 insertions(+), 4 deletions(-)
+ tests/test_math_checks.py          | 217 +++++++
+ 10 files changed, 1824 insertions(+), 4 deletions(-)
  create mode 100644 scripts/checks/math_checks.py
  create mode 100644 scripts/checks/math_checks_held.py
  create mode 100644 tests/test_math_checks.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 1aed0839c..47ddb8347 100644
+index 67d4aa5c1..8e39a6ab8 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
-@@ -1,5 +1,18 @@
+@@ -1,5 +1,23 @@
  # Changelog
  
-+## S313aa TWO CHECKS OF MATHEMATICS, NOT OF FORM: AGY-EXP'S X-C3, BUILT SEVEN WEEKS LATE (M233, M234; harvest rows 1676, 1719) (2026-12-30)
++## S314g TWO CHECKS OF MATHEMATICS, NOT OF FORM: AGY-EXP'S X-C3, BUILT SEVEN WEEKS LATE (M233, M234, M238; harvest rows 1676, 1693, 1719) (2026-12-30)
 +
 +- **scripts/checks/math_checks.py and two gates, `literal-proof` and `producer-in-lock`** (the builder, as M233 found it owed). The specification is agy-exp's of 2026-11-11, card X-C3, in plain words with twelve planted cases and their expected results written before any build.
 +  - **Check one:** a claim typed and not computed (a claim key whose value is only literals and folds to True or nought), or an assert of a value that is only literals.
 +    - A list changed in place, or literals chosen in branches, count as computed.
 +    - `assert False` marks a path not to be reached, and is not refused.
 +  - **Check two:** a lock that runs its producer instead of checking it: an import after a path into frontier/, a dynamic load or a subprocess of a frontier/ script, or a lock that only reads frontier/ files and computes nothing.
++- **M238: what main found in a clone, mended.**
++  - **Check one followed a file of main's into a loop** (B2137's what_is_left_of_the_force.py, `B = [m / k for m in B]`). A name read was marked by its scope, and a comprehension makes a new scope at each pass. It is marked now by the node it is defined in, and the file reads to its end, clean. *Seven held files that the check could not follow before read clean now, and leave the table.*
++  - **Six ways round check one that main tried, each refused now:** `dict(holds=True)`; `d['holds'] = True` on a dict that is returned or written; `{'holds': 1 == 1}` (comparisons and `and`/`or` fold); `{'holds': all([])}` (`all` and `any` fold); `assert x == x` (a thing compared with itself, with no call in it); `assert True or x > 5` (a literal truth in an `or`).
++  - **Their honest neighbours pass,** eight of them, each a test: a claim computed by `dict(...)` or by a store; `a == b`; `assert x == y`; a literal stored in a dict that is only printed. A claim that takes two values in one scope passes too, as in `ok=False` on a guard and `ok=True` at the end, or a literal on an early return with a computed value elsewhere. *That is the rule for differing literals in branches, which check one already had.*
++  - **Six files enter the table by this act:** asserts of arithmetic written out, found now that `all` and `any` fold over literals.
 +- **All twelve planted cases come out as agy-exp wrote beforehand:** P1-1 to P1-4 and P2-1 to P2-4 refused, L1-1, L1-2, L2-1 and L2-2 passed (tests/test_math_checks.py).
 +- **What they found on the record is held by name and may only shrink** (scripts/checks/math_checks_held.py, two tables in HELD_TABLES):
-+  - check one: 164 files, most of them asserts of arithmetic written out;
++  - check one: 163 files, most of them asserts of arithmetic written out;
 +  - check two: **806 locks, most of the record's.** *They run their arc's producer code rather than check it.*
 +- **docs/PRACTICES.md** has the rule. tests/GATE_CONTROLS.json names the test that makes each gate fail. **69 gates.**
 +
- ## S313z GRAVITY WRITES IN OUR TWO MOVES; AND WHAT MAIN HAS FILED (B2136, B2123, B23, B2134; P-945, P-973, P-977, P-986, P-994, P-995, P-997) (2026-12-30)
+ ## S314f ONE PLACE FOR ALL THE SOLID PIECES (B2141, B2142; P-1000) (2026-12-30)
  
- - **B2136, new** (the web seat, row 2676; made again by main): near a beginning gravity's turns are our two moves, and the rule for the next letter comes with them. Four sober sentences against it tried one by one, and fallen; a scalar ends it. B23's missing dictionary; a note in B2123.
+ - **B2142, new** (sm3's, M125, row 2707; counted again by main): on add add add exchange done three times, with a cube root of one in the place of the sign, one hand, three whole families exactly alike and the known forces stand together.
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index ec28eafea..040dbe42f 100644
+index 877c23da1..0da4696d3 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -24091,3 +24091,7 @@
- And I have a list now of what I was given and did not look at. The first thing on it is four days old and says what I have been so pleased to find today.
+@@ -24133,3 +24133,7 @@
+ In the afternoon it was said that they exclude each other. Before supper they stood together, in a house that nobody can keep from falling.
  
  0 of 19.
 +
-+## 2026-12-30 — S313aa: two checks of mathematics, not of form (the builder)
++## 2026-12-30 — S314g: two checks of mathematics, not of form (the builder)
 +
-+The agy lane said, seven weeks ago, that the record's gates test the form of its pages and not its mathematics, and agy-exp wrote down two checks that would. Nobody built them. They are built, they catch what agy-exp said they would, and they find that most of the record's locks run the code they were meant to check.
++The agy lane said, seven weeks ago, that the record's gates test the form of its pages and not its mathematics, and agy-exp wrote down two checks that would. Nobody built them. They are built, they catch what agy-exp said they would, and they find that most of the record's locks run the code they were meant to check. Main tried to slip past the first check six ways. The check now catches all six and still lets the honest ways of writing through.
 diff --git a/docs/PRACTICES.md b/docs/PRACTICES.md
 index 714d324da..40dc191b0 100644
 --- a/docs/PRACTICES.md
@@ -82,22 +89,22 @@ index 714d324da..40dc191b0 100644
 +
 +**What it cannot see.** A typed claim written as a computation that only looks like one, and a lock that computes something beside the point. *These read syntax, not meaning.*
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 84d6aa3ac..aa2674f75 100644
+index 5408ba723..ce9d5e051 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
-@@ -193,6 +193,7 @@
+@@ -194,6 +194,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S313aa TWO CHECKS OF MATHEMATICS, NOT OF FORM: AGY-EXP'S X-C3, BUILT SEVEN WEEKS LATE (M233, M234; harvest rows 1676, 1719) (2026-12-30)”
++- “S314g TWO CHECKS OF MATHEMATICS, NOT OF FORM: AGY-EXP'S X-C3, BUILT SEVEN WEEKS LATE (M233, M234, M238; harvest rows 1676, 1693, 1719) (2026-12-30)”
+ - “S314f ONE PLACE FOR ALL THE SOLID PIECES (B2141, B2142; P-1000) (2026-12-30)”
+ - “S314e ALL PIECES SIDE BY SIDE (B2134, B2135, B2136, B2141; P-942, P-999, P-1000) (2026-12-30)”
+ - “S314d REVIEW 104 IS ENTERED, AND THE RHYTHM IS SETTLED (B2137, B2140; P-995, P-998, P-999) (2026-12-30)”
+@@ -201,7 +202,6 @@
+ - “S314b OURS GROW, AND WHAT COMES TO REST (B2134, B2137, B2138, B2139; P-964, P-992, P-993, P-994, P-998) (2026-12-30)”
+ - “S314a THE RHYTHM, AND REVIEW 104 OPENED (B2137; P-944, P-992, P-993, P-994, P-998) (2026-12-30)”
  - “S313z GRAVITY WRITES IN OUR TWO MOVES; AND WHAT MAIN HAS FILED (B2136, B2123, B23, B2134; P-945, P-973, P-977, P-986, P-994, P-995, P-997) (2026-12-30)”
- - “S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)”
- - “S313x THE WALLS COME BACK, AND EVERYBODY SITS (B2135; P-899, P-946, P-992) (2026-12-30)”
-@@ -200,7 +201,6 @@
- - “S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)”
- - “S313u WHO SAID IT (B2134; P-964, P-992, P-993) (2026-12-30)”
- - “S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)”
--- “S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)”
+-- “S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)”
  
  ## The latest campaign line
  
@@ -121,10 +128,10 @@ index ec97d8866..1d8f051ee 100644
 +- — `test_math_checks.py`
 diff --git a/scripts/checks/math_checks.py b/scripts/checks/math_checks.py
 new file mode 100644
-index 000000000..d74a91ab8
+index 000000000..37cb3efbf
 --- /dev/null
 +++ b/scripts/checks/math_checks.py
-@@ -0,0 +1,441 @@
+@@ -0,0 +1,529 @@
 +"""The two static checks of mathematics that agy-exp specified on 2026-11-11 (card X-C3, its specification
 +relays/AGY_EXP_TO_CC_2026-11-11_X_C3_SPECIFICATION.md on origin/agy/self-consistent-loop-2026-11-11), built by the
 +builder (M234; harvest row 1719, owed since then). Both read the syntax of files and run nothing.
@@ -136,6 +143,10 @@ index 000000000..d74a91ab8
 +       vanishes, is_, has_, all_, ok, bits, cost, inputs, defect, theta, error, residual, ...) whose value is tainted and
 +       folds to True or to nought, in a returned or a json-written dict; an assert of a tainted value, or of a tainted
 +       value compared with nought or True.
++       M238 (2026-12-30): also dict(claim=...), a claim stored into a dict that is returned or written, comparisons and
++       and/or that fold, all() and any() over literals, an assert of a thing compared with itself (no call in it), and
++       an assert whose `or` holds a literal truth. A claim key that takes two different values in one scope is chosen by
++       the computation around it, and passes.
 +  TWO  no-producer-in-a-lock: a lock that runs the producer instead of checking it. In tests/test_b*.py and in
 +       frontier/**/verification/*referee*.py or *lock*.py: an import after a path into frontier/ is put on sys.path; a
 +       dynamic load, exec or eval of a path into frontier/; a subprocess that runs a .py under frontier/; and a lock
@@ -150,7 +161,8 @@ index 000000000..d74a91ab8
 +CLAIM = re.compile(r"^(holds|verified|reproduced|passed|invariant|extends|acyclic|vanishes|ok)$|^(is_|has_|all_)|"
 +                   r"(holds|verified|reproduced|passed|invariant|extends|acyclic|vanishes)|"
 +                   r"(bits|cost|price|inputs|free_params|defect|theta|error|residual)", re.I)
-+FOLD_BUILTINS = {"int": int, "bool": bool, "len": len, "sum": sum, "min": min, "max": max, "abs": abs, "round": round}
++FOLD_BUILTINS = {"int": int, "bool": bool, "len": len, "sum": sum, "min": min, "max": max, "abs": abs, "round": round,
++                 "all": all, "any": any}                       # M238, 4: {'holds': all([])} is True by no computation
 +UNKNOWN = object()
 +
 +
@@ -249,12 +261,15 @@ index 000000000..d74a91ab8
 +        if isinstance(e, ast.Constant):
 +            return True
 +        if isinstance(e, ast.Name):
-+            key = (id(self.scope), e.id)
-+            if key in self.busy:
-+                return True                                    # a cycle adds nothing that is not constant
 +            s, vals = self.lookup(e.id)
 +            if not vals:
 +                return False                                   # a parameter, a global from elsewhere, a built-in
++            # CHANGED 2026-12-30 (M238, 1): the mark of a name being read was keyed by the scope object, and a comprehension
++            # makes a new one at each pass, so `B = [m / k for m in B]` went round without end (B2137). It is keyed now
++            # by the node that the name is defined in, which is the same at every pass.
++            key = (id(s.node), e.id)
++            if key in self.busy:
++                return True                                    # a cycle adds nothing that is not constant
 +            self.busy.add(key)
 +            try:
 +                if not all(Taint(s).with_busy(self.busy).tainted(v) for v in vals):
@@ -293,6 +308,8 @@ index 000000000..d74a91ab8
 +            t = Taint(inner).with_busy(self.busy)
 +            elts = [e.key, e.value] if isinstance(e, ast.DictComp) else [e.elt]
 +            return all(t.tainted(x) for x in elts) and all(t.tainted(c) for g in e.generators for c in g.ifs)
++        if isinstance(e, ast.Call) and isinstance(e.func, ast.Name) and e.func.id == "dict" and not e.args:
++            return all(k.arg is not None and self.tainted(k.value) for k in e.keywords)    # M238, 1: dict(holds=True)
 +        if isinstance(e, ast.Call) and isinstance(e.func, ast.Name):
 +            if e.func.id in FOLD_BUILTINS and not e.keywords:
 +                return all(self.tainted(a) for a in e.args)
@@ -334,6 +351,27 @@ index 000000000..d74a91ab8
 +                if UNKNOWN in (a, b):
 +                    return UNKNOWN
 +                return {ast.Add: lambda: a + b, ast.Sub: lambda: a - b, ast.Mult: lambda: a * b}.get(type(e.op), lambda: UNKNOWN)()
++            if isinstance(e, ast.Compare):                     # M238, 3: {'holds': 1 == 1}
++                left = self.fold(e.left, depth + 1)
++                rights = [self.fold(c, depth + 1) for c in e.comparators]
++                if left is UNKNOWN or UNKNOWN in rights:
++                    return UNKNOWN
++                ops = {ast.Eq: lambda a, b: a == b, ast.NotEq: lambda a, b: a != b, ast.Lt: lambda a, b: a < b,
++                       ast.LtE: lambda a, b: a <= b, ast.Gt: lambda a, b: a > b, ast.GtE: lambda a, b: a >= b,
++                       ast.Is: lambda a, b: a is b, ast.IsNot: lambda a, b: a is not b,
++                       ast.In: lambda a, b: a in b, ast.NotIn: lambda a, b: a not in b}
++                a, out = left, True
++                for op, b in zip(e.ops, rights):
++                    out = out and ops[type(op)](a, b); a = b
++                return bool(out)
++            if isinstance(e, ast.BoolOp):
++                vals = [self.fold(v, depth + 1) for v in e.values]
++                if UNKNOWN in vals:
++                    return UNKNOWN
++                out = vals[0]
++                for v in vals[1:]:
++                    out = (out and v) if isinstance(e.op, ast.And) else (out or v)
++                return out
 +            if isinstance(e, ast.UnaryOp):
 +                a = self.fold(e.operand, depth + 1)
 +                return UNKNOWN if a is UNKNOWN else ({ast.Not: lambda: not a, ast.USub: lambda: -a, ast.UAdd: lambda: +a}.get(type(e.op), lambda: UNKNOWN)())
@@ -401,6 +439,21 @@ index 000000000..d74a91ab8
 +                stack.append(c)
 +
 +
++def _pairs(node):
++    """the (key, value) pairs of a dict display, or of dict(key=value, ...)"""
++    if isinstance(node, ast.Dict):
++        return [(k.value, v) for k, v in zip(node.keys, node.values) if isinstance(k, ast.Constant) and isinstance(k.value, str)]
++    if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "dict":
++        return [(k.arg, k.value) for k in node.keywords if k.arg is not None]
++    return []
++
++
++def _same_simple(a, b):
++    """two expressions written alike, with no call in them (a call may give another value the second time)"""
++    return not any(isinstance(n, (ast.Call, ast.Await, ast.Yield, ast.YieldFrom, ast.NamedExpr)) for n in ast.walk(a)) \
++        and ast.dump(a) == ast.dump(b)
++
++
 +def _is_true_or_nought(v):
 +    return v is True or (isinstance(v, (int, float)) and not isinstance(v, bool) and v == 0)
 +
@@ -415,32 +468,74 @@ index 000000000..d74a91ab8
 +    out = []
 +    for scope, body in _scopes(tree):
 +        t = Taint(scope)
++        given = set()                                  # names of dicts this scope returns or writes out (M238, 2)
++        stores = []                                    # d['holds'] = ... and d.update(holds=...) in this scope
++        # M238: a claim key that takes two different values in one scope (ok=False on one path, ok=True on the last; a
++        # literal on an early return and a computed value elsewhere) is chosen by the computation around it, as differing
++        # literals in branches already were (check one, the name rule)
++        taken = {}
++        def take(k, v):
++            taken.setdefault(k, set()).add(repr(t.fold(v)) if t.tainted(v) else "computed")
 +        for n in _own_nodes(body):
++            for k, v in _pairs(n):
++                take(k, v)
++            if isinstance(n, ast.Assign):
++                for tg in n.targets:
++                    if isinstance(tg, ast.Subscript) and isinstance(tg.slice, ast.Constant) and isinstance(tg.slice.value, str):
++                        take(tg.slice.value, n.value)
++            if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr == "update":
++                for k in n.keywords:
++                    if k.arg is not None:
++                        take(k.arg, k.value)
++        chosen = lambda k: len(taken.get(k, ())) > 1
++        for n in _own_nodes(body):
++            if isinstance(n, ast.Assign):
++                for tg in n.targets:
++                    if isinstance(tg, ast.Subscript) and isinstance(tg.value, ast.Name) and isinstance(tg.slice, ast.Constant) \
++                            and isinstance(tg.slice.value, str):
++                        stores.append((tg.value.id, tg.slice.value, n.value))
++            if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr == "update" \
++                    and isinstance(n.func.value, ast.Name):
++                stores += [(n.func.value.id, k.arg, k.value) for k in n.keywords if k.arg is not None]
 +            dicts = []
++            is_dict = lambda d: isinstance(d, ast.Dict) or (isinstance(d, ast.Call) and isinstance(d.func, ast.Name) and d.func.id == "dict")
 +            if isinstance(n, ast.Return) and n.value is not None:
-+                dicts += [d for d in ast.walk(n.value) if isinstance(d, ast.Dict)]
++                dicts += [d for d in ast.walk(n.value) if is_dict(d)]
++                if isinstance(n.value, ast.Name):
++                    given.add(n.value.id)
 +            if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr in ("dump", "dumps"):
 +                for a in n.args[:1]:
-+                    dicts += [d for d in ast.walk(a) if isinstance(d, ast.Dict)]
++                    dicts += [d for d in ast.walk(a) if is_dict(d)]
 +                    if isinstance(a, ast.Name):
++                        given.add(a.id)
 +                        _, vals = t.lookup(a.id)
 +                        for v in vals or []:
-+                            if isinstance(v, ast.Dict):
++                            if is_dict(v):
 +                                dicts.append(v)
 +            for d in dicts:
-+                for k, v in zip(d.keys, d.values):
-+                    if isinstance(k, ast.Constant) and isinstance(k.value, str) and CLAIM.search(k.value) and t.tainted(v):
-+                        if _is_true_or_nought(t.fold(v)):
-+                            out.append((path, v.lineno, "ONE", f"the claim {k.value!r} is typed, not computed"))
++                for k, v in _pairs(d):
++                    if CLAIM.search(k) and not chosen(k) and t.tainted(v) and _is_true_or_nought(t.fold(v)):
++                        out.append((path, v.lineno, "ONE", f"the claim {k!r} is typed, not computed"))
 +            if isinstance(n, ast.Assert):
 +                e = n.test
 +                if isinstance(e, ast.Constant) and not e.value:
 +                    continue                                   # assert False marks a path that must not be reached
++                if isinstance(e, ast.Compare) and len(e.ops) == 1 and isinstance(e.ops[0], (ast.Eq, ast.Is, ast.LtE, ast.GtE)) \
++                        and _same_simple(e.left, e.comparators[0]):
++                    out.append((path, n.lineno, "ONE", "an assert that compares a thing with itself"))     # M238, 5
++                    continue
++                if isinstance(e, ast.BoolOp) and isinstance(e.op, ast.Or) and \
++                        any(t.tainted(v) and t.fold(v) not in (UNKNOWN, None) and bool(t.fold(v)) for v in e.values):
++                    out.append((path, n.lineno, "ONE", "an assert that holds whatever is computed (a literal truth in an or)"))  # M238, 6
++                    continue
 +                if t.tainted(e):
 +                    out.append((path, n.lineno, "ONE", "an assert of a value that is only literals"))
 +                elif isinstance(e, ast.Compare) and len(e.ops) == 1 and isinstance(e.ops[0], (ast.Eq, ast.Is)) \
 +                        and isinstance(e.comparators[0], ast.Constant) and _is_true_or_nought(e.comparators[0].value) and t.tainted(e.left):
 +                    out.append((path, n.lineno, "ONE", "an assert that a literal value is nought or True"))
++        for name, k, v in stores:                      # M238, 2: d['holds'] = True on a dict that is returned or written
++            if name in given and CLAIM.search(k) and not chosen(k) and t.tainted(v) and _is_true_or_nought(t.fold(v)):
++                out.append((path, v.lineno, "ONE", f"the claim {k!r} is typed, not computed"))
 +    seen, uniq = set(), []
 +    for x in out:
 +        if x not in seen:
@@ -568,7 +663,7 @@ index 000000000..d74a91ab8
 +    sys.exit(1 if v else 0)
 diff --git a/scripts/checks/math_checks_held.py b/scripts/checks/math_checks_held.py
 new file mode 100644
-index 000000000..e9163d634
+index 000000000..ba399f4d3
 --- /dev/null
 +++ b/scripts/checks/math_checks_held.py
 @@ -0,0 +1,989 @@
@@ -578,8 +673,9 @@ index 000000000..e9163d634
 +(scripts/gates/gates.py, HELD_TABLES and ENTERED_BY_NAME).
 +
 +LITERAL_PROOF_AS_FOUND: files in which check one finds a claim that is typed and not computed, or an assert of a
-+value that is only literals (most are asserts of arithmetic written out, such as a product of two literal numbers),
-+or which it could not follow to their end. 164 files.
++value that is only literals (most are asserts of arithmetic written out, such as a product of two literal numbers).
++163 files. CHANGED 2026-12-30 (M238): seven files that the check could not follow to their end are read now and are
++clean, and leave; six enter, by M238's recorded act, since the check now folds all() and any() over literals.
 +
 +PRODUCER_IN_LOCK_AS_FOUND: locks in which check two finds the producer run instead of checked: a path into frontier/
 +on sys.path and an import after it, a dynamic load of a frontier/ file, a frontier/ script run as the lock, or a lock
@@ -599,8 +695,7 @@ index 000000000..e9163d634
 +    'frontier/B1265_the_fork_is_inner_vs_outer/verification/fork_inner_outer.py',
 +    'frontier/B1293_seat_harvest_2026-09-06/verification/harvest.py',
 +    'frontier/B1349_the_mirror_sector_posed/verification/b1349i_conductor_link.py',
-+    'frontier/B1450_the_filled_index_on_the_grid/verification/filled_index.py',
-+    'frontier/B1462_the_seats_harvested_p_is_the_swap_and_the_levels/verification/levels_count_odd.py',
++    'frontier/B1402_the_three_cuts_are_one/verification/b1402_decomposition.py',
 +    'frontier/B1667_the_canonical_cusp/verification/before_the_seal/commutator_subgroup.py',
 +    'frontier/B1813_the_weaves_own_measure_depends_on_how_its_threads_are_counted/verification/referee/check3_trace.py',
 +    'frontier/B1814_the_measured_world_as_a_draw_from_the_weaves_own_measure/verification/census.py',
@@ -608,21 +703,20 @@ index 000000000..e9163d634
 +    'frontier/B1833_the_brainstorms_reread/verification/apply/apply_s300.py',
 +    'frontier/B1853_the_departures_depth_premises_verified/verification/test_b1853_the_departures_depth_premises_verified.py',
 +    'frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/test_b1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised.py',
++    'frontier/B1869_the_principle_as_a_selection_rule_verified/verification/test_b1869_the_principle_as_a_selection_rule_verified.py',
 +    'frontier/B1872_all_histories_together_the_exact_facts_verified/verification/test_b1872_all_histories_together_the_exact_facts_verified.py',
 +    'frontier/B1881_the_whole_and_the_value_verified/verification/test_b1881_the_whole_and_the_value_verified.py',
 +    'frontier/B1896_the_third_enforcement_series_verified_and_landed/verification/test_b1896_the_third_enforcement_series_verified_and_landed.py',
-+    'frontier/B1939_the_agy_seats_unharvested_claims_recomputed/verification/stage1_item4_psi.py',
 +    'frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py',
 +    'frontier/B1974_the_frames_higgs_triplet_is_the_only_one_of_its_kind/verification/test_b1974_unique_triplet.py',
 +    'frontier/B2075_matter_made_of_five_things_with_one_hand_is_free_of_anomalies_in_four_further_dimensions_and_in_no_other_number_of_them_so_the_four_comes_with_the_five_and_one_whole_number_is_left/verification/test_b2075_the_four.py',
-+    'frontier/B2079_on_a_curved_closed_history_that_keeps_the_three_parities_each_has_a_fixed_length_all_equal_on_a_power_of_a_third_turn_run_two_equal_on_a_run_that_is_its_own_reverse_and_nothing_makes_two_equal_on_the_others/verification/plate_lengths.py',
 +    'frontier/B2087_what_sits_on_the_two_records_is_felt_at_no_place_of_a_closed_odd_history_so_a_sign_there_parts_the_strong_force_from_the_weak_with_nothing_at_strands_or_points_matter_is_there_once_and_a_doublet_stands_alone/verification/test_b2087_sign.py',
 +    'frontier/B2089_how_many_numbers_stay_free_depends_on_the_language_thousands_as_books_write_a_theory_nearly_all_of_them_the_scalars_own_and_two_at_the_most_in_the_historys_own_and_just_the_fifty_seven_states_that_are_known_can_have_no_mass/verification/test_b2089_numbers.py',
 +    'frontier/B2093_if_the_second_distinction_is_threefold_three_of_five_letters_carry_it_and_no_other_number_and_it_leaves_no_coloured_scalar_that_could_let_matter_decay_and_two_scalars_that_give_mass_make_a_law_that_done_twice_is_the_electric_charge/verification/test_b2093_threefold.py',
-+    'frontier/B2099_review_101_entered_sixteen_of_seventeen_planted_faults_caught_and_a_sixth_reader_who_was_given_the_argument_whole_and_no_planted_fault_took_the_middle_out_of_it/verification/test_b2099_review_101.py',
 +    'frontier/B2108_four_kinds_of_size_locked_sliding_standing_at_any_value_and_those_that_find_themselves_and_what_each_can_come_from/verification/test_b2108_four_kinds.py',
 +    'frontier/B2119_five_letters_and_four_dimensions_are_one_number_and_not_two_in_every_even_number_of_further_dimensions_the_fewest_letters_are_half_of_it_and_three_and_for_so_many_letters_the_most_dimensions_are_twice_as_many_less_six/verification/test_b2119_one_number.py',
 +    'frontier/B2130_at_no_place_can_one_of_several_that_are_alike_be_told_from_the_others_one_sentence_tried_on_every_line_and_it_refuses_three_families_that_are_plain_copies/verification/test_b2130_alike.py',
++    'frontier/B2132_what_can_be_a_no_the_strongest_sentence_has_no_mass_in_it_on_histories_that_read_the_same_backwards_hardly_any_quark_family_turns_into_another/verification/test_b2132_what_can_be_a_no.py',
 +    'scripts/census/rigid_census_refined_manifest.py',
 +    'tests/stepb/test_stepb_vacuity.py',
 +    'tests/test_b1017_recount.py',
@@ -640,6 +734,7 @@ index 000000000..e9163d634
 +    'tests/test_b1235_two_seat_harvest.py',
 +    'tests/test_b1249_door_and_class.py',
 +    'tests/test_b1255_generation_type.py',
++    'tests/test_b1256_h1_symmetric_powers.py',
 +    'tests/test_b1258_2t_is_blind.py',
 +    'tests/test_b1275_e8_family.py',
 +    'tests/test_b1293_seat_harvest.py',
@@ -666,6 +761,7 @@ index 000000000..e9163d634
 +    'tests/test_b237_silver_2O.py',
 +    'tests/test_b238_su32_levelrank.py',
 +    'tests/test_b247_v1_holonomy_adjudication.py',
++    'tests/test_b362_seam_law_confirmations.py',
 +    'tests/test_b428_spin_walls.py',
 +    'tests/test_b439_sl2_vacuum_book.py',
 +    'tests/test_b471.py',
@@ -696,7 +792,6 @@ index 000000000..e9163d634
 +    'tests/test_b570_qa.py',
 +    'tests/test_b578_e3.py',
 +    'tests/test_b578_v3_reframe.py',
-+    'tests/test_b580_q1.py',
 +    'tests/test_b582_chiral_play.py',
 +    'tests/test_b585_listener_law.py',
 +    'tests/test_b654_listening.py',
@@ -729,6 +824,7 @@ index 000000000..e9163d634
 +    'tests/test_b775_phase2.py',
 +    'tests/test_b776_b685.py',
 +    'tests/test_b778_cleanup.py',
++    'tests/test_b780_gate.py',
 +    'tests/test_b781_sister.py',
 +    'tests/test_b787_interaction.py',
 +    'tests/test_b791_weyl.py',
@@ -737,7 +833,6 @@ index 000000000..e9163d634
 +    'tests/test_b817_wave2.py',
 +    'tests/test_b837_file_drawer.py',
 +    'tests/test_b83_sln_apolynomial.py',
-+    'tests/test_b854_centralizer.py',
 +    'tests/test_b866_charge_cubic.py',
 +    'tests/test_b894_bridge.py',
 +    'tests/test_b917_value_arc.py',
@@ -1646,10 +1741,10 @@ index ad07aabeb..20af5d1c2 100644
  }
 diff --git a/tests/test_math_checks.py b/tests/test_math_checks.py
 new file mode 100644
-index 000000000..446accc40
+index 000000000..469cf48e0
 --- /dev/null
 +++ b/tests/test_math_checks.py
-@@ -0,0 +1,176 @@
+@@ -0,0 +1,217 @@
 +"""agy-exp's card X-C3 (2026-11-11): two static checks of mathematics, with the twelve planted cases of its specification
 +(relays/AGY_EXP_TO_CC_2026-11-11_X_C3_SPECIFICATION.md on origin/agy/self-consistent-loop-2026-11-11), each with the
 +result the specification wrote before the build. Check one must refuse P1-1 to P1-4 and pass L1-1 and L1-2; check two
@@ -1826,6 +1921,47 @@ index 000000000..446accc40
 +    assert not ok and "tests/test_b9999_planted.py" in msg and "test_b9998" not in msg
 +    ok, _ = G.gate_producer_in_lock(root=root, held=frozenset({"tests/test_b9999_planted.py"}))
 +    assert ok
++
++
++# M238: six ways round check one that main tried and that passed, each refused now; and their honest neighbours, which pass
++M238_WAYS_ROUND = {
++    "dict(holds=True)": "def run():\n    return dict(holds=True)\n",
++    "d['holds'] = True on a dict that is returned": "def run():\n    d = {}\n    d['holds'] = True\n    return d\n",
++    "{'holds': 1 == 1}": "def run():\n    return {'holds': 1 == 1}\n",
++    "{'holds': all([])}": "def run():\n    return {'holds': all([])}\n",
++    "assert x == x": "def run(x):\n    assert x == x\n",
++    "assert True or x > 5": "def run(x):\n    assert True or x > 5\n",
++}
++M238_HONEST = {
++    "dict(holds=a computation)": "def run(xs):\n    return dict(holds=all(x > 0 for x in xs))\n",
++    "d['holds'] = a computation": "def run(xs):\n    d = {}\n    d['holds'] = sum(xs) == 0\n    return d\n",
++    "{'holds': a == b}": "def run(a, b):\n    return {'holds': a == b}\n",
++    "assert x == y": "def run(x, y):\n    assert x == y\n",
++    "assert x > 5 or x < -5": "def run(x):\n    assert x > 5 or x < -5\n",
++    "a literal stored in a dict that is only printed": "def run():\n    d = {}\n    d['holds'] = True\n    print(d)\n",
++    "ok=False on a guard, ok=True at the end": "def run(xs):\n    if not xs:\n        return dict(ok=False)\n    return dict(ok=True, n=len(xs))\n",
++    "a literal on an early return, computed elsewhere": "def run(n, xs):\n    res = {}\n    if n == 1:\n        return dict(all_one=True)\n    res['all_one'] = all(x == 1 for x in xs)\n    return res\n",
++}
++
++
++def test_m238_the_six_ways_round_are_refused():
++    for name, src in M238_WAYS_ROUND.items():
++        assert M.check_one_source(src), name
++
++
++def test_m238_their_honest_neighbours_pass():
++    for name, src in M238_HONEST.items():
++        assert M.check_one_source(src) == [], name
++
++
++def test_m238_a_comprehension_over_its_own_name_is_followed_to_its_end():
++    """B2137's what_is_left_of_the_force.py: B = [m / k for m in B] went round without end"""
++    import sys as _s
++    old = _s.getrecursionlimit(); _s.setrecursionlimit(400)
++    try:
++        assert M.check_one_source("B = [1, 2]\nB = [m / 2 for m in B]\nassert len(B) == 2\n") is not None
++    finally:
++        _s.setrecursionlimit(old)
 -- 
 2.43.0
 
