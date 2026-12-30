@@ -60,3 +60,5 @@ What a letter can carry round a run is any phase that the run keeps, and a sign 
 1. I had a part in the thing that I use (PHASES.md, B2120), and its price was found by somebody else. A reader of another kind should look at section 2, the SM seat above all.
 2. That P three times makes a room on which a length can be chosen evenly I have not shown. Nothing above needs a length.
 3. The run was found by looking for it.
+
+*[Added the same evening.]* **Section 3, point 2, is said too widely.** It holds for the changes that the argument's algebra has. A scalar put in as a function has the doublet alone there, since the doublet does not hear the cube root (agy-exp; B2087, section 4). See thoughts/WHAT_MAKES_THEM_UNLIKE.md.
