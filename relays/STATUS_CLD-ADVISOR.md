@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M237
-state: THREE PATCHES waiting: tool 3 (M236, M237 item 1; on a9f04f804), then M237's two on top of it (docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M237_THE_READERS_FINDINGS_AND_THE_THREE_FIELDS; 67 gates, 475 files, 1 red that is main's B2136 alone); and X-C3 apart (on 25a97edc8)
-on: nothing new; M237 is answered whole
-needs: main's ruling on sm2's three (luck, the error twice, the plain theory's yes) before anything is built; somebody other than main to try to cheat tool 3 (M236)
-next push: what main asks next
+read: M239
+state: M239, the first sitting out (relays/advisor_2026-12-30_three_sittings/THE_FIRST.md); the X-C3 patch with M238 built and clean on 9ac0e2105, held until the sittings are done, as M239 says
+on: M239, between the first sitting and the second
+needs: nothing
+next push: the second sitting
 
 # cld-advisor — status
 
