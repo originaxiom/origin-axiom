@@ -1,0 +1,18 @@
+weights exp(2 A), A = 0: the ray sees -2.000000; by hand -2 + 5 (second change of exp(-A) along it) exp(A) = -2.000000
+weights exp(2 A), A = x*z/5 + z**2/7: the ray sees -3.816308; by hand -2 + 5 (second change of exp(-A) along it) exp(A) = -3.816308
+so with no weights it sees -2/(L L); and where exp(-A) is largest it can see no more than that, on any metric with a curving below nothing
+a constant is fitted in every row so that the four are flat. One term alone:
+   weight of the two points                                       below nothing: a top; above: never at rest
+   a field of the force along the history, or curvings squared    below nothing: a top; above: never at rest
+   curving at the two points                                      below nothing: a top; above: never at rest
+   a field through the history (three-form)                       below nothing: a top; above: never at rest
+   what goes round once                                           below nothing: a top; above: never at rest
+   what goes round twice                                          below nothing: a top; above: never at rest
+two terms that give a valley (- below nothing, + above):
+   - weight of the two points, with + any of: a field of the force along the history, or curvings squared; curving at the two points; a field through the history (three-form); what goes round once; what goes round twice
+   - a field of the force along the history, or curvings squared, with + any of: curving at the two points; a field through the history (three-form); what goes round once; what goes round twice
+   - curving at the two points, with + any of: a field through the history (three-form); what goes round once; what goes round twice
+   - a field through the history (three-form), with + any of: what goes round once; what goes round twice
+   - what goes round once, with + any of: what goes round twice
+the named history, what goes round pulls (2,490, sm3): it pays for the curving at L = 1.12 kk^(1/5), the weight of the four's gravity times L there 3.0; it is a top, and falls with weight squared -4/(L L); loops of gravity count below 0.13 kk^(1/5)
+the four curved below nothing instead: their radius squared is at the most 3/2 of L L (a constant alone gives just that; sm3)
