@@ -1,0 +1,3 @@
+DECISIVE: pairs tested and distinct reversal orbits 1936 4
+DECISIVE: signed quadratic coefficient -1
+DECISIVE: tail comparisons 6
