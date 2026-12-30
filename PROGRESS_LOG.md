@@ -24099,3 +24099,11 @@ Each time that space turns, a thing with a spin goes on by an eighth. The left o
 So it hears a hand and does not choose one. I would have liked it to.
 
 0 of 19.
+
+## 2026-12-30 — It comes to rest (S314b)
+
+We asked for days what could hold it still. While there is light nothing has to. Our own space grows, and that is brake enough.
+
+Then comes dust.
+
+0 of 19.

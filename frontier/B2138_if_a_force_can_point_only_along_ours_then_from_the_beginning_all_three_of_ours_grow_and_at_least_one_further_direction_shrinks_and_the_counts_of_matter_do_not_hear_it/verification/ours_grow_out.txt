@@ -1,0 +1,6 @@
+1 further, no plain scalar | no way at all that no wall meets
+2 further, no plain scalar | ways that no wall meets: 0.0674 of all | ours: all three grow in 1.0000 | of the further ones shrink: 1: 1.000 | at least one: 1.000000 | their volume shrinks: 0.372 | the largest further one grows more slowly than every one of ours: 0.047
+3 further, no plain scalar | ways that no wall meets: 0.1109 of all | ours: all three grow in 1.0000 | of the further ones shrink: 1: 0.553 2: 0.447 | at least one: 1.000000 | their volume shrinks: 0.333 | the largest further one grows more slowly than every one of ours: 0.037
+4 further, no plain scalar | ways that no wall meets: 0.1406 of all | ours: all three grow in 1.0000 | of the further ones shrink: 1: 0.235 2: 0.623 3: 0.142 | at least one: 1.000000 | their volume shrinks: 0.295 | the largest further one grows more slowly than every one of ours: 0.030
+3 further and a plain scalar  | all six grow in 0.014 of the ways: the reason is gone
+3 further, no force at all (control) | ours all grow in 0.275, at least one of the further ones shrinks in 0.765

@@ -1,5 +1,11 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-30, through B2139 and P-998; read against every arc from B2128):** *since the note below:* there is a wall, and it is one: no closed curved history rests beside four flat directions (B2134), and which, how large, what holds it and where are four questions to a thing (P-995). **What closed:** L F (P-991); one field for directions and letters (B2133); the three neutral ones and the sixteen open questions asked for a never (rows 2656, 2657, 2661); hand and order together (row 2684). **What is open:**
+> - P-998, `docs/THE_RHYTHM.md`: does matter live where gravity writes histories in our two moves (B2136)? Eleven questions; a spin hears every turn and no hand is left by itself (B2137); ours grow and at least one further direction shrinks (B2138); while light rules they come to rest by themselves (B2139). *Left:* the label of three, the open end, what joins the hands, what is still there when space is large;
+> - P-994, the opposite (`docs/THE_OPPOSITE.md`), and B2074's road on the single tick, which nobody has looked at (row 2682); P-996, all histories together have four directions and rest there;
+> - P-997, what main has filed and not used: a debt, first on the list; P-992, the goal of 31 January, for which there is no statement yet;
+> - for flat ticks, dust and what goes round (B2139, sections 2 and 3).
+
 > **Currency (2026-12-28, through B2127 and P-980; read against every arc from B2115):** *since the note below:* the light ones have a reason to be light, at the price of two lines (P-979; B2126, section 5; Review 103, B2127). *(As of 2026-12-27:)* no question names a history (P-972), and the work of this day asked what does not need one. **What closed:** what nearly all histories have in common (P-961); for which things a size is how often one is met (P-968, B2117); that a history closes cannot be had by coming back nearly or by turning round (B2125). **What is new:** five and four are one number (B2119); a rule for the next letter (B2123); every closed history at once, and what does not cancel (B2124).
 >
 > **The open leads, in order:**

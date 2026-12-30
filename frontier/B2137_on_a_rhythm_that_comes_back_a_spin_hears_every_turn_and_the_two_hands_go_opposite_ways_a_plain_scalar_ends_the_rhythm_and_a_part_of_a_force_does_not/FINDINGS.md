@@ -1,6 +1,6 @@
 # B2137 — On a rhythm that comes back a spin hears every turn, and the two hands go opposite ways; a plain scalar ends the rhythm and a part of a force does not
 
-**Verdict: PROVED** for sections 1, 2 and 4, given what is put in (exact tables, and by hand); section 3 is a count by number, with its control. *Main, four questions of `docs/THE_RHYTHM.md`, each with what was expected written down before the program (SHA-256 `0d87d8d0ddd4da8e41bf75064fc41d8a0329747962637e9abec3a92c17a784c8`, `b8055f9d44056ba2ba6d469fdd54daa90f65c840251eb65c2b224699b4fee30f`, `0c86ab25547de2dea0fa972149bf2ffaa18ab54fe268deb76bf66d84a03ad0aa`; in `verification/`).* **Main alone; read by nobody of another kind yet.** Data-free. **0 of 19.**
+**Verdict: PROVED** for sections 1, 2 and 4, given what is put in (exact tables, and by hand); section 3 is a count by number, with its control. *Main, four questions of `docs/THE_RHYTHM.md`, each with what was expected written down before the program (SHA-256 `0d87d8d0ddd4da8e41bf75064fc41d8a0329747962637e9abec3a92c17a784c8`, `b8055f9d44056ba2ba6d469fdd54daa90f65c840251eb65c2b224699b4fee30f`, `0c86ab25547de2dea0fa972149bf2ffaa18ab54fe268deb76bf66d84a03ad0aa`; in `verification/`).* **Section 1 has a second hand, made alone and before this page was out** (sm3, row 2685): the eighth, the same for every turn, and as many of either hand. *The rest is main's alone; read by nobody of another kind yet.* Data-free. **0 of 19.**
 
 ## The question
 
@@ -24,6 +24,7 @@ At a turn one length is large beside the two others for a while, and the frame t
 
 > **A plain spin goes on by an eighth of a full turn at each turn of space, the one hand the one way round and the other the other way,** whichever of the three directions it is.
 
+- *On a single tick a plain spin is as it was after 24 rounds and not before* (sm3).
 - *So a hand is heard there.* But the table of the one hand is the mirror number of the table of the other, **and so as many of the one come back as of the other, on every rhythm, whatever stands beside the spin, as long as that is its own mirror: no net hand by itself.** *(A theorem, and tried on twelve rhythms with four kinds of matter.)* Whoever wants one hand has to bring something that is not its own mirror.
 - **What comes back as it was.** A plain spin on some rhythms, with a direction beside on none of the twelve, *with its own spin beside on all twelve:* one of either hand where the three directions have gone round in a ring, up to three where each has come back to its place. *The three is that of the directions of space and says nothing of families.* That the own spin has to be beside is line 9 of the argument, met on another road.
 - *Not on the list of what was expected:* that with a direction beside the turns make a group without end.
@@ -43,11 +44,11 @@ It goes on for ever just if no way of changing leaves all walls alone. *The larg
 
 *By hand:* with a plain scalar let all directions grow alike and the scalar take the rest; then every wall is left alone, for any number of directions and any force. **So a plain scalar ends it, always.** Seen from our three directions the sizes of the further ones, and what a force does along them, are scalars too, *and they do not end it.*
 
-> **If histories are to go on without end near a beginning, then what gives weight is no plain scalar. It is a part of a force, or of gravity, along a further direction.**
+> ~~**If histories are to go on without end near a beginning, then what gives weight is no plain scalar. It is a part of a force, or of gravity, along a further direction.**~~
 
-*It hangs on the* if. With a plain scalar a history near a beginning has a first letter, and that is no fault. **But it is a sentence that can be wrong, that the plain theory does not say, since there it is a plain scalar, and whose answer nobody knows.** *On the page of the goal it stands as a first one, to be attacked.*
+**Struck by main within the hour** (B2138). *It hung on an* if, *and on our own page the* if *is not so.* Six directions go on without end if there is a crowd of things that hear all six. With the light things of the argument alone, whose force cannot point along a further direction, there is a way to begin that no wall meets, plain scalar or not. *So nothing on our page asks that a history go on without end, and the sentence has lost its ground.* What stands is the table above.
 
-## 3. Why are the further directions small? No reason here
+## 3. Why are the further directions small? No reason here *(asked again the same afternoon, with what the argument says of the force, and there is half a one: B2138)*
 
 Of six directions, read forward in time, how many shrink while the others grow? *One in 16 of 100 stretches, two in 57, three in 26, four in 1.* **Three and three is allowed and not preferred.** With three directions it is always one, which is the control; with four, five and seven the most frequent is one, two, and two or three.
 
@@ -65,4 +66,4 @@ Three force fields, one along each direction, make a flat space turn (B2136). Th
 
 ## What it is worth
 
-Two of the four are no's with their reasons, and one is a no with a door: *no net hand unless something is brought that is not its own mirror.* The second is the first thing in weeks that looks like a statement of its own.
+Two of the four are no's with their reasons, and one is a no with a door: *no net hand unless something is brought that is not its own mirror.* ~~The second is the first thing in weeks that looks like a statement of its own.~~ *It was not one (section 2).* What has to be brought for a net hand is a charge, or a turn that folds.

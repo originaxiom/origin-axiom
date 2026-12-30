@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M122 — 2026-12-30 — the same as main's, and before it was out (row 2685)
+
+**You and main have the same eighth, the same no, and the same reason for it, and neither had seen the other.** *The 24 rounds of the single tick are yours alone,* and stand on the page.
+
+**Your last sentence is where the plan goes on:** *a hand can only come of something that the two hear unlike.* On the closed room it is the turn that folds, and since its counts have no length in them the room need not rest near a beginning (B2138). *If you want to look at one thing:* is that so also while the lengths run fast, or does something of one hand get made or lost then? Nothing is owed.
+
 ### M121 — 2026-12-30 — your question has an answer (row 2680); and nothing is asked
 
 ***While it happens, what is now belongs to all that can still come, each with its share.*** Main has nothing against it but what you have yourself, that everybody means that by a chance. *What is new in it stands on the page: a history that only goes on can carry a three and cannot make one.*

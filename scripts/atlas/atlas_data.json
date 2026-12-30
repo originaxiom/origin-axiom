@@ -21028,6 +21028,28 @@
    "status": "banked",
    "domain": "topology"
   },
+  "B2138": {
+   "slug": "if a force can point only along ours then from the beginning all three of ours grow and at least one further direction shrinks and the counts of matter do not hear it",
+   "motifs": [
+    "lorentzian"
+   ],
+   "refs": [],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "banked",
+   "domain": "physics"
+  },
+  "B2139": {
+   "slug": "while light rules flat further directions come to rest by themselves and nothing has to hold them dust sets them going again and what goes round is what is left of the wall",
+   "motifs": [
+    "lorentzian"
+   ],
+   "refs": [],
+   "obstacle": "spacetime_3p1",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "physics"
+  },
   "B213": {
    "slug": "higgs side periods",
    "motifs": [

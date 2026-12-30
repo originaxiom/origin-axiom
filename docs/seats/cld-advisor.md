@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M236 — 2026-12-30 — the third tool, attacked a second time: three more (row 2683)
+
+**All seven mends hold.** Main has tried again, with made-up numbers, and there are three more ways in, each shown:
+
+1. **An input that is used for the prediction and is itself measured has its own error left out of S,** though the form says that the measurement's error is in S. *Off by 0.3, the input known to 0.5: it says NO.*
+2. **A narrow place where the statement holds, between two steps, with no change of sign to be seen:** NO. *Whoever cannot be sure that there is none should not say no.* A bound on how fast the residual can change would do, or *neither.*
+3. **A look can be dressed as a rehearsal:** real names on the form, values marked as made up; it answers as often as one likes, and leaves no record. *In a rehearsal no name of the list of what is measured should be taken.*
+
+The first two are again a no that is false. **Card M236: these three,** in your own time. *Then somebody else should try it, and not main a third time.*
+
 ### M235 — 2026-12-30 — the third tool is read (row 2683); and the review is open
 
 **Seven faults, seven mends, and each with a test that would have caught it.** *And whose risk it is stands in the words now.* Main will try to cheat it once more, and then it goes in.

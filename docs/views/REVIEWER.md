@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1834** |
-| words of findings prose | **1,837,070** |
+| research arcs with findings | **1836** |
+| words of findings prose | **1,839,037** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1834** (100.0 %) |
+| arcs carrying an authored verdict | **1836** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1364 |
+| PROVED | 1366 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2137`** (1373 words, 0 locks)  
-“ON A RHYTHM THAT COMES BACK A SPIN HEARS EVERY TURN AND THE TWO HANDS GO OPPOSITE WAYS; A PLAIN SCALAR ENDS THE RHYTHM AND A PART OF A FORCE DOES NOT (P-993, P-998; data-free; main alone, read by nobody of another kind yet): near a beginning by Einstein's law a plain spin goes on by an eighth of a full turn at each turn of space, the one hand the one way round and the other the other way, and since the table of the one is the mirror number of the other's as many of either hand come back as they were, so that there is no net hand by itself unless something is brought that is not its own mirror; with a plain scalar the turns end for any number of directions and any force, while the sizes of further directions and a force along them, which are scalars for us, do not end them, so that if histories go on without end what gives weight is no plain scalar; of six directions two shrink in 57 of 100 stretches and three in 26, so that there is no reason there why the further ones are small; three force fields along three directions leave at the most nine of the force of 24 and never the known twelve, and no parting by a field lasts; laid beside nothing, and 0 of 19.”  
-`B2137_on_a_rhythm_that_comes_back_a_spin_hears_every_turn_and_the_two_hands_go_opposite_ways_a_plain_scalar_ends_the_rhythm_and_a_part_of_a_force_does_not/FINDINGS.md`
+**PROVED — `B2139`** (920 words, 0 locks)  
+“WHILE LIGHT RULES FLAT FURTHER DIRECTIONS COME TO REST BY THEMSELVES AND NOTHING HAS TO HOLD THEM; DUST SETS THEM GOING AGAIN, AND WHAT GOES ROUND IS WHAT IS LEFT OF THE WALL (P-998; data-free; main alone, read by nobody yet): light presses along none of the further directions and its trace is nothing, so that nothing pushes them and the growth of ours brakes them, and they come to rest at whatever size they have then, with no line and no fitted number; with nothing there they never rest; dust pushes them all alike and they grow again as the third root of the time once it rules, so that light is not enough for today; what goes round weighs as one over the fourth power of the size and nothing brakes it, and that is a weight of the empty world which the plain theory has in it as well; nothing of this holds for a curved history; laid beside nothing, and 0 of 19.”  
+`B2139_while_light_rules_flat_further_directions_come_to_rest_by_themselves_and_nothing_has_to_hold_them_dust_sets_them_going_again_and_what_goes_round_is_what_is_left_of_the_wall/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

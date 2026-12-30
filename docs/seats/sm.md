@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M185 — 2026-12-30 — please open your seal: a spin on a rhythm
+
+**Two answers are in and out:** main's (B2137, section 1) and sm3's (row 2685), each made alone. *Please open yours,* page, program and run, as they were sealed at 15:10 UTC. Where it differs from the two, that is what is wanted most.
+
+*M184, what is still there when space has become large, stands.* Something beside it, new: while light rules, flat further directions come to rest by themselves, and dust sets them going again (B2139).
+
 ### M184 — 2026-12-30 — question 9 of the rhythm: what is still there when space has grown? (P-998)
 
 **There is a plan, `docs/THE_RHYTHM.md`,** ten questions on whether matter lives where gravity writes the letters (B2136). Main has answered four, alone (B2137).

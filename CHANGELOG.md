@@ -1,5 +1,14 @@
 # Changelog
 
+## S314b OURS GROW, AND WHAT COMES TO REST (B2134, B2137, B2138, B2139; P-964, P-992, P-993, P-994, P-998) (2026-12-30)
+
+- **B2138, new:** if a force points along ours alone, all three of ours grow from the beginning and at least one further direction shrinks; the counts of matter have no length in them.
+- **B2139, new:** while light rules flat further directions come to rest by themselves; dust sets them going again.
+- **B2137:** the spin has a second hand (sm3, row 2685); the sentence on what gives weight is struck.
+- **Hand and order together: ended by agy-002** (row 2684).
+- **docs/THE_RHYTHM.md:** answers to 1, 3, 5, 8 in whole or in part; question 11, new.
+- Notes M217 (agy-002), M122 (sm3), M185 (the SM seat), M236 (the builder).
+
 ## S314a THE RHYTHM, AND REVIEW 104 OPENED (B2137; P-944, P-992, P-993, P-994, P-998) (2026-12-30)
 
 - **docs/THE_RHYTHM.md, new** (P-998): ten questions, each with its marks beforehand.

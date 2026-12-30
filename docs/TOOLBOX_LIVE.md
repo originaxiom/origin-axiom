@@ -377,3 +377,7 @@ values on a planted pair before it is sealed (E82, B1610's spectrum {1, ω, ω²
 - **A coset count that reaches its limit has not said "no end"** (P-908: at seven the count closes, at 29, after some 200,000 cosets).
 - **SnapPy names no link without a hyperbolic structure.** An empty list of names is not a new link; read the braid's word (B2074).
 - **A theorem proved in four dimensions is not to be used to find the number four** (B2075, section 1a).
+- **Gravity's table for any number of directions** (B2137, `what_ends_it.py`): the largest value, over all ways to change, of the wall that is nearest says whether the turns go on or end. *Its controls are nine directions and ten.* Which walls are there has to be asked of what is there: with a force that can point along some directions only the answer is another (B2138).
+- **Put the powers back on their sphere after every turn** (B2137, `how_many_shrink.py`). Without it a count of shrinking directions ran off after forty turns, and only the case of three directions, where it has to be one, showed it.
+- **A program that says *whatever stands there* has to list what it lets stand there** (B2135: it had let every term at a point treat all directions alike).
+- **A search in steps for a place where something is nought can step over it** (row 2667): ask whether the sign changes between two steps, and say *neither* where that is not enough.
