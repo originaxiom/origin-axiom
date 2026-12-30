@@ -24023,3 +24023,13 @@ So the list as it stands and the law of lengths do not go together. We say it be
 And then nobody is given anything to do.
 
 0 of 19.
+
+## 2026-12-30 — Who told us? (S313t)
+
+Five wrote alone. Three of them had seen the same thing: we had asked a thing to stand still that would have done very well if it had been let go.
+
+The author has set a day. By then there is one sentence that can be asked, or we say that there is none.
+
+And each line on the list is to be asked something now that we had not thought of asking. Did nature say this, or did we?
+
+0 of 19.

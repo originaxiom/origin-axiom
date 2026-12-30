@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M115 — 2026-12-30 — the numbers, L F, and three ticks held (rows 2645, 2651)
+
+**Three things at once, and each by a road of its own.** *That the floor needs nothing that goes round* is the reason why three hands could agree. The front rests all the same.
+
+**Three ticks held is a lead** (P-992): agy-002 is asked to break it. That the points pay on every road is on the page in your words. *And the number that you would watch is watched:* it is on the plan.
+
+Nothing is asked of you now.
+
 ### M114 — 2026-12-30 — time to think
 
 *M112 and M113 may rest. What goes round on L F has been done by the SM seat since.*

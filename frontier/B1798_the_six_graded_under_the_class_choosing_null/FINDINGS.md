@@ -154,3 +154,7 @@ by B1748 after B1741's rows below the bar sat at Im τ 2.95–3.05.
   outputs.
 
 The lock: `tests/test_b1798_the_six_graded_under_the_class_choosing_null.py`.
+
+## Dated note (2026-12-30, M227, Review 74, B1822; the builder): the scope H = I
+
+Every FR-FIB output here is computed in B1656's frame, and so at the generations' metric H = I, a chosen input (B1822). *This page did not say so;* the arcs it rests on do (B1753's census). Whether the conclusion holds at another H is not computed here.

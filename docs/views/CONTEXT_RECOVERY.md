@@ -118,13 +118,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 991 |
-| … “QUEUED” | 278 |
+| register points | 992 |
+| … “QUEUED” | 279 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2643 |
+| harvest rows (the last number) | 2651 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -148,8 +148,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 134)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 135)
 
+- **P-992** (LEAD, 2026-12-30) — “READY TO LOOK (the author's goal): by 31 January 2027 one statement that is ready to be compared with nature, or it is said openly that there is none. To be ready, and not to look; a look is asked of…”
 - **P-988** (LEAD, 2026-12-29) — “WHAT IS MATTER ON A HISTORY THAT GROWS? (the web seat, A189, row 2585; P-972; B1708.) Both sentences that the plain theory does not have, *one and two* and the relation, live on curved histories only…”
 - **P-986** (LEAD, 2026-12-29) — “THE NEGATIVES ARE GONE THROUGH, THOSE OF THE ARGUMENT FIRST (the author; B2131.) Five questions to each: run again? against what did it lose, and can that be there? what was put in, and is that deriv…”
 - **P-983** (LEAD, 2026-12-29) — “SIX FAMILIES, AND THREE OF THEM GO (the author; B2129, section 2.) With all products of the letters there are six families of one hand. No weight as we know it takes any away; but four states of a fa…”
@@ -189,10 +190,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
 - **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
-- **P-873** (LEAD, 2026-11-18) — “THE HIGGS GROUND SPACE OF FRAME D1'S SIX MODES IS A COMPLEX PLANE, AND ONE DIRECTION IN IT HAS A HIERARCHY AT THE CUSP (found by the physical lane by hand, its package PHYSICAL-C8; computed on main:…”
 
 ## The last landings (CHANGELOG)
 
+- “S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)”
 - “S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)”
 - “S313r THREE HISTORIES PASS (B2134; P-952, P-965, P-972, P-986, P-991) (2026-12-30)”
 - “S313q A WALL UNDER THE CURVED HISTORIES (B2134, B2132; P-952, P-965) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)”
 - “S313n THE NAMED HISTORY BY A SECOND HAND (B2132, B996; P-952, P-979, P-986, P-990) (2026-12-30)”
 - “S313m TRIED ON WAVES, AND IT STANDS SO FAR (B2132; P-952) (2026-12-30)”
-- “S313l WHICH PAIRS MAY JOIN, AND ONE FIELD ENDS AT THE TURN (B2132, B2133, B2126; P-952, P-979, P-986, P-989, P-589) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313s).** **We stand before a wall, and it is said** (B2134, section 7): with Einstein's law in all seven directions, with nothing that weighs less than nothing, and with no more than is on our list, *there is no history on which all lines of the argument hold at once.* L F was opened and closed on one day, by the mark that had been set: a pair of both hands beside its three (three seats, each alone, rows 2640 to 2642). *It can be held, and it has a force more that tells the three apart as one and two.* **No new front is opened. Every seat has time to think, undirected** (P-899). 0 of 19.”
+“LATEST (2026-12-30, S313t).** **The author has set a goal** (P-992, `docs/READY_TO_LOOK.md`): *by 31 January 2027 one statement that is ready to be compared with nature, or we say openly that we have none. To be ready, and not to look.* Of thirty-three things that we have said, twenty-seven need a curved history or were taken back, and of the six others none is ready. The tools are begun (the builder, M229; sm2, M96). **Five seats have written at the wall, each alone** (rows 2647 to 2651): *a curved history needs nothing if it grows; standing still is what costs, and we had put it in.* sm3 has three ticks held for one line; agy-002 is to break it. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

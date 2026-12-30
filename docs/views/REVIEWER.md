@@ -20,8 +20,8 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1831** |
-| words of findings prose | **1,831,568** |
-| test lock files referenced | **956** |
+| words of findings prose | **1,832,028** |
+| test lock files referenced | **957** |
 | arcs carrying an authored verdict | **1831** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
@@ -63,7 +63,7 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2134`** (2535 words, 0 locks)  
+**PROVED — `B2134`** (2591 words, 0 locks)  
 “BY EINSTEIN'S LAW IN ALL SEVEN DIRECTIONS NO CLOSED CURVED HISTORY STANDS STILL BESIDE FOUR FLAT ONES, UNLESS SOMETHING THERE WEIGHS LESS THAN NOTHING (P-965; data-free; the SM seat had it first, made again by main by a road of its own): a light ray along the history sees the history's own curving and five times the second change of f over f, and where f is largest that is no more than the curving, which is below nothing on an evenly curved history; for any other lengths on the same history it follows from a known theorem on the ways round (Wylie 2017); what goes round once can pay for the curving, but whatever pays by one power of the size alone gives a top and no valley, so that it takes one thing that pays with a low power, one that pushes with a higher one, and a constant that is fitted; the argument has no line on gravity, so nothing on its page is contradicted, but whoever adds the known law gives up the curved histories, and with them one and two and the sentence on the heaviest quark family, or pays two lines and three numbers, or one line that is hardly a reason; read as a consistency condition it leaves three closed odd histories without an axis, one tick, one tick with one add, and three ticks (the web seat; made again by main for all 42 up to eight moves, by hand for one tick with any number of adds and for three ticks with adds at one place, beyond that by a table that is computed); three flat ticks pass and do not stand still either, since what goes round makes their lengths run; L F can be held for one line and two numbers, and has a turning left that is a force more and tells the three families apart as 0, plus one and minus one, and a pair of both hands beside them (three seats, each alone); so with nothing more than is on the list the argument has no history on which all of its lines hold at once; laid beside nothing, and 0 of 19.”  
 `B2134_by_einsteins_law_in_all_seven_directions_no_closed_curved_history_stands_still_beside_four_flat_ones_unless_something_there_weighs_less_than_nothing/FINDINGS.md`
 

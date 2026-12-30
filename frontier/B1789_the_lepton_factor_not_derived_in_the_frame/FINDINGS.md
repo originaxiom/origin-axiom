@@ -136,3 +136,7 @@ The frame as built has neither. Each would bring an input unless a principle fix
 - `referee/`: the referee's independent recompute.
 
 B1786's raw census is restored with `gunzip -k`. The lock: `tests/test_b1789_the_lepton_factor_not_derived_in_the_frame.py`.
+
+## Dated note (2026-12-30, M227, Review 74, B1822; the builder): the scope H = I
+
+Every FR-FIB output here is computed in B1656's frame, and so at the generations' metric H = I, a chosen input (B1822). *This page did not say so;* the arcs it rests on do (B1726 and B1742). Whether the conclusion holds at another H is not computed here.

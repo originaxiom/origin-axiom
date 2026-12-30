@@ -14,6 +14,8 @@ The full theory: what there is, how it changes, how large things are, gravity an
 | gravity and time | borrowed |
 | **who sees it** | **nothing yet** |
 
+> **The goal until 31 January 2027** *(the author, 2026-12-30)*: **one statement that is ready to be compared with nature, or we say openly that we have none.** *To be ready, and not to look:* that is asked of the author each time. What it takes, what we have, and what is missing stand on one page, `docs/READY_TO_LOOK.md`. *On 2026-12-30 we have none.*
+
 ## 2. What stepping back has taught
 
 1. **What lasts is said of every history. What falls says *only this one*.**
@@ -70,7 +72,7 @@ The full theory: what there is, how it changes, how large things are, gravity an
 
 *Three rules for all fronts.* Whoever has a thought tries its worst objection first, and shows it. Then another seat attacks. **Only then is the author told,** but when they ask. *And none of us is blind for the masses, for every one of us knows the books: so what counts as a no comes from a formula that is written down before, and from nobody's judgement.*
 
-> **Where we stand on 2026-12-30** (B2134, section 7). *With Einstein's law in all seven directions, with nothing that weighs less than nothing, and with no more than is on our list, there is no history on which all lines of the argument hold at once.* Of all without end three can be at rest; one has no room for the sign, one has a pair beside its three and a force more, one runs. **No new front is opened. Every seat has time to think, undirected** (P-899), *and main has written down what it thinks before it reads anybody* (SHA-256 `fa835a28289171b69d1820f6b525045ef529e25f8c78df0aa50e9aa5d79cb26f`).
+> **Where we stand on 2026-12-30** (B2134, section 7). *With Einstein's law in all seven directions, with nothing that weighs less than nothing, and with no more than is on our list, there is no history on which all lines of the argument hold at once.* Of all without end three can be at rest; one has no room for the sign, one has a pair beside its three and a force more, one runs. **No new front is opened but the goal of section 1. Every seat has time to think, undirected** (P-899; *five have written, rows 2647 to 2651*), *and main has written down what it thinks before it reads anybody* (SHA-256 `fa835a28289171b69d1820f6b525045ef529e25f8c78df0aa50e9aa5d79cb26f`).
 
 **What seven seats and main say to the author's three questions** *(2026-12-29 and 30, each alone, main's sealed before; three are awaited; rows 2609 to 2614, 2622).* One sentence first, soon, and no masses before it. *One layer beneath two questions* (P-989): three would leave it, three want one short reckoning and then an end. *It has had it, twice, and ends at the turn* (2026-12-30, B2133; rows 2617, 2618). No more counting of lines unless it chooses something or can be wrong. **Careless we are here:** we all know the books, so that only a no counts; there is a next place to stand after every no; random tables have stood for waves; almost every number is one hand's; and nothing is known that keeps a curved history still.
 
@@ -165,6 +167,8 @@ Which history is ours. Why there are three. New readings of our own pages. *Left
 | 2026-12-29 | one layer beneath which history and why the force parts so (the author; P-989) | **ends at the turn** (2026-12-30, B2133): one hand of fourteen is not kept; *not at its price, as main had told it first* |
 | 2026-12-30 | **no closed curved history stands still beside four flat directions by Einstein's law, unless something there weighs less than nothing** (the SM seat, row 2633; B2134) | **a wall;** made by two, read by two more, hostile; **it stands** |
 | 2026-12-30 | **of all histories without end three pass that wall: one tick, L F, three ticks** (the web seat, row 2638; made again by main, B2134, section 6) | proved up to eight moves and for the plain sorts; beyond that by a table |
+| 2026-12-30 | curved histories need nothing at all if they grow; standing still is what costs (the SM seat, the web seat, the builder, each alone, rows 2647 to 2649) | **thoughts,** attacked by nobody; *no family stands on one that grows* (row 2598) |
+| 2026-12-30 | three ticks can be held by one field that carries a direction, if the points weigh below nothing (sm3, row 2651) | one hand; asked of agy-002 (M209) |
 | 2026-12-30 | L F: held for one line and two numbers; a turning is left that is a force more and tells the three apart as one and two; a pair beside them (three seats, each alone) | closed by its own mark |
 | 2026-12-30 | **with the known law of lengths and no more than our list no history keeps all lines at once** | stands, with its premises; *no proof that none can be had for a price* |
 | 2026-12-30 | neither the curved nor the flat one stands still by itself (the web seat; P-964) | taken; *main had told the author that the flat one is not touched* |

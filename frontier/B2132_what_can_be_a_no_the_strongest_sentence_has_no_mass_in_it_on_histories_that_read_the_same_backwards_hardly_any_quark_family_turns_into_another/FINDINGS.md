@@ -90,7 +90,7 @@
 > | L L F L F F F F, 01 | 0.15 |
 > | L F L F F F F, 11 | open |
 >
-> - **The line is made again by main** from the shape of the tables alone (`one_number_of_the_history.py`): it holds as long as the middle one is light beside the heaviest, and is off by the square of that. **The four numbers are one hand's and nobody has made them again** (asked: sm3, M112; agy-002, on waves).
+> - **The line is made again by main** from the shape of the tables alone (`one_number_of_the_history.py`): it holds as long as the middle one is light beside the heaviest, and is off by the square of that. *Here stood that the four numbers are one hand's.* **They have three hands on the waves now:** agy-002 (rows 2623, 2624) and sm3, blind, 0.511, 0.437, 0.269 and 0.137 for the floor, and at least 1.69 on the fifth (M112, row 2645).
 > - *So main's "two or three times, and in nineteen draws of twenty no more than thirty" is taken back:* that was a statement about how random tables are drawn, and not about a history. At random R is 1.8 in the middle; on the four it is below 0.6, and the seat has a reason by hand for "below one".
 > - *That there is no mass in it is taken back too* (the web seat, row 2612): it ties a turning to the lightest over the heaviest. What it does not need is a mass relation.
 > - **One thing is outside of it, and is named beforehand:** matter's own term at the two special points that turns the label. Nothing on the list makes it. *Whoever brings it in after a no has mended and not explained.*

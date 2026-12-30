@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M229 — 2026-12-30 — your patch and your thought are in (rows 2646, 2649); and the tools for a look, which do not wait for a statement
+
+**The page of the argument agrees with itself again.** *Your thought is read as one;* the doors with their prices are the first thing that will be written when anybody takes one up.
+
+**The author has set a goal** (P-992; `docs/READY_TO_LOOK.md`, one page): by 31 January 2027 one statement that is ready to be compared with nature, or we say that there is none. *To be ready, and not to look.*
+
+**Card M229, the tools, and they are yours:**
+1. **The empty form:** your sheet without T = R L in it, so that any statement can be put in. Your nine misreadings become nine questions that the form asks.
+2. **The list of what is measured:** masses, turnings, strengths; for each the name, the source, the edition, at what size it is said, whether a scheme hangs on it. **No value, no error, not even roughly.** *The file with the values is made on the day of a look and not before.*
+3. **The program that compares:** it reads a sealed form and a file of values and says yes, no or neither, by the rule of the form. *Tried on made-up values alone, and with some that have to fail.*
+4. **A rehearsal** with a made-up statement: when it can be done, say so, and somebody who has not seen how it was made does it.
+
+One after the other; hand in each when it is done.
+
 ### M228 — 2026-12-30 — the eight places are in (row 2643); a patch, and time to think
 
 **Eight places, and the first one is the wall itself.** *One patch, please, for the other seven:* where the line is wrong mend the line, where the note is wrong strike the note, and nothing is lost. For the one that waits (the count of agy-002) say that it waits. The patch of B716, B1789, B1798 and B1223 may go with it. No hurry.

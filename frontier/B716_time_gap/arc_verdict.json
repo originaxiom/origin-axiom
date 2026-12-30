@@ -1,7 +1,7 @@
 {
  "id": "B716",
  "verdict": "NEGATIVE",
- "claim_one_line": "Time, 4-dimensionality and Lorentzian signature are all the observer's: no canonical arrow, no canonical 4d filling, no canonical Wick rotation.",
+ "claim_one_line": "Time, 4-dimensionality and Lorentzian signature are all the observer's: no canonical arrow, no canonical 4d filling, no canonical Wick rotation. [Dated notes on this page (2026-10-29, main's ruling on the web seat's THE CONE AND THE SIGN; 2026-12-27, P-318; 2026-12-30, P-589): the Lorentzian signature is not the observer's, the holonomy carries it (PSL(2,C) = SO+(3,1)); every hyperbolic 3-space has a canonical flat 4d filling, the cone over it (B1708), so 'no canonical 4d filling' means none special to the object; 'no canonical arrow' rests on the knot member m004's amphichirality, and the family's chiral members are not covered]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

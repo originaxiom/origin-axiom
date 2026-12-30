@@ -75,3 +75,10 @@ CLAIMS. Credit cc2 (the verified child/space half).
 ## Dated note, 2026-12-27 (P-318; main)
 
 **"Stays 3d" is too strong, and "no arrow" is not touched.** Every hyperbolic space in three dimensions has a flat space-time in four that needs no further choice but which way time runs: the cone over it (B1708, the Milne universe). It is canonical and it is nothing special, since each such space has one. *What stands:* there is no canonical filling, and the arrow is not given by the object.
+
+## Dated note (2026-12-30, P-589, M227; the builder): what the line says against this page
+
+- **The signature.** The line says that the Lorentzian signature is the observer's. This page's note of 2026-10-29 (the web seat's THE CONE AND THE SIGN, reproduced by main's verifier; main's ruling) says it is not: the holonomy carries it, since PSL(2, ℂ) ≅ SO⁺(3, 1).
+- **The filling.** The line says there is no canonical 4d filling. This page's note of 2026-12-27 (P-318) says that every hyperbolic 3-space has one, the cone over it (B1708). *"No canonical filling" stands only as "none special to the object".*
+- **The member.** "No canonical arrow" rests on m004's monodromy being conjugate to its inverse, and on SnapPy's `is_amphicheiral` for m004. *It is the knot member's.* The family's chiral members have no such symmetry, and they are not covered by this page.
+- The bracket on the verdict line says the three.

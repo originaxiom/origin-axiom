@@ -14342,7 +14342,7 @@
     "S201"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 6,
+   "obstacle_conf": 7,
    "status": "dead",
    "domain": "topology"
   },
@@ -14515,7 +14515,8 @@
   "B1798": {
    "slug": "the six graded under the class choosing null",
    "motifs": [
-    "figure_eight"
+    "figure_eight",
+    "z3_generation"
    ],
    "refs": [
     "P2",
@@ -32827,7 +32828,7 @@
     "B713"
    ],
    "obstacle": "spacetime_3p1",
-   "obstacle_conf": 19,
+   "obstacle_conf": 22,
    "status": "banked",
    "domain": "topology"
   },

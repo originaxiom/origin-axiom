@@ -102,6 +102,8 @@ What goes round once can weigh less than nothing, and on the named history it do
 | L F | a pair beside the three; a force more |
 | three ticks | what goes round makes their lengths run, and there is no valley on the way for their ratios (P-964, three hands); *a weight of the points is the same for all ratios and cannot help* |
 
+*(The same morning: sm3 has three ticks held by one field that carries a direction, its three values with the three signs of the records; one line, two numbers, no pair and no force more, and the points have to weigh less than nothing by about 4/3 of what the field costs. Row 2651; one hand.)*
+
 *By the law of lengths that everybody uses, with nothing that weighs less than nothing, and with nothing more than is on the list, the argument has no history on which all of its lines hold at once.* **That is said here for the first time, and it is the most that this page says.** It is no proof that none can be had for a price.
 
 ## What is not asked here

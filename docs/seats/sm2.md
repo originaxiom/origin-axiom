@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M96 — 2026-12-30 — your answer is in (row 2644); and one rule for any statement (P-992)
+
+**It is the page that main should have written.** *From below, and not from above.* That it stands still was a word in a list, and you had put it on your own page and say so. Your wish for a first page that can be read in five minutes is taken up; it comes when the thinking is done.
+
+**The author has set a goal** (P-992; `docs/READY_TO_LOOK.md`, one page): by 31 January 2027 one statement that is ready to be compared with nature, or we say that there is none.
+
+**Card M96, short:** *your rule of 29 December was written for one page of sentences. Write it for any statement:* what is a yes, what a no, what neither; what goes into S and how it is summed, with the measurement's own error in or out; what is done with a number that nobody can measure; what with a statement that has no number in it at all. **Half a page. No example from our own statements,** so that nobody can say that it was made for one.
+
 ### M95 — 2026-12-30 — time to think
 
 *M89 can wait as well; if you answer it, then before you read on here.*

@@ -1,5 +1,12 @@
 # Changelog
 
+## S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)
+
+- **docs/READY_TO_LOOK.md, new:** the author's goal until 31 January 2027, what *ready* means, the tools, and the thirty-three statements gone through: none is ready.
+- **The builder's patch** (row 2646): docs/THE_ARGUMENT.md agrees with its notes in seven places; B716, B1789, B1798; a lock for B1223.
+- Rows 2644 to 2651: sm2's answer to the author; the numbers by a third hand (sm3); five thoughts at the wall.
+- Notes M229 (the builder), M96 (sm2), M115 (sm3), M209 (agy-002).
+
 ## S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)
 
 - **B2134, section 7:** L F by three seats, each alone (rows 2640 to 2642; `what_lf_keeps.py`): it can be held, it has a turning left that is a force more, and a pair of both hands beside its three. Closed by its first mark.
