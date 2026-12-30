@@ -38,3 +38,11 @@ def test_the_four_sober_sentences():
     assert W.comes_back([1])[0] == 1 and W.comes_back([2, 1, 1])[0] == 4                                       # closed histories come back
     flat, empty = W.run(3.3, flux=1., n=1), W.run(3.3, n=1); assert len(flat) == 2 and abs(flat[1] - W.step(flat[0])) < 2e-3 and len(empty) == 1
     t = (HERE / "are_we_sure_out.txt").read_text(encoding="utf-8"); assert t.count("keeps to our rule: True") == 5 and "all three the same way: ended" in t
+
+def test_the_kept_output_is_what_the_program_says_now():
+    """Review 104: until then only the kept file was read"""
+    import os, subprocess
+    env = dict(os.environ, VECLIB_MAXIMUM_THREADS="1", OMP_NUM_THREADS="1")
+    for name in ('gravity_writes', 'are_we_sure', 'any_start'):
+        out = subprocess.run([sys.executable, "-B", name + ".py"], cwd=HERE, env=env, capture_output=True, text=True, timeout=300)
+        assert out.returncode == 0 and out.stdout == (HERE / (name + "_out.txt")).read_text(encoding="utf-8"), name

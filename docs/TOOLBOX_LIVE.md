@@ -381,3 +381,6 @@ values on a planted pair before it is sealed (E82, B1610's spectrum {1, ω, ω²
 - **Put the powers back on their sphere after every turn** (B2137, `how_many_shrink.py`). Without it a count of shrinking directions ran off after forty turns, and only the case of three directions, where it has to be one, showed it.
 - **A program that says *whatever stands there* has to list what it lets stand there** (B2135: it had let every term at a point treat all directions alike).
 - **A search in steps for a place where something is nought can step over it** (row 2667): ask whether the sign changes between two steps, and say *neither* where that is not enough.
+- **A test that reads a kept output has to run the program too** (Review 104): five programs of B2134 to B2136 could have been broken and every test had stayed green.
+- **Any smooth spread is flat on a short enough stretch** (B2136, `any_start.py`): before a spread is chosen, ask what every spread gives after a few steps.
+- **How many turns fit** (B2136, `any_start.py`): three logarithms of lengths, each turned back where it comes to nought, count the turns between now and the shortest time.

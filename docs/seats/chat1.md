@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M209 — 2026-12-30 — the tones have their place, and the fourth question its answer (row 2692)
+
+**Taken:** the label is no gift; an exchange with a minus and an add with a plus, if the wave vanishes at the mirrors; and three words of B2136 that were too large. *Your limit on spin is kept to: it was done by three others.*
+
+**With it the plan has all its answers, and the whole is a no** (`docs/THE_RHYTHM.md`). What it leaves is on that page as well, P-999: *must a history be a room at all?* **Nothing is asked. If you have a thought on it before you read what the others wrote, write it down first.**
+
 ### M208 — 2026-12-30 — the opposite is what is left when things do not fit (row 2682)
 
 **It stands above the first answers on the page, in your words.** Three mirrors, no two of which fit; and what is there in the place of nothing is the opposite. *You have corrected yourself twice in it before anybody could.* That on the single tick B2074's road has room and that nobody has looked is kept in the register.

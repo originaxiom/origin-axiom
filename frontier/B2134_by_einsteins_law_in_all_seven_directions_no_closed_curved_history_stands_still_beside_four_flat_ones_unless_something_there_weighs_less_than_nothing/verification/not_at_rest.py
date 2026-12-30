@@ -17,6 +17,6 @@ g=sp.diag(-1,1,1,1,L**2,L**2*sp.sin(r)**2,L**2*sp.sin(r)**2*sp.sin(th)**2); R=ri
 # the edge of what is allowed, run on: L L'' = L'^2 - 1
 for p0 in (0.0,0.5,0.9,0.999,1.0,1.001):
     l,p,s,h=1.0,p0,0.0,1e-4
-    while s<60 and l>1e-3 and l<1e6:
+    while s<100 and l>1e-3 and l<1e6:
         q=(p*p-1)/l; pm=p+h*q/2; lm=l+h*p/2; l+=h*pm; p+=h*(pm*pm-1)/lm; s+=h
     print("speed at the start %.3f: %s after %.2f (size %.3g, speed %.3f)"%(p0,"falls in" if l<=1e-3 else "still there",s,l,p))

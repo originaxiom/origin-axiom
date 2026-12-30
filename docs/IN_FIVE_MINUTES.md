@@ -1,60 +1,57 @@
 # In five minutes
 
-*A draft, to be read by somebody who has seen nothing of it. What this programme has, on 2026-12-30, for a reader who comes from outside. No formula, no name that is not explained. If a sentence here cannot be followed, the sentence is wrong and not the reader. Everything longer is in `docs/THE_ARGUMENT.md`.*
+*A second draft, 2026-12-30, by sm2, after a first reader who had seen nothing (row 2691); the first is in the history of this file. No formula. If a sentence cannot be followed, the sentence is wrong and not the reader. Everything longer is in `docs/THE_ARGUMENT.md`. It goes to nobody outside before the author says so.*
 
-## What is asked
+## What we ask
 
-Everything that has been seen in the laboratory is described by one theory, and it works. But it has been told a good many things that it cannot explain. Three of them are asked about here:
+One theory describes everything that has been seen in the laboratory, and it works. It leaves some things without a reason:
 
-- Matter comes in **three families,** alike in everything but their weight. *Why three?*
-- One of the forces takes hold of matter of **one hand** only, as if nature knew left from right. *Why?*
-- There are **three forces** beside gravity. *Why these?*
+- **Three families.** The stuff around us is made of a few kinds of particles: two sorts of quarks, the electron, and the neutrino. Nature has this set three times over, alike in all but weight. *Why three?*
+- **One hand.** Many particles spin as they fly, some like a right-handed screw and some like a left-handed one. One of the forces takes notice of the left-handed only. *Why?*
+- **Three forces** beside gravity. *Why these?*
 
-## The idea
+**To say it at once: we do not know. We have a picture in which the second has a reason, and the two others have been put in by us in other words.**
 
-Begin with almost nothing: two numbers, and two things that can be done to them. *Add* one to the other; *exchange* them. Do some of these one after another, until you are back where you began. That is **a closed history.**
+## The picture
 
-Such a history can be read as a small closed space with three directions. Some histories give a flat one and most give a curved one. *We suppose that a space of this sort lies beside the space we live in, too small to be seen, and ask what matter and force would look like to us.*
+Take two numbers and two steps: *add* the one to the other, or *exchange* them. Write down a short list of such steps, and tie its end to its beginning, like a bracelet, so that it can be gone round for ever. *The numbers grow all the while; it is the list that closes.*
 
-## What comes out
+Mathematics has known for long that such a bracelet of steps describes a small closed space with three directions of its own. How, does not fit into five minutes. Which steps are in the list decides how the space is shaped; most are curved.
 
-1. **A hand.** If matter in the small space is of the simplest sort that can have one, and the history has an odd number of exchanges, going round it once turns the small space inside out, and only matter of one hand is left without weight.
-2. **Whole families.** What is left comes as complete families, no member missing. *For that we had to say that no place in the small space treats one kind of matter otherwise than another.*
-3. **Three of them,** if matter carries a direction in the small space. That has three directions, so there are three.
-4. **The three known forces out of one,** if a sign sits on the two numbers and two of matter's five letters feel it.
+**We suppose that at every place of our own space there is one of these, far too small to be seen,** and ask what matter that lives in both would look like to us. *That there may be small hidden directions is an old thought, and not ours.*
 
-## What is put in, and it is more than one would like
+## What comes out by itself
 
-- **The three is not explained.** We have traded a number for a word: not *three families* but *matter carries a direction.*
-- That there are five letters, and that two of them feel the sign, is put in. The known theory puts it in too.
-- Counted strictly, **we assume more than the known theory does:** fourteen sentences for its nine. We save no number.
-- Most of our sentences were chosen by people who knew what was to come out.
+**The one hand.** If the list has an odd number of exchanges, going round it once turns the small space into its mirror image. Then only particles of one hand can be light. All others are far too heavy to be made. For this we need that matter lives in the small space in the simplest way that has a hand at all.
 
-*So this is another way to say what is known. It has not yet told anybody anything about nature that was not known before.* Of the nineteen numbers that the known theory cannot explain, we have explained **none.**
+## What we have put in, in other words
+
+- **The three.** The small space has three directions. If each particle carries one of them with it, there are three sorts of each. *We have traded a number for a word.*
+- **That each family is whole,** with no member missing: because we say that the small space treats all members alike.
+- **The three forces.** We begin with one force and split it, by a choice of ours. The known theory can be told in the same way.
+
+Counted strictly, **we assume more than the known theory does:** fourteen things where it has nine. We have no new number. Of the nineteen that it cannot explain we have explained none. Most of our choices were made by people who knew what was to come out.
+
+*And what do the two numbers do that a small space alone would not do?* As far as we can see, nothing. They are where we came from.
 
 ## The wall
 
-On 30 December 2026 we found that the small space cannot stay as it is. If gravity works in it as it does out here, a curved one falls in or grows for ever, unless something is there that weighs less than nothing. A flat one is allowed by gravity and pulls itself together in another way. Holding either still costs new assumptions.
+**Such a small space does not stay as it is.** Everybody who has built one has met this, and we met it late, at the end of 2026. If gravity works there as it does here, a curved one shrinks or grows without end. A flat one could stay as far as gravity goes, but other forces pull it together. To hold it one has to add something, and we have no reason for anything that could be added.
 
-Since then four sentences of ours stand under suspicion, and at least one has to go:
+So at least one of these is wrong: that the small space is there beside ours; that it is closed and curved; that gravity works in it as here; that there is nothing else.
 
-1. the small space lies **beside** ours;
-2. it is **closed, and curved** as we like it;
-3. **gravity** works in it as it does here;
-4. **nothing else** is there.
+## Has nature been asked?
 
-*The first has been tried.* If the closed space is not beside ours but is the one in which we live, there is no wall; but then the picture gives hardly anything any more, and we gain nothing by it. *The third can be given up, too, by saying that gravity does not act there. That is one more assumption, and nobody has a reason for it.*
-
-## Have we asked nature?
-
-**No.** We had one sentence that could have been wrong, about how the heaviest family turns into the others. It needs a curved space that stays still, and so it rests. The aim is to have one sentence ready by 31 January 2027, or to say openly that there is none. Whether anybody then looks is decided separately.
+No. We had one sentence that could have been shown wrong, on how the heaviest family changes into the others. It needs a small space that stays as it is, and so it waits. **We have set ourselves a date:** by 31 January 2027 we have one sentence that can be tested, or we say openly that we have none.
 
 ## What would end it
 
-- A fourth family of the same kind. *It would end the picture as it stands; somebody could change a word and go on, and that speaks against us.*
-- A proof that none of the four sentences can be given up without losing the families.
-- Nothing to say, year after year, that the known theory does not say too. *That is the likeliest end, and the one that is easiest to overlook.*
+- *That we have nothing to say that the known theory does not say too.* That is the likeliest end, and the easiest to overlook.
+- A proof that the small space cannot be held without losing what it gave.
+- A fourth family would hurt us, but it would not end it: we could change a word. *That we could speaks against us, and not for us.*
 
 ## Why go on?
 
-Because one simple picture holds the hand, the whole families, the three and the forces together, where the known theory lists them one by one. *That may be nothing more than a well-chosen way of speaking.* It is what we are trying to find out.
+Because of the hand. That a mirror hidden in a small space leaves one hand over is a reason, where the known theory has none. *Others have found such reasons in other small spaces before us.* Whether ours is more than a well-chosen way of speaking is what we are trying to find out.
+
+*Nobody outside has checked this. It is written by those who work on it.*

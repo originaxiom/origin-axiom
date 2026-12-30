@@ -39,6 +39,7 @@ def test_with_a_shortest_length_two_never_wins():
     assert len(rows) == 93 and all(len(r) == 8 for r in rows)
     best = [tuple(max(r[i][j] for r in rows) for j in range(3)) for i in range(8)]                      # none, two, four, for 0.003, .05, .1, .15, .2, .3, .4, .5
     assert best[0][:2] == (3847, 55264) and best[2] == (3847, 24358, 249398) and best[6] == (517, 232, 468) and best[7] == (222, 91, 173)
+    assert all(c[1] < max(c) for r in rows for c in r)                                                 # history by history, and not only for the best (Review 104)
     assert all(b[1] < max(b) for b in best) and [max(range(3), key=lambda j: b[j]) for b in best] == [2, 2, 2, 2, 2, 2, 0, 0]
 
 

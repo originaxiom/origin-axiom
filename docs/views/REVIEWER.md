@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1836** |
-| words of findings prose | **1,839,037** |
+| words of findings prose | **1,840,562** |
 | test lock files referenced | **957** |
 | arcs carrying an authored verdict | **1836** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
@@ -63,8 +63,8 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2139`** (920 words, 0 locks)  
-“WHILE LIGHT RULES FLAT FURTHER DIRECTIONS COME TO REST BY THEMSELVES AND NOTHING HAS TO HOLD THEM; DUST SETS THEM GOING AGAIN, AND WHAT GOES ROUND IS WHAT IS LEFT OF THE WALL (P-998; data-free; main alone, read by nobody yet): light presses along none of the further directions and its trace is nothing, so that nothing pushes them and the growth of ours brakes them, and they come to rest at whatever size they have then, with no line and no fitted number; with nothing there they never rest; dust pushes them all alike and they grow again as the third root of the time once it rules, so that light is not enough for today; what goes round weighs as one over the fourth power of the size and nothing brakes it, and that is a weight of the empty world which the plain theory has in it as well; nothing of this holds for a curved history; laid beside nothing, and 0 of 19.”  
+**PROVED — `B2139`** (1029 words, 0 locks)  
+“WHILE LIGHT RULES FLAT FURTHER DIRECTIONS COME TO REST BY THEMSELVES AND NOTHING HAS TO HOLD THEM; DUST SETS THEM GOING AGAIN, AND WHAT GOES ROUND IS WHAT IS LEFT OF THE WALL (P-998; data-free; the first two sections made again by agy-002): light presses along none of the further directions and its trace is nothing, so that nothing pushes them and the growth of ours brakes them, and they come to rest at whatever size they have then, with no line and no fitted number; with nothing there they never rest; dust pushes them all alike and they grow again as the third root of the time once it rules, so that light is not enough for today; what goes round weighs as one over the fourth power of the size and nothing brakes it, and that is ours and no riddle of the plain theory, since the lengths run even with their product held fixed (agy-002); nothing of this holds for a curved history; laid beside nothing, and 0 of 19.”  
 `B2139_while_light_rules_flat_further_directions_come_to_rest_by_themselves_and_nothing_has_to_hold_them_dust_sets_them_going_again_and_what_goes_round_is_what_is_left_of_the_wall/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  

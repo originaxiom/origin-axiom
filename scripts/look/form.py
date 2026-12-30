@@ -3,6 +3,8 @@
 The form is `form_template.json`; its page is docs/look/THE_EMPTY_FORM.md. A filled form is a copy with every null
 answered. This program does not look at anything and holds no measured number. It says:
   - which fields are blank (null, an empty string or an empty list), each by its path;
+  - which questions of the template are not on the form at all: they are blanks too, for what is not on the form
+    counts as not there (Review 104: until then a form with nothing on it was READY);
   - which answers are of the wrong kind (a choice outside its list, a hash that is not 64 hex digits, a residual that
     names a symbol the form does not declare, or that uses anything but + - * / ** and abs, ln, exp, sqrt);
   - that every measured entry the form names is a key of the list of what is measured (`measured.json`, tool 2);
@@ -11,7 +13,7 @@ answered. This program does not look at anything and holds no measured number. I
     python3 scripts/look/form.py FORM.json            # the report
     python3 scripts/look/form.py --template           # the template's own blanks (all of them)
 """
-import ast, json, pathlib, re, sys
+import ast, json, math, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
 TEMPLATE = HERE / "form_template.json"
@@ -29,6 +31,7 @@ CHOICES = {                                            # path suffix -> the answ
     "statement.do_we_know_the_answer_already": {"yes", "no"},
     "band.rule.written_before_the_number": {True},
 }
+A_LIST = {"observables[].entries", "assumptions[].bound", "ways_out_named"}      # nulls of the template that a list may answer
 FUNCS = {"abs", "ln", "exp", "sqrt"}
 HEX64 = re.compile(r"^[0-9a-f]{64}$")
 
@@ -43,6 +46,41 @@ def blanks(node, path=""):
     elif isinstance(node, list):
         for i, v in enumerate(node):
             yield from blanks(v, f"{path}[{i}]")
+
+
+def missing(form, asked, path=""):
+    """Every question of the template that the form does not hold, by its path."""
+    if isinstance(asked, dict):
+        if isinstance(form, dict):
+            for k, v in asked.items():
+                p = f"{path}.{k}" if path else k
+                if k not in form:
+                    yield p
+                else:
+                    yield from missing(form[k], v, p)
+        elif form not in (None, "", []):
+            yield path or "(the form)"
+    elif isinstance(asked, list) and asked:
+        if isinstance(form, list):
+            for i, v in enumerate(form):
+                yield from missing(v, asked[0], f"{path}[{i}]")
+        elif form not in (None, ""):
+            yield path
+
+
+def misshapen(form, asked, path="", generic=""):
+    """A single answer where the template asks for one, and the fixed words of the template unchanged."""
+    if isinstance(asked, dict) and isinstance(form, dict):
+        for k, v in asked.items():
+            if k in form:
+                yield from misshapen(form[k], v, f"{path}.{k}" if path else k, f"{generic}.{k}" if generic else k)
+    elif isinstance(asked, list) and asked and isinstance(form, list):
+        for i, v in enumerate(form):
+            yield from misshapen(v, asked[0], f"{path}[{i}]", generic + "[]")
+    elif asked is None and isinstance(form, (dict, list)) and form and not (isinstance(form, list) and generic in A_LIST):
+        yield f"{path}: one answer is asked for, not several"
+    elif asked is not None and not isinstance(asked, (dict, list)) and (type(form) is not type(asked) or form != asked):
+        yield f"{path}: these words are fixed, and are not those of the template"
 
 
 def symbols_in(expr):
@@ -73,14 +111,15 @@ def wrong_kinds(form):
         elif isinstance(node, list):
             for i, v in enumerate(node):
                 walk(v, f"{path}[{i}]", generic + "[]")
-        elif node is not None and node != "" and generic in CHOICES and node not in CHOICES[generic]:
+        elif node is not None and node != "" and generic in CHOICES and \
+                not any(type(node) is type(c) and node == c for c in CHOICES[generic]):
             out.append(f"{path}: {node!r} is not one of {sorted(map(str, CHOICES[generic]))}")
     walk(form, "", "")
     for p in ("band.rule.sha256", "look.program.sha256"):
         v = form
         for k in p.split("."):
             v = v.get(k) if isinstance(v, dict) else None
-        if v not in (None, "") and not HEX64.match(str(v)):
+        if v not in (None, "") and not HEX64.fullmatch(str(v)):
             out.append(f"{p}: not 64 hex digits")
     declared = {o.get("symbol") for o in form.get("observables", [])} | \
                {p.get("symbol") for p in form.get("prediction", {}).get("parameters", [])} | \
@@ -101,7 +140,7 @@ def wrong_kinds(form):
             out.append(f"{path}: names {sorted(unknown)}, which the form does not declare")
     for key in ("k", "s_max"):
         v = form.get("band", {}).get(key)
-        if v is not None and not (isinstance(v, (int, float)) and v > 0):
+        if v is not None and (isinstance(v, bool) or not (isinstance(v, (int, float)) and math.isfinite(v) and v > 0)):
             out.append(f"band.{key}: must be a positive number")
     return out
 
@@ -124,8 +163,9 @@ def unknown_entries(form, keys):
 
 def report(form, keys=None):
     """keys: the keys of the list of what is measured; by default measured.json's."""
-    b = list(blanks(form))
-    w = wrong_kinds(form) + unknown_entries(form, measured_keys() if keys is None else keys)
+    asked = json.loads(TEMPLATE.read_text(encoding="utf-8"))
+    b = list(blanks(form)); b += [p for p in missing(form, asked) if p not in b]
+    w = list(misshapen(form, asked)) + wrong_kinds(form) + unknown_entries(form, measured_keys() if keys is None else keys)
     state = "READY" if not b and not w else "BLANKS"
     return state, b, w
 

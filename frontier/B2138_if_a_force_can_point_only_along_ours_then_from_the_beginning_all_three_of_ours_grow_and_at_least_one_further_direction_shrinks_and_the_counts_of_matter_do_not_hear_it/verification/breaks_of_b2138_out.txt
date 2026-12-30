@@ -1,0 +1,6 @@
+1. all three of ours grow, nothing asked: 0.2085
+   a force along ours, its pull and its turning  share 0.1109; further ones that shrink 0, 1, 2, 3: 0.0000 0.5518 0.4482 0.0000; one of ours shrinks: 0.0000
+   its turning alone                             share 0.7549; further ones that shrink 0, 1, 2, 3: 0.2676 0.5865 0.1459 0.0000; one of ours shrinks: 0.8531
+   a force that can point along all six at a place: share left alone 0.00000 (sum one and squares one ask that one of six be below nothing)
+2. weight of the wave once round over the rate of growth, pi t^(1 - p)/|p|: p = +0.40: 5.0e-01 2.0e-03 5.0e-07; p = -0.25: 4.0e-02 4.0e-07 1.3e-14
+3. product of the lengths fixed at one: one length 1.00: 1.0, times u^7 1.0000 | one length 0.50: 34.7, times u^7 0.2714 | one length 0.30: 1235.0, times u^7 0.2701 | one length 0.15: 158072.0, times u^7 0.2701

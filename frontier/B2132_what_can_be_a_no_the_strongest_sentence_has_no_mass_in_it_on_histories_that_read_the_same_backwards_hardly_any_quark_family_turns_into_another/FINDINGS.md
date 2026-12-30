@@ -54,7 +54,7 @@
 >
 > | history, sign | that floor, by agy-002, blind | by main, with its programs | R, by the SM seat |
 > |---|---|---|---|
-> | **L F L F L F F F, 01** | *not on its list* | **0.51 to 0.53** (five cut-outs) | **0.51** |
+> | **L F L F L F F F, 01** | *not on its list* | **0.51 to 0.53** (five cut-outs; *three of them, and the stand-in for the corner, were made with a changed copy of the program that is not kept here*) | **0.51** |
 > | F F F F F L, 11 | 0.436 | 0.437 | 0.44 |
 > | L F L F F F F, 01 | 0.27 | 0.27 | 0.28 |
 > | L L F L F F F F, 01 | 0.138 | 0.13 to 0.14 | 0.15 |
@@ -91,7 +91,7 @@
 > | L F L F F F F, 11 | open |
 >
 > - **The line is made again by main** from the shape of the tables alone (`one_number_of_the_history.py`): it holds as long as the middle one is light beside the heaviest, and is off by the square of that. *Here stood that the four numbers are one hand's.* **They have three hands on the waves now:** agy-002 (rows 2623, 2624) and sm3, blind, 0.511, 0.437, 0.269 and 0.137 for the floor, and at least 1.69 on the fifth (M112, row 2645).
-> - *So main's "two or three times, and in nineteen draws of twenty no more than thirty" is taken back:* that was a statement about how random tables are drawn, and not about a history. At random R is 1.8 in the middle; on the four it is below 0.6, and the seat has a reason by hand for "below one".
+> - *So main's "two or three times, and in nineteen draws of twenty no more than thirty" is taken back:* that was a statement about how random tables are drawn, and not about a history. At random R is 1.8 in the middle; on the four it is below 0.6, and the seat has a reason by hand for "below one". *(It needs a condition that is not named: on L F L F F F F, 11, the floor is 1.7.)*
 > - *That there is no mass in it is taken back too* (the web seat, row 2612): it ties a turning to the lightest over the heaviest. What it does not need is a mass relation.
 > - **One thing is outside of it, and is named beforehand:** matter's own term at the two special points that turns the label. Nothing on the list makes it. *Whoever brings it in after a no has mended and not explained.*
 > - *"On every history" is said of the charge. The number is known for four.*
@@ -124,7 +124,7 @@ On a history that is its own reverse, with a sign that the reversal keeps, two t
 
 *With three families that leaves nobody for the third to turn into.*
 
-> **Without a little count no quark family turns into another at all. With it the heaviest and the second turn into each other by about as much as the lightest is lighter than the heaviest, and the third not at all.**
+> *[Where the reversal holds. What goes round breaks it a little, so that this is nearly so and not quite: the head of this page.]* **Without a little count no quark family turns into another at all. With it the heaviest and the second turn into each other by about as much as the lightest is lighter than the heaviest, and the third not at all.**
 
 | main's tables *(4,000 draws; nine in ten below)* | heaviest with second | heaviest with third | second with third | the lightest d over the heaviest |
 |---|---|---|---|---|
@@ -186,7 +186,7 @@ sm2 has nine tenths of the middle pair's number on one leg of the exchange, on t
 
 ## What stands against it
 
-1. That both keepers hold at once is put together from two rows; on waves nobody has made it. *[It does not hold for what goes round, but on one history nearly: row 2605.]*
+1. That both keepers hold at once is put together from two rows; on waves nobody has made it. *(Made since, by the law's own rule: row 2623.)* *[It does not hold for what goes round, but on one history nearly: row 2605.]*
 2. It speaks of histories that read the same backwards. *They are chosen, and for the masses' sake.*
 3. Somebody who knows the books will say that such a sentence is easy to test. *That is why it comes first.*
 

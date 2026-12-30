@@ -43,3 +43,11 @@ def test_the_kept_run():
 
 def test_the_page():
     for s in ("one heavy thing at least", "stands on no list", "What it does not say", "That was wrong", "0 of 19"): assert s in PAGE, s
+
+def test_the_kept_output_is_what_the_program_says_now():
+    """Review 104: until then only the kept file was read"""
+    import os, subprocess
+    env = dict(os.environ, VECLIB_MAXIMUM_THREADS="1", OMP_NUM_THREADS="1")
+    for name in ('what_lasts',):
+        out = subprocess.run([sys.executable, "-B", name + ".py"], cwd=HERE, env=env, capture_output=True, text=True, timeout=300)
+        assert out.returncode == 0 and out.stdout == (HERE / (name + "_out.txt")).read_text(encoding="utf-8"), name

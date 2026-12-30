@@ -1,5 +1,7 @@
 # The opposite
 
+*[2026-12-30, evening: the pairs are written down, weight by weight (agy-exp, row 2687). On every heavy rung even and odd go two by two; the three that are left are those that have no partner at nothing. With the history of the other hand beside it, free to join, nothing is left. **So what is there is what has lost its opposite,** and it is the turn that takes it away.]*
+
 *Begun on 2026-12-30, on a question of the author's: whether what we miss is the opposite; whether anything is there but beside what is not it; and whether we have reckoned on one side only of all that is allowed. **It is a question and carries no line of the argument** (P-994).*
 
 ## Main had said something wrong

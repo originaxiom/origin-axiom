@@ -40,7 +40,7 @@ The page on the argument says of line 14: *nobody can say why; and there is one 
 > **With a minus on two letters neither the force nor matter hears the minus; what is left is what comes round twice, where there is no minus any more, and that is dear.** *With four the force hears it and matter does not, and nothing holds.*
 
 - **It hangs on no fine number.** For five letters the floor is there with two from half a family of matter on, and with four from twenty on. *One, two and three families say the same.*
-- **It is *as even as can be* with a reason:** for three to seven letters a parted force has a floor just if the letters with a plus and those with a minus differ by one at the most. *(For six letters that cannot be, and no parting has one.)*
+- **It is *as even as can be* with a reason:** for three to seven letters a parted force has a floor just if the letters with a plus and those with a minus differ by one at the most. *(For six letters that cannot be, and no parting has one. For nine it is not so: six with a minus and three without have a floor as well, by* - 53.6; *Review 104.)*
 - For two letters, and for none, the floor is there among **all** odd histories that close without an axis, and not only along rows (the SM seat, row 2470).
 
 **On whole histories** (`three_partings.py`, all closed ways up to 1.0; *all 71 curved histories of three ticks with rows up to seven that have room for a sign, 93 signs; the worth with two letters is the SM seat's on every one*):
@@ -49,9 +49,9 @@ The page on the argument says of line 14: *nobody can say why; and there is one 
 |---|---|---|---|
 | is the cheapest of the three | 5 | 0 | **88** |
 | is the cheaper of the two that have a floor | 9 | **84** | |
-| the best, rows up to 2, 3, 4, 5, 6, 7 | 3,847 at the most | 1,255; 2,437; 24,498; **55,264;** dear; dear | 10^4, 10^5, 10^6, 10^7, 3 x 10^7, 1.6 x 10^8 |
+| the best, with a longest row of just 2, 3, 4, 5, 6, 7 | 3,847 at the most | 1,255; 2,437; 24,498; **55,264;** dear; dear | 10^4, 10^5, 10^6, 10^7, 3 x 10^7, 1.6 x 10^8 |
 
-*There the two are seen side by side:* with two letters the best comes at rows of five and then it is over; with four each row is better than the one before. Doing the same over does not help the undivided force: L F three, five and seven times is worth 3,847, 2,871 and 2,128 (`longer_ones.txt`; six of the eleven asked there gave an answer, and of the five others nothing is said). The best that main has met for it anywhere is 5,900, on F F F F F L (B2113's ways, up to 2.5). *That is a list and no proof: whether the undivided force has a better one somewhere nobody has asked.*
+*There the two are seen side by side:* with two letters the best comes at rows of five and then it is over; with four each row is better than the one before. Doing the same over does not help the undivided force: L F three, five and seven times is worth 3,847, 2,871 and 2,128 (`longer_ones.txt`; six of the eleven asked there gave an answer, and of the five others nothing is said; *one of the six, F nine times, came back with an empty list of closed ways, so that its rows say nothing either: Review 104*). The best that main has met for it anywhere is 5,900, on F F F F F L (B2113's ways, up to 2.5). *That is a list and no proof: whether the undivided force has a better one somewhere nobody has asked.*
 
 ## 3. What it says, and at what price
 
@@ -81,7 +81,7 @@ The page on the argument says of line 14: *nobody can say why; and there is one 
 
 ## 4. What else is mended
 
-- docs/THE_PLAN.md and P-978 had it that *a cost without the sign on two letters* has no floor. **It has one without any sign as well.** What has none is a sign on four, or free phases.
+- docs/THE_PLAN.md and P-978 had it that *a cost without the sign on two letters* has no floor. **It has one without any sign as well.** What has none is a sign on four, or free phases. *(With gravity's own waves a sign on two has none either: the head of this page.)*
 - docs/THE_ARGUMENT.md, weak place 4, and its quotation of B2086.
 
 ## 5. A sentence that something cannot be had: *a history whose letters nobody chooses has no chance to close*

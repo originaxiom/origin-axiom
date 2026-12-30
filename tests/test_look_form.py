@@ -79,6 +79,29 @@ def test_each_kind_of_fault_is_seen():
     assert any("inputs[0].key" in x for x in w)
 
 
+def test_what_is_not_on_the_form_counts_as_not_there():
+    """Review 104: a form with nothing on it was READY, and so was one from which a whole question had been taken out"""
+    def left(change):
+        f = made_up(); change(f); return F.report(f, KEYS)
+    assert F.report({}, KEYS)[0] == "BLANKS" and set(F.report({}, KEYS)[1]) == set(TEMPLATE)
+    for part in TEMPLATE:
+        assert left(lambda f: f.pop(part))[:2] == ("BLANKS", [part]), part
+    assert left(lambda f: f["band"].pop("s_max"))[:2] == ("BLANKS", ["band.s_max"])
+    assert left(lambda f: f["observables"][1].pop("at_size"))[:2] == ("BLANKS", ["observables[1].at_size"])
+    s, b, _ = left(lambda f: f.update(observables=[{}])); assert s == "BLANKS" and "observables[0].symbol" in b
+
+
+def test_an_answer_that_only_looks_like_one():
+    def wrong(change, words):
+        f = made_up(); change(f); s, _, w = F.report(f, KEYS); return s == "BLANKS" and any(words in x for x in w)
+    assert wrong(lambda f: f["error"].update(summed=["somehow"]), "error.summed: one answer")
+    assert wrong(lambda f: f["inputs"][0].update(measured=1, key="not_on_the_list"), "inputs[0].measured")
+    assert wrong(lambda f: f["band"].update(k=True), "band.k") and wrong(lambda f: f["band"].update(k=float("inf")), "band.k")
+    assert wrong(lambda f: f["band"]["rule"].update(sha256="a" * 64 + "\n"), "band.rule.sha256")
+    assert wrong(lambda f: f["verdicts"].update(no="never"), "verdicts.no: these words are fixed")
+    assert wrong(lambda f: f["prediction"].update(residual="exp(c.real)"), "prediction.residual: not allowed")
+
+
 def test_the_real_list_is_read_by_default():
     f = made_up()
     f["observables"][0]["entries"] = ["V_td", "V_ts"]; f["observables"][1]["entries"] = ["m_d", "m_b"]; f["inputs"][0]["key"] = "alpha_s"

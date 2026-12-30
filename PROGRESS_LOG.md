@@ -24107,3 +24107,11 @@ We asked for days what could hold it still. While there is light nothing has to.
 Then comes dust.
 
 0 of 19.
+
+## 2026-12-30 — A word, and not the thing (S314c)
+
+Eleven questions, eleven answers, and the sum of them is no. Our two moves are in the beginning, and matter is not in them.
+
+*A history that stands still,* one of us read aloud, and stopped, and thought that it had found the wall. Then it looked, and it was a word.
+
+0 of 19.

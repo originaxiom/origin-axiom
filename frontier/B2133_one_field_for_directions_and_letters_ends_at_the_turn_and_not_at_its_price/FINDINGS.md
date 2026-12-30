@@ -24,7 +24,7 @@ The turn turns three of the history's four motions over. Whatever keeps the know
 
 The other way is to take only how the three directions are carried, and the ten letters. With 1 on a letter there is a hand. But then a bending with a letter beside it is kept, and it pulls. *By hand, three lines:* such a piece is a table a, way beside direction, with one letter. For a bending the field's own change is nothing, since a bending has no difference that a way round could see. What is left is twice the curving with the bracket of the piece with itself:
 
-> **cost = - K ((trace a)^2 - |a|^2) / |a|^2.** *Curving K = - 1:* **a bending, whose trace is nothing, - 1;** the size 2. *On the round space, K = 1, the size - 2, which is known.*
+> **cost = - K ((trace a)^2 - |a|^2) / |a|^2,** *for a table a that reads the same across its middle, as that of every bending does (Review 104).* *Curving K = - 1:* **a bending, whose trace is nothing, - 1;** the size 2. *On the round space, K = 1, the size - 2, which is known.*
 
 The SM seat had the same three numbers from the field equation. There are two bendings for each of the ten directions of the letters, and all pull alike. *What stands still has no whole family of one hand, and what has them does not stand still.*
 

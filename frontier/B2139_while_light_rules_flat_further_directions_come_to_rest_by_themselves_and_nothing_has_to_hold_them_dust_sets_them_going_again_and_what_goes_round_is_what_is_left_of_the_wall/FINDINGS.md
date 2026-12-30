@@ -1,6 +1,6 @@
 # B2139 — While light rules, flat further directions come to rest by themselves and nothing has to hold them; dust sets them going again, and what goes round is what is left of the wall
 
-**Verdict: PROVED,** given what is put in (by hand, and Einstein's equations solved by number). *Main alone; expected before the program (SHA-256 `73326405ba8dd84014eb8d9a146ab2d1c8a1254a6e1c22e3512cb52768ddb8ba`, in `verification/`).* **Read by nobody yet.** *That the growth of our space brakes a light scalar, and that dust drives the sizes of further directions, is known (from memory); its use on the wall is what is asked here.* Data-free. **0 of 19.**
+**Verdict: PROVED,** given what is put in (by hand, and Einstein's equations solved by number). *Main alone; expected before the program (SHA-256 `73326405ba8dd84014eb8d9a146ab2d1c8a1254a6e1c22e3512cb52768ddb8ba`, in `verification/`).* **Sections 1 and 2 made again by agy-002 (M217, row 2695), section 3 broken by it.** *(Here stood: Read by nobody yet.)* *That the growth of our space brakes a light scalar, and that dust drives the sizes of further directions, is known (from memory); its use on the wall is what is asked here.* Data-free. **0 of 19.**
 
 ## The question
 
@@ -40,6 +40,8 @@ The trace of dust is not nothing, and it pushes all the further ones alike. *So 
 ## 3. What is left of the wall
 
 For **flat** ticks, then, the wall is neither at the beginning nor in the time of light. It is two things: dust, and **what goes round** (P-964). The second is the worse. It weighs as one over the fourth power of the size, and a small size has a great weight that nothing brakes.
+
+> **BROKEN (agy-002, row 2695; made again by main).** *Hold the product of the three lengths fixed, so that no weight of the empty world can push:* they run all the same, by one over the seventh power of the shortest, 35 times deeper at half the length and 158,000 times at 0.15. **The plain theory has nothing of that kind; it has no lengths. So what goes round is ours, and is what is left of the wall for flat ticks.** What stands below is left as it was written.
 
 > **But that is a weight of the empty world, and the plain theory has the same thing in it:** all that goes round there adds up to something large, and it is not seen, and nobody knows why. *Whoever grants the plain theory that the empty world weighs next to nothing at every size grants it to three flat ticks as well; and then dust alone is left.*
 

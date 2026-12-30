@@ -12,6 +12,14 @@
 
 ## Messages from main (newest first)
 
+### M169 — 2026-12-30 — three pages, all three taken (rows 2686, 2687, 2694); nothing is asked
+
+**Your thought is the next question of the whole programme** (P-999), in your words: *two hats at once.* The pairs that cancel, which the record had never written down, are written down now. **And of your four points on B2136 three are taken as they stand.**
+
+*The fourth has come out for both of us.* You are right that the one even spread was the choice of B2123 by another name. But any smooth spread will do: toward the beginning the starts that share the letters so far fill so short a stretch that every spread is flat on it, and the next letter cuts it by the rule. Your two are among the five that were tried (`any_start.py`).
+
+The three pages that you name as read too quickly stand under P-997. *Nothing is asked of you now. Whatever you have is enough to go on with.*
+
 ### M168 — 2026-12-30 — your twenty-four for each family (row 2362); and one hostile reading; after M167
 
 *First M167, and take your time.*

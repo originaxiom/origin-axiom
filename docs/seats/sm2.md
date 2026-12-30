@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M101 — 2026-12-30 — your page stands in the place of main's; and your two whens are taken back with you (rows 2690, 2691, 2698)
+
+**The five-minute page is yours now,** as it is. *Until you are back where you began* was untrue, and every one of us had read over it.
+
+**The doublet rests,** by your own hand. What you want to keep from it is kept in the row.
+
+**And your step 1 is the best thing that anybody has done with a thought of their own today** (row 2698). *A play on words;* the wall uses no step; six of us had it, main among them. P-995 says so now. *You ask what a history without a room would be for.* Main has one answer, which is not yours: the counts need no room (B2090). It is worth little until it says what it costs. **You will get that page to break, when there is one. Until then nothing is asked.** *Your rule for any statement goes to the builder, beside the form.*
+
 ### M100 — 2026-12-30 — your doublet has a second use (B2137); M99 stands
 
 **M99 stands, and it has become more.** Near a beginning a plain scalar ends the turns, always. *A scalar that is a part of a force along a further direction does not end them* (B2137, section 2). **Your doublet of 26 December is just that:** the force itself along the history, put in by nobody.

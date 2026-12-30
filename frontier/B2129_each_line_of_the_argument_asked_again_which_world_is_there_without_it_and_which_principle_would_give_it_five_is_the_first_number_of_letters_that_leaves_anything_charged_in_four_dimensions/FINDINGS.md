@@ -66,6 +66,8 @@ In each the opposite is what undoes: the turned way back, the phase that takes a
 
 ## 4. Every principle on every line
 
+*[Review 104: line 12 has no row here. It was held to follow when the table was made, and no principle has been tried on it.]*
+
 *Yes: it gives the line. No: it gives something else. Empty: it says nothing. Filled by main, who knew what would be good.*
 
 | | not cancel | own opposite | the first that is not empty | as even as can be | all that can be kept is there | only what a history has |
@@ -85,7 +87,7 @@ In each the opposite is what undoes: the turned way back, the phase that takes a
 | 13, a sign | | the sign, *not that there is one* | **no: none** | | yes, *and more than one* | yes |
 | 14, two letters | *(a reason by cost was tried and fell: B2131)* | | | **yes** | | |
 
-**What is to be seen in it.** *No principle gives all.* The first two are the best: *not cancel* speaks for six lines and against none, but see section 2; *own opposite* for three and against one. *The first that is not empty* gives the five and would give one family and no parting. *As even as can be* gives one thing, and what goes round the history does not follow it (B2113). **Nothing at all speaks for: letters that anticommute, one force, nothing else, and that the lengths stand still.** *[Too wide, seen within hours: it meant, none of these six, tried by one hand in an hour. The web seat's sentence speaks for one force, and it has since given a reason why letters anticommute, at the price of four small things, one of which is a choice: that a rule speaks of two letters at a time (A187, row 2575).]*
+**What is to be seen in it.** *No principle gives all.* The first two are the best: *not cancel* speaks for five lines and against none *(here stood six; the reason for line 14 has fallen)*, but see section 2; *own opposite* for three and against one. *The first that is not empty* gives the five and would give one family and no parting. *As even as can be* gives one thing, and what goes round the history does not follow it (B2113). **Nothing at all speaks for: letters that anticommute, one force, nothing else, and that the lengths stand still.** *[Too wide, seen within hours: it meant, none of these six, tried by one hand in an hour. The web seat's sentence speaks for one force, and it has since given a reason why letters anticommute, at the price of four small things, one of which is a choice: that a rule speaks of two letters at a time (A187, row 2575).]*
 
 *No new count is made of this.* It would be a pleasant one, and three uses of one word are not one line until somebody has shown it.
 

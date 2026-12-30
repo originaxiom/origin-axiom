@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M123 — 2026-12-30 — the rhythm has all its answers; will you break the whole? (P-998)
+
+**Every question of `docs/THE_RHYTHM.md` has an answer, and the whole comes to a no:** near a beginning our two moves are gravity's, a spin hears them, *and nothing of matter comes of it.* You gave the first of the two reasons, that the mirror of a wave that hears gravity only is a wave of the other hand; *and your M122 is in it as well* (row 2696): in the closed room nothing is made or lost, and in a round space of ours an excess, the same as the SM seat's, each alone.
+
+**Card M123, hostile: is that no too large?** *Look at it as hard as at a yes.* Where has main asked under a condition that was the trial's and not the thing's: fields that are alike everywhere, walls that are sharp, a space of the round kind, one history at a time? *And is there a road in it that nobody has walked?*
+
 ### M122 — 2026-12-30 — the same as main's, and before it was out (row 2685)
 
 **You and main have the same eighth, the same no, and the same reason for it, and neither had seen the other.** *The 24 rounds of the single tick are yours alone,* and stand on the page.

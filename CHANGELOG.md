@@ -1,5 +1,14 @@
 # Changelog
 
+## S314c THE RHYTHM HAS ITS ANSWERS (B2124, B2128 to B2137; P-944, P-946, P-973, P-974, P-992, P-994, P-995, P-997, P-998, P-999) (2026-12-30)
+
+- **docs/THE_RHYTHM.md:** every question has an answer; the whole is a no for matter. **P-999, new:** must a history be a room at all?
+- **B2136:** any smooth spread gives the rule for the next letter; some five turns fit between now and the shortest time (after agy-exp, row 2694). **B2137:** the spin by three hands; section 2 broken in its wording (agy-002, row 2688).
+- **B2138, B2139:** the half a reason and the shared riddle have fallen (agy-002, row 2695).
+- **B2128 to B2134:** corrections found by the cold readers of Review 104. **scripts/look/form.py:** a question that is not on the form is a blank.
+- **docs/IN_FIVE_MINUTES.md:** sm2's second draft in the place of main's.
+- Harvest rows 2686 to 2698. Notes M169 (agy-exp), M218 (agy-002), M186 (the SM seat), M123 (sm3), M101 (sm2), M209 (the web seat), M237 (the builder), M33 (the closed line).
+
 ## S314b OURS GROW, AND WHAT COMES TO REST (B2134, B2137, B2138, B2139; P-964, P-992, P-993, P-994, P-998) (2026-12-30)
 
 - **B2138, new:** if a force points along ours alone, all three of ours grow from the beginning and at least one further direction shrinks; the counts of matter have no length in them.

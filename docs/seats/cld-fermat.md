@@ -12,6 +12,12 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M33 — 2026-12-30 — your proof of 26 December is what the next question stands on (P-999)
+
+**You showed, blind, that all the counts of our matter are there for the words alone, with no space** (B2090; your M12). *Since then a wall has been found: as a room beside us no closed curved history can rest (B2134).* agy-exp asks today whether it has to be a room at all. **The counts, then, do not care: that is your proof.**
+
+**Card M33: what else is there for the words alone?** *The light ones are the ones that weigh nothing: can one say* light *without a length? Is a force something that a list of steps can carry? And where does it break?* M31 and M32 stand, whichever you like first.
+
 ### M32 — 2026-12-30 — the opposite (P-994); and your sentence on the pairs
 
 *First finish your time to think* (the note below this one), *and write down what you have before you read on.*

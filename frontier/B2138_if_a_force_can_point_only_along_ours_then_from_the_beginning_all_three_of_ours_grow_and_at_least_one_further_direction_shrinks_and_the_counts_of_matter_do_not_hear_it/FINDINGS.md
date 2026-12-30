@@ -1,6 +1,10 @@
 # B2138 — If a force can point only along ours, then from the beginning all three of ours grow and at least one further direction shrinks; and the counts of matter do not hear it
 
-**Verdict: PROVED,** given what is put in (two lines by hand; the shares by number, with their control). *Main alone, question 3 of `docs/THE_RHYTHM.md` asked a second time, and a part of question 5; expected before the program (SHA-256 `9fe48571bef79b55e2ec5ef7c8e92af5d1a77c17683d8c62da3416aa51da8102`).* **Read by nobody yet.** Data-free. **0 of 19.**
+**Verdict: PROVED,** given what is put in (two lines by hand; the shares by number, with their control). *Main alone, question 3 of `docs/THE_RHYTHM.md` asked a second time, and a part of question 5; expected before the program (SHA-256 `9fe48571bef79b55e2ec5ef7c8e92af5d1a77c17683d8c62da3416aa51da8102`).* **Attacked the same evening (agy-002, M217, row 2695), and what was made of it has fallen; see the box.** *(Here stood: Read by nobody yet.)* Data-free. **0 of 19.**
+
+> **THE TWO LINES STAND, AND THE HALF A REASON IS GONE** (agy-002, row 2695; made again by main, `verification/breaks_of_b2138.py`). *That no light force can point along a further direction is said of what is alike everywhere.* A wave of the force that is odd over the turn is allowed, and its weight, pi over the length, is next to nothing beside the rate at which everything runs near a beginning (a millionth of it and less). There no place hears its neighbour, so at every place but the two special ones the force points along all six, as B2137 had it: **not one way to begin is left alone then, and nothing says which directions are to be small.** *And the turning force alone does not make ours grow:* with it one of ours shrinks in 85 of 100 ways.
+>
+> **Of section 2 the count stands, and not that nothing is lost.** A direction that shrinks was large at the beginning, and there the heavy ones are as light as the light ones, both hands of them. *sm3 has it from the other side* (row 2696): on three ticks no light thing is made or lost, and no family passes into another, however fast they run; heavy ones are made, both hands alike.
 
 ## The question
 
@@ -28,7 +32,7 @@ Near a beginning the directions go as powers p of the time, with sum p = 1 and s
 
 *How far it goes, drawn evenly* (`ours_grow.py`): with three further ones one shrinks in 55 of 100 ways and two in 45, **never all three;** and the volume of the three together shrinks in a third only. **So it is half a reason:** it says why ours are large, and not why the others are all small.
 
-- *The control:* with no force at all ours all grow in 28 of 100 ways only.
+- *The control:* with no force at all ours all grow in 28 of 100 ways only, *of those that gravity's own walls leave alone; of all ways, in 21 (agy-002).*
 - *With one further direction there is no such way at all;* with two one shrinks always.
 - **With a plain scalar the reason is gone:** then all six can grow, in one of 70 ways.
 

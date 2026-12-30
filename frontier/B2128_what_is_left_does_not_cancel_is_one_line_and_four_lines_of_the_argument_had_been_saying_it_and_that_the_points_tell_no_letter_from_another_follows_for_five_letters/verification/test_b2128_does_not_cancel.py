@@ -13,7 +13,7 @@ def power_sum(N, k, p, x):
 
 
 def test_the_first_powers():
-    """the first power that does not vanish is the least of k and N - k, and where it is odd and at most three the sums of four dimensions are broken; the letters add up to nothing"""
+    """the first odd power that does not vanish is the odd one of k and N - k, and where it is at most three the sums of four dimensions are broken; the letters add up to nothing"""
     for N in (5, 7):
         x = [1, 2, -4, 3, 5, -11, 4][:N]; x[-1] -= sum(x); assert sum(x) == 0 and 0 not in x
         good = [k for k in range(N + 1) if power_sum(N, k, 1, x) == 0 == power_sum(N, k, 3, x)]; assert good == ([0, 5] if N == 5 else [0, 2, 5, 7]), (N, good)
