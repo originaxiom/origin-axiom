@@ -1,0 +1,10 @@
+motions up to whole lengths: 4
+six records, each the product of the two before, come back to the first: True
+the turn, three records on, is all three steps turned over about a place: True ['1/2', '1/2', '1/2']
+of the eight shifts by half a length take the history and its turn to themselves: 8 | by a quarter: False
+a shift leaves each of the three signs on the records as it is: True
+special points: 2 | shifts that keep each: 4, that exchange the two: 4
+a field that is the same under the turn, no sign: light wave True; lowest waves [(0, 0, 0), (1, 1, 1), (0, 0, 2), (0, 2, 0)]; lowest that is odd under one of the four shifts that keep each point: (0, 1, 2)
+a field that is the same under the turn, sign 1 : light wave False; lowest waves [(0, 1, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1)]; lowest that is odd under one of the four shifts that keep each point: (0, 1, 0)
+a field that is the same under the turn, sign 2 : light wave False; lowest waves [(0, 0, 1), (0, 1, 1), (1, 1, 0), (1, 1, 1)]; lowest that is odd under one of the four shifts that keep each point: (0, 0, 1)
+a field that is the same under the turn, sign 3 : light wave False; lowest waves [(1, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)]; lowest that is odd under one of the four shifts that keep each point: (1, 0, 0)
