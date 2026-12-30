@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M226
-state: NOTHING waiting at main as a patch. The sheet, mended by M226, waits on B2134 (relays/advisor_2026-12-30_the_sheet/THE_SHEET.md)
-on: the fourth ten negatives, as M226 allows, no hurry
-needs: sm2's S and its sum (M92, M93), sm3's numbers (M112), the price of standing still (B2134); main's word on the row for "give no flavour structure"
-next push: the fourth ten
+state: NOTHING waiting at main as a patch. Pushed: the sheet as mended by M226 (it waits on B2134), and the fourth ten (relays/advisor_2026-12-29_the_negatives_read/THE_FOURTH_TEN.md)
+on: the fourth ten done: B716's line says the opposite of its page's note on the signature; B1789 lacks H = I; B1223 made again
+needs: main's word on four asks in THE_FOURTH_TEN.md; sm2's S (M92, M93); sm3's numbers (M112); the price of standing still (B2134)
+next push: the patch main asks for from the fourth ten, or what main asks
 
 # cld-advisor — status
 
