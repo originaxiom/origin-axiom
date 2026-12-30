@@ -1,0 +1,20 @@
+motion          force  gravity   matter        sum
+1                 120       14      768       -634
+half-turn 1        24        2       -0         26
+half-turn 2 -        0        2       -0          2
+half-turn 3 -        0        2       -0          2
+point             -24        2       -0        -22
+mirror 1           72        6        0         78
+mirror 2 -          0        6        0          6
+mirror 3 -          0        6        0          6
+matter's trace is nought away from the whole ways: True ; also without the own spin: True
+light states that gather: force 24, gravity 5; that exclude (one of one hand for each of matter's three times sixteen, with its opposite): 96
+least that has to stand beside the force, in fields of 24 without a spin: (3, ((1, 0, 0), (1, 0, 1), (1, 0, 1)), np.float64(192.0))
+gravity: each way of taking signs is there [0, 1, 1, 1, 2, 2, 2, 5] times; to fill all up to the light ones' 5: 26 more states
+force and gravity together: light 29, so at the least 8 x 29 = 232 that gather; matter is 768 = 8 x 96; still wanting: 67 light states
+the force's own ways with the sign on n of five letters: {0: 24, 1: 8, 2: 0, 3: 0, 4: 8, 5: 24}
+the seven gammas go with their opposites by +1, and opposite twice is -1: spin in seven is its own opposite only in pairs
+the turn alone keeps the pair-maker its own opposite: True, times i: False; done twice: -1
+a lift that is + 1 done twice: True, keeps it: True; the least by which any such fails to go with the half-turns: 9.00 (nought is wanted)
+the same with two half-turns only, as on L F: 8.00
+with two pair-makers a lift is there: done twice + 1 True, keeps them True, goes with the half-turns True

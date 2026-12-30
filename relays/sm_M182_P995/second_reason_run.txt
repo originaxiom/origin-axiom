@@ -1,0 +1,12 @@
+(a) of sixteen each way round keeps: whole 16, half-turns [8, 8, 8] all half-turns together 4
+    the turn, lift +1: keeps 0; the mirror ways keep [0, 0, 0]
+    the turn, lift -1: keeps 0; the mirror ways keep [0, 0, 0]
+(b) one mirror in place of three, done twice: +1, keeps 8 of sixteen; three: -1, keeps 0
+(c) matter on a curved history, spin along it times: a direction False | nothing False | the own spin True | own spin and direction True
+(d) motion      force of 120  gravity 64  matter 128   sum
+    whole               960         64       1024        0
+    half-turn +           0          0          0        0
+    half-turn -           0          0          0        0
+    point                 0         16          0       16
+    mirror +            256         16          0      272
+    mirror -              0         16          0       16

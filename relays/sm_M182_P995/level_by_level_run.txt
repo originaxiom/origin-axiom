@@ -1,0 +1,19 @@
+step      gather: force gravity | exclude: matter (with opposites) | rest
+(0, 0, 0)         24      5 |         96 |    -67
+(0, 0, 1)         12      3 |        192 |   -177
+(0, 0, 2)         48      7 |        192 |   -137
+(0, 0, 3)         12      3 |        192 |   -177
+(0, 1, 0)         48      3 |        192 |   -141
+(0, 1, 1)         24      4 |        384 |   -356
+(0, 1, 2)         96     10 |        384 |   -278
+(0, 1, 3)         24      4 |        384 |   -356
+(0, 2, 0)         48      7 |        192 |   -137
+(0, 2, 1)         24      4 |        384 |   -356
+(0, 2, 2)         96     10 |        384 |   -278
+(0, 2, 3)         24      4 |        384 |   -356
+(0, 3, 0)         48      3 |        192 |   -141
+(0, 3, 1)         24      4 |        384 |   -356
+states added: 72 26 536 ; steps tried: 44
+with them the rest at every step is nothing: True
+one of the three given another sign: False, up to 24
+66 letters instead of 67: False, up to 8
