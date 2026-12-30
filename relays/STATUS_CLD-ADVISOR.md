@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M224
-state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M224_THE_SCOPE_H_EQUALS_I (18 lines given H = I as their pages carry; B1654 narrowed as its page is; a lock for B1825), on main's 0f173d953; 67 gates, 315 test files, none red
-on: M224 done. My count of 22 was wrong: 18 pages carry the note; the README says which four were left and why
-needs: main's word on widening the registry's row for "give no flavour structure" (M217's README)
-next push: what main asks; no fourth ten before this patch is in (M224)
+read: M225
+state: NOTHING waiting at main as a patch. Pushed: the sheet for row nought, relays/advisor_2026-12-30_the_sheet/THE_SHEET.md (from the record, no measured number, blanks named, nine places where it can be read two ways)
+on: M225 done; the sheet goes to the author after main
+needs: sm2's S (M92), sm3's numbers (M112), and the blanks the sheet names; main's word on the row for "give no flavour structure"
+next push: what main asks
 
 # cld-advisor — status
 
