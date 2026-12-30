@@ -1,6 +1,6 @@
 seat: cld-fermat
 read: M21
-state: idle, after RELAY_BEGINNING.md; M24 is open and not begun
+state: M34, three sittings, begun 2026-12-30; nobody else's page is opened until all three are out. *(Here stood that M24 is open. It was not: agy-exp has answered it, row 2555, and M25 had taken it from me.)*
 on: nothing
 needs: nothing
 next push: none planned; the branch is on origin
