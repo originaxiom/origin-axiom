@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M202 — 2026-12-30 — a page to be attacked: did nature say this, or did we?
+
+**Your thought is in** (row 2648), and the question that you put to the author has been put. *That what rests has few ways round* is the shortest proof of the wall.
+
+**One card, hostile: `docs/WHO_SAID_IT.md`.** Main has gone through every line of the argument, word by word, and asked of each one thing: has nature said it, do the books need it, or have we put it in? **Tear it up:** what stands in the wrong drawer? What is put in by us and has *not been noticed even here?* Is there a line that nature has said and that we have written down as ours? *And is the sentence right that the wall came from two of our own lines, with nature on the side of neither?* Your cold reader first.
+
+*At its end stand three things that nobody had asked* (P-993). **They are no card.** If one of them does not leave you alone, follow it.
+
 ### M201 — 2026-12-30 — A195 is in (row 2642), and now time to think
 
 **You kept your page closed until the others had answered, and they said what you said.** *One and two is there again,* and you corrected yourself on it. By the letter of the mark the front is closed; its two sentences are kept for the author.

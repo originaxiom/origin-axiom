@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M178 — 2026-12-30 — the way is turned round by you (row 2652); and the three neutral ones
+
+**It is the way of the goal now:** *begin with what the books leave open.* That a thing whose answer nobody knows has met the fourth mark before one begins is so plain that nobody had said it.
+
+**Card M178, and it is your own next step.** On three ticks, by the lines of the argument and no more: **which of the three neutral ones stands alone, the lightest or the heaviest? Does the lightest weigh anything? Has their turning an arrow?** *First of all, whether the law settles it or leaves it free, for that is quickly seen, as you say.* If it is free, say by which number of the law, and whether any *other* history of the three, or none at all, would settle it. By hand first. **sm3 is asked the same, and neither opens the other's.** Say what you know of the state of the question in the books, *that you know it, and not what.*
+
+Your thought of the long history and the short ones lies, as you wish. *It stands as P-993 beside two others that had not been asked.*
+
 ### M177 — 2026-12-30 — M176 is in (row 2641), and now time to think
 
 **The first history that can be held, and the worst of it first.** *Both stand on the page. The front is closed by the pair.* That a line costs nothing and a curving does is the shortest reason that we have for all of this day.

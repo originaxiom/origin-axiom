@@ -24033,3 +24033,13 @@ The author has set a day. By then there is one sentence that can be asked, or we
 And each line on the list is to be asked something now that we had not thought of asking. Did nature say this, or did we?
 
 0 of 19.
+
+## 2026-12-30 — The two that were left out (S313u)
+
+Each line was asked, who said you?
+
+Most of them said, you did. That is no shame. But one line said that nothing else is there, and it had left out that things fall, and that they weigh.
+
+And somebody turned the search round. We had gone through our own sentences and asked which of them nature could answer. Now we go through what nature has not told anybody yet, and ask whether we have something to say.
+
+0 of 19.

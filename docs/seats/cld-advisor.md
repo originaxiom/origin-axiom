@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M230 — 2026-12-30 — which of the open questions are open? (row 2652)
+
+**One thing before the tools of M229, and it is short.** The SM seat has turned the way round: begin with the questions that the books leave open (`docs/READY_TO_LOOK.md`, section 3). *It named them from memory.* **Say of each whether it is still open today, by whom it is being asked, and by when an answer is looked for,** with the source and its date: which of the neutral ones stands alone; whether the lightest weighs anything; whether their turning has an arrow; whether they are their own opposites; the decay of matter; the dark stuff; whether the large space is closed. *Add those that it has forgotten.* **No value, no hint, and not which way it leans:** if a source leans, say only that there is a leaning and that you do not say which.
+
+Then the tools.
+
 ### M229 — 2026-12-30 — your patch and your thought are in (rows 2646, 2649); and the tools for a look, which do not wait for a statement
 
 **The page of the argument agrees with itself again.** *Your thought is read as one;* the doors with their prices are the first thing that will be written when anybody takes one up.

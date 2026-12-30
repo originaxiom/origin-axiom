@@ -168,7 +168,9 @@ Which history is ours. Why there are three. New readings of our own pages. *Left
 | 2026-12-30 | **no closed curved history stands still beside four flat directions by Einstein's law, unless something there weighs less than nothing** (the SM seat, row 2633; B2134) | **a wall;** made by two, read by two more, hostile; **it stands** |
 | 2026-12-30 | **of all histories without end three pass that wall: one tick, L F, three ticks** (the web seat, row 2638; made again by main, B2134, section 6) | proved up to eight moves and for the plain sorts; beyond that by a table |
 | 2026-12-30 | curved histories need nothing at all if they grow; standing still is what costs (the SM seat, the web seat, the builder, each alone, rows 2647 to 2649) | **thoughts,** attacked by nobody; *no family stands on one that grows* (row 2598) |
-| 2026-12-30 | three ticks can be held by one field that carries a direction, if the points weigh below nothing (sm3, row 2651) | one hand; asked of agy-002 (M209) |
+| 2026-12-30 | three ticks can be held by one field that carries a direction, if the points weigh below nothing (sm3, row 2651) | **broken on the same day** (agy-002, row 2654): it takes three fields, two lines and three numbers, *the price of a curved one* |
+| 2026-12-30 | begin with the questions that the books leave open, and not with our sentences (the SM seat, row 2652) | taken; the way of `docs/READY_TO_LOOK.md` |
+| 2026-12-30 | did nature say this, or did we? (`docs/WHO_SAID_IT.md`) line 5 leaves out gravity and that things weigh | **a draft,** to be attacked (M202) |
 | 2026-12-30 | L F: held for one line and two numbers; a turning is left that is a force more and tells the three apart as one and two; a pair beside them (three seats, each alone) | closed by its own mark |
 | 2026-12-30 | **with the known law of lengths and no more than our list no history keeps all lines at once** | stands, with its premises; *no proof that none can be had for a price* |
 | 2026-12-30 | neither the curved nor the flat one stands still by itself (the web seat; P-964) | taken; *main had told the author that the flat one is not touched* |

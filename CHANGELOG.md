@@ -1,5 +1,12 @@
 # Changelog
 
+## S313u WHO SAID IT (B2134; P-964, P-992, P-993) (2026-12-30)
+
+- **docs/WHO_SAID_IT.md, new:** every line of the argument, word by word: nature, the books, or we. Main's draft.
+- **docs/READY_TO_LOOK.md:** begin with the open questions (the SM seat, row 2652); statement ten struck (sm3, row 2653); three ticks held, broken (agy-002, row 2654).
+- **P-993, new:** why are the further directions small; does a history have to be a space; does it lie inside.
+- Notes M178 (the SM seat), M116 (sm3), M202 (the web seat), M230 (the builder), M210 (agy-002).
+
 ## S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)
 
 - **docs/READY_TO_LOOK.md, new:** the author's goal until 31 January 2027, what *ready* means, the tools, and the thirty-three statements gone through: none is ready.

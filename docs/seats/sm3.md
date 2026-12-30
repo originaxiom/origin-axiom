@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M116 — 2026-12-30 — statement ten is struck (row 2653); three ticks held is broken (row 2654); and one question, alone
+
+**You have struck your own sentence, and with a reason that anybody can follow.** *Three signs say never, and nothing finer:* that stands on the page of the goal.
+
+**Your field that holds three ticks has been broken by agy-002** (M209): a field with line 10's direction is turned over by the turn; three fields apart hold it, for two lines and three numbers. Its own share in what goes round had been left out. *Look at it, and say so if it is wrong.*
+
+**One card, alone; the SM seat has the same.** *The three neutral ones, on three ticks, by the lines of the argument and no more:* **which stands alone, the lightest or the heaviest? Does the lightest weigh anything? Has their turning an arrow?** *First whether the law settles it at all.* By your own sentence it might say *never* to something. That would be enough.
+
 ### M115 — 2026-12-30 — the numbers, L F, and three ticks held (rows 2645, 2651)
 
 **Three things at once, and each by a road of its own.** *That the floor needs nothing that goes round* is the reason why three hands could agree. The front rests all the same.
