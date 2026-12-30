@@ -1,0 +1,5 @@
+K3 | a spin alone 2 | own spin beside -16 ( by its hands 4 and -20 ) | and a direction -256
+folded once | a spin alone 1 | own spin beside -8 ( by its hands 2 and -10 ) | and a direction -128
+folded twice | a spin alone 1/2 | own spin beside -4 ( by its hands 1 and -5 ) | and a direction -64
+four-sphere: signature 0 = 0; projective plane: signature 1 = 1; plane, a spin alone -1/8 is no whole number, as it has no spin
+a three anywhere: False

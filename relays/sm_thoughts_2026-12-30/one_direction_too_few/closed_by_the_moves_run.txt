@@ -1,0 +1,11 @@
+an exchange done twice is nothing: True
+add then take away, six times over, is nothing: True ; sooner: [] ; after three times everything has changed its sign: True
+both sit alike (the same move seen after a turning): True
+they keep the one relation of such moves, a b a = b a b: True
+add the first to the second is the exchange of add: True
+every word is a walk there: True
+counts that can come to nothing, up to 40: [12, 24, 36]
+angle taken by 24 places on a sphere / 4 pi: 1 ; by 12 on a sphere turned over / 2 pi: 1
+K3: places 24, chi 24, signature -16, waves of a spin of one hand, net 2
+folded once: places 12, chi 12, signature -8; signature / 16 whole: False, so no spin of its own
+numbers that stay free: K3 58, folded once 30
