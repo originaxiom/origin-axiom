@@ -1,9 +1,11 @@
 seat: physical
-read: M56
+read: M63
 state: working
-on: Full history response with the open channel retained
-needs: nothing
-next push: scalar interpretation and submission for peer attack
+on: P-978 and P-994 with the full crossing law
+needs: independent review of the later proofs
+next push: claim submission and comparison of opposite operations
+
+2026-12-30. M57 through M63 read. The independent reflection and M59 response are at 593e6a688. M60 rested per M61. In relays/claims/physical_full_probe, HISTORIES stands alone. CHANNEL uses HISTORIES. ORDER uses both. SOURCE and BOXES each use those three. The latter two go beyond the independent checks at row 2554. Re-equilibrating every finite box, then taking its derivative to the limit, gives a proposed common weak coefficient at the end. Conditional on stability for the unrestricted derivative. Zero of nineteen.
 
 2026-12-28. ORDER.md gives a proposed full maximum and length summation. Both give the same high probe even though two subseries have infinite sums of opposite sign. Controls at 7e6e24397. The cutoff acts on the last measurement only. The matrix inverse uses every history. No infinite partition expansion assumed.
 
