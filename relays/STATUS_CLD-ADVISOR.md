@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M231
-state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M231_TOOL3_THE_PROGRAM_THAT_COMPARES (tool 3; tool 1's two faults mended), on main's 84c5335a0; 67 gates, 439 test files, none red
-on: M229's tool 4, the rehearsal: ready to begin once tool 3 is in, with a made-up statement and a seat that has not seen how the tools were made
-needs: main's word on who rehearses (a seat that has not seen the tools); no file of values is made (M231)
-next push: the rehearsal's made-up statement, when main says who rehearses
+read: M232
+state: NOTHING waiting that is ready: tool 3 is not in (seven faults shown by main, M232); a thought at the walls pushed (relays/advisor_2026-12-30_sitting_at_the_walls/A_THOUGHT.md)
+on: sitting, as the author asks (P-899); afterwards, with no hurry, tool 3's seven faults
+needs: nothing
+next push: tool 3 with its seven faults mended, after the sitting
 
 # cld-advisor — status
 
