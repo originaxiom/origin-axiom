@@ -1,0 +1,21 @@
+(1)
+    2 letters: even products: hand False, sum vanishes True | odd products: hand False, sum vanishes True
+    3 letters: even products: hand True, sum vanishes False | odd products: hand True, sum vanishes False
+    4 letters: even products: hand False, sum vanishes True | odd products: hand False, sum vanishes True
+    5 letters: even products: hand True, sum vanishes True | odd products: hand True, sum vanishes True
+    6 letters: even products: hand False, sum vanishes True | odd products: hand False, sum vanishes True
+    7 letters: even products: hand True, sum vanishes True | odd products: hand True, sum vanishes True
+    8 letters: even products: hand False, sum vanishes True | odd products: hand False, sum vanishes True
+    9 letters: even products: hand True, sum vanishes True | odd products: hand True, sum vanishes True
+    the least with a hand and a sum that vanishes: 5
+(2)
+    add: (2, 1, 0)  exchange: (1, 0, 2)  tick: (2, 0, 1)
+    what goes with the signs and the tick: {a8} number(s) free -> cannot be taken apart
+    the group they make has 12 elements
+(3) runs of up to eight adds, all rings of L and F:
+    even one and two  :  17 traces mod 2: {0}  first: ['L', 'LLL', 'FFL', 'LLLLL']
+    even one thing    :  19 traces mod 2: {1}  first: ['FF', 'FFLL', 'FFFF', 'FFLLLL']
+    even three things :  15 traces mod 2: {0}  first: ['LL', 'LLLL', 'FLFL', 'LLLLLL']
+    odd  one and two  :  25 traces mod 2: {0}  first: ['FL', 'FLLL', 'FFFL', 'FLLLLL']
+    odd  one thing    :  12 traces mod 2: {1}  first: ['F', 'FLL', 'FLLLL', 'FFLFL']
+    odd  three things :   5 traces mod 2: {0}  first: ['FFF', 'FFFLL', 'FFFLLLL', 'FFLLFLL']
