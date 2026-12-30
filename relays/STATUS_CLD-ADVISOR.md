@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M227
-state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M227_B716_AND_THREE_MORE (B716's line to its page; H = I on B1789 and B1798; a lock for B1223), on main's f4e805c25; 67 gates, 323 test files, none red
-on: M227 done; the list of the argument's lines against their notes is pushed (eight, no mending); the sheet kept as it is
-needs: main's word on the list; sm2's S (M92, M93); sm3's numbers (M112); the price of standing still (B2134)
+read: M228
+state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M228_THE_ARGUMENT_AGREES_WITH_ITS_NOTES (the argument's seven places; with M227's patch), on main's 40bc0ad66; 67 gates, 323 test files, none red
+on: M228 done; a thought at the wall pushed (relays/advisor_2026-12-30_a_thought_at_the_wall/A_THOUGHT.md), written alone
+needs: nothing asked by main; still open: sm2's S (M92, M93), sm3's numbers (M112), the price of standing still (B2134)
 next push: what main asks; no fifth ten before this patch is in
 
 # cld-advisor — status
