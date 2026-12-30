@@ -1,0 +1,57 @@
+============================================================================================================================
+CARD M207 STEP 2: EXACT R_x(pi) SYMMETRY PROTECTION, PAIR-PARTING TEST, POLE VALUES, AND HIGGS YUKAWA ON L F
+============================================================================================================================
+
+1. EXACT R_x(pi) (x_1 <-> x_2 SWAP) EIGENVALUES AND WAVEFUNCTION VALUES AT SPECIAL POINTS x_1, x_2:
+
+   >>> Untwisted (+1,+1):
+       mode 1: hand=L | j=1 | J_z=+0 | R_x(pi)=-1              | |psi(x_1)|=0.0000, |psi(x_2)|=0.0000
+       mode 2: hand=R | j=0 | J_z=+0 | R_x(pi)=1               | |psi(x_1)|=0.2821, |psi(x_2)|=0.2821
+       mode 3: hand=R | j=0 | J_z=+0 | R_x(pi)=1               | |psi(x_1)|=0.2821, |psi(x_2)|=0.2821
+       mode 4: hand=R | j=1 | J_z=-1 | R_x(pi)=swaps +1 <-> -1 | |psi(x_1)|=0.3455, |psi(x_2)|=0.3455
+       mode 5: hand=R | j=1 | J_z=+1 | R_x(pi)=swaps +1 <-> -1 | |psi(x_1)|=0.3455, |psi(x_2)|=0.3455
+
+   >>> Twisted (-1,-1):
+       mode 1: hand=L | j=1 | J_z=+0 | R_x(pi)=-1              | |psi(x_1)|=0.0000, |psi(x_2)|=0.0000
+       mode 2: hand=R | j=0 | J_z=+0 | R_x(pi)=1               | |psi(x_1)|=0.2821, |psi(x_2)|=0.2821
+       mode 3: hand=R | j=0 | J_z=+0 | R_x(pi)=1               | |psi(x_1)|=0.2821, |psi(x_2)|=0.2821
+       mode 4: hand=R | j=1 | J_z=-1 | R_x(pi)=swaps +1 <-> -1 | |psi(x_1)|=0.3455, |psi(x_2)|=0.3455
+       mode 5: hand=R | j=1 | J_z=+1 | R_x(pi)=swaps +1 <-> -1 | |psi(x_1)|=0.3455, |psi(x_2)|=0.3455
+
+2. EXACT COUPLED (j=0,1,2) x (n_t=-1,0,+1) PAIR-PARTING TEST WITH R_x(pi)-BREAKING BULK PERTURBATION
+   V_pert = (cos(theta) cos(t)) * (dt ^ + dt _|) * diag(+1, +1, -2)_{TM^3}  [100% alpha-EVEN, beta-EVEN, T-EVEN, U(1)_z-EVEN!]
+
+   >>> Untwisted (+1,+1) (J_z = 0 sector, containing 1_L and 2_R at eps=0):
+       eps= 0.0: zero_modes (N_L, N_R) = (1, 2) | lowest 6 |eig(D)| = [0. 0. 0. 1. 1. 1.]
+       eps= 0.1: zero_modes (N_L, N_R) = (1, 2) | lowest 6 |eig(D)| = [0.      0.      0.      0.99672 0.99672 0.99917]
+       eps= 0.3: zero_modes (N_L, N_R) = (1, 2) | lowest 6 |eig(D)| = [0.      0.      0.      0.97335 0.97335 0.99274]
+       eps= 0.5: zero_modes (N_L, N_R) = (1, 2) | lowest 6 |eig(D)| = [0.      0.      0.      0.9371  0.9371  0.98086]
+       [Generic O(2)-PRESERVING  V_ATRx, eps=0.1]: n_zero=3 | lowest 5 |eig| = [0.      0.      0.      0.95184 0.95184] [PAIR PROTECTED!]
+       [Generic R_x(pi)-BREAKING V_AT,   eps=0.1]: n_zero=1 | lowest 5 |eig| = [0.      0.12343 0.12343 0.83319 0.83319] [PAIR LIFTED!]
+
+   >>> Twisted (-1,-1) (J_z = 0 sector, containing 1_L and 2_R at eps=0):
+       eps= 0.0: zero_modes (N_L, N_R) = (1, 2) | lowest 6 |eig(D)| = [0. 0. 0. 1. 1. 1.]
+       eps= 0.1: zero_modes (N_L, N_R) = (1, 2) | lowest 6 |eig(D)| = [0.      0.      0.      0.99672 0.99672 0.99917]
+       eps= 0.3: zero_modes (N_L, N_R) = (1, 2) | lowest 6 |eig(D)| = [0.      0.      0.      0.97335 0.97335 0.99274]
+       eps= 0.5: zero_modes (N_L, N_R) = (1, 2) | lowest 6 |eig(D)| = [0.      0.      0.      0.9371  0.9371  0.98086]
+       [Generic O(2)-PRESERVING  V_ATRx, eps=0.1]: n_zero=3 | lowest 5 |eig| = [0.      0.      0.      0.89243 0.89243] [PAIR PROTECTED!]
+       [Generic R_x(pi)-BREAKING V_AT,   eps=0.1]: n_zero=1 | lowest 5 |eig| = [0.      0.15249 0.15249 0.82563 0.82563] [PAIR LIFTED!]
+
+3. EXACT HIGGS YUKAWA MATRICES BETWEEN UNTWISTED (rows) AND TWISTED (cols) ZERO MODES (omega = dt):
+   Basis order (rows = untwisted, cols = twisted): ['L(j=1,m=+0)', 'R(j=0,m=+0)', 'R(j=0,m=+0)', 'R(j=1,m=-1)', 'R(j=1,m=+1)']
+
+   |Y_A| = |<u | (dt^ + dt_|) *_3 | t>|:
+[[0. 0. 0. 0. 0.]
+ [0. 1. 0. 0. 0.]
+ [0. 0. 1. 0. 0.]
+ [0. 0. 0. 0. 0.]
+ [0. 0. 0. 0. 0.]]
+
+   |Y_B| = |<u | J_t (Op 7d along e_t) | t>|:
+[[1. 0. 0. 0. 0.]
+ [0. 1. 0. 0. 0.]
+ [0. 0. 0. 0. 0.]
+ [0. 0. 0. 1. 0.]
+ [0. 0. 0. 0. 1.]]
+
+M207 STEP 2 COMPLETE — EXIT 0 (0 of 19).

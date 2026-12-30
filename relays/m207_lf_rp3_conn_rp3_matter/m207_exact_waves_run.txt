@@ -1,0 +1,114 @@
+==============================================================================================================================
+CARD M207: EXACT FIRST-PRINCIPLES MATTER WAVES ON L F = RP^3 # RP^3 = (S^2 x R) / <alpha, beta>
+==============================================================================================================================
+
+1. CROSS-CHECK: S^2 SPINOR ATIYAH-SINGER vs FULL COVARIANT KÄHLER-DIRAC D_nabla = d_nabla + d_nabla^*:
+   N_flux |  Spinor (N+, N-) | Spinor tot | KD ker(even) | KD ker(odd) | Match?
+   ------------------------------------------------------------------------------
+   N = 0  | ( 5,  5)         |         10 |           10 |          10 | EXACT MATCH
+   N = 1  | ( 8,  2)         |         10 |           10 |          10 | EXACT MATCH
+   N = 2  | (13,  1)         |         14 |           14 |          14 | EXACT MATCH
+   N = 3  | (18,  0)         |         18 |           18 |          18 | EXACT MATCH
+   N = 4  | (24,  0)         |         24 |           24 |          24 | EXACT MATCH
+   N = 5  | (30,  0)         |         30 |           30 |          30 | EXACT MATCH
+
+2. QUESTION (1): ZERO MODES OF S (x) S' (x) TM^3 = Omega^*(M; TM^3) ON L F = RP^3 # RP^3 (N_flux = 0):
+   [Control — plain S (x) S' without TM^3]:
+     Untwisted chi=(+1,+1): (N_L, N_R) = (1, 0), net = +1   [H^0 = const (L)]
+     Twisted   chi=(-1,-1): (N_L, N_R) = (1, 0), net = +1   [H^2 = vol_S2 (L), dual of dt!]
+
+   [Full matter S (x) S' (x) TM^3 on L F = RP^3 # RP^3 (T = +1 surviving 4D zero modes)]:
+
+   >>> Untwisted chi = (+1, +1) [u^c, d^c, e^c, nu^c]:  (N_L, N_R) = (1, 4)  ==>  NET = -3 (3 families net + 1 vector-like pair!)
+       mode 1: hand=L | SO(3) j=1 | U(1)_z J_z=+0 | (+0.481+0.136j)*[1 (x) e+]  (+0.481+0.136j)*[1 (x) e-]  (-0.136+0.481j)*[vol2 (x) e+]  (+0.136-0.481j)*[vol2 (x) e-]
+       mode 2: hand=R | SO(3) j=0 | U(1)_z J_z=+0 | (+0.707+0.000j)*[th+ (x) e-]  (+0.707+0.000j)*[th- (x) e+]
+       mode 3: hand=R | SO(3) j=0 | U(1)_z J_z=+0 | (+1.000+0.000j)*[dt (x) et]
+       mode 4: hand=R | SO(3) j=1 | U(1)_z J_z=-1 | (-0.087-0.492j)*[dt (x) e+]  (+0.087+0.492j)*[dt (x) e-]  (+0.492-0.087j)*[vol3 (x) e+]  (+0.492-0.087j)*[vol3 (x) e-]
+       mode 5: hand=R | SO(3) j=1 | U(1)_z J_z=+1 | (-0.087-0.492j)*[dt (x) e+]  (+0.087+0.492j)*[dt (x) e-]  (+0.492-0.087j)*[vol3 (x) e+]  (+0.492-0.087j)*[vol3 (x) e-]
+
+   >>> Twisted   chi = (-1, -1) [Q, L]               :  (N_L, N_R) = (1, 4)  ==>  NET = -3 (3 families net + 1 vector-like pair!)
+       mode 1: hand=L | SO(3) j=1 | U(1)_z J_z=+0 | (-0.477-0.150j)*[1 (x) e+]  (+0.477+0.150j)*[1 (x) e-]  (+0.150-0.477j)*[vol2 (x) e+]  (+0.150-0.477j)*[vol2 (x) e-]
+       mode 2: hand=R | SO(3) j=0 | U(1)_z J_z=+0 | (+0.707+0.000j)*[th+ (x) e-]  (-0.707+0.000j)*[th- (x) e+]
+       mode 3: hand=R | SO(3) j=0 | U(1)_z J_z=+0 | (+1.000+0.000j)*[vol3 (x) et]
+       mode 4: hand=R | SO(3) j=1 | U(1)_z J_z=-1 | (+0.087+0.492j)*[dt (x) e+]  (+0.087+0.492j)*[dt (x) e-]  (-0.492+0.087j)*[vol3 (x) e+]  (+0.492-0.087j)*[vol3 (x) e-]
+       mode 5: hand=R | SO(3) j=1 | U(1)_z J_z=+1 | (+0.087+0.492j)*[dt (x) e+]  (+0.087+0.492j)*[dt (x) e-]  (-0.492+0.087j)*[vol3 (x) e+]  (+0.492-0.087j)*[vol3 (x) e-]
+
+3. KILL-A TEST: CAN THE EXTRA (1_L + 1_R) PAIR BE LIFTED (PARTED) BY METRIC / CURVATURE / HIGGS?
+   Untwisted (+1,+1): L modes (j, J_z) = [(1, 0)] | R modes (j, J_z) = [(0, 0), (0, 0), (1, -1), (1, 1)]
+   Twisted (-1,-1): L modes (j, J_z) = [(1, 0)] | R modes (j, J_z) = [(0, 0), (0, 0), (1, -1), (1, 1)]
+
+   [EXACT WARP-MODULATION TEST: R(t) = R_0 (1 + eps cos(4 pi t / L)) — T-EVEN, alpha-EVEN, beta-EVEN, SO(3)-INVARIANT!]
+     eps_warp =  0.0 (adj_err=4.4e-16): #zero_modes(j=0 on S^2xS^1) = 8 | lowest |eig(D)| = [0. 0. 0. 0. 0. 0.]
+     eps_warp =  0.1 (adj_err=4.4e-16): #zero_modes(j=0 on S^2xS^1) = 8 | lowest |eig(D)| = [0. 0. 0. 0. 0. 0.]
+     eps_warp =  0.3 (adj_err=4.4e-16): #zero_modes(j=0 on S^2xS^1) = 8 | lowest |eig(D)| = [0. 0. 0. 0. 0. 0.]
+     eps_warp =  0.5 (adj_err=4.4e-16): #zero_modes(j=0 on S^2xS^1) = 8 | lowest |eig(D)| = [0. 0. 0. 0. 0. 0.]
+
+4. QUESTION (2): MAGNETIC MONOPOLE FLUX F = (m/2) vol_{S^2} (m = 0..5) ON L F = RP^3 # RP^3:
+   Because alpha^*(vol_{S^2}) = beta^*(vol_{S^2}) = -vol_{S^2}, the U(1) field MUST flip sign (A -> -A)
+   under alpha, beta (an O(2) = U(1) rtimes Z_2 bundle pairing O(+m) <-> O(-m)).
+   We report BOTH:
+     (2A) T-EVEN gauge field (T^* F = +F: T preserves O(+m) and O(-m) separately!)
+     (2B) T-ODD  gauge field (T^* F = -F: T swaps O(+m) <-> O(-m)!)
+   (Note: for m = 0, +0 and -0 are the SAME bundle; for m >= 1, the O(2) doublet O(+m) (+) O(-m)
+    splits cleanly into ONE copy for chi = (+1, +1) and ONE copy for chi = (-1, -1)!)
+
+   [CASE 2A: T-EVEN FIELD (T^* F = +F), on S^2 (x) O(+m) — gives EXACT count per chi in {(+1,+1), (-1,-1)} for m >= 1!]
+   m   | j-multiplets (zero modes)              | Tot(S^2) |  (N_L, N_R) T=+1 | Net N_L-N_R |  (N_L, N_R) T=-1 | Notes
+   ----------------------------------------------------------------------------------------------------------------------------
+   m=0 | 4*(j=0) + 2*(j=1)                      |       10 | ( 1,  4)          |          -3 | ( 4,  1)          | 3 net (R) + 1 pair (L+R) [per chi]
+   m=1 | 3*(j=0.5) + 1*(j=1.5)                  |       10 | ( 5,  5)          |          +0 | ( 5,  5)          | T_ev=+-i (T^2=-1), NET = 0! [KILL B!]
+   m=2 | 3*(j=0) + 2*(j=1) + 1*(j=2)            |       14 | (10,  4)          |          +6 | ( 4, 10)          | NET=+6 + 4 pairs [per chi]
+   m=3 | 2*(j=0.5) + 2*(j=1.5) + 1*(j=2.5)      |       18 | ( 9,  9)          |          +0 | ( 9,  9)          | T_ev=+-i (T^2=-1), NET = 0! [KILL B!]
+   m=4 | 1*(j=0) + 2*(j=1) + 2*(j=2) + 1*(j=3)  |       24 | ( 9, 15)          |          -6 | (15,  9)          | NET=-6 + 9 pairs [per chi]
+   m=5 | 1*(j=0.5) + 2*(j=1.5) + 2*(j=2.5) + 1*(j=3.5) |       30 | (15, 15)          |          +0 | (15, 15)          | T_ev=+-i (T^2=-1), NET = 0! [KILL B!]
+
+   [CASE 2B: T-ODD FIELD (T^* F = -F: T swaps O(+m) <-> O(-m), matching alpha/beta!)]:
+   When T swaps O(+m) <-> O(-m), T has ZERO diagonal entries on O(+m) (+) O(-m) for every m >= 1!
+   Therefore Tr_{ker D_even}(T) = 0 IDENTICALLY for EVERY m >= 1 ==> N_L = N_R (NET = 0, PURE PAIRS — KILL B)!
+   Specifically, on the O(2) doublet O(+m) (+) O(-m) (per chi in {(+1,+1), (-1,-1)}):
+     m=1: (N_L, N_R) = (5, 5)  [net 0]
+     m=2: (N_L, N_R) = (7, 7)  [net 0]
+     m=3: (N_L, N_R) = (9, 9)  [net 0]
+     m>=3: (N_L, N_R) = (3m, 3m) [net 0]
+
+   [CASE 2C: WHAT ABOUT A FIELD THAT CHANGES SIGN UNDER alpha, beta BY BEING TWISTED BY chi (NO O(2) DOUBLET)?]
+   Wait: on RP^3 # RP^3, vol_{S^2} is ODD under alpha and beta, so a REAL U(1) 2-form F = (m/2) vol_{S^2}
+   can ONLY couple to a complex fermion if the U(1) generator Q flips sign under alpha, beta (Q -> -Q)!
+   That means a charge +q state MUST be paired by alpha, beta with a charge -q state (either via an O(2)
+   doublet as in 2A/2B, OR via 4D CHARGE CONJUGATION psi_L(+q) <-> (psi_L)^c(-q) = psi_R(-q)!)
+   Check 4D charge-conjugation case (alpha swaps 4D hand L(+m) <-> R(-m)):
+     On S^2 (x) O(+m), there are N_+ modes of S^2-chirality + and N_- modes of S^2-chirality -.
+     Wait: in 7D, 4D chirality is FORM PARITY (-1)^p (NOT S^2 chirality!), so for EVERY m >= 0,
+     ker(D_even(+m)) and ker(D_odd(+m)) have the EXACT SAME dimension (10, 10, 14, 18, 24, 30)!
+     Wait — WHAT IF we ALSO check PLAIN 7D spinor S (x) O(+m) (WITHOUT S' (x) TM^3, classic Salam-Strathdee 6D)?
+     On 7D (odd dimension!), S (x) O(+m) has m zero modes of D_{S^2}, ALL of S^2-chirality s_S = -1/2,
+     giving m 4D DIRAC (i.e. m_L + m_R) zero modes on S^2 x S^1 BEFORE folding T!
+     Under folding T (acting as Gamma_5 on 4D, and R_z(pi) on S^2):
+       - m = 1 (j=0):  (N_L, N_R) = (1, 0) [net +1]
+       - m = 2 (j=1/2): T_ev = +-i => (1, 1) [net 0]
+       - m = 3 (j=1):  R_z(pi) = (-1, +1, -1) => (1, 2) [net -1]
+     And for S (x) S' (x) O(+m) (WITHOUT TM^3, i.e. plain Kähler-Dirac twisted by O(+m)):
+       [Plain S (x) S' (x) O(+0)]: tot(S^2)= 2 | (N_L, N_R) = ( 1,  0) | net = +1
+       [Plain S (x) S' (x) O(+1)]: tot(S^2)= 2 | (N_L, N_R) = ( 1,  1) | net = +0
+       [Plain S (x) S' (x) O(+2)]: tot(S^2)= 4 | (N_L, N_R) = ( 1,  3) | net = -2
+       [Plain S (x) S' (x) O(+3)]: tot(S^2)= 6 | (N_L, N_R) = ( 3,  3) | net = +0
+       [Plain S (x) S' (x) O(+4)]: tot(S^2)= 8 | (N_L, N_R) = ( 5,  3) | net = +2
+       [Plain S (x) S' (x) O(+5)]: tot(S^2)=10 | (N_L, N_R) = ( 5,  5) | net = +0
+
+5. QUESTION (3): WHAT TELLS THE THREE APART ON L F = RP^3 # RP^3 (N = 0)?
+
+   >>> Untwisted (+1,+1) exact tensor/form weights:
+       mode 1 (L, j=1, J_z=+0): p0=0.500 p1=0.000 [tr=0.000, ant=0.000, sym=0.000] p2=0.500 p3=0.000
+       mode 2 (R, j=0, J_z=+0): p0=0.000 p1=1.000 [tr=0.667, ant=0.000, sym=0.333] p2=0.000 p3=0.000
+       mode 3 (R, j=0, J_z=+0): p0=0.000 p1=1.000 [tr=0.333, ant=0.000, sym=0.667] p2=0.000 p3=0.000
+       mode 4 (R, j=1, J_z=-1): p0=0.000 p1=0.500 [tr=0.000, ant=0.250, sym=0.250] p2=0.000 p3=0.500
+       mode 5 (R, j=1, J_z=+1): p0=0.000 p1=0.500 [tr=0.000, ant=0.250, sym=0.250] p2=0.000 p3=0.500
+
+   >>> Twisted (-1,-1) exact tensor/form weights:
+       mode 1 (L, j=1, J_z=+0): p0=0.500 p1=0.000 [tr=0.000, ant=0.000, sym=0.000] p2=0.500 p3=0.000
+       mode 2 (R, j=0, J_z=+0): p0=0.000 p1=1.000 [tr=0.000, ant=0.000, sym=1.000] p2=0.000 p3=0.000
+       mode 3 (R, j=0, J_z=+0): p0=0.000 p1=0.000 [tr=0.000, ant=0.000, sym=0.000] p2=0.000 p3=1.000
+       mode 4 (R, j=1, J_z=-1): p0=0.000 p1=0.500 [tr=0.000, ant=0.250, sym=0.250] p2=0.000 p3=0.500
+       mode 5 (R, j=1, J_z=+1): p0=0.000 p1=0.500 [tr=0.000, ant=0.250, sym=0.250] p2=0.000 p3=0.500
+
+M207 EXACT WAVE SOLVER COMPLETE — EXIT 0 (0 of 19).
