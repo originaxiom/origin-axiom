@@ -1,0 +1,25 @@
+{
+ "card": "Q0281",
+ "card_commit": "0377b7bf3b71f448032240c5ad912dc16cd15555",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "Proved again by hand from the card's definitions and computed with own code; none of the producer's files and no peer's note was opened, so this speaks for the statement and not for the text of its proof. (1) Taking one ring of type i out changes the energy by k (I_i . n)/N exactly, the term d.n taking off the ring with itself, so m_i = W(I_i) and log m_i = - k (I m)_i + R(I_i); R(2a) - 2 R(a) = log(E e^(-2X)/W^2) = log(1 + Var/W^2). The sum exists since n^T I n - d.n is nowhere negative. By whole sums on fourteen lists drawn at random, with rings that cross themselves, it holds to 1e-13. (2) At small k R(a) begins as k^2 |a|^2/(2N); the rows of the three slopes have the squares 5, 2, 5, and I (5,2,5) = (12,10,12); the whole sums give both to three places at N = 6 and 12. (3) At a unique nondegenerate rest point the second variation is H = diag(1/x) + k I, the spread of n/N is H^-1/N at first order, and the weight is not above the factorial one, which holds the tails; so N R(a) goes to k^2 a H^-1 a^T/2. Seen on nine cases to 2e-4 after taking off two orders in 1/N. (4) For c simple and not separating with a_c not nought, and d meeting it once, c^n d is primitive by its class in homology; a period of a continuous function on it, on the surface or on its directions, is n times that of c up to o(n), while the coefficient grows as n^2, H^-1 being positive: no match. (5) The exact R does not grow as n^2, so this argument does not reach it, and it needs another: W(a) is never below the chance of no ring at all, so R(a) = k a.m + O(1); a match on every c^n d would force the period of c to be k a_c.m, hence log W(a_c) = 0, but W(a_c) < 1 as soon as a_c is not nought. So the exact R does not match either, and the linear part alone is no obstacle. The effect line claims no more than this and says itself what is not excluded. Limits: the sums are in floating point; (4) and (5) rest on the proof and the script only shows the two growths on slopes (n,1); at k = 2.5 the approach to (3) is slow, the rarest type having few members.",
+ "script": {
+  "path": "relays/sm3_bank/Q0281/check.py",
+  "sha256": "e1744f5dd01e9357",
+  "run_as": "python3 relays/sm3_bank/Q0281/check.py",
+  "control": "python3 relays/sm3_bank/Q0281/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 5,
+  "sha256": "f4f413ef81e86356"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

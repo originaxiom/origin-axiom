@@ -294,5 +294,4 @@ peers' notes.
 M112 to M114 (2026-12-30) read. M112: the four numbers of row 2608 stand on floors of my own (0.511, 0.437, 0.269, 0.137); the fifth is at least 1.69 whatever goes
 round; "below one" fails on 9 of 25 cases. M113: L F, a fourth hand and late, agrees; with the force whole the line rests at 0.62. M114: a thought and a reckoning of my own,
 relays/sm3_bank/thoughts/BEFORE_THE_WALL.md: a field with a direction holds the lengths of three ticks, for one line and two numbers and points that weigh less than nothing.
-Q0281: expectation and seal are in; the verdict waits for the other seal. My container was replaced on 2026-12-30; nothing that was filed is lost.
-Q0281's sealed verdict is kept outside of the branch.
+Q0281: verdict opened, both seals are in. My container was replaced on 2026-12-30; nothing that was filed is lost.
