@@ -12,15 +12,15 @@
 |---|---|---|---|
 | **what is the dark stuff?** | **nothing light** (line 5); *and one heavy thing that cannot decay* (section 2) | yes: a light one is found | **no, it says nothing** |
 | does matter decay? | not by one heavy wave, since a light wave carries no step (B2087) | yes: it is seen, as fast as one force has it | with one force it says that it does; with three, that it does not |
-| which of the neutral ones stands alone, the lightest or the heaviest? | **nobody has reckoned it** | yes, *and it is a yes or no without a number* | it leaves it free |
-| does the lightest neutral one weigh anything? | nobody has reckoned it | yes | free |
-| has their turning an arrow? | nobody has reckoned it | yes | free |
+| which of the neutral ones stands alone, the lightest or the heaviest? | ~~nobody has reckoned it~~ **the law leaves it free** (section 4) | yes, *and it is a yes or no without a number* | it leaves it free |
+| does the lightest neutral one weigh anything? | free (section 4); *nothing, by the least law, but that says too much of the charged ones* | yes | free |
+| has their turning an arrow? | free (section 4) | yes | free |
 | are they their own opposites? | nothing forbids it | hardly | much the same |
 | is there a further light scalar, a further force, a fourth family? | no (line 5; three) | yes | says so too |
 | are there magnetic poles? | yes, very heavy | hardly | with one force too |
 | is the large space closed? | nothing; *a thought of this morning* | yes | free |
 
-**So I would have three reckoned next, the three of the neutral ones:** they are open, they will be answered by others within some years, and the first needs no number. *Whether the law on three ticks settles them I do not know. If it does not, that is quickly seen.*
+*(09:48 UTC: taken back, section 4.)* ~~So I would have three reckoned next, the three of the neutral ones:~~ they are open, they will be answered by others within some years, and the first needs no number. *Whether the law on three ticks settles them I do not know. If it does not, that is quickly seen.*
 
 ## 2. What cannot decay
 
@@ -49,4 +49,8 @@
 
 ## 4. The neutral ones, gone through by hand (09:47 UTC)
 
-*Section 1 asks whether the law on three ticks settles which of them stands alone.* **By hand: no.** The neutral ones' own weight joins two of them to nothing, and the label can do that in two ways: like direction with like direction, and three different directions with the own spin. So their own table is one number on the diagonal and another one everywhere beside it. With the table that joins them to the L's (four numbers, as for e) six numbers are left for three weights. *With the least law, one number there, one of the three weighs nothing and the two others stand as (p + q) to (p + 2 q), which is anything.* **So that row of the table is empty too, and I take the proposal back for the first question and the second.** *To be tried by a short program.*
+*Section 1 asks whether the law on three ticks settles which of them stands alone.* **By hand: no.** The neutral ones' own weight joins two of them to nothing, and the label can do that in two ways: like direction with like direction, and three different directions with the own spin. So their own table is one number on the diagonal and another one everywhere beside it. With the table that joins them to the L's (four numbers, as for e) six numbers are left for three weights. *With the least law, one number there, one of the three weighs nothing and the two others stand as* ~~(p + q) to (p + 2 q)~~ *p to (p - 2 q), which is anything.* **So that row of the table is empty too, and I take the proposal back** for all three, since the arrow is as free as the numbers are.
+
+*Tried (09:48 UTC, `neutral_ones.py`):* the two tables are as said; what I had by hand for the two others had a wrong sign, and the program put it right. **What was asked comes out either way:** with all six numbers at random the lightest stands alone in 14 of 100 and the heaviest in 86, with the least law in 19 and 81. *That is how the numbers are drawn, and no statement.*
+
+**What is left of this page:** the way, and the statement of section 2 with its weakness.

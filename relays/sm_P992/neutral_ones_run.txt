@@ -1,0 +1,10 @@
+own weight, like direction with like          : [[(-1+0j), 0j, 0j], [0j, (-1+0j), 0j], [0j, 0j, (-1+0j)]] | the same when the two change places: True
+own weight, three directions with the own spin: [[0j, -1j, 1j], [-1j, 0j, -1j], [1j, -1j, 0j]] | the same when the two change places: True
+all four numbers and both own weights at random: the lightest stands alone in 14 of 100, the heaviest in 86
+the least law, one number: least weight over the largest 0e+00; the lightest stands alone in 19 of 100, the heaviest in 81
+   p, q = 1.0, 0.0: weights [0.0, 1.0, 1.0], by p to p - 2 q: 1.000 to 1
+   p, q = 1.0, 1.0: weights [0.0, 1.0, 1.0], by p to p - 2 q: 1.000 to 1
+   p, q = 1.0, -0.45: weights [0.0, 0.526, 1.0], by p to p - 2 q: 0.526 to 1
+   p, q = 1.0, -0.9: weights [0.0, 0.357, 1.0], by p to p - 2 q: 0.357 to 1
+   p, q = 1.0, (0.3+0.8j): weights [0.0, 0.606, 1.0], by p to p - 2 q: 0.606 to 1
+   p, q = (0.2-1j), 1.0: weights [0.0, 0.495, 1.0], by p to p - 2 q: 0.495 to 1
