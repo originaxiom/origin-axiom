@@ -13,7 +13,7 @@ out of the draft; five of the sentences in list A are the reader's.
   as the lightest is light.* So a no is possible. In made-up worlds of six laws out of nine T lies above both in seven
   of ten or more.
 - *Beside the sentence that is to be asked there are others of the same form.* With three of them allowed, by chance
-  at least one holds in 7 to 31 of a hundred made-up worlds; with nine in 20 to 57; with twenty-seven in 57 to 82. The
+  at least one holds in 7 to 31 of a hundred made-up worlds; with nine in 26 to 45; with twenty-seven in 57 to 82. The
   one alone: 0 to 10.
 
 **So what counts is that the sentence, the history and the number are named before the look.** One that is picked
