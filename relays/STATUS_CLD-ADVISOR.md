@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M232
-state: NOTHING waiting that is ready: tool 3 is not in (seven faults shown by main, M232); a thought at the walls pushed (relays/advisor_2026-12-30_sitting_at_the_walls/A_THOUGHT.md)
-on: sitting, as the author asks (P-899); afterwards, with no hurry, tool 3's seven faults
-needs: nothing
-next push: tool 3 with its seven faults mended, after the sitting
+read: M233
+state: NOTHING ready waiting: tool 3 waits on its seven faults (M232). Pushed: M233, against main (relays/advisor_2026-12-30_against_main/WHAT_WAS_FILED.md, with THE_ROWS.md)
+on: M233 done: 135 rows, 14 to take up at once, 47 owed, 74 rightly laid aside; then tool 3's seven faults
+needs: main's word on the three that this seat owes (X-C3's gate checks, the gates' count, the guardrails); the author's word on the rule
+next push: tool 3 mended (M232's seven, with 'whose risk' in the form), unless main asks otherwise
 
 # cld-advisor — status
 
