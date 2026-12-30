@@ -1,0 +1,500 @@
+From ee625aec5915798df866e276ec48d823a00040ef Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Wed, 30 Dec 2026 17:44:10 +0000
+Subject: [PATCH 2/2] M237: the form's three fields (a change of basis, a
+ benchmark for whatever carries a value, one size with a unit at the most),
+ each checked and tested; sm2's rule beside the form: twelve places where the
+ form asks less, luck first
+
+---
+ CHANGELOG.md                          |  13 ++
+ PROGRESS_LOG.md                       |   4 +
+ docs/look/SM2_RULE_BESIDE_THE_FORM.md |  39 +++++
+ docs/look/THE_EMPTY_FORM.md           |   5 +
+ docs/views/CONTEXT_RECOVERY.md        |   2 +-
+ scripts/look/form.py                  |  43 ++++-
+ scripts/look/form_template.json       | 220 +++++++++++++-------------
+ tests/test_look_form.py               |  40 ++++-
+ 8 files changed, 254 insertions(+), 112 deletions(-)
+ create mode 100644 docs/look/SM2_RULE_BESIDE_THE_FORM.md
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 2fc8dce20..82b86f523 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,18 @@
+ # Changelog
+ 
++## S314f THE FORM'S THREE FIELDS, AND SM2'S RULE BESIDE THE FORM (M237; P-992) (2026-12-30)
++
++- **The three fields that main took up,** each checked by form.py and each with its test (tests/test_look_form.py, `test_m237_the_three_fields`):
++  - **a change of basis:** each observable says whether a change of basis leaves it unchanged. One that is changed names its basis; one that is unchanged names none.
++  - **a benchmark for whatever carries a value:** an observable carried from one size to another names a case whose carried value is known from elsewhere, with the file and SHA-256 of its run, made before the look. One carried there by "nothing" names none.
++  - **one size with a unit at the most:** the history sets one, or none, and never two.
++  - *The empty form now has 69 blanks, six more than before.* Tool 3 reads it as it read the form before.
++- **sm2's rule beside the form** (docs/look/SM2_RULE_BESIDE_THE_FORM.md). The form asks less than the rule in twelve places, and in two smaller ones. It asks more in five, none of which weakens the rule. The three that most change a verdict:
++  - **luck.** The form asks nothing of it: a wide band passes by being wide, and only s_max, chosen by whoever fills the form, stops that.
++  - **the measurement's error,** which the rule takes twice and apart from S.
++  - **the plain theory's yes,** which the rule does not count for us.
++  - *All three would change tool 3's verdicts, so they are for main and the author to rule on. Nothing is built for them here.*
++
+ ## S314e WHAT THE COLD READERS OF REVIEW 104 FOUND IN THE TOOLS, ITEMS 2 TO 6 (M237) (2026-12-30)
+ 
+ - **The closures (scripts/views/generate.py).** A closure whose field `fact_computed` is not set was counted, and told, as *classified as not computed:* `not r["fact_computed"]` takes None for False.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 63774f71d..f4ef6431e 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -24123,3 +24123,7 @@
+ ## 2026-12-30 — S314e: what the cold readers found in the tools (the builder)
+ 
+ The views had counted 550 closures as "not computed" when 12 are recorded so and 538 carry no record at all. They now say which is which. The spine counted helpers as locks, the landing did not hear a view that crashed, and V_tb was placed at low energy. Each is mended with a test that was red before.
++
++## 2026-12-30 — S314f: three more questions on the form, and where it asks less than sm2's rule (the builder)
++
++The form now asks whether a quantity changes with the basis, what checks a carried value, and lets a history set one size with a unit at most. Set beside sm2's one-page rule, the form asks less in twelve places. The largest gap: it never asks how often luck alone would pass.
+diff --git a/docs/look/SM2_RULE_BESIDE_THE_FORM.md b/docs/look/SM2_RULE_BESIDE_THE_FORM.md
+new file mode 100644
+index 000000000..84f06fc60
+--- /dev/null
++++ b/docs/look/SM2_RULE_BESIDE_THE_FORM.md
+@@ -0,0 +1,39 @@
++# sm2's rule beside the form: where the form asks less
++
++*The builder, 2026-12-30, for main's M237. sm2's rule is relays/sm2_M96_rule/RULE.md on sm2's branch, half a page, written for any statement. The form is scripts/look/form_template.json with its page, THE_EMPTY_FORM.md. No statement was looked at for this, and none is named. Nothing here changes the form: it says where the form asks less, and what would close each gap, for main to take or leave.*
++
++**In twelve places the form asks less than the rule.** They are in the rule's order. The three that most change a verdict come first in the list at the end.
++
++| # | the rule asks | the form asks | what would close it |
++|---|---|---|---|
++| 1 | a number that is above nothing by its nature is taken in logarithms | nothing: the residual is any expression | a question, *is it above nothing by its nature?* If yes, the residual is in ln, and form.py checks this |
++| 2 | S added up, **never by squares**, since the signs are not known to be independent | lets S be summed *in quadrature* | take *in quadrature* off the list of choices, or let it stand only with a written reason why the pieces are independent |
++| 3 | a thing that takes several values enters as the worst of them; several bands are several statements | lets a walked bound be combined by COMBINE_ANY, a YES at any one value | COMBINE_ANY only for a no that the walk shows sure; for a yes, the worst case |
++| 4 | the measurement's error enters as **twice** its own, as E beside S, and is **never a reason to widen S** | lets the measurement's error be *not in S;* when it is in S, it enters once and is multiplied by k with the rest | E as its own field, twice the error, and no NO unless \|residual\| > S + E |
++| 5 | k is no choice: the blur is taken whole, the error twice | lets k be any positive number, chosen by whoever fills the form | k fixed at 1 on S, or a floor on it written into the rule's file |
++| 6 | **a yes needs luck below one in twenty,** from a range for D that someone who did not make the statement gave beforehand; neither if luck does it more often | **nothing of luck at all:** a YES is \|residual\| ≤ k·S | a field for the range D could have come from, by whom it was given, and the share of that range that passes; the program says YES only below 1/20 |
++| 7 | not to be asked if luck alone passes one time in three | s_max, chosen by the one who fills the form, and tied to nothing | s_max taken from luck: not asked when the share that passes is above 1/3 |
++| 8 | luck counts k times for k statements, histories or ways of taking one, **and for those tried and laid aside** | asks for the others reckoned and not asked, the ties and the other hands, but **counts none of them into anything** | the count of tries as a number on the form, which multiplies luck |
++| 9 | a number nobody can measure that stands **in P** makes no statement | lets an unmeasured input or an assumption move the prediction, walked over its bound | an unmeasured symbol may stand in S only; in the prediction, the form is NEITHER |
++| 10 | a measured input goes in only if it is no part of what is asked, and is named; if P hangs on it, the statement is about both | names its key, but does not check that it is not one of the observables' entries, nor say that the statement is then about both | form.py refuses an input whose key is an entry of an observable; the page says that the statement is then one about both |
++| 11 | **a statement with no number** (a never, a count, a yes or no): a no is one case seen by two who do not work together; a count's luck is one over the counts that would have been believed | has no place for such a statement | a second form, for statements without a number |
++| 12 | **what the plain theory says as well is no yes for us** | asks *does the plain theory say it too,* and then lets a YES stand whatever the answer | when the answer is yes, the program's YES is NEITHER; its NO stands |
++
++**And two more, smaller.**
++- *After the look,* the rule counts any statement made from what was learned as one more try. The form keeps one folder of records, but nothing counts the tries across forms. This is the same gap as row 8, seen from after the look.
++- *Who:* the rule asks that those who made the statement do not look, and that those who look do not know it. The form asks who allows the look and who runs it. It does not ask **who made the statement,** so the two cannot be held apart. One field, *made by,* and a check that it is not *runs it*, would close it.
++
++**Where the form asks more than the rule.** In these places the rule is silent and the form asks:
++- the rate bound (M236);
++- the carry factor, and now the benchmark for the carrying (M237);
++- the scheme, the edition of the values and the hashes;
++- a basis named, and one size with a unit at the most (M237).
++
++*None of them weakens the rule, and none is needed by it.*
++
++**The three that most change a verdict:**
++- **row 6, luck.** As the form stands, a statement with a wide band passes by being wide. Only s_max stops that, and the one who fills the form chooses s_max.
++- **row 4, the error twice and apart.** With the error in S and k free, the measurement's error can be the reason that S is wide enough.
++- **row 12, the plain theory.** A yes that the plain theory also gives is counted for us.
++
++*All three ask for changes to tool 3's verdicts, not to the form's words alone. They are therefore for main and the author to rule on before anything is built.*
+diff --git a/docs/look/THE_EMPTY_FORM.md b/docs/look/THE_EMPTY_FORM.md
+index ab9683c0c..9e9198dbc 100644
+--- a/docs/look/THE_EMPTY_FORM.md
++++ b/docs/look/THE_EMPTY_FORM.md
+@@ -41,3 +41,8 @@
+ 9. **What is a look?** *Fixed: a run that does not end is no look; one that ends is the look, whatever is found afterwards* (look: once).
+ 
+ *And one that the plan added since:* **what has the history's standing still cost** (history: price_of_standing_still)?
++
++*And three that main took up in M237:*
++- **Is it unchanged by a change of basis?** *If it is changed by one, which basis is meant; if not, none* (observables: under_a_change_of_basis, basis_named).
++- **What checks the carrying?** *For a value carried from one size to another: a case whose carried value is known from elsewhere, and the file and SHA-256 of its run, made before the look; for one not carried (carried there by "nothing"), none* (observables: carrying_benchmark).
++- **Which size with a unit does the history set?** *One at the most, or none: a history that sets two has fitted a number* (history: sizes_with_a_unit).
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 382dce03d..e1ea9b685 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -193,6 +193,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S314f THE FORM'S THREE FIELDS, AND SM2'S RULE BESIDE THE FORM (M237; P-992) (2026-12-30)”
+ - “S314e WHAT THE COLD READERS OF REVIEW 104 FOUND IN THE TOOLS, ITEMS 2 TO 6 (M237) (2026-12-30)”
+ - “S314d THE PROGRAM THAT COMPARES, ITS TEN FAULTS MENDED (M229, M231, M232, M236, M237; tool 3; P-992) (2026-12-30)”
+ - “S314c THE RHYTHM HAS ITS ANSWERS (B2124, B2128 to B2137; P-944, P-946, P-973, P-974, P-992, P-994, P-995, P-997, P-998, P-999) (2026-12-30)”
+@@ -200,7 +201,6 @@
+ - “S314a THE RHYTHM, AND REVIEW 104 OPENED (B2137; P-944, P-992, P-993, P-994, P-998) (2026-12-30)”
+ - “S313z GRAVITY WRITES IN OUR TWO MOVES; AND WHAT MAIN HAS FILED (B2136, B2123, B23, B2134; P-945, P-973, P-977, P-986, P-994, P-995, P-997) (2026-12-30)”
+ - “S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)”
+-- “S313x THE WALLS COME BACK, AND EVERYBODY SITS (B2135; P-899, P-946, P-992) (2026-12-30)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/look/form.py b/scripts/look/form.py
+index 64946b86a..c304b80f0 100644
+--- a/scripts/look/form.py
++++ b/scripts/look/form.py
+@@ -33,14 +33,15 @@
+     # each way of combining says whose risk it carries (M232, M233: a word that names a risk says whose it is)
+     "assumptions[].combined_by": {COMBINE_LARGEST, COMBINE_ANY, COMBINE_EVERY},
+     "inputs[].used_for": {"the error only", "the prediction"},
++    "observables[].under_a_change_of_basis": {"unchanged", "changed"},          # M237: the three fields
+     "inputs[].measured": {True, False},
+     "statement.does_the_plain_theory_say_it_too": {"yes", "no"},
+     "statement.do_we_know_the_answer_already": {"yes", "no"},
+     "band.rule.written_before_the_number": {True},
+ }
+-A_LIST = {"observables[].entries", "assumptions[].bound", "ways_out_named",     # nulls of the template that a list may answer
++A_LIST = {"observables[].entries", "assumptions[].bound", "ways_out_named", "history.sizes_with_a_unit",   # nulls a list may answer
+           "prediction.parameters[].other_hands_and_their_values", "inputs[].bound_if_not_measured"}   # tool 3's two
+-NONE_FOR_A_LIST = {"assumptions", "inputs"}       # lists that may be answered by the word none, so as not to be left empty
++NONE_FOR_A_LIST = {"assumptions", "inputs", "history.sizes_with_a_unit"}       # lists that may be answered by the word none, so as not to be left empty
+ FUNCS = {"abs", "ln", "exp", "sqrt"}
+ HEX64 = re.compile(r"^[0-9a-f]{64}$")
+ 
+@@ -105,6 +106,43 @@
+         yield f"{path}: these words are fixed, and are not those of the template"
+ 
+ 
++NOT_CARRIED = "nothing"         # the word for carried_there_by when the value is taken where it is measured
++
++
++def three_fields(form):
++    """M237, the three fields that main took up:
++    - a change of basis: an observable says whether it is unchanged by one; one that is changed names its basis, and one
++      that is unchanged names none;
++    - a benchmark for whatever carries a value: an observable carried from one size to another names a case whose carried
++      value is known from elsewhere, and the file and SHA-256 of its run, made before the look; one not carried names none;
++    - one size with a unit at the most: the history may set one size with a unit (its anchor), or none, never two."""
++    out = []
++    for i, o in enumerate(form.get("observables", [])):
++        basis, named = o.get("under_a_change_of_basis"), o.get("basis_named")
++        if basis == "unchanged" and named not in (None, "", "none"):
++            out.append(f"observables[{i}].basis_named: it is unchanged by a change of basis, so its basis is none")
++        if basis == "changed" and named == "none":
++            out.append(f"observables[{i}].basis_named: it is changed by a change of basis, so its basis is named")
++        bench = o.get("carrying_benchmark")
++        carried = o.get("carried_there_by")
++        if isinstance(bench, dict) and carried not in (None, ""):
++            nones = [k for k in ("case", "file", "sha256") if bench.get(k) == "none"]
++            if carried == NOT_CARRIED and len(nones) != 3 and all(bench.get(k) not in (None, "") for k in ("case", "file", "sha256")):
++                out.append(f"observables[{i}].carrying_benchmark: it is not carried, so its benchmark is none, none and none")
++            if carried != NOT_CARRIED and nones:
++                out.append(f"observables[{i}].carrying_benchmark: it is carried by {carried!r}, so a benchmark is named "
++                           f"(none in: {', '.join(nones)})")
++            sha = bench.get("sha256")
++            if carried != NOT_CARRIED and sha not in (None, "", "none") and not HEX64.fullmatch(str(sha)):
++                out.append(f"observables[{i}].carrying_benchmark.sha256: not 64 hex digits")
++    sizes = form.get("history", {}).get("sizes_with_a_unit")
++    if isinstance(sizes, list) and len(sizes) > 1:
++        out.append(f"history.sizes_with_a_unit: one size with a unit at the most, and {len(sizes)} are set")
++    elif sizes not in (None, "", "none") and not isinstance(sizes, list):
++        out.append("history.sizes_with_a_unit: a list of one, or the word none")
++    return out
++
++
+ def symbols_in(expr):
+     """The names an expression uses, after checking that it uses nothing but arithmetic and the four functions."""
+     tree = ast.parse(expr, mode="eval")
+@@ -199,6 +237,7 @@
+     for i, a in enumerate(listed(form, "assumptions")):
+         if a.get("used_to") == "test only" and a.get("symbol") in (in_res | in_made):
+             out.append(f"assumptions[{i}]: {a.get('symbol')!r} is to test only, and moves the prediction")
++    out += three_fields(form)
+     for key in ("k", "s_max"):
+         v = form.get("band", {}).get(key)
+         if v is not None and not (is_number(v) and v > 0):
+diff --git a/scripts/look/form_template.json b/scripts/look/form_template.json
+index 86a6961b5..949591c6a 100644
+--- a/scripts/look/form_template.json
++++ b/scripts/look/form_template.json
+@@ -1,112 +1,120 @@
+ {
+-  "form": "the empty form for one look (docs/look/THE_EMPTY_FORM.md); every null is a blank, and a blank at the seal is NEITHER",
+-  "form_version": 1,
+-  "statement": {
+-    "text": null,
+-    "said_of": null,
+-    "how_it_can_turn_out_wrong": null,
+-    "does_the_plain_theory_say_it_too": null,
+-    "do_we_know_the_answer_already": null
+-  },
+-  "history": {
+-    "name": null,
+-    "sign": null,
+-    "chosen_because": null,
+-    "chosen_on": null,
++ "form": "the empty form for one look (docs/look/THE_EMPTY_FORM.md); every null is a blank, and a blank at the seal is NEITHER",
++ "form_version": 1,
++ "statement": {
++  "text": null,
++  "said_of": null,
++  "how_it_can_turn_out_wrong": null,
++  "does_the_plain_theory_say_it_too": null,
++  "do_we_know_the_answer_already": null
++ },
++ "history": {
++  "name": null,
++  "sign": null,
++  "chosen_because": null,
++  "chosen_on": null,
++  "rows": null,
++  "sizes_with_a_unit": null,
++  "others_reckoned_and_not_asked": null,
++  "price_of_standing_still": null
++ },
++ "observables": [
++  {
++   "symbol": null,
++   "words": null,
++   "entries": null,
++   "from_entries": null,
++   "taken_as": null,
++   "under_a_change_of_basis": null,
++   "basis_named": null,
++   "at_size": null,
++   "carried_there_by": null,
++   "carry_factor": null,
++   "carrying_benchmark": {
++    "case": null,
++    "file": null,
++    "sha256": null
++   }
++  }
++ ],
++ "prediction": {
++  "residual": null,
++  "parameters": [
++   {
++    "symbol": null,
++    "value": null,
++    "hand": null,
+     "rows": null,
+-    "others_reckoned_and_not_asked": null,
+-    "price_of_standing_still": null
+-  },
+-  "observables": [
+-    {
+-      "symbol": null,
+-      "words": null,
+-      "entries": null,
+-      "from_entries": null,
+-      "taken_as": null,
+-      "at_size": null,
+-      "carried_there_by": null,
+-      "carry_factor": null
+-    }
+-  ],
+-  "prediction": {
+-    "residual": null,
+-    "parameters": [
+-      {
+-        "symbol": null,
+-        "value": null,
+-        "hand": null,
+-        "rows": null,
+-        "other_hands_and_their_values": null
+-      }
+-    ]
+-  },
+-  "error": {
+-    "pieces": [
+-      {
+-        "name": null,
+-        "expression": null,
+-        "hands": null,
+-        "rows": null
+-      }
+-    ],
+-    "summed": null,
+-    "measurement_error": null,
+-    "spread_between_hands": null
+-  },
+-  "inputs": [
+-    {
+-      "symbol": null,
+-      "measured": null,
+-      "key": null,
+-      "used_for": null,
+-      "bound_if_not_measured": null,
+-      "rate_bound": null
+-    }
+-  ],
+-  "assumptions": [
+-    {
+-      "name": null,
+-      "symbol": null,
+-      "bound": null,
+-      "used_to": null,
+-      "if_the_test_fails": null,
+-      "combined_by": null,
+-      "rate_bound": null
+-    }
++    "other_hands_and_their_values": null
++   }
++  ]
++ },
++ "error": {
++  "pieces": [
++   {
++    "name": null,
++    "expression": null,
++    "hands": null,
++    "rows": null
++   }
+   ],
+-  "band": {
+-    "rule": {
+-      "file": null,
+-      "commit": null,
+-      "sha256": null,
+-      "written_before_the_number": null
+-    },
+-    "k": null,
+-    "s_max": null
+-  },
+-  "verdicts": {
+-    "no": "abs(residual) > k * S, with S <= s_max",
+-    "yes": "abs(residual) <= k * S, with S <= s_max",
+-    "neither": "a blank on this form at the seal; or S > s_max; or a value the program needs is not in the file of values"
+-  },
+-  "ties": {
+-    "said": null,
+-    "of_the_same_form": null,
+-    "what_they_change_in_the_band": null
++  "summed": null,
++  "measurement_error": null,
++  "spread_between_hands": null
++ },
++ "inputs": [
++  {
++   "symbol": null,
++   "measured": null,
++   "key": null,
++   "used_for": null,
++   "bound_if_not_measured": null,
++   "rate_bound": null
++  }
++ ],
++ "assumptions": [
++  {
++   "name": null,
++   "symbol": null,
++   "bound": null,
++   "used_to": null,
++   "if_the_test_fails": null,
++   "combined_by": null,
++   "rate_bound": null
++  }
++ ],
++ "band": {
++  "rule": {
++   "file": null,
++   "commit": null,
++   "sha256": null,
++   "written_before_the_number": null
+   },
+-  "ways_out_named": null,
+-  "look": {
+-    "who_allows_it": null,
+-    "who_runs_it": null,
+-    "program": {
+-      "file": null,
+-      "sha256": null,
+-      "checker_sha256": null
+-    },
+-    "once": "a run that does not end is no look; one that ends is the look, whatever is found afterwards",
+-    "records": null
++  "k": null,
++  "s_max": null
++ },
++ "verdicts": {
++  "no": "abs(residual) > k * S, with S <= s_max",
++  "yes": "abs(residual) <= k * S, with S <= s_max",
++  "neither": "a blank on this form at the seal; or S > s_max; or a value the program needs is not in the file of values"
++ },
++ "ties": {
++  "said": null,
++  "of_the_same_form": null,
++  "what_they_change_in_the_band": null
++ },
++ "ways_out_named": null,
++ "look": {
++  "who_allows_it": null,
++  "who_runs_it": null,
++  "program": {
++   "file": null,
++   "sha256": null,
++   "checker_sha256": null
+   },
+-  "what_is_not_on_this_form_when_it_is_sealed_counts_as_not_there": true,
+-  "values_edition": null
++  "once": "a run that does not end is no look; one that ends is the look, whatever is found afterwards",
++  "records": null
++ },
++ "what_is_not_on_this_form_when_it_is_sealed_counts_as_not_there": true,
++ "values_edition": null
+ }
+diff --git a/tests/test_look_form.py b/tests/test_look_form.py
+index 62273a167..c80291ab7 100644
+--- a/tests/test_look_form.py
++++ b/tests/test_look_form.py
+@@ -15,13 +15,17 @@
+     f = copy.deepcopy(TEMPLATE)
+     f["statement"].update(text="A = c B (made up)", said_of="the made-up history H0", how_it_can_turn_out_wrong="A far from c B",
+                           does_the_plain_theory_say_it_too="no", do_we_know_the_answer_already="no")
+-    f["history"].update(name="H0", sign="00", chosen_because="made up", chosen_on="2026-12-30", rows="none",
++    f["history"].update(name="H0", sign="00", chosen_because="made up", chosen_on="2026-12-30", rows="none", sizes_with_a_unit="none",
+                         others_reckoned_and_not_asked="none", price_of_standing_still="none, made up")
+     f["observables"] = [
+         {"symbol": "A", "words": "a made-up angle", "entries": ["made_up_a"], "from_entries": "made_up_a", "taken_as": "a sine",
+-         "at_size": "1, made up", "carried_there_by": "nothing", "carry_factor": "1"},
++         "under_a_change_of_basis": "unchanged", "basis_named": "none",
++         "at_size": "1, made up", "carried_there_by": "nothing", "carry_factor": "1",
++         "carrying_benchmark": {"case": "none", "file": "none", "sha256": "none"}},
+         {"symbol": "B", "words": "a made-up ratio", "entries": ["made_up_b"], "from_entries": "made_up_b", "taken_as": "a ratio of weights",
+-         "at_size": "1, made up", "carried_there_by": "nothing", "carry_factor": "1"}]
++         "under_a_change_of_basis": "unchanged", "basis_named": "none",
++         "at_size": "1, made up", "carried_there_by": "nothing", "carry_factor": "1",
++         "carrying_benchmark": {"case": "none", "file": "none", "sha256": "none"}}]
+     f["values_edition"] = "a made-up edition"
+     f["prediction"] = {"residual": "ln(A) - ln(c) - ln(B)",
+                        "parameters": [{"symbol": "c", "value": 0.5, "hand": "seat one", "rows": "none",
+@@ -150,3 +154,33 @@
+     page = (ROOT / "docs" / "look" / "THE_EMPTY_FORM.md").read_text(encoding="utf-8")
+     assert page.count("\n1. **") == 1 and "\n9. **What is a look?**" in page
+     assert "It holds no measured number" in page
++
++
++def test_m237_the_three_fields():
++    """a change of basis, a benchmark for whatever carries a value, one size with a unit at the most"""
++    def faults(change):
++        f = made_up(); change(f); return F.report(f, KEYS)
++    assert faults(lambda f: None)[0] == "READY"
++    s, b, w = faults(lambda f: f["observables"][0].update(under_a_change_of_basis="changed"))
++    assert any("so its basis is named" in x for x in w)
++    s, b, w = faults(lambda f: f["observables"][0].update(under_a_change_of_basis="changed", basis_named="the mass basis, made up"))
++    assert s == "READY", w
++    s, b, w = faults(lambda f: f["observables"][0].update(basis_named="the flavour basis, made up"))
++    assert any("so its basis is none" in x for x in w)
++    s, b, w = faults(lambda f: f["observables"][0].update(under_a_change_of_basis="sometimes"))
++    assert any("under_a_change_of_basis" in x for x in w)
++    s, b, w = faults(lambda f: f["observables"][0].update(carried_there_by="a made-up running"))
++    assert any("so a benchmark is named" in x for x in w)
++    s, b, w = faults(lambda f: f["observables"][0].update(carried_there_by="a made-up running",
++                                                          carrying_benchmark={"case": "a made-up case", "file": "bench.py", "sha256": "ab" * 32}))
++    assert s == "READY", w
++    s, b, w = faults(lambda f: f["observables"][0].update(carried_there_by="a made-up running",
++                                                          carrying_benchmark={"case": "a made-up case", "file": "bench.py", "sha256": "abc"}))
++    assert any("carrying_benchmark.sha256" in x for x in w)
++    s, b, w = faults(lambda f: f["observables"][0].update(carrying_benchmark={"case": "a made-up case", "file": "bench.py", "sha256": "ab" * 32}))
++    assert any("it is not carried" in x for x in w)
++    assert faults(lambda f: f["history"].update(sizes_with_a_unit=["one made-up size, in GeV"]))[0] == "READY"
++    s, b, w = faults(lambda f: f["history"].update(sizes_with_a_unit=["one made-up size, in GeV", "another, in GeV"]))
++    assert any("one size with a unit at the most, and 2 are set" in x for x in w)
++    s, b, w = faults(lambda f: f["observables"][0].pop("carrying_benchmark"))
++    assert s == "BLANKS" and "observables[0].carrying_benchmark" in b
+-- 
+2.43.0
+
