@@ -1,3 +1,4 @@
+floor.py, one run each; the lines on how the waves fit are above each
 run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
 FFFLFLFL   a   1e-04|3e-01  1e-03|3e-01  1e-03|4e-01   volume 5.2274 of 5.2273; step-step-bending 0.2554, table's own numbers 0.2394 0.1223; (s - n) n / d = 1.0000, off by 0.00 degrees
 the waves fit, a tenth of the next at the worst: True
@@ -25,4 +26,122 @@ FFFFLLFL   b   4e-05|4e-01  5e-04|3e-01  4e-04|4e-01   volume 4.5407 of 4.5404; 
 the waves fit, a tenth of the next at the worst: True
 
 FFFFLLFL  b   |p| 0.3810  |C p^| 0.0458  |C p^ across| 0.3345  angle between  77.46  FLOOR 0.1368   200,000 corners: least 0.1368, middle 0.1933
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FFFFFFFL   ab  2e-04|4e-01  2e-03|3e-01  1e-03|4e-01   volume 5.7025 of 5.7025; step-step-bending 0.2068, table's own numbers 0.2320 0.0847; (s - n) n / d = 1.0000, off by 0.00 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FFFFFFFL  ab  |p| 0.2068  |C p^| 0.0847  |C p^ across| 0.2320  angle between  89.99  FLOOR 0.3651   200,000 corners: least 0.3651, middle 0.5158
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+the waves fit, a tenth of the next at the worst: True
+
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FFFFFLLL   b   1e-05|5e-01  1e-04|4e-01  2e-04|4e-01   volume 3.4284 of 3.4286; step-step-bending 0.1291, table's own numbers 0.5154 0.2392; (s - n) n / d = 1.0000, off by 0.00 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FFFFFLLL  b   |p| 0.1291  |C p^| 0.2392  |C p^ across| 0.5154  angle between  90.00  FLOOR 0.4641   200,000 corners: least 0.4641, middle 0.6569
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FFFFLFLLL  b   6e-05|5e-01  4e-04|3e-01  4e-04|3e-01   volume 4.7328 of 4.7324; step-step-bending 0.2440, table's own numbers 0.3604 0.1284; (s - n) n / d = 1.7916, off by 23.28 degrees
+FFFFLFLLL  a   5e-05|3e-01  4e-04|3e-01  4e-04|3e-01   volume 4.7328 of 4.7324; step-step-bending 0.4101, table's own numbers 0.3093 0.0239; (s - n) n / d = 1.0741, off by 1.21 degrees
+FFFFLFLLL  ab  4e-05|6e-01  4e-04|4e-01  4e-04|3e-01   volume 4.7328 of 4.7324; step-step-bending 0.2421, table's own numbers 0.3068 0.1454; (s - n) n / d = 1.0091, off by 3.36 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FFFFLFLLL b   |p| 0.2440  |C p^| 0.1849  |C p^ across| 0.3349  angle between  48.34  FLOOR 0.5521   200,000 corners: least 0.5521, middle 0.7815
+FFFFLFLLL a   |p| 0.4101  |C p^| 0.0247  |C p^ across| 0.3093  angle between  74.77  FLOOR 0.0800   200,000 corners: least 0.0800, middle 0.1131
+FFFFLFLLL ab  |p| 0.2421  |C p^| 0.3064  |C p^ across| 0.1463  angle between  84.54  FLOOR 2.0945   200,000 corners: least 2.0945, middle 2.9593
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+the waves fit, a tenth of the next at the worst: True
+
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+the waves fit, a tenth of the next at the worst: True
+
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FFFLFFLL   ab  3e-05|4e-01  3e-04|2e-01  2e-04|4e-01   volume 3.9813 of 3.9813; step-step-bending 0.2982, table's own numbers 0.3420 0.1264; (s - n) n / d = 1.9705, off by 28.76 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FFFLFFLL  ab  |p| 0.2982  |C p^| 0.1984  |C p^ across| 0.3059  angle between  45.43  FLOOR 0.6485   200,000 corners: least 0.6485, middle 0.9181
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+the waves fit, a tenth of the next at the worst: True
+
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FFFLFLFLL  b   1e-04|5e-01  2e-03|3e-02  2e-03|4e-01   volume 5.6681 of 5.6679; step-step-bending 0.1736, table's own numbers 0.2253 0.1192; (s - n) n / d = 1.3980, off by 33.93 degrees
+FFFLFLFLL  a   1e-04|2e-01  2e-03|3e-01  2e-03|4e-01   volume 5.6681 of 5.6679; step-step-bending 0.2921, table's own numbers 0.2113 0.0764; (s - n) n / d = 1.0223, off by 3.56 degrees
+FFFLFLFLL  ab  2e-04|4e-01  1e-03|3e-02  2e-03|4e-01   volume 5.6681 of 5.6679; step-step-bending 0.2886, table's own numbers 0.1500 0.1005; (s - n) n / d = 1.0013, off by 2.50 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FFFLFLFLL b   |p| 0.1736  |C p^| 0.1984  |C p^ across| 0.1600  angle between  57.75  FLOOR 1.2404   200,000 corners: least 1.2404, middle 1.7538
+FFFLFLFLL a   |p| 0.2921  |C p^| 0.0774  |C p^ across| 0.2110  angle between  81.52  FLOOR 0.3667   200,000 corners: least 0.3667, middle 0.5181
+FFFLFLFLL ab  |p| 0.2886  |C p^| 0.1007  |C p^ across| 0.1499  angle between  87.95  FLOOR 0.6715   200,000 corners: least 0.6715, middle 0.9484
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+the waves fit, a tenth of the next at the worst: True
+
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FFFLLFFL   b   3e-05|6e-01  2e-04|2e-01  2e-04|4e-01   volume 3.9814 of 3.9813; step-step-bending 0.2982, table's own numbers 0.3420 0.1264; (s - n) n / d = 1.9703, off by 28.76 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FFFLLFFL  b   |p| 0.2982  |C p^| 0.1984  |C p^ across| 0.3059  angle between  45.43  FLOOR 0.6486   200,000 corners: least 0.6486, middle 0.9176
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FFLFFLFL   ab  5e-05|5e-01  6e-04|4e-01  6e-04|4e-01   volume 4.6871 of 4.6872; step-step-bending 0.3751, table's own numbers 0.1472 0.0920; (s - n) n / d = 1.0000, off by 0.00 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FFLFFLFL  ab  |p| 0.3751  |C p^| 0.1472  |C p^ across| 0.0920  angle between  90.00  FLOOR 1.6005   200,000 corners: least 1.6005, middle 2.2614
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+the waves fit, a tenth of the next at the worst: True
+
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FFLFLFFLL  b   1e-04|4e-01  1e-03|2e-01  1e-03|3e-01   volume 4.9336 of 4.9336; step-step-bending 0.3320, table's own numbers 0.2973 0.0702; (s - n) n / d = 2.0698, off by 15.59 degrees
+FFLFLFFLL  a   1e-04|4e-01  1e-03|3e-01  1e-03|3e-01   volume 4.9336 of 4.9336; step-step-bending 0.4064, table's own numbers 0.0897 0.0623; (s - n) n / d = 1.0000, off by 0.00 degrees
+FFLFLFFLL  ab  1e-04|4e-01  1e-03|2e-01  1e-03|3e-01   volume 4.9336 of 4.9336; step-step-bending 0.3321, table's own numbers 0.2973 0.0702; (s - n) n / d = 2.0704, off by 15.59 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FFLFLFFLL b   |p| 0.3320  |C p^| 0.1047  |C p^ across| 0.2870  angle between  44.03  FLOOR 0.3648   200,000 corners: least 0.3648, middle 0.5156
+FFLFLFFLL a   |p| 0.4064  |C p^| 0.0897  |C p^ across| 0.0623  angle between  90.00  FLOOR 1.4387   200,000 corners: least 1.4388, middle 2.0366
+FFLFLFFLL ab  |p| 0.3321  |C p^| 0.1047  |C p^ across| 0.2870  angle between  44.03  FLOOR 0.3647   200,000 corners: least 0.3647, middle 0.5156
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FLFLFLLL   ab  7e-06|5e-01  1e-04|4e-01  1e-04|4e-01   volume 3.3549 of 3.3549; step-step-bending 0.0427, table's own numbers 0.5095 0.2795; (s - n) n / d = 1.0000, off by 0.00 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FLFLFLLL  ab  |p| 0.0427  |C p^| 0.2795  |C p^ across| 0.5095  angle between  90.00  FLOOR 0.5486   200,000 corners: least 0.5486, middle 0.7753
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FLFLLFLL   b   2e-05|6e-01  3e-04|2e-01  2e-04|4e-01   volume 3.7589 of 3.7588; step-step-bending 0.3953, table's own numbers 0.1463 0.1103; (s - n) n / d = 1.0000, off by 0.00 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FLFLLFLL  b   |p| 0.3953  |C p^| 0.1463  |C p^ across| 0.1103  angle between  90.00  FLOOR 1.3260   200,000 corners: least 1.3260, middle 1.8754
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+FLLFLLFLL  b   3e-05|6e-01  4e-04|2e-01  3e-04|4e-01   volume 4.5517 of 4.5518; step-step-bending 0.3944, table's own numbers 0.0999 0.0858; (s - n) n / d = 1.0000, off by 0.03 degrees
+FLLFLLFLL  a   4e-05|5e-01  4e-04|2e-01  3e-04|4e-01   volume 4.5517 of 4.5518; step-step-bending 0.3944, table's own numbers 0.1000 0.0858; (s - n) n / d = 1.0000, off by 0.02 degrees
+FLLFLLFLL  ab  5e-05|5e-01  3e-04|2e-01  3e-04|4e-01   volume 4.5517 of 4.5518; step-step-bending 0.3944, table's own numbers 0.1000 0.0858; (s - n) n / d = 1.0000, off by 0.01 degrees
+the waves fit, a tenth of the next at the worst: True
+
+FLLFLLFLL b   |p| 0.3944  |C p^| 0.0999  |C p^ across| 0.0858  angle between  89.99  FLOOR 1.1652   200,000 corners: least 1.1652, middle 1.6489
+FLLFLLFLL a   |p| 0.3944  |C p^| 0.1000  |C p^ across| 0.0858  angle between  89.99  FLOOR 1.1653   200,000 corners: least 1.1653, middle 1.6492
+FLLFLLFLL ab  |p| 0.3944  |C p^| 0.1000  |C p^ across| 0.0858  angle between  90.00  FLOOR 1.1653   200,000 corners: least 1.1653, middle 1.6493
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+the waves fit, a tenth of the next at the worst: True
+
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+the waves fit, a tenth of the next at the worst: True
+
+no corner goes under the floor: True
+run, kept sign: how badly the waves fit (steps; bendings with it; bendings without), each beside the next best; then the test
+the waves fit, a tenth of the next at the worst: True
+
 no corner goes under the floor: True
