@@ -1,0 +1,12 @@
+share of worlds, in a hundred, in which at least one tie holds (each with an R of its own, a band of two in all)
+worlds: all three light things between 1/2 and 10^-6; e-kinds drawn anew by the same law
+law   worlds | T beside L alone | T beside d-kinds only (9) | T, all 27 | three turnings, all 81 | T within 1/3..3 of one of the 27, all R = 1
+W      18857 |              0.0 |                        24 |        57 |                     94 |     98
+F      12767 |              0.1 |                        36 |        69 |                     96 |     97
+F5     11867 |              0.1 |                        37 |        73 |                     98 |    100
+S      13936 |              1.1 |                        31 |        61 |                     95 |     96
+S5     10208 |              0.7 |                        32 |        65 |                     95 |     98
+A      18808 |              5.1 |                        33 |        64 |                     86 |     90
+X      56743 |              0.4 |                        44 |        82 |                     99 |    100
+D      28122 |              8.1 |                        42 |        73 |                     97 |    100
+G      26601 |             10.6 |                        36 |        64 |                     91 |     85
