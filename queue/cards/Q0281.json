@@ -5,7 +5,7 @@
  "commit": "0377b7bf3b71f448032240c5ad912dc16cd15555",
  "card_path": "relays/claims/CLAIM_2026-12-27_physical_crossing_source.md",
  "title": "Shared crossing counts change relative sizes and their correction fails the scalar period test even on primitive histories",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-03 on agy-002/verify (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-30T06:12:14Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "a86f493e785158a9049d6fb553842eb54299974e571a8ebb649c9322ce43f6e6"
