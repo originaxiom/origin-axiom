@@ -46,3 +46,10 @@ three and no more.
 
 And then ask the author the one thing that is his: *is it the lines he wants to keep, or the history?* For if it is
 the history, the first line to go is the one that tells it to stand still.
+
+---
+
+*Looked up afterwards, and only a little.* That a curved history whose size is its age makes four directions with
+time, flat ones, is on record and in the books (B1708, B716, and an older page of this seat's). So nothing in that
+part is new. That the wall can be told by counting the ways round, and that a wave there has a power and no weight, I
+did not find on our pages. Both are known mathematics, from memory.
