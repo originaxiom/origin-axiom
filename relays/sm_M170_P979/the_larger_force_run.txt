@@ -1,0 +1,10 @@
+signs under a change of places: space +, space with the field -; letters: one letter +, three letters -; label: like with like +, 1/2 with 3/2 the free one
+force of 45, like labels: plain not there; with the force's field on what gives mass there; with three letters, plain (a value that counts) there
+how strongly each piece feels the force (letters: 24, the count alone, 45): {0: (0.0, 0.625, 5.625), 2: (3.6, 0.025, 5.625), 4: (2.4, 0.225, 5.625)} | rest 0e+00
+ten less five-bar: 24 1.2000, 24 with the count 1.0000, 45 0.0000
+a M = 0.02: what is left of the count 0.00067, 5/3 (a M)^2 = 0.00067
+a M = 0.05: what is left of the count 0.00414, 5/3 (a M)^2 = 0.00417
+a M = 0.10: what is left of the count 0.01624, 5/3 (a M)^2 = 0.01667
+one letter with the weak places joins: {'Le': 2.0, 'Ln': 2.0, 'dQ': 2.0, 'uQ': 2.0}
+of the 45 are left by the letters' own volume 24, by the sign on two letters 21, by both 12
+made up, L over S a tenth: a = 0.1: r = 0.0024, or M = 0.38, or (g/a)^(3/2) = 0.0025 and g/a = 0.018 at X = 0.003; a = 0.2: r = 0.0192, or M = 0.54, or (g/a)^(3/2) = 0.0025 and g/a = 0.018 at X = 0.003; a = 0.3: r = 0.0648, or M = 0.66, or (g/a)^(3/2) = 0.0025 and g/a = 0.018 at X = 0.003
