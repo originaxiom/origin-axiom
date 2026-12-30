@@ -1,0 +1,7 @@
+the whole label's turning          1/2 with 1/2 +0.866, 3/2 with 3/2 +1.936; share +0.447 (rest 2e-16)
+the own spin's alone               1/2 with 1/2 -0.289, 3/2 with 3/2 +0.645; share -0.447 (rest 9e-17)
+the direction's alone              1/2 with 1/2 +1.155, 3/2 with 3/2 +1.291; share +0.894 (rest 3e-16)
+own spin less half the direction   1/2 with 1/2 -0.866, 3/2 with 3/2 -0.000; share without end (rest 3e-16)
+the tables' like pairs beside the turning, sign for 1/2 +1, for 3/2 +1; handedness of the three 0e+00
+the corner along the other entry 6.24 X, along the lone one 0.01 X (over the row); size with step -0.1786, other entry 0.0670
+the second break beside the first in the heaviest one's turning: -16.6 X times (y31 y11*)/(y33 y13*), all in the tables' measure

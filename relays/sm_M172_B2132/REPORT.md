@@ -9,6 +9,8 @@
 >
 > **What goes round hardly moves it. The second break may, and that is the error that counts.** *If both breaks are the label's own turning, y11/y33 is 0.45.*
 
+*(03:50 UTC: **a factor was left out before y11/y33: the heaviest e over the heaviest d,** at the size of the history. The corner goes with y(3/2,1/2) and the row with y(1/2,3/2); they are one only if what gives mass does not count, and the line is the charge now. And the share is not fixed, not even its sign: relays/sm_M173_B2132/REPORT.md.)*
+
 | made up | what goes round | the second break, 0.45 | the same, 1 | two differences, a = 0.2 |
 |---|---|---|---|---|
 | X = U = 0.003, the rest nought | - 2 in 100, give or take 1 | 4 in 100 | 8 | 0.5 |
