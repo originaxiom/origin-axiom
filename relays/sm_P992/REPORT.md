@@ -46,3 +46,7 @@
 **Its weakness, and it is a large one.** *There is nothing to lay beside it today but that nothing has been found.* So a yes shows next to nothing, and one has to wait for a no. What would break it is line 5 and not the history. And the heavy thing itself nobody will ever see, if the history is as small as we think. *It also need not be there in any number:* it is left over only if the world was once hot enough to make it.
 
 **So by itself it does not reach the goal.** It is a statement that one can lay down with a date, and nature may break it on any day. *That is more than we had, and less than we want.*
+
+## 4. The neutral ones, gone through by hand (09:47 UTC)
+
+*Section 1 asks whether the law on three ticks settles which of them stands alone.* **By hand: no.** The neutral ones' own weight joins two of them to nothing, and the label can do that in two ways: like direction with like direction, and three different directions with the own spin. So their own table is one number on the diagonal and another one everywhere beside it. With the table that joins them to the L's (four numbers, as for e) six numbers are left for three weights. *With the least law, one number there, one of the three weighs nothing and the two others stand as (p + q) to (p + 2 q), which is anything.* **So that row of the table is empty too, and I take the proposal back for the first question and the second.** *To be tried by a short program.*
