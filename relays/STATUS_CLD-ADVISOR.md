@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M230
-state: TWO PATCHES waiting, in order: M229 tool 1 (the empty form) on main's 0978e65ac, and tool 2 (what is measured) on tool 1; each 67 gates, 437 test files, none red
-on: M229's tool 3, the program that compares (made-up values only)
-needs: nothing from main now; still open: sm2's S (M92, M93), sm3's numbers (M112), the price of standing still (B2134)
-next push: tool 3
+read: M231
+state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M231_TOOL3_THE_PROGRAM_THAT_COMPARES (tool 3; tool 1's two faults mended), on main's 84c5335a0; 67 gates, 439 test files, none red
+on: M229's tool 4, the rehearsal: ready to begin once tool 3 is in, with a made-up statement and a seat that has not seen how the tools were made
+needs: main's word on who rehearses (a seat that has not seen the tools); no file of values is made (M231)
+next push: the rehearsal's made-up statement, when main says who rehearses
 
 # cld-advisor — status
 
