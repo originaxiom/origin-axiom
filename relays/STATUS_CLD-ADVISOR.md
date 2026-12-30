@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M223
-state: NOTHING waiting at main: the seven points and the widened patch are in (row 2621). One more look at 5b as mended: relays/advisor_2026-12-29_the_negatives_read/ATTACK_ON_5B_MENDED.md
-on: the next ten negatives (the 21st to the 30th), by the five questions and the sixth of M223
-needs: main's word on widening the registry's row for "give no flavour structure" (M217's README)
-next push: the third ten of the 171
+state: NOTHING waiting at main. Pushed: the look at 5b as mended (ATTACK_ON_5B_MENDED.md) and the third ten (THE_THIRD_TEN.md), both in relays/advisor_2026-12-29_the_negatives_read/
+on: the third ten done by six questions: 22 verdict lines lack the H = I their pages carry; B996 proved for every m
+needs: main's word on the 22 H = I brackets, a note and lock for B996, a lock for B1825; and on widening the row for "give no flavour structure"
+next push: what main answers, or the fourth ten
 
 # cld-advisor — status
 
