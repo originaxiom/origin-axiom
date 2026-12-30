@@ -27,3 +27,13 @@ back; the special points, the turn done twice and the hand do not, since a rhyth
 and not as it was.
 
 0 of 19.
+
+---
+
+**Added after the tones were in, after B2136 had been read, and before the second program is written.** Books have it
+(Damour and Hillmann; Damour and Spindel) that what carries a spin *and a direction* near a beginning falls apart into
+two factors: a direction that is mirrored at each turn, and a spin. *The first factor I can take without the second.*
+A direction there is a direction among the three lengths' logarithms, and a turn is a mirror on it. I expect for a
+rhythm that comes back, whatever it is: **of the three just one comes back at its own size; it comes back as itself if
+the run is even, and as its opposite if the run is odd;** the two others come back larger and smaller by the square of
+the run's own growth. So the count of sorts that return would be one, and *one and two* stands here as well.
