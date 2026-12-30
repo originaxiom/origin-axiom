@@ -1,0 +1,21 @@
+{
+ "card": "Q0282",
+ "card_commit": "372084498d119712e8e9304c1d855731d27c8a90",
+ "seat": "fam1-v1-unset-05",
+ "verdict": "ACCEPT",
+ "reason": "ACCEPT: I derived the formula from the card's definitions before I opened CYCLES.md. - By another road than the card's trees and cycles: the largest term of the sum gives N(sum x + x.Ax/2); the Gaussian about it with Stirling's roots gives - log det(1+T)/2, and the missing self costs give + Tr T/2. Together Tr[T - log(1+T)]/2; with self costs counted it is less by Tr T/2, as the card says. - Tried exactly: log Z_N as a series in the activities to order six with every power of 1/N kept, on four matrices of one to three labels, zeros on the diagonal and an indefinite one among them: 24 coefficients of order N and 24 of order one agree as fractions, and no higher power of N is left. - Remainder: N times it settles at N = 40, 80, 160, for log Z and for both its derivatives. The uniform bound I have by hand: Penrose's partition with f = exp(-A/N) - 1 leaves at most a^(m-1) for each of m^(m-2) trees, two derivatives by 1/N cost a power of m, and e a sum z < 1 strictly beats it; it holds for complex activities too, so Cauchy's formula gives the derivative. This agrees with CYCLES.md, section 2, read afterwards. - Source: dx = H^-1 d(log z) and r = diag(A H^-1 A)/2; seen by differences along one probe direction and two. H is positive since the norm of T is below one, also when A is indefinite. - Remarks, none against the claim: p is unique only modulo ker P, which CYCLES.md says and the card does not; the commit that the card names does not hold the files, they stand on the same branch from 0f22929ae on, and cycles.py there has the card's hash and gives the card's output hash, its control failing. Scope as filed: factorial weights, cost between distinct copies and the scaling are put in; weak repulsion and a fixed finite list; nothing on a surface. My control counts the self costs, and the order-one part fails.",
+ "script": {
+  "path": "relays/claims/banking/code/sm2_Q0282_gas.py",
+  "sha256": "6c727229e53d152b",
+  "run_as": "python3 relays/claims/banking/code/sm2_Q0282_gas.py",
+  "control": "python3 relays/claims/banking/code/sm2_Q0282_gas.py --control"
+ },
+ "decisive": {
+  "lines": 4,
+  "sha256": "ea2774cf640024c3"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}

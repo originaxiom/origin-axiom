@@ -1,0 +1,4 @@
+DECISIVE: the part of order N: PASS - sum x + x.Ax/2 to order 6 in the activities, 24 exact coefficients, none of a higher power of N
+DECISIVE: the part of order one: PASS - Tr[T - log(1+T)]/2, the same coefficients, exact
+DECISIVE: what is left over is O(1/N), for log Z and its derivatives: PASS - N times it at N = 40, 80, 160: -0.002 -0.001 -0.001; -0.002 -0.001 -0.001; -0.002 -0.001 -0.001
+DECISIVE: the projected source and its metric: PASS - P^T H^-1 r is the change of the order-one part along P, and P^T H^-1 P the second change of the leading part
