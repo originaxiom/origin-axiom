@@ -48,3 +48,7 @@ You have asked us many times what nature is saying. Today I would answer: she ha
 > **What is there in a thing that happens, that is not there any more when it is finished?**
 
 I do not know that it is physics. I know that we have never asked it here with a pencil in the hand.
+
+---
+
+*[Added after a sweep of main's record, which I had left until this was written and pushed (9961a0f35).]* **My last line is too wide.** That a history has a clock of its own, and which one, was asked here in October and November (P-439, P-729, P-756; B721, B1815), and answered with: *it stays chosen.* That was before the argument of 26 December, and the page of the argument does not carry it over: there the time is the one of line 1. So the question about time is old here. What I do not find in the record is that the two times stand side by side in the argument, and that the four walls are one. *The day's fourth sentence that was right but for a word.*
