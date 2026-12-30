@@ -31,3 +31,20 @@ And an opposite can be found to everything, afterwards. The question is worth so
 ## 5. What can weigh less than nothing
 
 As far as anybody has seen, one thing: what goes round. It has been seen between two plates, it has two signs, and nobody has asked of our list whether the two meet. *That is card M182.* Nature has a hint as well, and everybody knows it: with all that goes round in all things, the large space is nearly flat. The whole weighs nearly nothing, and nobody knows why.
+
+## 6. Read since (14:01 UTC, docs/THE_OPPOSITE.md at 18e439f44): there are two opposites
+
+The page means another one than I do, and they should not be mixed.
+
+| | its opposite is | the two together |
+|---|---|---|
+| a charge, a hand, an order: a history and its reverse, matter and its opposite | the same, turned round | charge and hand: nothing. **Weight: twice as much** |
+| a weight | what weighs less than nothing | nothing |
+
+*Whatever is only turned round weighs the same.* So, by hand, to two of the page's questions:
+
+- **8, does the wall look otherwise if a history and its opposite are one? As far as weight goes, no.** The wall asks for weights alone, and a history and its reverse weigh alike.
+- **7, does what holds hold by an opposite? Yes, but by the second kind.** The first can give a count or a never. It can hold nothing.
+- *4a* is answered in ../sm_M182_P995/REPORT.md: such a list costs more than it saves, and on an odd history nothing keeps it.
+
+**And one thing joins them.** The turn that sets the first kind apart, so that a hand is left, is the one that forbids the second to balance by a pairing. *On an odd history the two opposites cannot both be had for nothing.*
