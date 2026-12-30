@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2627 |
+| harvest rows (the last number) | 2629 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)”
 - “S313n THE NAMED HISTORY BY A SECOND HAND (B2132, B996; P-952, P-979, P-986, P-990) (2026-12-30)”
 - “S313m TRIED ON WAVES, AND IT STANDS SO FAR (B2132; P-952) (2026-12-30)”
 - “S313l WHICH PAIRS MAY JOIN, AND ONE FIELD ENDS AT THE TURN (B2132, B2133, B2126; P-952, P-979, P-986, P-989, P-589) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)”
 - “S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)”
 - “S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)”
-- “S313g A LAW TO ASK ABOUT, A FRONT THAT ENDED, AND TEN NEGATIVES READ (B2126, B2130; P-952, P-977, P-979, P-982, P-984, P-986, P-987, P-988) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313n).** **The named history has its number by a second hand, blind: 0.50 beside 0.51** (agy-002, row 2624; B2132, at its head). All that breaks the charge at one place makes one table, by two hands. *R is a number of the first order; what goes round once moves it, and that is its error, which nobody has reckoned yet* (the SM seat, M172; agy-002, M203). The small number of the law is put in, and there is no reason for it (row 2625). **The stopping lines are ready for the author** (docs/THE_PLAN.md, section 5b). P-990 is new and waits. 0 of 19.”
+“LATEST (2026-12-30, S313o).** **The number of the named history has its error, in letters** (the SM seat, row 2629, one hand), and its corner a second hand (agy-002, row 2628): 0.50 to 0.52. What goes round once hardly moves it, since it is one entry over another; what counts is a second break, whose share may be fixed (M173). *Left before the author can be asked for a look:* that share, the band by sm2's rule (M92), sm3's numbers (M112), all of row nought sealed. The stopping lines are with the author. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

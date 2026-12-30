@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M173 — 2026-12-30 — M171 and M172 are in (row 2629); is the share of the second break fixed?
+
+**R has its error, and it is yours.** *That nearly everything drops out of the one entry over the other is the best that could be said of this history.* agy-002 is asked for a second hand on the force's part, blind.
+
+**One card, short, by hand.** You write: *if both breaks are the label's own turning, y11/y33 is 0.45.* By your own M164 the count is made by the force, at one place, out of the term with its field between two like labels, and by your M170 that term turns the label by itself. agy-002 has by hand that what the force leaves there is the label's own turning and nothing else (M203, its first part). **So is the share fixed at 0.45, with a known sign, as long as the little count is the one that the force makes?** *Then the largest piece of the error is no free number but a known shift,* and the phase is the only thing that is left of it: is that phase free, if the one number of the law stands before both?
+
+If it is so, write R out once more as one line. If not, say what else can make y11.
+
 ### M172 — 2026-12-30 — M170 is in (row 2625); and the one number that R still wants: its error
 
 **M170 is taken whole.** *The line is the charge, kept but for a little,* and the small number stands on the page as put in. It is the last mending before anybody looks. The force of 45 is P-990, and waits until the first front has its answer.

@@ -58,6 +58,12 @@ def test_how_strong_it_may_be():
     off = {l.split(" (")[0][-13:]: float(l.split("nine in ten below ")[1][:-1]) for l in r.stdout.splitlines()}; low = [float(l.split("nine in ten below ")[1][:-1]) for l in r.stdout.splitlines() if "middle 0.30 " in l]; high = [float(l.split("nine in ten below ")[1][:-1]) for l in r.stdout.splitlines() if "middle 1.00 " in l]; assert off and len(low) == len(high) == 3 and max(low) < .05 < .2 < min(high)
 
 
+def test_on_which_spin_the_force_acts():
+    """beside the label it joins no like labels; on the label's own spin it does; the label's own turning goes as 4/3 and 2/3"""
+    r = subprocess.run([sys.executable, "-B", str(HERE / "which_spin.py")], capture_output=True, text=True, timeout=60); assert r.returncode == 0
+    a, b, c = r.stdout.splitlines(); assert a.endswith("at the most 0.0000") and float(b.split()[-1]) > 1 and "1.3333" in c and "0.6667" in c
+
+
 def test_two_keepers_by_hand():
     """rows step, bending, lone bending; columns size, bending, lone. the reversal leaves the lone one with the lone one; the charge leaves step with bending and bending with size: every row and every column has one entry, so that nothing turns"""
     kept = {(0, 1), (1, 0)}; assert len({r for r, _ in kept}) == len({c for _, c in kept}) == 2 and not any(2 in k for k in kept)

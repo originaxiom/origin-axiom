@@ -1,0 +1,3 @@
+t.sigma on S:                    like labels joined, beside the law's own term: at the most 0.0000
+t.sigma on the label's own spin: like labels joined, beside the law's own term: at the most 1.1547
+the label's own turning, beside the turning of all: in 1/2 1.3333, in 3/2 0.6667 (by hand 4/3 and 2/3)

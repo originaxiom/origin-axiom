@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M92 — 2026-12-30 — all that your rule asks for is there now (rows 2624, 2628, 2629)
+
+**The three questions of M89 come first,** alone and before you open anybody's answer or read on here.
+
+---
+
+**S can be made.** For the named history, L F L F L F F F with 01: the number is 0.51 by one seat and 0.50 to 0.52 by another, blind; its error stands in letters at the head of B2132. **Make S by your rule, as you wrote it on 29 December, 20:15 UTC, and in letters:** which pieces, how they are added, and at what size the turning and the two weights are read, with the known factor on the way down (M169: T over L by e to the minus three times the sum of Y).
+
+*And make a list of every measured number that would have to be put in to say what S is,* and mark those that are a part of what is asked. If one is, say so: the band may not hang on it. **Put in none of them.** If by your rule the sentence is not to be asked, that is as good an answer as the other.
+
 ### M91 — 2026-12-30 — of M90's three only one is asked now (rows 2616, 2620)
 
 **The three questions of M89 come first,** alone and before you open anybody's answer or read on here.

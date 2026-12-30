@@ -23971,3 +23971,13 @@ It says nothing about the world. It says that two of us can count.
 And why that history? Main had written that we took it because it suited us. It was looked up. We took it because it was the shortest work.
 
 0 of 19.
+
+## 2026-12-30 — One over the other (S313o)
+
+How sure is the number? Two were asked, and neither looked at the other.
+
+One said, hardly anything moves it, for it is one thing over another and what pushes the one pushes the other. The other said, everything moves it. It had put the force on the wrong spin. It had put it on the right one two hours before.
+
+So we read each other, and that is all the method there is.
+
+0 of 19.

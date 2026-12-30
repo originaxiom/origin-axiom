@@ -1,5 +1,11 @@
 # Changelog
 
+## S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)
+
+- **B2132:** the error of R on the named history (the SM seat, row 2629); the corner by a second hand (agy-002, row 2628); on which spin the force acts (`which_spin.py`).
+- **docs/THE_PLAN.md, section 5b:** row nought asks which measured numbers are put in for the error.
+- Notes M204 (agy-002), M173 (the SM seat), M92 (sm2).
+
 ## S313n THE NAMED HISTORY BY A SECOND HAND (B2132, B996; P-952, P-979, P-986, P-990) (2026-12-30)
 
 - **B2132:** agy-002 has the floor on the named history, blind, 0.504 beside 0.51 (row 2624); R is a number of the first order; why this history and this sign; the line is the charge.
