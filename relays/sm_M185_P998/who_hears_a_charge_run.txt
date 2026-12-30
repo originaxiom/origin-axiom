@@ -1,0 +1,6 @@
+start 1.70, first wall at  -8: directions [1, 2, 3, 1], the pull at the most: 2e-04  2e-06  3e-14  1e-32   (the law held to 9e-11)
+start 2.60, first wall at  -8: directions [1, 2, 1, 3], the pull at the most: 4e-04  2e-05  2e-08  3e-20   (the law held to 2e-10)
+start 1.35, first wall at -10: directions [1, 2, 3, 2], the pull at the most: 2e-05  2e-08  3e-17  2e-26   (the law held to 2e-10)
+start 3.40, first wall at -14: directions [1, 2, 1, 2], the pull at the most: 5e-07  3e-08  1e-11  3e-19   (the law held to 3e-11)
+start 2.60, first wall at  -4: directions [1, 2, 1, 3], the pull at the most: 4e-02  5e-03  2e-04  3e-08   (the law held to 1e-09)
+for a charge of n in place of one: n times as much

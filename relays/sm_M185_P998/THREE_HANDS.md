@@ -39,4 +39,6 @@ With a direction beside as well there is again just one such state; without a se
 
 sm3 and I both say that a hand can only come of something that the two hands hear unlike, a charge. **But towards the beginning nothing hears a charge.** *By hand:* in the time in which the turns are alike, the pull of a force on a charge goes with the product of the two other lengths, and that falls away faster than anything. At a turn that a force makes it is no better. So all that has letters goes there as if it had none.
 
-*Then neither our letters nor three force fields leave a hand near a beginning.* What is still open is what an open end does, and a force that comes back turned round once, which books know. Nobody has gone through this section.
+*Then neither our letters nor three force fields leave a hand near a beginning.* What is still open is what an open end does, and a force that comes back turned round once, which books know.
+
+*Tried (16:02 UTC, `who_hears_a_charge.py`):* a flat space turned by three force fields, five starts, four turns each. All that the pull can do in a turn, at the most, falls from 2e-04 to 2e-06, 3e-14 and 1e-32 in the first, and likewise in the others; a turn of space made by the curving gives a plain spin 0.785. *A start close to the first wall begins with 4e-02 and is at 3e-08 after four.* Nobody else has gone through this section.
