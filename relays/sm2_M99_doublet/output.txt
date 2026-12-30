@@ -1,0 +1,15 @@
+1. what the six-letter force leaves; a change i <- j has the sign SG_i SG_j and the turn TU_i TU_j
+   even and even (a constant wave, a force): 8 changes and 5 that change nothing: 13 in all
+   with the sign and turned (on the one step): [(3, 5), (4, 5), (5, 3), (5, 4)]: one doublet and its opposite
+   turned, without the sign (there is no such step): [(0, 5), (1, 5), (2, 5), (5, 0), (5, 1), (5, 2)]: the coloured ones, nothing light
+   with the sign, not turned: 12 changes: the twelve that are heavy
+2. what the doublet joins (value on letter 3):  [('L', "e'"), ("L'", 'e'), ('Q', "d'"), ("Q'", 'd')] ; it always changes the turn, the hand: True ; every strength is [1]
+   untouched: ['L', "L'", 'Q', "Q'", 'neutral', "neutral'", 'u', "u'"]
+3. modulo six: letters in a pair that would weigh together (a left one with a left one): d: Q + d = 6, e: e + L = 6, u: Q + u = 4, neutral with L: 4, neutral with itself: 0. Whatever is made of the force has 0 modulo 6
+4. charges that stay when the doublet has its value on letter 3 (colour whole): {'q0': -q4/3 - 2*q5/3, 'q1': -q4/3 - 2*q5/3, 'q2': -q4/3 - 2*q5/3, 'q3': q5} free: [q4, q5]
+    {'neutral': 0, 'u': -2*q4/3 - 4*q5/3, 'Q(3)': -q4/3 + q5/3, 'L(3)': -q4 - q5, 'Q(4)': 2*q4/3 - 2*q5/3, 'L(4)': -2*q5, 'e': q4 + q5, 'd': q4/3 - q5/3}
+    electric charge is among them (letters: colour -1/3, letter 4: +1): True
+    dimension 2 ; at right angles to the electric one: [-1/2, -1/2, -1/2, 1, -1/2, 1]
+5. with the value h on the real field of the generator (trace 1/2): weight of W = g h root(2 tr) of the commutator = 0.500 g h; weight of the pair that it joins = 0.500 g h, on the wave that is the same everywhere with the step
+6. if pairs may be made as well (all 66): forces that stay: 8 + 8 + 6 = 22 ; doublets on the step: 2, the coloured none
+   the second joins: [('L', "neutral'"), ("L'", 'neutral'), ('Q', "u'"), ("Q'", 'u')]

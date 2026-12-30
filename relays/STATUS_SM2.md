@@ -1,6 +1,6 @@
 seat: sm2
 read: M100
-state: sat (M98); M96, M97, M99 with M100 open; no verdict closed any more
+state: M98 and M99 (with M100) answered; M96 and M97 open
 on: 2026-12-30, verdicts opened: Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: the author's word whether the one line is laid beside what is known; main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message, or when a verdict may be opened
@@ -602,3 +602,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Q0281 sealed 2026-12-30.
 - M95 to M100 read. M98: relays/sm2_sitting_2026-12-30/SITTING.md, before anybody's page.
 - Verdicts opened 2026-12-30: Q0258, Q0281, Q0283, all ACCEPT. Late by my fault (up to three days): due.py missed the notice that both seals were seen; mended.
+- M99 with M100: relays/sm2_M99_doublet/ANSWER.md. One doublet and no colour on every evenly curved history with a sign; it joins the hands of d and e; u never, to all orders (letters modulo six); heaviest d and e weigh what the weak carrier weighs, at the size of the history. I would not build on it. Not attacked.
