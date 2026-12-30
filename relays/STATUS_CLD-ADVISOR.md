@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M229
+read: M230
 state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M229_TOOL1_THE_EMPTY_FORM, on main's 0978e65ac; 67 gates, 437 test files, none red
-on: M229's tools, one after the other: tool 1 handed in; tool 2 (the list of what is measured, no value) next
+on: M230 done (relays/advisor_2026-12-30_the_open_questions/WHICH_ARE_OPEN.md: sixteen questions, no value, no direction); then M229's tools: tool 2's round is running
 needs: nothing from main now; still open: sm2's S (M92, M93), sm3's numbers (M112), the price of standing still (B2134)
-next push: tool 2
+next push: tool 2, then tool 3
 
 # cld-advisor — status
 
