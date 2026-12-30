@@ -1,0 +1,19 @@
+C1 open lists with exactly three light things of one hand and none of the other: 60 of 60
+C2 word, stretch, and how much of each light thing is at the first place (grows, tick, shrinks); times stretch
+   FFFF                6.9   1.15e-01  0.447  0.789    0.789   1/sqrt(N+1) = 0.447
+   FFFFFFFF           47.0   1.67e-02  0.333  0.786    0.786   1/sqrt(N+1) = 0.333
+   FFFFFFFFFFFF      322.0   2.44e-03  0.277  0.786    0.786   1/sqrt(N+1) = 0.277
+   LRLRLRLR           47.0   1.67e-02  0.333  0.786    0.786   1/sqrt(N+1) = 0.333
+   LLRRLLRRLLRR      198.0   3.83e-03  0.277  0.759    0.759   1/sqrt(N+1) = 0.277
+   LLLLRLLLLR         34.0   1.85e-02  0.302  0.658    0.628   1/sqrt(N+1) = 0.302
+   LFLFLFLFLF         82.0   8.87e-03  0.302  0.772    0.728   1/sqrt(N+1) = 0.302
+C3 closed lists: light things of the one hand, of the other
+   F 0 0
+   FF 1 1
+   FFF 0 0
+   LR 1 1
+   LF 0 0
+   LFLF 1 1
+   LLRR 1 1
+   L 2 2
+   LLL 2 2
