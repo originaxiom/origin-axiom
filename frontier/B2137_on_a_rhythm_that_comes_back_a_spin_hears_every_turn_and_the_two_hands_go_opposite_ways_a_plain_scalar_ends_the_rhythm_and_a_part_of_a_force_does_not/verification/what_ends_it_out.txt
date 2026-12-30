@@ -1,0 +1,12 @@
+R2. largest value of the nearest wall (above nothing: it ends)
+   three directions, gravity alone                                             +0.0000  goes on
+   three, and a force                                                          +0.0000  goes on
+   three, and a plain scalar                                                   +0.6667  ENDS
+   three, a force and a plain scalar                                           +0.3333  ENDS
+   four, gravity alone                                                         +0.0000  goes on
+   six, gravity alone                                                          +0.0000  goes on
+   six, and a force (its parts along further directions are scalars for us)    +0.0000  goes on
+   six, and a plain scalar                                                     +0.8333  ENDS
+   six, a force and a plain scalar                                             +0.1667  ENDS
+   nine, gravity alone                                                         -0.0000  goes on
+   ten, gravity alone (the books' control: ends)                               +0.0489  ENDS

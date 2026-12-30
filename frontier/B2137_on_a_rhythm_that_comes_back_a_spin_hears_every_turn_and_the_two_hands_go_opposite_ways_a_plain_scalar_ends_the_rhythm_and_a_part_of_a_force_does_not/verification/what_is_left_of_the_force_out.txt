@@ -1,0 +1,10 @@
+three fields at random: left {np.int64(0)} | two: {np.int64(0)} | one: {np.int64(4)}
+the three turnings of some letters among themselves:
+   letters grouped (2, 1, 1, 1) : left 9
+   letters grouped (2, 2, 1) : left 4
+   letters grouped (3, 1, 1) : left 4
+   letters grouped (3, 2) : left 1
+   letters grouped (4, 1) : left 1
+   letters grouped (5,) : left 0
+fields that go with one another, the most that can be left: with one 12 | two unlike 10 | three unlike 6
+one alone, telling three letters from two: left 12 | one letter from four: left 16 (so nothing asks for the first)

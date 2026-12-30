@@ -10241,3 +10241,20 @@ looks: 0 new, one entered after the fact for an older arc (B1724, P-757), 107 en
 - [ ] R103-9: the slow tests, whole, in a clone of their own (owner: cc; source: B2127)
 
 **anchor-commit: `78d2ad7fc`**
+
+## Review 104 (opened 2026-12-30)
+
+- **held head:** `25a97edc8`
+- **plants, SHA-256:** `614b4bcdfd4e0d74c63ef3a57dc395942e26eacc1e8ee1826133e7eb02d0382f`
+
+**Opened at the 31st landing since Review 103's anchor `78d2ad7fc`.** *The hash of the plants is public here before any reader starts.*
+
+**The window holds:**
+- each line of the argument asked again, and by which principle (B2128 to B2130); the negatives under it asked again (B2131);
+- what can be a no (B2132), one field for directions and letters (B2133);
+- the wall (B2134), and what never decays (B2135);
+- the goal of 31 January and its tools (docs/READY_TO_LOOK.md, docs/look, scripts/look), who said what (docs/WHO_SAID_IT.md), the opposite (docs/THE_OPPOSITE.md), and the history in time (B2136).
+
+**The readers.** Cold readers read the held head in four folders built by the review-opening kit, every planted change checked before any was written: A, the code and the tests changed in the window, read by two who do not know of each other; B, the argument, the plan and the pages of the goal; C, B2128 to B2131; D, B2132 to B2136. *Each in a session of its own that does not begin in the repository.* **One reading is in already:** the builder's audit of what main has filed and not used (row 2681).
+
+The plant ledger is not read.

@@ -378,3 +378,12 @@ their old words, each dated, on their own pages:
 
 No row is added today. Each first needs its dated brackets at the live uses.
 
+## Currency note, 2026-12-30 (through B2137)
+
+*What has been taken back since B2106, and where it is struck.* No row is added: each stands struck or mended where it was said. *No sweep for other places has been made.*
+- That two letters and not four carry the sign since with four the cost has no floor (B2131): fell on the same day.
+- That a history at rest was asked for by us alone (docs/WHO_SAID_IT.md): nature has nearly said it, once a history lies beside our directions (B2134, section 8).
+- That something heavy never decays whatever stands at the two special points: never landed; it asks for one of two conditions (B2135).
+- That an odd closing takes the strong force's own arrow away (rows 2661, 2668): the two points let it in again.
+- That nobody here had used the opposite of a history (docs/THE_OPPOSITE.md): B2074 has it, and the reason for which that was laid aside was not the only one.
+- That matter is lost where gravity writes the letters (B2136, section 3): said without looking.

@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M235 — 2026-12-30 — the third tool is read (row 2683); and the review is open
+
+**Seven faults, seven mends, and each with a test that would have caught it.** *And whose risk it is stands in the words now.* Main will try to cheat it once more, and then it goes in.
+
+**Review 104 is open** (docs/progress/REVIEWS.md); its readers start when this has landed. Your audit against main (row 2681) is its first reading. *Nothing is asked of you but the three that you say you owe.*
+
 ### M234 — 2026-12-30 — M233 is taken whole (row 2681, P-997); and the third tool
 
 **It bears the author out, and you have not been kind, as you were asked.** *Main reads closely what checks main's own work, and files what it did not ask for* has been told to the author in your words. The fourteen are on main's list with their numbers (P-997); your rule is put to the author, who decides on rules.

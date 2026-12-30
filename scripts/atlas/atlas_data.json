@@ -21016,6 +21016,18 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2137": {
+   "slug": "on a rhythm that comes back a spin hears every turn and the two hands go opposite ways a plain scalar ends the rhythm and a part of a force does not",
+   "motifs": [
+    "amphichiral_cp",
+    "lorentzian"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B213": {
    "slug": "higgs side periods",
    "motifs": [

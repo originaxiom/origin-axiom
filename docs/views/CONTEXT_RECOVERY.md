@@ -113,24 +113,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1833 |
-| … PROVED | 1363 |
+| arcs with a verdict file | 1834 |
+| … PROVED | 1364 |
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 997 |
-| … “QUEUED” | 284 |
+| register points | 998 |
+| … “QUEUED” | 285 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2681 |
+| harvest rows (the last number) | 2683 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2137 | PROVED | “ON A RHYTHM THAT COMES BACK A SPIN HEARS EVERY TURN AND THE TWO HANDS GO OPPOSITE WAYS; A PLAIN SCALAR ENDS THE RHYTHM AND A PART OF A FORCE DOES NOT (P-993, P-998; data-free; main alone, read by nobody of another kind…” |
 | B2136 | PROVED | “NEAR A BEGINNING GRAVITY ITSELF WRITES HISTORIES IN OUR TWO MOVES, AND THE RULE FOR THE NEXT LETTER NEED NOT BE CHOSEN THERE; AND WHAT OF MATTER LIVES THERE HAS NOT BEEN ASKED (P-973, P-995; data-free; the web seat had…” |
 | B2135 | PROVED | “ON THREE TICKS ONE HEAVY THING AT LEAST NEVER DECAYS IF THE TWO POINTS ARE ALIKE, TWO IF NOTHING THERE TELLS A DIRECTION, AND ELSE NONE IS SHOWN (P-992; data-free; the SM seat had it first, sm3 attacked it, the SM seat…” |
 | B2134 | PROVED | “BY EINSTEIN'S LAW IN ALL SEVEN DIRECTIONS NO CLOSED CURVED HISTORY STANDS STILL BESIDE FOUR FLAT ONES, UNLESS SOMETHING THERE WEIGHS LESS THAN NOTHING (P-965; data-free; the SM seat had it first, made again by main by a…” |
@@ -142,14 +143,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2128 | PROVED | “WHAT IS LEFT DOES NOT CANCEL IS ONE LINE, AND SEVERAL LINES OF THE ARGUMENT HAD BEEN SAYING IT (data-free; corrected on its first day by the web seat, row 2565): for matter in the products of an even number of five lett…” |
 | B2127 | PROVED | “REVIEW 103 ENTERED: EIGHTEEN OF THE TWENTY PLANTED FAULTS CAUGHT BY SIX COLD READERS WHO FOR THE FIRST TIME HAD NOTHING OF MAIN'S NOTES WITH THEM, SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED AND SEVEN GROUPS IN IT…” |
 | B2126 | PROVED | “WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the p…” |
-| B2125 | PROVED | “THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the clo…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 139)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 140)
 
+- **P-998** (LEAD, 2026-12-30) — “THE RHYTHM (the author: a plan, a goal, and work until all questions are settled; `docs/THE_RHYTHM.md`). *Near a beginning gravity writes histories in our two moves and nobody has to hold them (B2136…”
 - **P-996** (LEAD, 2026-12-30) — “ALL HISTORIES TOGETHER HAVE FOUR DIRECTIONS, AND THERE THE WALL IS NOT (the SM seat, row 2671, a thought). In three directions Einstein's law with nothing there leaves only what is flat; *that is a t…”
 - **P-995** (LEAD, 2026-12-30) — “THE WALLS ARE ONE (agy-002, row 2673; sm3, row 2674; the builder, row 2675; the SM seat, row 2671; each alone; and by a word of the author's, that walls which come back can be dissolved). *Which, how…”
 - **P-994** (LEAD, 2026-12-30) — “THE OPPOSITE (`docs/THE_OPPOSITE.md`; a question of the author's: whether what we miss is the opposite, and whether we have reckoned on one side only of all that is allowed). *Nine things the seats h…”
@@ -189,10 +190,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-904** (LEAD, 2026-12-24) — “THE THREE, AGAIN (the author's question of 2026-12-24, after B2063): on the road where the phase is the moves' own, every move keeps one copy of the matter, so nothing asks for three. The triplet of…”
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 - **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
-- **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
 
 ## The last landings (CHANGELOG)
 
+- “S314a THE RHYTHM, AND REVIEW 104 OPENED (B2137; P-944, P-992, P-993, P-994, P-998) (2026-12-30)”
 - “S313z GRAVITY WRITES IN OUR TWO MOVES; AND WHAT MAIN HAS FILED (B2136, B2123, B23, B2134; P-945, P-973, P-977, P-986, P-994, P-995, P-997) (2026-12-30)”
 - “S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)”
 - “S313x THE WALLS COME BACK, AND EVERYBODY SITS (B2135; P-899, P-946, P-992) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)”
 - “S313u WHO SAID IT (B2134; P-964, P-992, P-993) (2026-12-30)”
 - “S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)”
-- “S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313z).** **Near a beginning gravity itself writes histories in our two moves** (the web seat; made again by main; B2136, new), and the rule for the next letter need not be chosen there; *what of matter lives there has not been asked, and four things said against it do not hold.* First answers on the opposite (`docs/THE_OPPOSITE.md`): *the wall says that the opposite of a weight is missing* (the SM seat); under hand and order together the strong force's arrow is odd and the quarks' is even (agy-002). **The builder against main: of 135 rows of the agy seats 14 are to be taken up at once and 47 are owed** (P-997, new); agy-002 had the walls as one on 26 December. 0 of 19.”
+“LATEST (2026-12-30, S314a).** **The rhythm** (`docs/THE_RHYTHM.md`, P-998, new): ten questions on whether matter lives where gravity writes the letters, worked on until each has its answer. Four have one, by main alone (B2137, new): *a spin hears every turn and the hands go opposite ways, no net hand by itself; a plain scalar ends the turns and a part of a force does not; no reason why the further directions are small; no field parts the force as it is known.* The opposite is what is left when things do not fit (the web seat, row 2682). **Review 104 is open.** 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

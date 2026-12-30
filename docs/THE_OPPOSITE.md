@@ -25,7 +25,7 @@ Main had told the author within the hour that the argument has never used the op
 
 *What the web seat has against the whole thought:* where a thing has its exact opposite beside it the two make a heavy pair and are gone from sight. **The three families are what is left without its opposite.** So the opposite is needed for there to be a difference, and a perfect balance shows nothing.
 
-**Why B2074 was laid aside.** Its half-turn stands still along strands and at points, what lives there is free, *and so none of the nineteen numbers can come out* (B2086). **That was the only reason.** The road that took its place gives none of them either. *And the author says that this question is not about the nineteen.*
+**Why B2074 was laid aside.** Its half-turn stands still along strands and at points, what lives there is free, *and so none of the nineteen numbers can come out* (B2086). ~~**That was the only reason.** The road that took its place gives none of them either.~~ *(The web seat, row 2682: it was not the only one. With the sign one relation among the strengths stands before a scalar has a value, and here none does; matter has to be there twice; and at one of the two points of the divided space the turn tells three letters from two, against line 12. On the other side it stands on every history, the single tick too, and nobody has looked there.)* *And the author says that this question is not about the nineteen.*
 
 ## Written down before anybody begins
 
@@ -47,6 +47,10 @@ Main had told the author within the hour that the argument has never used the op
 | 7 | does what holds, hold by an opposite? | the physical seat |
 | 8 | does the wall look otherwise if a history and its opposite are one? | main |
 | 9 | **what else have the agy seats sent that main has filed and not used?** Of 351 rows of theirs 127 say registered, received, owed, not used or not made again | the builder, against main |
+
+## What comes before the opposite
+
+**The opposite is what is left when things do not fit** (the web seat, hostile, A202, row 2682). All our moves can be made of three mirrors, and a tick is all three, each once. *No two of them fit:* take two in turn, and after two rounds, or three, there stands not nothing but *both records turned into their opposites.* So nobody has put the opposite in, and nobody has missed it. **But it is made, and so it is not the first.** What comes before it is that three things do not fit two by two. *It is no new line; it is lines 6 and 8 seen from below.*
 
 ## The first answers, on the same day *(attacked by nobody yet)*
 

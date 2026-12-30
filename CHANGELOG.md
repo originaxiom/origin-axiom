@@ -1,5 +1,14 @@
 # Changelog
 
+## S314a THE RHYTHM, AND REVIEW 104 OPENED (B2137; P-944, P-992, P-993, P-994, P-998) (2026-12-30)
+
+- **docs/THE_RHYTHM.md, new** (P-998): ten questions, each with its marks beforehand.
+- **B2137, new:** four of them answered by main alone: what a spin does on a rhythm; what ends it; why small; what driving fields leave of the force.
+- **docs/THE_OPPOSITE.md:** the opposite is what is left when things do not fit (the web seat, row 2682); one sentence of main's struck.
+- **docs/READY_TO_LOOK.md:** a first sentence that meets the marks, to be attacked.
+- **Review 104 opened** at the 31st landing; held head and the hash of its list in docs/progress/REVIEWS.md.
+- Notes M208 (the web seat), M100 (sm2), M216 (agy-002), M184 (the SM seat), M235 (the builder).
+
 ## S313z GRAVITY WRITES IN OUR TWO MOVES; AND WHAT MAIN HAS FILED (B2136, B2123, B23, B2134; P-945, P-973, P-977, P-986, P-994, P-995, P-997) (2026-12-30)
 
 - **B2136, new** (the web seat, row 2676; made again by main): near a beginning gravity's turns are our two moves, and the rule for the next letter comes with them. Four sober sentences against it tried one by one, and fallen; a scalar ends it. B23's missing dictionary; a note in B2123.

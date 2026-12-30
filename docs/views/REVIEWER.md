@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1833** |
-| words of findings prose | **1,835,697** |
+| research arcs with findings | **1834** |
+| words of findings prose | **1,837,070** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1833** (100.0 %) |
+| arcs carrying an authored verdict | **1834** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1363 |
+| PROVED | 1364 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2136`** (1603 words, 0 locks)  
-“NEAR A BEGINNING GRAVITY ITSELF WRITES HISTORIES IN OUR TWO MOVES, AND THE RULE FOR THE NEXT LETTER NEED NOT BE CHOSEN THERE; AND WHAT OF MATTER LIVES THERE HAS NOT BEEN ASKED (P-973, P-995; data-free; the web seat had it, made again by main by hand and with a program of its own; nearly every piece known since 1970): by Einstein's law the three directions of a closed space of the round kind change at rates r(r + s), s(r + s) and minus r s over their sum, one against two at every moment, and at every turn, read forward, one of the two amounts takes in the other, which is our add, with the exchange as a change of names; solved by number from the law alone three starts keep to the rule for 6, 5 and 4 turns to five places; with the spread that the motion keeps even each amount grows with the chance of its own share, which B2123 had to choose; four things that had been said against it do not hold, each tried: our closed histories stand there as rhythms that come back, light and dust do not stop the turns, a flat space with three force fields turns by the same rule, and that matter is lost had been said without looking; what stands against it is that a scalar without weight ends the turns, that no hand, no whole family and no three has been shown there, that space is turned over once for each add and not for each exchange, and that nobody has seen Einstein's law at so short times; laid beside nothing, and 0 of 19.”  
-`B2136_near_a_beginning_gravity_itself_writes_histories_in_our_two_moves_and_the_rule_for_the_next_letter_need_not_be_chosen_there_and_what_of_matter_lives_there_has_not_been_asked/FINDINGS.md`
+**PROVED — `B2137`** (1373 words, 0 locks)  
+“ON A RHYTHM THAT COMES BACK A SPIN HEARS EVERY TURN AND THE TWO HANDS GO OPPOSITE WAYS; A PLAIN SCALAR ENDS THE RHYTHM AND A PART OF A FORCE DOES NOT (P-993, P-998; data-free; main alone, read by nobody of another kind yet): near a beginning by Einstein's law a plain spin goes on by an eighth of a full turn at each turn of space, the one hand the one way round and the other the other way, and since the table of the one is the mirror number of the other's as many of either hand come back as they were, so that there is no net hand by itself unless something is brought that is not its own mirror; with a plain scalar the turns end for any number of directions and any force, while the sizes of further directions and a force along them, which are scalars for us, do not end them, so that if histories go on without end what gives weight is no plain scalar; of six directions two shrink in 57 of 100 stretches and three in 26, so that there is no reason there why the further ones are small; three force fields along three directions leave at the most nine of the force of 24 and never the known twelve, and no parting by a field lasts; laid beside nothing, and 0 of 19.”  
+`B2137_on_a_rhythm_that_comes_back_a_spin_hears_every_turn_and_the_two_hands_go_opposite_ways_a_plain_scalar_ends_the_rhythm_and_a_part_of_a_force_does_not/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

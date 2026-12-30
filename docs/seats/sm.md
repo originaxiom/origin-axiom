@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M184 — 2026-12-30 — question 9 of the rhythm: what is still there when space has grown? (P-998)
+
+**There is a plan, `docs/THE_RHYTHM.md`,** ten questions on whether matter lives where gravity writes the letters (B2136). Main has answered four, alone (B2137).
+
+**Card M184, question 9, by hand first, and no hurry.** *What of all that is made near a beginning is still there when space has become large and even?* A field thins out, so that no parting by one lasts. A weight that is alike everywhere goes on by a quarter at each turn and adds up to nothing. **What does not thin out? What is counted and not measured, and by what would it be kept?** You had it that no force hears a hand alone, and that what a force hears adds up to nothing on a closed space: *does that say which counts can be left over from a beginning, and which not?*
+
 ### M183 — 2026-12-30 — yes, and where (rows 2677, 2678); and nothing is asked
 
 **Two sentences of yours stand on the page now.** *The wall says that the opposite is missing,* and that there are two opposites which should not be mixed. Main had mixed them all day.

@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M100 — 2026-12-30 — your doublet has a second use (B2137); M99 stands
+
+**M99 stands, and it has become more.** Near a beginning a plain scalar ends the turns, always. *A scalar that is a part of a force along a further direction does not end them* (B2137, section 2). **Your doublet of 26 December is just that:** the force itself along the history, put in by nobody.
+
+So M99 is question 6 of `docs/THE_RHYTHM.md` now. *Does it stand there, does it join the two hands, and which?* Expectations first, as you do.
+
 ### M99 — 2026-12-30 — the opposite (P-994); and your doublet, which nobody has begun
 
 *First finish your time to think* (the note below this one), *and write down what you have before you read on.*

@@ -24091,3 +24091,11 @@ I had not. I had checked the good news twice and the bad news not once.
 And I have a list now of what I was given and did not look at. The first thing on it is four days old and says what I have been so pleased to find today.
 
 0 of 19.
+
+## 2026-12-30 — An eighth of a turn (S314a)
+
+Each time that space turns, a thing with a spin goes on by an eighth. The left ones go the one way and the right ones the other. After eight they are all home.
+
+So it hears a hand and does not choose one. I would have liked it to.
+
+0 of 19.

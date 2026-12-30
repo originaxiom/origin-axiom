@@ -1,0 +1,5 @@
+3 directions | shrinking, by stretches: 1:1.000 | by time: 1:1.000 | {'goes': 12}
+4 directions | shrinking, by stretches: 1:0.630 2:0.370 | by time: 1:0.648 2:0.352 | {'goes': 12}
+5 directions | shrinking, by stretches: 1:0.336 2:0.590 3:0.075 | by time: 1:0.337 2:0.591 3:0.072 | {'goes': 12}
+6 directions | shrinking, by stretches: 1:0.162 2:0.566 3:0.261 4:0.011 | by time: 1:0.154 2:0.575 3:0.260 4:0.011 | {'goes': 12}
+7 directions | shrinking, by stretches: 1:0.066 2:0.421 3:0.429 4:0.083 5:0.002 | by time: 1:0.060 2:0.421 3:0.435 4:0.082 5:0.002 | {'goes': 12}

@@ -1,0 +1,40 @@
+{
+ "id": "B2137",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2136"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "Einstein's law near a beginning (B2136)",
+  "object": "a field with a spin, alike everywhere, on a closed space of the round kind; n directions of space with a force and with a plain scalar; three force fields along three directions",
+  "reach": "class",
+  "hypotheses": "fields that are alike everywhere; the walls as books have them; what stands beside the spin is its own mirror"
+ },
+ "claim_one_line": "ON A RHYTHM THAT COMES BACK A SPIN HEARS EVERY TURN AND THE TWO HANDS GO OPPOSITE WAYS; A PLAIN SCALAR ENDS THE RHYTHM AND A PART OF A FORCE DOES NOT (P-993, P-998; data-free; main alone, read by nobody of another kind yet): near a beginning by Einstein's law a plain spin goes on by an eighth of a full turn at each turn of space, the one hand the one way round and the other the other way, and since the table of the one is the mirror number of the other's as many of either hand come back as they were, so that there is no net hand by itself unless something is brought that is not its own mirror; with a plain scalar the turns end for any number of directions and any force, while the sizes of further directions and a force along them, which are scalars for us, do not end them, so that if histories go on without end what gives weight is no plain scalar; of six directions two shrink in 57 of 100 stretches and three in 26, so that there is no reason there why the further ones are small; three force fields along three directions leave at the most nine of the force of 24 and never the known twelve, and no parting by a field lasts; laid beside nothing, and 0 of 19.",
+ "weave_or_thread": "weave (no history picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that a plain scalar ends the turns",
+   "scope": "any number of directions of space, any force without a coupling to the scalar",
+   "by": "the way in which all directions grow alike",
+   "for": "this object"
+  },
+  {
+   "label": "OTHER",
+   "of": "that what gives weight is no plain scalar",
+   "scope": "if histories go on without end near a beginning",
+   "by": "section 2",
+   "why": "it hangs on the if, and nobody has attacked it"
+  }
+ ]
+}
