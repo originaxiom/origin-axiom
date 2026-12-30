@@ -1,0 +1,11 @@
+CS over s1 s2 s3 = -(a**6*n1**3 - a**4*b**2*n1**2*n2 - a**4*c**2*n1**2*n3 - a**2*b**4*n1*n2**2 + 4*a**2*b**2*c**2*n1*n2*n3 - a**2*c**4*n1*n3**2 + b**6*n2**3 - b**4*c**2*n2**2*n3 - b**2*c**4*n2*n3**2 + c**6*n3**3)/(a**2*b**2*c**2)
+closed room of the round kind: -(a**6 - a**4*b**2 - a**4*c**2 - a**2*b**4 + 4*a**2*b**2*c**2 - a**2*c**4 + b**6 - b**4*c**2 - b**2*c**4 + c**6)/(a**2*b**2*c**2)
+E1 a=b=1, c=d: -d**4 + 2*d**2 - 2   round: -1
+scale: S(ta,tb,tc)-S = 0
+E2 exchange a,b: 0  b,c: 0
+all n turned round: S(-n)+S(n) = 0
+E3 S - S(round) in squares x,y,z: -(x**3 - x**2*y - x**2*z - x*y**2 + 3*x*y*z - x*z**2 + y**3 - y**2*z - y*z**2 + z**3)/(x*y*z)
+E4 one the other way (1,1,-1): -(a**6 - a**4*b**2 + a**4*c**2 - a**2*b**4 - 4*a**2*b**2*c**2 - a**2*c**4 + b**6 + b**4*c**2 - b**2*c**4 - c**6)/(a**2*b**2*c**2)
+   one alone (1,0,0): -a**4/(b**2*c**2)   (0,0,-1): c**4/(a**2*b**2)
+   two (1,1,0): -(a - b)**2*(a + b)**2*(a**2 + b**2)/(a**2*b**2*c**2)   (1,-1,0): -(a - b)*(a + b)*(a**2 + b**2)**2/(a**2*b**2*c**2)
+E5 flat: 0
