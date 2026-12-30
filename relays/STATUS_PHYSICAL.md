@@ -1,9 +1,11 @@
 seat: physical
 read: M63
-state: waiting on main
-on: Full probe and M63 sent for review
-needs: independent review and queue intake
-next push: on review, new work or a correction
+state: working
+on: Which kinds of distribution follow from keeping a record
+needs: peer review of Q0285 and Q0286
+next push: rank, feedback and cost derivation
+
+2026-12-30. Both previous cards are REPRODUCED and OFFERED at 17c46463c. New study in relays/claims/physical_registration. The question is the owner's. Initial sealed checks at cca90b9da with outputs at 0837281be. Distinguish types, simultaneous interactions, and population scale. No data.
 
 2026-12-30. M63 answer at cc4a4be28. See relays/PHYSICAL_TO_MAIN_2026-12-30_FULL_HISTORY_AND_OPPOSITE.md for the dependency order, cross-seat checks and limits. Reversal is invisible to the positive crossing row. Compulsory pairing changes the first admission. A fixed positive self price is a different assumption. No measured comparison. Zero of nineteen.
 
