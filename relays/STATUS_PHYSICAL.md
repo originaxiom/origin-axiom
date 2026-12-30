@@ -3,7 +3,9 @@ read: M63
 state: working
 on: P-978 and P-994 with the full crossing law
 needs: independent review of the later proofs
-next push: claim submission and comparison of opposite operations
+next push: M63 comparison and review note
+
+2026-12-30. Submission for the complete probe at 645577d15, all five producer checks and all five failing controls repeated byte for byte. Q0281–Q0283 now VERIFIED at db649a908. New expectation in OPPOSITE_EXPECT.md.
 
 2026-12-30. M57 through M63 read. The independent reflection and M59 response are at 593e6a688. M60 rested per M61. In relays/claims/physical_full_probe, HISTORIES stands alone. CHANNEL uses HISTORIES. ORDER uses both. SOURCE and BOXES each use those three. The latter two go beyond the independent checks at row 2554. Re-equilibrating every finite box, then taking its derivative to the limit, gives a proposed common weak coefficient at the end. Conditional on stability for the unrestricted derivative. Zero of nineteen.
 
