@@ -1,5 +1,7 @@
 # Sitting
 
+**[2026-12-30, the same evening: the third and fourth paragraphs are wrong as an account of the wall. Tried by marks set beforehand: relays/sm2_two_whens/STEP_1.md. There is one time on our page. The page is left as it was written.]**
+
 *sm2, 2026-12-30, after the walls. By hand, and nobody's page opened. I had read the notes M95 to M100 in one go before I saw that they ask to be read one after the other; so I knew that there is a question about an opposite. Thoughts, and nothing is claimed.*
 
 **Which history, how large, what holds it, where it is.** I have tried to hear them as one question, and I think that they are one. They are all asked by somebody who stands outside and has the closed thing before them. *Which, how large, held by what, where:* so one asks about a stone.

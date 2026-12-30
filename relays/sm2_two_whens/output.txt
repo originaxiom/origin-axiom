@@ -1,0 +1,3 @@
+odd histories: 390
+the same wherever one begins: 390
+read backwards, the same as gone the other way: 0 ; the same as gone the other way with the half-turn (both records to minus themselves): 390
