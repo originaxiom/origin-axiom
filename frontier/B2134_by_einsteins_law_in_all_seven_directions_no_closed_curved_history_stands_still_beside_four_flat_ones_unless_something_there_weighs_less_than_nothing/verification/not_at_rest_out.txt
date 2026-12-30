@@ -1,0 +1,14 @@
+ours at rest
+  a ray along the history gathers: -2*Derivative(L(t), (t, 2))/L(t) + 2*Derivative(L(t), t)**2/L(t)**2 - 2/L(t)**2
+  a ray along ours gathers:        -3*Derivative(L(t), (t, 2))/L(t)
+  along the history = -2 [ (ln L)'' + 1/L^2 ]: True
+ours of size a(t)
+  a ray along the history gathers: -3*Derivative(a(t), (t, 2))/a(t) - 2*Derivative(L(t), (t, 2))/L(t) + 3*Derivative(L(t), t)*Derivative(a(t), t)/(L(t)*a(t)) + 2*Derivative(L(t), t)**2/L(t)**2 - 2/L(t)**2
+  a ray along ours gathers:        -2*Derivative(a(t), (t, 2))/a(t) + 2*Derivative(a(t), t)**2/a(t)**2 - 3*Derivative(L(t), (t, 2))/L(t) + 3*Derivative(L(t), t)*Derivative(a(t), t)/(L(t)*a(t))
+round instead (control): -2*Derivative(L(t), (t, 2))/L(t) + 2*Derivative(L(t), t)**2/L(t)**2 + 2/L(t)**2
+speed at the start 0.000: falls in after 1.57 (size 0.000996, speed -1.000)
+speed at the start 0.500: falls in after 2.42 (size 0.000999, speed -1.000)
+speed at the start 0.900: falls in after 6.17 (size 0.000981, speed -1.000)
+speed at the start 0.999: still there after 60.00 (size 9, speed -0.915)
+speed at the start 1.000: still there after 60.00 (size 61, speed 1.000)
+speed at the start 1.001: still there after 60.00 (size 170, speed 7.689)

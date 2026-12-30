@@ -1,0 +1,343 @@
+{
+ "list": "what is measured, by name, source, edition, size and scheme (M229, tool 2; docs/look/WHAT_IS_MEASURED.md)",
+ "holds_no_value": "no value, no error, not even roughly: the file of values is made on the day of a look, and not before",
+ "edition_rule": "the edition is fixed on the form at the seal, by name and date; a newer one that comes out after the seal is not used for that look",
+ "not_measured": "nothing at the size of a history is measured; a weight or a strength there is carried from one of these by a stated rule, and the form names the rule",
+ "entries": [
+  {
+   "key": "m_u",
+   "words": "the lightest u-kind's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at 2 GeV",
+   "scheme": "yes: MS-bar; the number moves with the scheme and with the size",
+   "note": "from lattice and sum rules; only ratios are clean"
+  },
+  {
+   "key": "m_d",
+   "words": "the lightest d-kind's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at 2 GeV",
+   "scheme": "yes: MS-bar; the number moves with the scheme and with the size",
+   "note": "from lattice and sum rules; only ratios are clean"
+  },
+  {
+   "key": "m_s",
+   "words": "the middle d-kind's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at 2 GeV",
+   "scheme": "yes: MS-bar; the number moves with the scheme and with the size"
+  },
+  {
+   "key": "m_c",
+   "words": "the middle u-kind's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at its own size, m_c(m_c)",
+   "scheme": "yes: MS-bar; the number moves with the scheme and with the size"
+  },
+  {
+   "key": "m_b",
+   "words": "the heaviest d-kind's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at its own size, m_b(m_b)",
+   "scheme": "yes: MS-bar; the number moves with the scheme and with the size"
+  },
+  {
+   "key": "m_t",
+   "words": "the heaviest u-kind's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "the direct measurement is the event generators' mass, near the pole",
+   "scheme": "yes: which mass the direct measurement is, is not settled; the MS-bar value is got from the cross-section, with another error"
+  },
+  {
+   "key": "m_u/m_d",
+   "words": "the two light weights' ratio",
+   "kind": "mass ratio",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "independent of the size to first order",
+   "scheme": "no, at the order that matters"
+  },
+  {
+   "key": "m_s/m_d",
+   "words": "the middle over the lightest d-kind",
+   "kind": "mass ratio",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "independent of the size to first order",
+   "scheme": "no, at the order that matters"
+  },
+  {
+   "key": "m_e",
+   "words": "the lightest e-kind's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "the pole",
+   "scheme": "no"
+  },
+  {
+   "key": "m_mu",
+   "words": "the middle e-kind's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "the pole",
+   "scheme": "no"
+  },
+  {
+   "key": "m_tau",
+   "words": "the heaviest e-kind's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "the pole",
+   "scheme": "no"
+  },
+  {
+   "key": "V_ud",
+   "words": "the share of the lightest u-kind in the lightest d-kind, as a modulus",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "measured at low energy; it runs only at the history's size",
+   "scheme": "no"
+  },
+  {
+   "key": "V_us",
+   "words": "the share of the lightest u-kind in the middle d-kind, as a modulus",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "measured at low energy; it runs only at the history's size",
+   "scheme": "no"
+  },
+  {
+   "key": "V_ub",
+   "words": "the share of the lightest u-kind in the heaviest d-kind, as a modulus",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "measured at low energy; it runs only at the history's size",
+   "scheme": "no"
+  },
+  {
+   "key": "V_cd",
+   "words": "the share of the middle u-kind in the lightest d-kind, as a modulus",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "measured at low energy; it runs only at the history's size",
+   "scheme": "no"
+  },
+  {
+   "key": "V_cs",
+   "words": "the share of the middle u-kind in the middle d-kind, as a modulus",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "measured at low energy; it runs only at the history's size",
+   "scheme": "no"
+  },
+  {
+   "key": "V_cb",
+   "words": "the share of the middle u-kind in the heaviest d-kind, as a modulus",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "measured at low energy; it runs only at the history's size",
+   "scheme": "no"
+  },
+  {
+   "key": "V_td",
+   "words": "the share of the heaviest u-kind in the lightest d-kind, as a modulus",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "measured at low energy; it runs only at the history's size",
+   "scheme": "no"
+  },
+  {
+   "key": "V_ts",
+   "words": "the share of the heaviest u-kind in the middle d-kind, as a modulus",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "measured at low energy; it runs only at the history's size",
+   "scheme": "no"
+  },
+  {
+   "key": "V_tb",
+   "words": "the share of the heaviest u-kind in the heaviest d-kind, as a modulus",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "measured at low energy; it runs only at the history's size",
+   "scheme": "no"
+  },
+  {
+   "key": "J_q",
+   "words": "the quarks' invariant measure of what tells matter from its opposite (Jarlskog's)",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "low energy",
+   "scheme": "no"
+  },
+  {
+   "key": "delta_q",
+   "words": "the quarks' phase in the standard parametrisation",
+   "kind": "quark mixing",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "low energy",
+   "scheme": "no, but it depends on the parametrisation; J_q does not"
+  },
+  {
+   "key": "alpha_s",
+   "words": "the strong force's strength",
+   "kind": "strength",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at M_Z",
+   "scheme": "yes: MS-bar; the number moves with the scheme and with the size"
+  },
+  {
+   "key": "alpha_em_0",
+   "words": "the electric strength at no energy",
+   "kind": "strength",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at zero momentum",
+   "scheme": "no"
+  },
+  {
+   "key": "alpha_em_MZ",
+   "words": "the electric strength at M_Z",
+   "kind": "strength",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at M_Z",
+   "scheme": "yes: MS-bar; the number moves with the scheme and with the size; and on the hadrons' share in the running"
+  },
+  {
+   "key": "sin2_theta_W",
+   "words": "the weak mixing of the two lighter forces",
+   "kind": "strength",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at M_Z",
+   "scheme": "yes: MS-bar; the number moves with the scheme and with the size; the on-shell definition is another number"
+  },
+  {
+   "key": "G_F",
+   "words": "Fermi's constant, from the muon's decay",
+   "kind": "strength",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at no energy",
+   "scheme": "no"
+  },
+  {
+   "key": "M_Z",
+   "words": "the neutral heavy force's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "the pole",
+   "scheme": "a convention: the running-width pole is quoted"
+  },
+  {
+   "key": "M_W",
+   "words": "the charged heavy force's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "the pole",
+   "scheme": "a convention, as for M_Z; the measurements do not all agree"
+  },
+  {
+   "key": "M_H",
+   "words": "the Higgs's weight",
+   "kind": "mass",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "the pole",
+   "scheme": "no, at the precision measured"
+  },
+  {
+   "key": "v",
+   "words": "the Higgs's value, from G_F",
+   "kind": "derived",
+   "source": "Particle Data Group, Review of Particle Physics",
+   "edition_on_record": "2024, and its 2025 update (both named on the record)",
+   "at_size": "at no energy",
+   "scheme": "no; it is G_F said otherwise, and not a separate measurement"
+  },
+  {
+   "key": "dm2_21",
+   "words": "the smaller difference of the neutral ones' squared weights",
+   "kind": "neutral mixing",
+   "source": "NuFIT, the global fit of neutrino oscillations",
+   "edition_on_record": "6.0 and 6.1 (both named on the record; B1066 read 6.1)",
+   "at_size": "low energy",
+   "scheme": "no"
+  },
+  {
+   "key": "dm2_3l",
+   "words": "the larger difference, with its sign",
+   "kind": "neutral mixing",
+   "source": "NuFIT, the global fit of neutrino oscillations",
+   "edition_on_record": "6.0 and 6.1 (both named on the record; B1066 read 6.1)",
+   "at_size": "low energy",
+   "scheme": "no; but the ordering is a choice that the fit gives two answers for"
+  },
+  {
+   "key": "theta_12_l",
+   "words": "the neutral ones' first angle",
+   "kind": "neutral mixing",
+   "source": "NuFIT, the global fit of neutrino oscillations",
+   "edition_on_record": "6.0 and 6.1 (both named on the record; B1066 read 6.1)",
+   "at_size": "low energy",
+   "scheme": "no"
+  },
+  {
+   "key": "theta_13_l",
+   "words": "the neutral ones' second angle",
+   "kind": "neutral mixing",
+   "source": "NuFIT, the global fit of neutrino oscillations",
+   "edition_on_record": "6.0 and 6.1 (both named on the record; B1066 read 6.1)",
+   "at_size": "low energy",
+   "scheme": "no"
+  },
+  {
+   "key": "theta_23_l",
+   "words": "the neutral ones' third angle",
+   "kind": "neutral mixing",
+   "source": "NuFIT, the global fit of neutrino oscillations",
+   "edition_on_record": "6.0 and 6.1 (both named on the record; B1066 read 6.1)",
+   "at_size": "low energy",
+   "scheme": "no; the octant is not settled"
+  },
+  {
+   "key": "delta_l",
+   "words": "the neutral ones' phase",
+   "kind": "neutral mixing",
+   "source": "NuFIT, the global fit of neutrino oscillations",
+   "edition_on_record": "6.0 and 6.1 (both named on the record; B1066 read 6.1)",
+   "at_size": "low energy",
+   "scheme": "no; poorly known, and it hangs on the ordering"
+  }
+ ]
+}

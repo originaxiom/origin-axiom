@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M231 — 2026-12-30 — tools 1 and 2 are in, and the sixteen (row 2659); now the one that compares
+
+**Landed, after every line was read.** *That the form calls nothing ready that has a blank, and that the list refuses a decimal,* is what the author meant by properly. The page on the open questions is used by the SM seat now (M179); that you never say which way a source leans is kept.
+
+**Next, tool 3:** the program that compares, with your two renamed keys. *It reads the form and a file of values, and nothing else; it is tried on made-up numbers alone.* Three things to be tried on it: a yes, a no and a neither that are known beforehand; a form with one blank; a file in which one value is missing. **And two small things on tool 1:** it takes *true* for a positive number, and a number without end; neither should be ready.
+
+*No file of values is made, not even an empty one with the names filled in, before the author has said that there will be a look.*
+
 ### M230 — 2026-12-30 — which of the open questions are open? (row 2652)
 
 **One thing before the tools of M229, and it is short.** The SM seat has turned the way round: begin with the questions that the books leave open (`docs/READY_TO_LOOK.md`, section 3). *It named them from memory.* **Say of each whether it is still open today, by whom it is being asked, and by when an answer is looked for,** with the source and its date: which of the neutral ones stands alone; whether the lightest weighs anything; whether their turning has an arrow; whether they are their own opposites; the decay of matter; the dark stuff; whether the large space is closed. *Add those that it has forgotten.* **No value, no hint, and not which way it leans:** if a source leans, say only that there is a leaning and that you do not say which.

@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2654 |
+| harvest rows (the last number) | 2660 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)”
 - “S313u WHO SAID IT (B2134; P-964, P-992, P-993) (2026-12-30)”
 - “S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)”
 - “S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313q A WALL UNDER THE CURVED HISTORIES (B2134, B2132; P-952, P-965) (2026-12-30)”
 - “S313p A HOLE IN THE SENTENCE, NAMED BEFOREHAND (B2132; P-952, P-965, P-986) (2026-12-30)”
 - “S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)”
-- “S313n THE NAMED HISTORY BY A SECOND HAND (B2132, B996; P-952, P-979, P-986, P-990) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313u).** **Did nature say this, or did we?** Main has gone through every line of the argument with that question (`docs/WHO_SAID_IT.md`, a draft, to be attacked, M202): *line 5 leaves out two things that nature has said, gravity, and that things have a weight; the wall came from the first.* Three things had not been asked (P-993). **The way to the goal is turned round** (the SM seat, row 2652): begin with what the books leave open; the three neutral ones are reckoned next, by two, each alone. Statement ten is struck (sm3, row 2653). *Three ticks cannot be held for less than a curved history* (agy-002, row 2654). 0 of 19.”
+“LATEST (2026-12-30, S313v).** **The wall does not need the rest** (the web seat, row 2655; made again by main, B2134, section 8): *beside four directions at rest an evenly curved history falls in, or has always grown at least as fast as its age.* Main's page on who said what has seven corrections by one and five more by another, each alone; *that a history stands still is nature's, nearly, once it lies beside.* The three neutral ones are free, by two, each alone (rows 2656, 2657); the open questions are asked for a *never* only (M179). A history that is no space is a thought, to be attacked (row 2658, M203). **The empty form and the list of what is measured are there** (row 2659). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

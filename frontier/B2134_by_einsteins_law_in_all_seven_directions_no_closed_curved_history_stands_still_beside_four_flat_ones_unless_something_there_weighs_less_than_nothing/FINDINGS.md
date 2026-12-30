@@ -2,6 +2,7 @@
 
 > **READ BY THREE, AND IT STANDS; AND READ THE OTHER WAY ROUND IT SAYS WHICH HISTORIES THERE ARE (2026-12-30, the same day).** *agy-002, hostile, blind (M206, row 2636):* it holds with the two special points as well, since a ray that runs sideways past a point sees it; what goes round is one power, pulls on the named history and on all six cases that it tried, and gives no valley. *The SM seat (M175, row 2637):* the two points do weigh a little below nothing by what goes round through them, by what gives mass alone; far too little, and by a number that is put in. *The web seat, hostile (M199, row 2638):* the wall stands, **and it leaves three histories of all without end: one tick, one tick with one add, three ticks** (section 6).
 > - **The flat one was let off here, and that is made good** (the web seat; P-964, by three hands): *three flat ticks pass this wall and do not stand still either,* since what goes round makes their three lengths run. **So the wall does not speak for the flat one.**
+> - **It does not need the rest** (the web seat, row 2655; made again by main, section 8): beside four at rest an evenly curved history falls in, or has always grown at least as fast as its age.
 > - **Most doors in section 3 do not give back an** *evenly* **curved history** (the web seat). If the points pay, the history is uneven behind it, and the number of B2132 is lost with one and two, *whether or not the price is paid.* If what goes round pays, nobody has reckoned how uneven it gets. They stay as they are only if gravity does not act on the history at all.
 
 **Verdict: PROVED,** given four premises that are named in section 1. *The SM seat had it first (M174, row 2633); main has made it again by a road of its own, and the theorem behind the wider form was looked up.* Data-free. **0 of 19.**
@@ -43,7 +44,7 @@ What goes round once can weigh less than nothing, and on the named history it do
 | a negative weight of the two special points, and one thing that pushes | 2 | 3, one of them fitted |
 | the history is a least surface in a larger even space, three directions more | 1 or 2 | the size; *and what goes round pulls it shut* |
 | the four are curved below nothing instead | none | *then as strongly as the history, or nearly so (sm3)* |
-| it does not stand still | none | *then no family stands (row 2598)* |
+| it does not stand still | none | *then no family stands (row 2598).* **And it does not help: section 8** |
 | **only the four have a law of lengths,** and those of the history are given | 1, for a half of line 7 | none |
 
 *The last is the seat's one try, and it thinks little of it:* it says that nothing moves the history, and not why; what acts and is not acted upon is what Einstein did away with; and flat three ticks stand still as well, so that nothing speaks for the curved one any more.
@@ -105,6 +106,22 @@ What goes round once can weigh less than nothing, and on the named history it do
 *(The same morning: sm3 has three ticks held by one field that carries a direction, its three values with the three signs of the records; one line, two numbers, no pair and no force more, and the points have to weigh less than nothing by about 4/3 of what the field costs. Row 2651. **Broken by agy-002 within the hour, row 2654:** the turn takes such a field over, and what holds is three fields apart, two lines and three numbers, as for a curved history.)*
 
 *By the law of lengths that everybody uses, with nothing that weighs less than nothing, and with nothing more than is on the list, the argument has no history on which all of its lines hold at once.* **That is said here for the first time, and it is the most that this page says.** It is no proof that none can be had for a price.
+
+## 8. The wall does not need the rest
+
+*The web seat, 2026-12-30 (A196, row 2655); the ray made again by main from the metric, and the edge run once more (`not_at_rest.py`).*
+
+Let an evenly curved history have a size L(t) that runs, beside our four at rest, by Einstein's law in all seven, with nothing that weighs less than nothing along a ray of light. A ray along the history sees - 2 times [(ln L)'' + 1/(L L)]. **So at all times (ln L)'' is at most - 1/(L L).** With the speed p = L' that is L p' at most p p - 1: *a speed below one falls from then on,* since the sum of dt/L has no end as long as L grows no faster than t, and the size comes to nothing; from rest within (pi/2) L.
+
+> **Such a history falls in, or it has always grown, and always will, at least as fast as its age.** *One that breathes in and out is shut out too, and one that is "nearly" still for long.*
+
+*Main adds:* a ray along **our** directions sees - 3 L''/L, so the speed can never rise either. The one that does not fall in goes slower and slower toward a steady speed, never below one.
+
+**And that road is shut from the other side.** If force and gravity fill the whole history, their strengths in our four are shared out over its size, and a size that grows as its age makes them run. *Nature has said, nearly, that they do not* (Uzan's review, arXiv:hep-ph/0205340, looked up by the web seat). So **that the size stands still is not our wish alone: it follows, once the history lies beside our directions.** Main had it as ours in `docs/WHO_SAID_IT.md`; that is taken back there.
+
+> **What stands on our side of the wall are four things:** that the history lies *beside* our directions; that it is closed and curved below nothing; that Einstein's law holds *in it* too; and that nothing else is there. *Whoever wants to get past has to give up one of these. To let only the word* still *go does not help.*
+
+**What this leaves open.** Our three directions are taken at rest. If they have a size a(t) of their own, the ray sees more terms (they are in the kept run). With the history at rest it then asks that 3 a''/a be at most - 2/(L L): *ours would have to be braked within a time like L.* **And nature has said that ours are not at rest: they grow** (the SM seat, row 2660). With both running the ray asks that (ln L)'' be at most - 1/(L L) + (3/2)(K H - a''/a), K = L'/L and H = a'/a. *So the growing of ours counts only against 1/L: as long as the history is small beside the time in which ours grow, it opens nothing.* A history as large as the large space is another matter, and nobody has reckoned it. And for a history that is curved unevenly *and* runs, nobody has anything.
 
 ## What is not asked here
 

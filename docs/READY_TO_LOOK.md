@@ -24,9 +24,9 @@ Nobody has looked so far. **0 of 19.**
 | | state | who |
 |---|---|---|
 | the rule for a yes, a no and neither, for any statement | one for T = R L, written on 2026-12-29, before the number (sm2) | sm2: the same for any statement (M96) |
-| the sheet | a draft with blanks (row 2634) | the builder: the empty form (M229) |
-| the list of what is measured: *names, sources and editions, and no value* | not begun | the builder |
-| the program that compares | not begun | the builder; *tried on made-up numbers alone* |
+| the sheet | **the empty form is there** (row 2659): `docs/look/THE_EMPTY_FORM.md`, and `scripts/look/form.py`, which calls no form ready that has a blank | done |
+| the list of what is measured: *names, sources and editions, and no value* | **there** (row 2659): `docs/look/WHAT_IS_MEASURED.md`, thirty-seven entries, and the form refuses any other | done |
+| the program that compares | next | the builder (M231); *tried on made-up numbers alone* |
 | one rehearsal, from the empty form to the answer, with a made-up statement and made-up numbers | not begun | the builder, and one seat that has not seen how it was made |
 | the ways out after a no | thirty-three written down (row 2635) | done |
 | how often others pass by luck | done for T = R L (row 2620) | again for each new statement |
@@ -51,13 +51,16 @@ Nobody has looked so far. **0 of 19.**
 
 | the open question *(names only; the builder says of each whether it is still open, M230)* | what our lines say, on three ticks | could that be a no? |
 |---|---|---|
-| **which of the neutral ones stands alone, the lightest or the heaviest?** | **not reckoned** | yes, *and without a number* |
-| does the lightest neutral one weigh anything? | not reckoned | yes |
-| has their turning an arrow? | not reckoned | yes |
+| ~~which of the neutral ones stands alone, the lightest or the heaviest?~~ | **the law leaves it free** (rows 2656, 2657) | |
+| ~~does the lightest neutral one weigh anything?~~ | **free** | |
+| ~~has their turning an arrow?~~ | **free,** *or a never whose answer everybody knows* | |
+| are they their own opposites? | yes, in every reading in which they weigh anything (sm3) | yes; *but the plain theory with the same neutral ones says it too* |
 | what is the dark stuff? | nothing light (line 5); and one heavy thing that can never decay | yes, if a light one is found |
 | does matter decay? | not by one heavy wave | yes, if it is seen so |
 
-*The first three come next: the SM seat and sm3, each alone (M178, M116).* **The heavy thing that never decays is new here** (the SM seat, exact): on three ticks a shift by half of each length takes the history to itself, with its turn and its sign, and every light wave is even under it; so the lightest odd one has nothing to turn into. *It says itself that this does not reach the goal:* there is nothing to lay beside it but that nothing has been found.
+**The neutral ones are gone, by two, each alone** (the SM seat, M178, row 2656; sm3, M116, row 2657): *what feels no force has a weight of its own that nothing ties,* on any history and on none, so that whoever wants an answer has to put it in. *What is left of it is a rule* (the SM seat): **ask the open questions only for a never.** On three ticks all that can be said comes from signs, and signs say never and nothing finer (sm3). *The builder has looked up which questions are open today, sixteen of them, with who asks and by when, without a value and without saying which way any source leans* (row 2659). **They are gone through once more for a never, by hand (the SM seat, M179); then this half rests, and what main has is written down on a page that can be read in five minutes.**
+
+**The heavy thing that never decays is new here** (the SM seat, exact): on three ticks a shift by half of each length takes the history to itself, with its turn and its sign, and every light wave is even under it; so the lightest odd one has nothing to turn into. *It says itself that this does not reach the goal:* there is nothing to lay beside it but that nothing has been found.
 
 **Where one could come from**
 - **A history that can last.** *Here stood that sm3 has three ticks held for one line and two numbers.* **It has been broken on the same day** (agy-002, M209, row 2654): a field that carries line 10's direction is turned over by the turn, and nothing of it is left to hold; what does hold is three fields that have nothing to do with each other, for **two lines and three numbers, the same price as a curved history;** and the valley has a low rim. *So whoever wants a history at rest pays that, whichever it is.* The three histories and their prices: B2134.
@@ -67,7 +70,7 @@ Nobody has looked so far. **0 of 19.**
 
 ## 4. The list, line by line: who said it?
 
-*Stand still* was a word in line 7. Nobody had been told it by anything; we had put it in. **So each line of docs/THE_ARGUMENT.md is asked one thing: did nature say this, or did we?** **The first pass is there: `docs/WHO_SAID_IT.md`** (main's; read by nobody yet; the web seat is asked, hostile, M202). *What it saw first:* line 5 says that nothing else is there, and leaves out two things that nature has said, gravity, and that things have a weight. The wall came from the first of them. *And three things that have not been asked* (P-993).
+*Stand still* was a word in line 7. Nobody had been told it by anything; we had put it in. **So each line of docs/THE_ARGUMENT.md is asked one thing: did nature say this, or did we?** **The first pass is there: `docs/WHO_SAID_IT.md`** (main's; read hostilely by the web seat on the same day, seven corrections, row 2655). *What it saw first:* line 5 says that nothing else is there, and leaves out two things that nature has said, gravity, and that things have a weight. **What the reader saw:** *nature stands behind the stillness of a history, once it lies beside our directions* (two, each alone); and the wall does not need the rest (B2134, section 8). *So past the wall there are four ways and no more: it does not lie beside; it is not curved so; Einstein's law does not hold in it; something else is there.* The third is what a history is that is no space (agy-002, row 2658; the web seat is asked, M203). **And the SM seat has the other half of the way (row 2660):** beside the open questions there are things that are known and that nobody has ever asked us about; they stand on that page, without a number.
 
 ## 5. How this page is kept
 

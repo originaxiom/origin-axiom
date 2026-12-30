@@ -1,5 +1,14 @@
 # Changelog
 
+## S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)
+
+- **B2134, section 8, new:** an evenly curved history whose size runs, beside four at rest, falls in or has always grown at least as fast as its age (the web seat, row 2655; made again by main, `not_at_rest.py`). Four things stand on our side of the wall.
+- **docs/WHO_SAID_IT.md:** read by two, each alone (rows 2655, 2660); what was wrong is struck.
+- **docs/READY_TO_LOOK.md:** the neutral ones are free, by two (rows 2656, 2657); open questions are asked for a never only.
+- **The builder's tools 1 and 2** (row 2659): docs/look/THE_EMPTY_FORM.md, docs/look/WHAT_IS_MEASURED.md, scripts/look/, two tests. *No value is in them.*
+- agy-002: a history that is no space (row 2658), to be attacked.
+- Notes M179 (the SM seat), M117 (sm3), M203 (the web seat), M231 (the builder), M211 (agy-002).
+
 ## S313u WHO SAID IT (B2134; P-964, P-992, P-993) (2026-12-30)
 
 - **docs/WHO_SAID_IT.md, new:** every line of the argument, word by word: nature, the books, or we. Main's draft.

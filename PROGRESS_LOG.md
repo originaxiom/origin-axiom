@@ -24043,3 +24043,13 @@ Most of them said, you did. That is no shame. But one line said that nothing els
 And somebody turned the search round. We had gone through our own sentences and asked which of them nature could answer. Now we go through what nature has not told anybody yet, and ask whether we have something to say.
 
 0 of 19.
+
+## 2026-12-30 — Seven corrections (S313v)
+
+I had written a page that asks of every line who said it, and had put my own words in the wrong drawer. The one word that the page was written for, still, was not ours. Nature had said it, nearly, and we had not listened.
+
+And the wall got higher when somebody leaned on it. It does not ask whether a curved history is at rest. It says: fall in, or run for ever.
+
+Two forms are filled with nothing now, and that is what they are for.
+
+0 of 19.
