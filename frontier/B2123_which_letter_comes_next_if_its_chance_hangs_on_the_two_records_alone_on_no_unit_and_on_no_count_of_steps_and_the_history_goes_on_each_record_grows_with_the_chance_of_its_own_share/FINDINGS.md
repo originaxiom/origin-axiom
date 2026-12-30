@@ -6,6 +6,8 @@
 
 ![Having done the same for so many steps, how likely is it to go on for as many again? By a coin the chance falls to nothing, by the share it stays at a half, by a rule with s equal to two it rises to certainty](figures/once-more-as-long.svg)
 
+> **The rule need not be chosen where gravity writes the letters** (the web seat, row 2676; made again by main; B2136). *Near a beginning, by Einstein's law, two amounts take each other in by turns, and with the spread that the motion keeps even each grows with the chance of its own share: word for word the rule of this page.* An even spread is put in there in the place of the rule.
+
 ## The question
 
 Everybody who has been asked for a history stood outside and held finished ones in the hand (P-972). Whoever is inside has two records, and no list of all histories. What can be said from there of the next step?

@@ -7,7 +7,7 @@ that still needs a path is in no package, or if the order of work ignores a depe
 ## 1. The state, in numbers
 
 - **136 nodes of the map still need a path:** inputs, open questions, lanes' results not verified on main, and duties. **All 136 are in a package.**
-  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 12 debts (C0) and the map's own eleven groupings.
+  The map's other nodes are proved, refuted or facts about the record; or they are the 19 conditional results (§ 6), the 13 debts (C0) and the map's own eleven groupings.
 - **43 packages** in 8 waves: not started 23, started 19, done 1.
 - **4 packages have no owner:** WP-1.8, WP-1.9, WP-3.5, WP-4.5.
 - **Main's spine presently holds 39 inputs as the record lists them** (§ 3). Counted by kind they are 47 items, since one input can hold more than one choice: 9 axioms, 9 bits, 16 discrete choices, 5 real numbers, 1 ansatz, 7 identifications. The lanes' model adds 7 supplied inputs of its own, not typed here.
@@ -306,7 +306,7 @@ Each group rests on itself: no member becomes unconditional before the others.
 - **The first step:** P-355 first (the lepton–down identity's lines), with the agy lane's Theorem D verified on main.
 - **Closed when:** the class is empty.
 - **Register:** P-355 (DECLINED), P-747 (DONE).
-- **Debts (2):** P-865, P-876.
+- **Debts (3):** P-865, P-876, P-997.
 - **The audit's findings (5):** V1, V2, V3, V4, V5.
 
 **WP-0.3 — Checks that cannot fail, instruments and seal claims** (DERIVE; STARTED; owner: main)
@@ -839,7 +839,7 @@ feeds every row.
 | package | debts |
 |---|---|
 | WP-0.1 False or stale statements in foundation and front documents | 2: P-320, P-589 |
-| WP-0.2 Debts that bear on current work | 2: P-865, P-876 |
+| WP-0.2 Debts that bear on current work | 3: P-865, P-876, P-997 |
 | WP-0.3 Checks that cannot fail, instruments and seal claims | 1: P-653 |
 | WP-0.4 Unverified premises and seat results under banked results | 4: P-135, P-156, P-334, P-571 |
 | WP-0.7 Enforcement that enforces | 2: P-757, P-881 |

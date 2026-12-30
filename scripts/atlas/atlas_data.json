@@ -20826,7 +20826,7 @@
    ],
    "refs": [],
    "obstacle": "numerology",
-   "obstacle_conf": 14,
+   "obstacle_conf": 15,
    "status": "dead",
    "domain": "physics"
   },
@@ -20998,6 +20998,23 @@
    "obstacle_conf": 2,
    "status": "dead",
    "domain": "dynamics"
+  },
+  "B2136": {
+   "slug": "near a beginning gravity itself writes histories in our two moves and the rule for the next letter need not be chosen there and what of matter lives there has not been asked",
+   "motifs": [
+    "golden",
+    "lorentzian"
+   ],
+   "refs": [
+    "B23",
+    "B4",
+    "B716",
+    "B788"
+   ],
+   "obstacle": "numerology",
+   "obstacle_conf": 3,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B213": {
    "slug": "higgs side periods",

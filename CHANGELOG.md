@@ -1,5 +1,12 @@
 # Changelog
 
+## S313z GRAVITY WRITES IN OUR TWO MOVES; AND WHAT MAIN HAS FILED (B2136, B2123, B23, B2134; P-945, P-973, P-977, P-986, P-994, P-995, P-997) (2026-12-30)
+
+- **B2136, new** (the web seat, row 2676; made again by main): near a beginning gravity's turns are our two moves, and the rule for the next letter comes with them. Four sober sentences against it tried one by one, and fallen; a scalar ends it. B23's missing dictionary; a note in B2123.
+- **The opposite, first answers** (rows 2677 to 2680): two opposites; the wall says that the one of a weight is missing; hand and order together part the two arrows.
+- **P-997, new:** what main has filed and not used (the builder, row 2681); agy-002's page of 26 December stands first in P-995.
+- Notes M215 (agy-002), M183 (the SM seat), M121 (sm3), M207 (the web seat), M234 (the builder), M93 (agy), M168 (agy-exp).
+
 ## S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)
 
 - **docs/THE_OPPOSITE.md, new (P-994):** the author's question; nine things that the seats had on it; nine sides from which it is asked; what it would be worth, written down before.

@@ -1,0 +1,17 @@
+A, B. closed histories as rhythms: the adds between exchanges | turns until the rates come back | odd number of turns = space turned over | what the three directions have done
+   [1] exchanges 1 (odd) | turns 1 | turned over: True | directions go (1, 2, 0)
+   [2] exchanges 1 (odd) | turns 2 | turned over: False | directions go (1, 0, 2)
+   [3] exchanges 1 (odd) | turns 3 | turned over: True | directions go (1, 2, 0)
+   [1, 1, 1] exchanges 3 (odd) | turns 1 | turned over: True | directions go (1, 2, 0)
+   [2, 1, 1] exchanges 3 (odd) | turns 4 | turned over: False | directions go (2, 1, 0)
+   [1, 1, 2] exchanges 3 (odd) | turns 4 | turned over: False | directions go (0, 2, 1)
+   [2, 2, 1, 1, 1] exchanges 5 (odd) | turns 7 | turned over: True | directions go (0, 1, 2)
+   [1, 2] exchanges 2 (even) | turns 3 | turned over: True | directions go (2, 1, 0)
+C. what makes it turn
+   curved, empty                        | 2.7183 1.7183 1.3922 2.5496 1.5496 1.8193 1.2205 | keeps to our rule: True | turns 6
+   FLAT, three force fields             | 1.3812 2.6234 1.6234 1.6041 1.6553 | keeps to our rule: True | turns 4
+   flat, empty (control)                | 3.7183 | keeps to our rule: True | turns 0
+D. what stops it
+   curved, with light                   | 2.7186 1.7186 1.3917 2.5531 1.5531 1.8080 1.2376 | keeps to our rule: True | turns 6
+   curved, with dust                    | 2.7183 1.7183 1.3922 2.5497 1.5497 1.8193 1.2205 | keeps to our rule: True | turns 6
+   curved, a scalar, 0.05 (control)     | 7.3424 8.0435 10.7247 all three the same way: ended | keeps to our rule: False | turns 2

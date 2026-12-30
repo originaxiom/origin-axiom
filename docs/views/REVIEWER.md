@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1832** |
-| words of findings prose | **1,833,870** |
+| research arcs with findings | **1833** |
+| words of findings prose | **1,835,697** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1832** (100.0 %) |
+| arcs carrying an authored verdict | **1833** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1362 |
+| PROVED | 1363 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2135`** (1108 words, 0 locks)  
-“ON THREE TICKS ONE HEAVY THING AT LEAST NEVER DECAYS IF THE TWO POINTS ARE ALIKE, TWO IF NOTHING THERE TELLS A DIRECTION, AND ELSE NONE IS SHOWN (P-992; data-free; the SM seat had it first, sm3 attacked it, the SM seat narrowed it): the shifts by half a length along the steps take the history, its turn and the signs on its records to themselves, and every light wave is even under them; three of them, by half of two lengths at a time, keep each of the two special points, and do there what a half-turn does, so that they are kept by a term at a point just if it tells no direction and no letter from another; the shift by half of all three changes the points over and is kept if they are alike; so there are at least one, two or three things that have nothing to turn into, if the points are alike, if they tell nothing, or both; that no letter is told apart there is line 12 of the argument, and that no direction is stands on no list; which fields the lightest belong to, and whether they carry a charge, is not reckoned, so it is not said that they are dark; three ticks have to be held at a price (B2134); laid beside nothing, and 0 of 19.”  
-`B2135_on_three_ticks_one_heavy_thing_at_least_never_decays_if_the_two_points_are_alike_two_if_nothing_there_tells_a_direction_and_else_none_is_shown/FINDINGS.md`
+**PROVED — `B2136`** (1603 words, 0 locks)  
+“NEAR A BEGINNING GRAVITY ITSELF WRITES HISTORIES IN OUR TWO MOVES, AND THE RULE FOR THE NEXT LETTER NEED NOT BE CHOSEN THERE; AND WHAT OF MATTER LIVES THERE HAS NOT BEEN ASKED (P-973, P-995; data-free; the web seat had it, made again by main by hand and with a program of its own; nearly every piece known since 1970): by Einstein's law the three directions of a closed space of the round kind change at rates r(r + s), s(r + s) and minus r s over their sum, one against two at every moment, and at every turn, read forward, one of the two amounts takes in the other, which is our add, with the exchange as a change of names; solved by number from the law alone three starts keep to the rule for 6, 5 and 4 turns to five places; with the spread that the motion keeps even each amount grows with the chance of its own share, which B2123 had to choose; four things that had been said against it do not hold, each tried: our closed histories stand there as rhythms that come back, light and dust do not stop the turns, a flat space with three force fields turns by the same rule, and that matter is lost had been said without looking; what stands against it is that a scalar without weight ends the turns, that no hand, no whole family and no three has been shown there, that space is turned over once for each add and not for each exchange, and that nobody has seen Einstein's law at so short times; laid beside nothing, and 0 of 19.”  
+`B2136_near_a_beginning_gravity_itself_writes_histories_in_our_two_moves_and_the_rule_for_the_next_letter_need_not_be_chosen_there_and_what_of_matter_lives_there_has_not_been_asked/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

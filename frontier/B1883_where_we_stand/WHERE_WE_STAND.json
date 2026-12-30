@@ -21,9 +21,9 @@
   "status": "NOT STARTED"
  },
  "map": {
-  "debts": 12,
-  "debts_joined_to_nothing": 12,
-  "nodes": 207,
+  "debts": 13,
+  "debts_joined_to_nothing": 13,
+  "nodes": 208,
   "nodes_that_need_a_path": 136
  },
  "milestones": [
@@ -216,14 +216,14 @@
  "ready_for_the_final_reading": false,
  "register": {
   "by_kind": {
-   "DEBT": 12,
+   "DEBT": 13,
    "LEAD": 189,
    "PROCESS": 85,
    "UNTYPED": 1
   },
-  "open": 287,
+  "open": 288,
   "owner_calls_open": [],
-  "points": 996
+  "points": 997
  },
  "rows_the_scoreboard_lists": 23,
  "the_count_as_an_output": {

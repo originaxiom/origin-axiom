@@ -1,0 +1,12 @@
+u by Einstein's law : 2.71828 1.71828 1.39221 2.54966 1.54966 1.81932 1.22052
+u by taking away    : 2.71828 1.71828 1.39221 2.54966 1.54966 1.81932 1.22052
+   goes against the two others: [2, 1, 2, 3, 1, 3, 2] | the law kept to 2e-09
+u by Einstein's law : 1.71421 1.40014 2.49912 1.49912 2.00352 1.00352
+u by taking away    : 1.71421 1.40014 2.49912 1.49912 2.00352 1.00352
+   goes against the two others: [2, 1, 3, 2, 3, 1] | the law kept to 7e-10
+u by Einstein's law : 3.12300 2.12300 1.12300 8.12998 7.12998
+u by taking away    : 3.12300 2.12300 1.12300 8.12998 7.12998
+   goes against the two others: [1, 2, 1, 2, 3] | the law kept to 3e-12
+control, a flat space: u ['3.71828'] turns: 0
+share of r, and how often r grows next, counted on one long history (9000 letters):
+   0.03:0.04 (1843)  0.14:0.13 (564)  0.25:0.27 (393)  0.35:0.36 (319)  0.45:0.43 (284)  0.55:0.53 (297)  0.65:0.65 (306)  0.75:0.75 (380)  0.85:0.86 (590)  0.98:0.98 (4024)

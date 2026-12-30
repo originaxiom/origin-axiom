@@ -4781,7 +4781,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 6,
+  "rank": 7,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-135": "QUEUED"
@@ -4805,7 +4805,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 5,
+  "rank": 6,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-156": "QUEUED"
@@ -4829,7 +4829,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 4,
+  "rank": 5,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-320": "QUEUED"
@@ -4853,7 +4853,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 8,
+  "rank": 9,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-334": "QUEUED"
@@ -4877,7 +4877,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 7,
+  "rank": 8,
   "debt_class": "an unverified premise or seat result under a banked structural result",
   "rows_live": {
    "P-571": "QUEUED"
@@ -4901,7 +4901,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 3,
+  "rank": 4,
   "debt_class": "a false or stale statement in a foundation or front document",
   "rows_live": {
    "P-589": "QUEUED"
@@ -4925,7 +4925,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 9,
+  "rank": 10,
   "debt_class": "added by B1833 (S300; the brainstorms re-read)",
   "rows_live": {
    "P-653": "QUEUED"
@@ -4949,7 +4949,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 10,
+  "rank": 11,
   "debt_class": "added at S306o (the advisor seat's audit, 2026-11-10)",
   "rows_live": {
    "P-757": "QUEUED"
@@ -4973,7 +4973,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 11,
+  "rank": 12,
   "debt_class": "added at S306o (the advisor seat's second re-audit, 2026-11-10)",
   "rows_live": {
    "P-773": "QUEUED"
@@ -4997,7 +4997,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 1,
+  "rank": 2,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-865": "QUEUED"
@@ -5021,7 +5021,7 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 2,
+  "rank": 3,
   "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
   "rows_live": {
    "P-876": "QUEUED"
@@ -5045,10 +5045,34 @@
   ],
   "arcs": [],
   "note": "",
-  "rank": 12,
+  "rank": 13,
   "debt_class": "added on 2026-11-24 (S306p, Review 86)",
   "rows_live": {
    "P-881": "QUEUED"
+  },
+  "weave_or_thread": "n/a"
+ },
+ {
+  "id": "P:997",
+  "layer": "15 debts",
+  "kind": "debt",
+  "grade": "DEBT",
+  "text": "what main has filed and not used of the agy seats' work (the author's feeling; the builder's audit of 2026-12-30, row 2681): fourteen rows to be taken up at once, forty-seven owed; first the claimed faults in B1980, B2042 and B2017. *P-876 below said a part of it in November.*",
+  "pins": [
+   [
+    "docs/POINT_REGISTER.md",
+    ". P-997 — "
+   ]
+  ],
+  "rows": [
+   "P-997"
+  ],
+  "arcs": [],
+  "note": "",
+  "rank": 1,
+  "debt_class": "bears on current work: the strip candidate (P-585), the live prediction P10, or B1825's own machinery",
+  "rows_live": {
+   "P-997": "QUEUED"
   },
   "weave_or_thread": "n/a"
  }

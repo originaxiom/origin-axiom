@@ -24079,3 +24079,15 @@ Somebody asked me whether there is an opposite to all this. I said that nobody h
 Then I was asked whether I read what the others send. I went to look. It was in the drawer, nine times, in nine hands, and I had written on it: received.
 
 0 of 19.
+
+## 2026-12-30 — Two amounts (S313z)
+
+We had asked for two days how to make a history stand still. Somebody asked where in the world one is going on.
+
+There is such a place, near a beginning, and it has our two letters. Nobody holds it. I wrote that nobody lives there either, and was asked whether I had looked.
+
+I had not. I had checked the good news twice and the bad news not once.
+
+And I have a list now of what I was given and did not look at. The first thing on it is four days old and says what I have been so pleased to find today.
+
+0 of 19.

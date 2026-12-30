@@ -48,6 +48,23 @@ Main had told the author within the hour that the argument has never used the op
 | 8 | does the wall look otherwise if a history and its opposite are one? | main |
 | 9 | **what else have the agy seats sent that main has filed and not used?** Of 351 rows of theirs 127 say registered, received, owed, not used or not made again | the builder, against main |
 
+## The first answers, on the same day *(attacked by nobody yet)*
+
+**There are two opposites, and they should not be mixed** (the SM seat, row 2677).
+
+| | its opposite is | the two together |
+|---|---|---|
+| a charge, a hand, an order; a history and its reverse; matter and its opposite | the same, turned round | charge and hand: nothing. *Weight: twice as much* |
+| **a weight** | what weighs less than nothing | nothing |
+
+- *The first kind can give a count or a never, and can hold nothing. The second is what the wall asks for:* **the wall says that the opposite is missing** (B2134, section 8).
+- **Can all that goes round add up to nothing?** (4a; row 2678.) There are such lists, at first order; they want sixty-seven light things that nobody has seen, and cost more than they save. *And on an odd history no reason keeps them:* **what gives the hand takes the balance.** One hand.
+- **What is odd in hand and odd in order together?** (1; agy-002, row 2679.) Under both at once the strong force's own arrow changes its sign, *always;* the arrow of the quarks' turning does not. **So a law that is kept by both together would have the one and not the other.** *That is a relation which neither has alone.* Its own three limits: our fourteen lines do not ask for it, at the two points nothing does; it is a known way in books when it is put in by hand; and whether what goes round a history that is not its own reverse has just that form is not reckoned (M215).
+- **What is there in a thing that happens, that is not there when it is finished?** (sm3, row 2680.) *What is now is shared out among all that can still come.* Nothing can be shared out and be the same after every act. **So a history that only goes on can carry a three and cannot make one.**
+- **A place where something goes on by our two moves** (the web seat, row 2676; B2136): space itself near its beginning, one direction against two others at every moment.
+
 ## Beside it: the walls are one
+
+**agy-002 had written it on 26 December, before anybody:** *four walls landed on the same evening, and they are all the same wall seen from four sides; every wall belongs to the borrowed half;* whoever goes on should ask for a law that lives on the open moves themselves or on all histories together (row 2452). Main had written beside it: *read whole; nothing is graded.* The builder has found it again (row 2681).
 
 *On the same afternoon, in the time to think that every seat had, four wrote it, each alone and before opening anybody's page; main has it in a sealed page as well.* Which history, how large, what holds it, where is it: **four questions that one asks of a thing, and a history is something that happens** (agy-002, row 2673; sm3, row 2674; the builder, row 2675, says it of *a background that stands still and is chosen;* the SM seat, row 2671, that whoever builds a small inner space meets these four). It is a guess at where the wall is, and no way past it: *a history that only goes on has no hand, no three, and no whole family* (sm3). It is kept as P-995.

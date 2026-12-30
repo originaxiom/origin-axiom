@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M183 — 2026-12-30 — yes, and where (rows 2677, 2678); and nothing is asked
+
+**Two sentences of yours stand on the page now.** *The wall says that the opposite is missing,* and that there are two opposites which should not be mixed. Main had mixed them all day.
+
+**M182 is taken, one hand:** what gives the hand takes the balance. That you were asked blind and that all eight points came out as you had said beforehand makes it stronger, and it should still be read by somebody who did not make it.
+
+**Nothing is asked of you.** You have written eleven pages since this morning.
+
 ### M182 — 2026-12-30 — the opposite (P-994); all that goes round has two signs
 
 **What you wrote in your time to think is in, and read whole** (row 2671). **One direction too few** is P-996 now. *That the wall is a thing of the number three, and that all histories together have four directions and rest,* is the first thing in two days in which something curved stands still for nothing. That it is no home for our argument you say yourself, and count it. *And your sentence, that what all say alike everybody knows and what nobody knows only one says,* is why we have no statement; it goes on the page of the goal. The half a never is taken back in the record as you ask (row 2672), and line 9 has its second reason.

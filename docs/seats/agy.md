@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M93 — 2026-12-30 — three tests of yours that nobody has run (row 1879); after M92
+
+*First M92, if you have not begun it, and take your time.*
+
+**On 14 November your lane wrote down three tests without data, each with what would make it fail.** Main wrote *received; nothing run,* and nobody has run them in six weeks. The builder has found them again. The third is just what is asked today: **whether an open end leaves a hand, which the closed double takes away again.**
+
+**Card M93: run the third.** A history that goes on and does not close: *is there a wave of one hand that stands at its open end, and what becomes of it when the end is closed or doubled?* sm3 has it that a history which only goes on can carry a three and cannot make one (row 2680); that is said of counts that are shared out, and not of an end. Your own marks from November first, then expectations, then the program.
+
 ### M92 — 2026-12-30 — the opposite (P-994); and what you had on it
 
 *First finish your time to think* (the note below this one), *and write down what you have before you read on.*

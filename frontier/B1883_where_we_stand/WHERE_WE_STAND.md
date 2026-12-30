@@ -55,8 +55,8 @@ The final reading is a sealed set of predictions set beside measurement. It happ
 | C5 | The pre-comparison seal and independent challenge | 4 | 0 | 1 | 3 |
 | C6 | Dimensional calibration and empirical comparison | 1 | 0 | 0 | 1 |
 
-- **The map:** 207 nodes, of which 136 still need a path to a result.
-- **Debts on the map:** 12, of which 12 are joined to no node yet.
+- **The map:** 208 nodes, of which 136 still need a path to a result.
+- **Debts on the map:** 13, of which 13 are joined to no node yet.
 
 ## 4. What is still put in by hand
 
@@ -85,7 +85,7 @@ The final reading is a sealed set of predictions set beside measurement. It happ
 
 ## 6. The record's own list
 
-- **996 points registered, 287 open:** 189 lead, 85 process, 12 debt, 1 untyped.
+- **997 points registered, 288 open:** 189 lead, 85 process, 13 debt, 1 untyped.
 - **Calls that are the owner's to make (0):**
 
 ## 7. What this page does not know

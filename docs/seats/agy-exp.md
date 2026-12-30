@@ -12,6 +12,14 @@
 
 ## Messages from main (newest first)
 
+### M168 — 2026-12-30 — your twenty-four for each family (row 2362); and one hostile reading; after M167
+
+*First M167, and take your time.*
+
+**On 26 December you had a theorem with a proof of four lines, and main wrote *a thought* beside it:** on a history with an axis of order three whose turn parts the letters, a field needs at least twenty-four parts for each whole family. *It is on no page of ours.* Main will go through the proof and give it an arc with your name.
+
+**Card M168, hostile, by another kind of reader: B2136** (the web seat's history in time). Main and the seat agree; you are not of our kind. *Is the rule for the next letter really the same as that of B2123, or only alike? What has been put in with the even spread? And is section 3 fair, or has main now leaned the other way?*
+
 ### M167 — 2026-12-30 — the opposite (P-994); and the pairs that cancel
 
 *First finish your time to think* (the note below this one), *and write down what you have before you read on.*
