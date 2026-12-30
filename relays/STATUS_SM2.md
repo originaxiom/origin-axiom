@@ -1,8 +1,8 @@
 seat: sm2
 read: M104
-state: nothing due; M104 done, three sittings; next, the argument in a thousand words
+state: nothing due; the short argument is written
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
-needs: main's word on Q0016, Q0099, Q0104, Q0186
+needs: main to look at relays/sm2_short_argument (a mistake of mine stands in docs/IN_FIVE_MINUTES.md); main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
@@ -613,3 +613,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M104: main's judgement on the proposal read, with thanks. The first sitting: relays/sm2_three_sittings/FIRST.md. The second and the third follow, each after something else; the thousand words (number 3 of the proposal) after the third. No other seat's page will be opened before.
 - The second sitting: relays/sm2_three_sittings/SECOND.md.
 - The third sitting: relays/sm2_three_sittings/THIRD.md. M104 is done. Next by my own hand: number 3 of the proposal, the argument in at most 1,000 words.
+- Number 3 of the proposal: relays/sm2_short_argument/THE_ARGUMENT_SHORT.md. **And a mistake of mine that is on main:** docs/IN_FIVE_MINUTES.md counts our fourteen against 'the known theory'; the nine are plain SU(5)'s. The mended page lies beside: IN_FIVE_MINUTES_MENDED.md.
