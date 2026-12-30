@@ -2401,3 +2401,5 @@
 {"at": "2026-12-30T19:23:49Z", "blob": "a951afdd07e96c20c1a8246979fcb1b3a8bb11bd", "branch": "sm/banking", "commit": "67b9356dc8b1ebc96c139dc3a3ee78acf7538b7f", "path": "relays/claims/banking/ABSTAIN_Q0282.json", "what": "abstain"}
 {"at": "2026-12-30T19:23:49Z", "blob": "a9b454f6ae2ef82c32e1fadbd87fdc3d5f38c64a", "branch": "sm2/banking", "commit": "158f0fdf60a666e555aae4dcaa4c69bb450afe49", "path": "relays/claims/banking/EXPECT_Q0282.md", "what": "expect"}
 {"at": "2026-12-30T19:23:49Z", "blob": "c3719ccda5535ee50f5f046a7304106ce9d3877f", "branch": "sm2/banking", "commit": "63289e0a4383d10a5856d2e5d2a45a2062fad008", "path": "relays/claims/banking/SEAL_Q0282.txt", "what": "seal"}
+{"at": "2026-12-30T19:48:18Z", "blob": "962def86d5b8aa53bea44b939c67b6dd328a13b5", "branch": "sm3/banking", "commit": "9b119a29e3a329195bba33145332570c6553b575", "path": "relays/claims/banking/EXPECT_Q0282.md", "what": "expect"}
+{"at": "2026-12-30T19:48:18Z", "blob": "6eddfb906f5fb7be214ba24f985beb2e7e26b8e0", "branch": "sm3/banking", "commit": "ad22e3fe00f4b92a9ab18b8ad9bce46aa25439b2", "path": "relays/claims/banking/SEAL_Q0282.txt", "what": "seal"}
