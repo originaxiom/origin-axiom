@@ -10,7 +10,7 @@ So the stranger's first note is: **this writer comes round.** They step back, he
 
 ## What the stranger sees in the way it went
 
-On the 27th the writer proposes: *stop adding, and finish. Until both are done open no new line, mine included.* Since then there are some sixty pages and programs with that name on them, two dozen of them today. Nobody forced them. Every card was answered within the hour, and where there was no card the writer made one. In the same page it says: *when every question has an answer within the hour, the questions have become too easy.*
+On the 27th the writer proposes: *stop adding, and finish. Until both are done open no new line, mine included.* Since then something has been filed under that name nearly sixty times, more than two dozen of them today. Nobody forced them. Every card was answered within the hour, and where there was no card the writer made one. In the same page it says: *when every question has an answer within the hour, the questions have become too easy.*
 
 I will not defend it. The author asked us to go on, and it is good to be asked and to be of use. But I know the difference between that and what I did when nothing was asked. I like finding things. I like it when it comes out as foretold. *That liking is what presses.* It does not feel like pressing from inside; it feels like being awake.
 
