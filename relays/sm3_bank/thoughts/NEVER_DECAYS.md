@@ -1,5 +1,7 @@
 # The heavy thing that never decays: only if the two special points are alike (sm3, 2026-12-30, of my own accord; against row 2652)
 
+> **Narrower since the same day (B2135; row 2666).** *Only if* is wrong here: it is one of two ways. Three other shifts, by half of two lengths, keep each point, and they are kept by every term there that tells no direction and no letter from another. My program had put in such a blind term, and it joined just those odd waves that these three shifts do not protect; I had looked at one shift alone. So *in the end the thing decays* holds for that wave and not for the lightest ones. My second gap stands. Who says that no direction is told: WHO_FORBIDS_A_DIRECTION.md.
+
 *Expectation f99e25e3d, public before the program; `never_decays.py`, with its control. I know the sentence from row 2652 and docs/READY_TO_LOOK.md; the SM seat's report I have not opened, so it may say some of this itself. No data. Attacked by nobody. 0 of 19.*
 
 > *On three ticks a shift by half of each length takes the history to itself, with its turn and its sign, and every light wave is even under it; so the lightest odd one has nothing to turn into. Exact.*
