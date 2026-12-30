@@ -1,0 +1,11 @@
+1. words of adds to the one and to the other, up to 14 letters: 2587 ; nothing left over when the line is put back: [('LR', 3)]
+   the tick done twice is that word: [[2, 1], [1, 1]] trace 3 ; the tick goes with it: True and turns over: -1
+   the two with t = 1: trace 1 , nothing after six rounds: True
+2. plait of three strands: its polynomial -(t**2 - 3*t + 1)/t**2 ; of the word: t**2 - 3*t + 1
+3. what keeps two pieces from passing through each other: groups by size (smaller ones all commute)
+   three things exchanged               6 elements: ways with pieces that do not commute    0 
+   the square with its mirrors          8 elements: ways with pieces that do not commute    0 
+   the quaternions' eight               8 elements: ways with pieces that do not commute    0 
+   the five-corner with its mirrors    10 elements: ways with pieces that do not commute   20 ; kinds of piece [5]
+   the turnings of the four-corner solid  12 elements: ways with pieces that do not commute   24 ; kinds of piece [4]
+4. one mirror of the five-corner, on its five corners: signs [-1, -1, 1, 1, 1] ; as a matrix its determinant is 1

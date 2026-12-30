@@ -1,0 +1,6 @@
+our word (the tick done twice)     twice round is nothing: 10 elements
+a trefoil                          twice round is nothing: 6 elements
+the plain ring                     twice round is nothing: 2 elements
+our word with a sign: 10 elements, 5 kinds of piece; what they make when two meet: orders [5]
+going round one piece: 1 kind stays, 2 pairs change places; as a change of 5 letters: + on 3, - on 2
+of the 24 ways to turn such letters into one another 12 come back as they were: 8 + 3 + 1
