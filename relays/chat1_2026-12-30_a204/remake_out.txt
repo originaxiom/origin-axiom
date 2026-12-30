@@ -1,0 +1,12 @@
+R1 number where the two longest are alike: (x - z)**2/x**2
+   scalar curvature there: (4*x - z)/(2*x**2)  (positive for z < 4x)
+   first structure equation holds: True
+R3 d/dt(full number) = the curvature product: True
+   own part + 1 + Schur = 0
+   speed term: 2*(a0(t)**3*Derivative(a1(t), t)*Derivative(a2(t), t) - a0(t)**2*a1(t)*Derivative(a0(t), t)*Derivative(a2(t), t) - a0(t)**2*a2(t)*Derivative(a0(t), t)*Derivative(a1(t), t) - a0(t)*a1(t)**2*Derivative(a1(t), t)*Derivative(a2(t), t) + a0(t)*a1(t)*a2(t)*Derivative(a0(t), t)**2 + a0(t)*a1(t)*a2(t)*Derivative(a1(t), t)**2 + a0(t)*a1(t)*a2(t)*Derivative(a2(t), t)**2 - a0(t)*a2(t)**2*Derivative(a1(t), t)*Derivative(a2(t), t) + a1(t)**3*Derivative(a0(t), t)*Derivative(a2(t), t) - a1(t)**2*a2(t)*Derivative(a0(t), t)*Derivative(a1(t), t) - a1(t)*a2(t)**2*Derivative(a0(t), t)*Derivative(a2(t), t) + a2(t)**3*Derivative(a0(t), t)*Derivative(a1(t), t))/(a0(t)*a1(t)*a2(t))
+R1 toward the beginning, log of the number at its peaks: [88.0, 198.4]
+   the number where the longest length changes: [45548123665561.195, 7.671731156315834e+17]
+   at the peaks (own part, speed term): ['-1.73e+38 -3.13e+37', '-1.53e+86 -2.78e+85']
+   where the longest changes          : ['-4.55e+13 1.59e+41', '-7.67e+17 4.26e+94']
+R4 forward: volume largest inside the run: True ; log of the number there and at the end: -2.69 586.3 ; least on the way after the start 0.038
+R2 published constant level with a=b=1: d/2+1/d; general a/(bc)+b/(ca)+c/(ab) = (a**2 + b**2 + c**2)/(a*b*c) ; at (1,1,d): c/2 + 1/c
