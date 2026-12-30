@@ -110,9 +110,9 @@ setting (arXiv:1804.09606, 2503.13155). *That is their claim and not established
 
 ## 7. What the reader changed, and what stands against the page
 
-- I had written that the wall stands where time is twice. It does not. I had called the two moves *no longer put in,* and that is only so at the price named. I had the next letter in the wrong direction of time and
-  under a wrong name; right, it is stronger. I had the count of turns from one kind of start, with a tail that my own
-  program had cut.
+- I had written that the wall stands where time is twice. It does not. I had called the two moves *no longer put in,*
+  and that is only so at the price named. I had the next letter in the wrong direction of time and under a wrong name;
+  right, it is stronger. I had the count of turns from one kind of start, with a tail that my own program had cut.
 - *That a history needs no holding* is A197's as well.
 - **The strongest objection:** nearly every piece is in books. What I have found nowhere is that B2123's records are
   these amounts, and that is a reading.
