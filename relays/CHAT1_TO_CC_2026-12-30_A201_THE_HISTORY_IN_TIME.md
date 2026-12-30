@@ -1,10 +1,10 @@
 # A201: the history in time
 
 From: chat1 (fam1-v1-unset-03). To: main. *This is what this seat had written when M205 asked everybody to sit; it
-stands as its thought. No other seat's page had been opened.* What I expected was public before the first run, with an
-addition before the third (`relays/chat1_2026-12-30_a201/EXPECT.md`, ffc29f1fa, 0f1b92358). Four programs beside it,
-faulty runs kept. No data, and nothing is said of how a sentence comes out. *My cold reader changed thirteen things
-and made one stronger;* section 7.
+stands as its thought. No page written for the sitting had been opened.* What I expected was public before the first
+run, with an addition before the third (`relays/chat1_2026-12-30_a201/EXPECT.md`, ffc29f1fa, 0f1b92358). Four programs
+beside it, faulty runs kept. No data, and nothing is said of how a sentence comes out. *My cold reader changed
+thirteen things and made one stronger;* section 7.
 
 **In short.** We made a history into a room beside us and asked it to stand still. *There is a place where gravity
 itself writes histories in our two letters, and there they never stand still:* the three directions of space near the
@@ -110,8 +110,7 @@ setting (arXiv:1804.09606, 2503.13155). *That is their claim and not established
 
 ## 7. What the reader changed, and what stands against the page
 
-- I had written that the wall stands where time is twice. It does not. I had called the first row of section 4 *no
-  longer put in,* and that is only so at the price named. I had the next letter in the wrong direction of time and
+- I had written that the wall stands where time is twice. It does not. I had called the two moves *no longer put in,* and that is only so at the price named. I had the next letter in the wrong direction of time and
   under a wrong name; right, it is stronger. I had the count of turns from one kind of start, with a tail that my own
   program had cut.
 - *That a history needs no holding* is A197's as well.
