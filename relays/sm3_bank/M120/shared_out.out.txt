@@ -1,0 +1,16 @@
+ok   one past: 32767 presents after up to 14 acts, met twice: 0
+ok   a count that no act changes: c = c + c; with the exchange as a sign: 1 - 1 - e is a unit
+polynomials of degree k: {1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1, 10: 3, 11: 1, 12: 1, 13: 1, 14: 3, 15: 1, 16: 3, 17: 1, 18: 3, 19: 1, 20: 3, 21: 1, 22: 5, 23: 1, 24: 3, 25: 1, 26: 5}
+ok   polynomials: 1, and 1 + 2 dim S(k+2) for even k, k = 1..26
+mod p: (all, those read at the edges): {2: (1, 1), 3: (3, 2), 5: (7, 4), 7: (11, 6), 11: (21, 10), 13: (27, 12)}
+foretold in EXPECT_M120: p - 1 + 2 genus. It holds for p = [2] and for no other: my forecast was wrong
+ok   mended after the first run: 2p - 3 + 2 genus, p <= 13
+and on two new ones, said before they were run to be 41 and 49: {17: 41, 19: 49}
+ok   the mended one on p = 17 and 19
+ok   some of the others are read where one record is nought (phi odd), and are alike under the exchange
+ok   edges alone: p - 1
+growth of the runs: {'1.2': '5.3270581', '1.5': '2.1427269', '1.9': '1.1312092', '2': '1.0', '2.1': '0.89170462', '2.5': '0.599084', '3': '0.39643461', '4': '0.19945882'}
+ok   growth > 1 below k = 2, 1 at k = 2, < 1 above
+ok   1/(ab) is shared out
+ok   the fractions: after R, after L, and the one between are all of them, once each
+DECISIVE: an unchanged count is nought; what lives is read at the edges, where a record is nought, or is a cusp form
