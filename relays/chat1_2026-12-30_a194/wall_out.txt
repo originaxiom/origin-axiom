@@ -1,0 +1,8 @@
+(1) the whole's curving along the ray: 31380265759/3500658000  formula: 31380265759/3500658000
+(2) sizes of rest, with the constant fitted so that the four are flat
+  curved: what goes round alone, below nothing: [(0.898, 'top')] | above nothing: no rest
+  curved: with one that pushes (power 9): [(0.113, 'valley'), (0.895, 'top')]
+  curved: with one that pushes (power 12): [(0.446, 'valley'), (0.892, 'top')]
+  flat: what goes round alone, below nothing: no rest | above nothing: no rest
+  flat: with one that pushes (power 9): [(0.113, 'valley')]
+  flat: with one that pushes (power 12): [(0.443, 'valley')]
