@@ -1,0 +1,31 @@
+0. can a space that turns by its own curving be folded?
+ok   the round kind: never
+ok   the flat kind: always
+1. the turn on a spin in seven directions
+ok   seven right matrices
+ok   the turn is the hand and nothing else (one solution, up to a number)
+2. quiet ways to begin: p with sum 1 and sum of squares 1, ours 0 1 2, the room 3 4 5
+   everywhere: 81 walls, best least margin 0.000000
+   at a point: 39 walls, best least margin 0.000000 at [-0.  1.  0. -0. -0. -0.]
+   share of quiet ways: everywhere 0.000000, at a point 0.000000
+   at a point, gravity alone: quiet 0.00522 ; everywhere, gravity alone: 0.0
+   at a point, gravity and the force along: quiet 0.004483 ; of the room shrink (0..3): [0.0, 0.0, 0.115, 0.885]
+   at a point, gravity and the force round: quiet 0.000740 ; of the room shrink (0..3): [1.0, 0.0, 0.0, 0.0]
+   at a point, the force alone, along and round: quiet 0.104375 ; of the room shrink (0..3): [0.0, 0.519, 0.481, 0.0]
+   at a point, without a force round between two of ours: quiet 0.004483 ; ours all grow in 1.000; of the room shrink (0..3): [0.0, 0.0, 0.115, 0.885] best least margin 0.4607
+   at a point, without a force round between two of the room: quiet 0.000000  best least margin 0.0000
+   everywhere, without a force round between two of ours: quiet 0.0 best least margin 0.0000
+ok   at a point: none is quiet either (I had left it open)
+ok   everywhere: none is quiet (control: agy-002 and B2137 have it so)
+ok   the turn makes a difference at a point
+3. a surplus by kinds on the round space divided by the eight
+   long 4.5: plain 0, with a sign [0, 0, 0]; undivided 2
+   long 6: plain 0, with a sign [2, 2, 2]; undivided 8
+   long 8.1: plain 4, with a sign [4, 4, 4]; undivided 30
+   long 11: plain 10, with a sign [10, 10, 10]; undivided 82
+   long 16.1: plain 44, with a sign [46, 46, 46]; undivided 406
+ok   foretold: long 6: none of the plain, two of each with a sign
+4. three force fields that go round in the flat folded room; ours alike
+   quiet: 0.529 of all ways; ours grow in 1.0000 of them; of the room shrink (0..3): [0.0, 0.337, 0.572, 0.09]
+ok   foretold: in every quiet way ours grow
+DECISIVE: a room that turns by its curving cannot be folded; at the points one hand only; no quiet way there; the kinds differ by few
