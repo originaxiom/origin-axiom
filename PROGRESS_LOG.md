@@ -24133,3 +24133,9 @@ Once, twice, three times. We had written about each of them for months as if the
 In the afternoon it was said that they exclude each other. Before supper they stood together, in a house that nobody can keep from falling.
 
 0 of 19.
+
+## 2026-12-30 — Before anybody reaches for it (S314g)
+
+It stands there, all of it together, and each of us already knows what they would like to do with it. So we sit down first.
+
+0 of 19.

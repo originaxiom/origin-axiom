@@ -114,24 +114,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1839 |
-| … PROVED | 1369 |
+| arcs with a verdict file | 1840 |
+| … PROVED | 1370 |
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1000 |
-| … “QUEUED” | 286 |
+| register points | 1001 |
+| … “QUEUED” | 287 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 668 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2707 |
+| harvest rows (the last number) | 2710 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2143 | PROVED | “WHERE THE THREE ARE ONE RING ONLY ODD ROOTS OF ONE CAN PART THE FORCE, AND THEN FIVE LETTERS PART AS THREE AND TWO AND IN NO OTHER WAY, IF WHAT GIVES WEIGHT STANDS ALONE (P-1000; data-free; no run chosen; the author's w…” |
 | B2142 | PROVED | “ON ONE CLOSED RUN THE SOLID PIECES STAND TOGETHER (P-1000; data-free; sm3's, found against B2141; the light things counted again by main by another road): on add add add exchange done three times one hand, three whole f…” |
 | B2141 | PROVED | “THE PIECES THAT WE HAD SEPARATELY, LAID SIDE BY SIDE (the author's question, P-1000; data-free; no run chosen; nearly every piece on record before, most of them the SM seat's and the builder's): what stands on a step do…” |
 | B2140 | PROVED | “REVIEW 104 ENTERED: ELEVEN OF THE FIFTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL FIVE OF THE CODE AND SIX OF TEN ON THE PAGES, WHAT PASSED BEING COUNTS AND A SCOPE WITH NOTHING BESIDE THEM; SOME TWENTY FAULTS I…” |
@@ -143,14 +144,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2134 | PROVED | “BY EINSTEIN'S LAW IN ALL SEVEN DIRECTIONS NO CLOSED CURVED HISTORY STANDS STILL BESIDE FOUR FLAT ONES, UNLESS SOMETHING THERE WEIGHS LESS THAN NOTHING (P-965; data-free; the SM seat had it first, made again by main by a…” |
 | B2133 | PROVED | “ONE FIELD FOR THE HISTORY'S DIRECTIONS AND THE LETTERS ENDS AT THE TURN, AND NOT AT ITS PRICE (the author's question of 2026-12-29, P-989; data-free): the turn gives matter its hand because it turns an odd number of dir…” |
 | B2132 | PROVED | “WHAT CAN BE A NO (data-free; every seat knows the books and says no more; corrected twice on its first evening by the SM seat, rows 2605 and 2608): by the law in which the light ones are light, on evenly curved closed o…” |
-| B2131 | PROVED | “THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 141)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 142)
 
+- **P-1001** (LEAD, 2026-12-30) — “WHAT BREAKS THE RING FOR THE WEIGHTS, AND LEAVES THE FORCE AS IT IS? (B2142: on one closed run the three are one ring and exactly alike, so that they weigh the same; *these are two questions now,* sm…”
 - **P-1000** (LEAD, 2026-12-30) — “ALL THAT WE HAD SEPARATELY, SIDE BY SIDE (the author: one way or another we get all of it, separately; should we not put it together, here the riddle hides). *Is there one place where all solid piece…”
 - **P-999** (LEAD, 2026-12-30) — “A RULE AND NOT A ROOM? (agy-exp, row 2686: *let the room go honestly.*) *The closed room cannot rest beside us (B2134), and the history in time carries no matter down to us (P-998). Must a history be…”
 - **P-996** (LEAD, 2026-12-30) — “ALL HISTORIES TOGETHER HAVE FOUR DIRECTIONS, AND THERE THE WALL IS NOT (the SM seat, row 2671, a thought). In three directions Einstein's law with nothing there leaves only what is flat; *that is a t…”
@@ -190,10 +191,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
 - **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
 - **P-904** (LEAD, 2026-12-24) — “THE THREE, AGAIN (the author's question of 2026-12-24, after B2063): on the road where the phase is the moves' own, every move keeps one copy of the matter, so nothing asks for three. The triplet of…”
-- **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 
 ## The last landings (CHANGELOG)
 
+- “S314g THREE SITTINGS (B2142, B2143; P-899, P-1000, P-1001) (2026-12-30)”
 - “S314f ONE PLACE FOR ALL THE SOLID PIECES (B2141, B2142; P-1000) (2026-12-30)”
 - “S314e ALL PIECES SIDE BY SIDE (B2134, B2135, B2136, B2141; P-942, P-999, P-1000) (2026-12-30)”
 - “S314d REVIEW 104 IS ENTERED, AND THE RHYTHM IS SETTLED (B2137, B2140; P-995, P-998, P-999) (2026-12-30)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314b OURS GROW, AND WHAT COMES TO REST (B2134, B2137, B2138, B2139; P-964, P-992, P-993, P-994, P-998) (2026-12-30)”
 - “S314a THE RHYTHM, AND REVIEW 104 OPENED (B2137; P-944, P-992, P-993, P-994, P-998) (2026-12-30)”
 - “S313z GRAVITY WRITES IN OUR TWO MOVES; AND WHAT MAIN HAS FILED (B2136, B2123, B23, B2134; P-945, P-973, P-977, P-986, P-994, P-995, P-997) (2026-12-30)”
-- “S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S314f).** **On one closed run the solid pieces stand together** (B2142, new; sm3, against main's B2141): one hand, three whole families in one ring and exactly alike, the known forces, nothing light beside them; by a cube root of one in the place of the sign. Put in: the cube root, the run, the three. It is curved and nothing holds it still, and three alike weigh the same. With the SM seat, hostile (M188). 0 of 19.”
+“LATEST (2026-12-30, S314g).** **Six seats are asked for three sittings each,** undirected, at the author's word, before anybody goes on (P-899, P-1001). B2142 stands by three hands, and with a plain scalar what gives weight stands alone (the SM seat, row 2708). **All that is allowed, tried on this scale** (B2143, new): where the three are one ring only odd roots part the force, and five letters then part as three and two alone, if what gives weight stands alone; the run and the five do not stand apart. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

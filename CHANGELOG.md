@@ -1,5 +1,12 @@
 # Changelog
 
+## S314g THREE SITTINGS (B2142, B2143; P-899, P-1000, P-1001) (2026-12-30)
+
+- **Three sittings each, undirected,** asked of six seats at the author's word: notes M189, M127, M104, M211, M239, M34.
+- **B2142:** stands by three hands; with a plain scalar what gives weight stands alone (row 2708).
+- **B2143, new:** where the three are one ring only odd roots can part the force, and five letters part as three and two alone, if what gives weight stands alone.
+- **P-1001, new:** what breaks the ring for the weights and leaves the force as it is? Rows 2708 to 2710.
+
 ## S314f ONE PLACE FOR ALL THE SOLID PIECES (B2141, B2142; P-1000) (2026-12-30)
 
 - **B2142, new** (sm3's, M125, row 2707; counted again by main): on add add add exchange done three times, with a cube root of one in the place of the sign, one hand, three whole families exactly alike and the known forces stand together.

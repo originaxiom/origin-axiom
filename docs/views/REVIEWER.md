@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1839** |
-| words of findings prose | **1,844,528** |
+| research arcs with findings | **1840** |
+| words of findings prose | **1,845,566** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1839** (100.0 %) |
+| arcs carrying an authored verdict | **1840** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1369 |
+| PROVED | 1370 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2142`** (1003 words, 0 locks)  
-“ON ONE CLOSED RUN THE SOLID PIECES STAND TOGETHER (P-1000; data-free; sm3's, found against B2141; the light things counted again by main by another road): on add add add exchange done three times one hand, three whole families moved round in one ring and so exactly alike, and the force of 24 parted into the known twelve stand together, with nothing light beside them, neither pairs of matter nor anything of the force; for the ring moves every sign of two records but keeps a cube root of one just if its trace is three, and three letters that carry it part the five as three and two; on three ticks the ring keeps no phase, so that there the three alike and a parted force exclude each other as B2141 has it; what it costs: the cube root is put in as the sign was, and so is the run, it is curved and nothing holds it still, the three is still put in by the label, and three that are alike weigh the same; with the SM seat, hostile, and 0 of 19.”  
-`B2142_on_one_closed_run_the_solid_pieces_stand_together_one_hand_three_whole_families_in_one_ring_and_exactly_alike_and_the_force_parted_into_the_known_three_by_a_cube_root_of_one_that_the_ring_keeps/FINDINGS.md`
+**PROVED — `B2143`** (842 words, 0 locks)  
+“WHERE THE THREE ARE ONE RING ONLY ODD ROOTS OF ONE CAN PART THE FORCE, AND THEN FIVE LETTERS PART AS THREE AND TWO AND IN NO OTHER WAY, IF WHAT GIVES WEIGHT STANDS ALONE (P-1000; data-free; no run chosen; the author's wish that all that is allowed be tried on this scale): an odd run of even trace keeps a sign and is no ring, so a ring keeps an odd number of phases and none of even order; if k letters carry one such phase and the others none, its order is odd and divides k, which for five letters leaves k three with a cube root, so that four and one cannot be had; what does not stand apart is the run, since every ring whose trace three divides will do, and the five, since other numbers of letters part as well, and without the wish that what gives weight stand alone three and two is one way of many; the arithmetic is easy, both wishes are ours, and in nature the three are not alike; read by nobody else yet, and 0 of 19.”  
+`B2143_where_the_three_are_one_ring_only_odd_roots_of_one_can_part_the_force_and_then_five_letters_part_as_three_and_two_and_in_no_other_way_if_what_gives_weight_stands_alone/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

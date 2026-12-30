@@ -13,7 +13,7 @@ member of the family, the figure-eight knot complement, which is the hyperbolic 
 criterion of the foundations and one choice single it out.
 
 This principle is a postulate: it is stated, not derived, as are the other two assumptions of the foundation's first layer
-(PF1 to PF3). Its wording is fixed in the foundation document, GENESIS, version 1.5.
+(PF1 to PF3). Its wording is fixed in the foundation document, GENESIS, version 1.5. The document has gone on since, and its version stands below.
 
 The record is claim-bounded and reproducible. Every result carries its verdict (proved, negative, open or retracted), its
 scope, and the script or proof behind it. A negative is a result.
@@ -26,8 +26,8 @@ nothing in this block is typed by hand.*
 |---|---|
 | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
 | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
-| arcs with a verdict | 1839: 1369 PROVED, 407 NEGATIVE, 50 OPEN, 13 RETRACTED |
-| points in the register | 1000: 290 open (queued work, leads, and questions not yet decided), 710 closed |
+| arcs with a verdict | 1840: 1370 PROVED, 407 NEGATIVE, 50 OPEN, 13 RETRACTED |
+| points in the register | 1001: 291 open (queued work, leads, and questions not yet decided), 710 closed |
 | the last review | Review 104 (2026-12-30), anchor `25a97edc8` |
 | the last landing | 2026-12-30; its entry heads `CHANGELOG.md` (the working record) |
 <!-- STATE:END -->

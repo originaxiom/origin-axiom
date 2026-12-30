@@ -1,0 +1,18 @@
+odd rings with an odd trace up to 15: 11
+   how many of each trace: {1: 1, 3: 1, 5: 1, 7: 1, 9: 2, 11: 2, 13: 1, 15: 2}
+   phases kept are as many as the trace, on all: True | as one cycle: {True: 11}
+   with a cube root to give: 5 of 11 ; the shortest: (4, (3,), 3)
+five letters, phases of order  3:    81 ways; three and two   20 (0.247); most frequent (2, 2, 1); two groups, one with no phase: {('2 with none', (3, 2)): 20}
+five letters, phases of order  5:   625 ways; three and two    0 (0.000); most frequent (2, 2, 1); two groups, one with no phase: {}
+five letters, phases of order  7:  2401 ways; three and two   60 (0.025); most frequent (2, 1, 1, 1); two groups, one with no phase: {}
+five letters, phases of order  9:  6561 ways; three and two   80 (0.012); most frequent (2, 1, 1, 1); two groups, one with no phase: {('2 with none', (3, 2)): 20}
+five letters, phases of order 11: 14641 ways; three and two  100 (0.007); most frequent (2, 1, 1, 1); two groups, one with no phase: {}
+five letters, phases of order 15: 50625 ways; three and two  100 (0.002); most frequent (1, 1, 1, 1, 1); two groups, one with no phase: {('2 with none', (3, 2)): 20}
+which N letters can be parted into two groups, one with no phase, by a phase of order 3, 5, 7, 9 that the rest carry alike (sizes: rest and none):
+   N = 3 {3: [], 5: [], 7: [], 9: []}
+   N = 4 {3: [(3, 1)], 5: [], 7: [], 9: [(3, 1)]}
+   N = 5 {3: [(3, 2)], 5: [], 7: [], 9: [(3, 2)]}
+   N = 6 {3: [(3, 3)], 5: [(5, 1)], 7: [], 9: [(3, 3)]}
+   N = 7 {3: [(3, 4), (6, 1)], 5: [(5, 2)], 7: [], 9: [(3, 4), (6, 1)]}
+   N = 8 {3: [(3, 5), (6, 2)], 5: [(5, 3)], 7: [(7, 1)], 9: [(3, 5), (6, 2)]}
+   N = 9 {3: [(3, 6), (6, 3)], 5: [(5, 4)], 7: [(7, 2)], 9: [(3, 6), (6, 3)]}

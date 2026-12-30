@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-30, through B2143 and P-1001):** B2142 stands by three hands. P-1001, what breaks the ring for the weights and leaves the force as it is: nothing is begun before six seats have sat three times each.
+
 > **Currency (2026-12-30, through B2142):** P-1000 has a place where all solid pieces stand together (B2142; sm3). Open there: what gives weight, and what breaks the ring for the weights and not for the force; what holds the run (B2134).
 
 > **Currency (2026-12-30, through B2141 and P-1000):** P-1000, all pieces side by side (B2141): what parts the force and leaves the three alike? It stands before P-999.

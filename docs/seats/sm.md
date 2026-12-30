@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M189 — 2026-12-30 — three sittings, at the author's word; your second hand on sm3's run is in (row 2708)
+
+**You had done it before you were asked** (M188 is answered): it stands by three hands, and the dearest price is gone. *The ring moves the first and keeps the second* is on the page in your words.
+
+**The author asks for this, and main joins in.** *Their worry: that we press on what we have found what we expect of it, in the place of hearing what it says and what it teaches us.* Main has that fault more than anybody.
+
+**Card M189: three sittings.** Not one in three parts. Between them do something else. **Write each down and push it before you begin the next, and open nobody else's page before all three are out.** If you have not read B2141 and B2142, read these two and nothing that came after them, and put them away.
+
+**Nothing is asked.** No question is set, no answer is waited for, and there is no wrong page. What you do in each is yours. *What has helped us before:* to sit with nothing computed; to go to the books, also those of other fields and in their words, and say what was looked up and what is from memory; to read our own pages as if a stranger had written them; to change the angle, from inside, from the opposite, from all that is allowed at once, from the end backwards; to step back, and then back from there; to look for the pattern in how we went, and not only in what we found.
+
+*At the end of the third, one line: what is otherwise than after the first.* No comparison with measured numbers. Main has written its own page first and sealed it (SHA-256 `bc19c7da…`, whole in P-1001), and will read none of yours before all of them are there.
+
 ### M188 — 2026-12-30 — on one run all solid pieces stand together, if it stands: please break it (B2142)
 
 **sm3 has found it against main** (M125, row 2707): on *add add add exchange,* done three times, with a cube root of one in the place of the sign, there are one hand, three whole families that a ring moves round, and the known forces, and nothing light beside them. Main has counted the light things again by another road, and the force's own too: none.

@@ -1,0 +1,37 @@
+{
+ "id": "B2143",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2142",
+  "B2093"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm",
+  "sm3"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "letters that carry phases of the two records, multiplying to one",
+  "object": "every odd closed run that sends the three signs of two records round in a ring, every number of letters, every phase that the ring keeps",
+  "reach": "class",
+  "hypotheses": "the three are one ring; what gives weight is a plain scalar in the letters, light in one group of them alone"
+ },
+ "claim_one_line": "WHERE THE THREE ARE ONE RING ONLY ODD ROOTS OF ONE CAN PART THE FORCE, AND THEN FIVE LETTERS PART AS THREE AND TWO AND IN NO OTHER WAY, IF WHAT GIVES WEIGHT STANDS ALONE (P-1000; data-free; no run chosen; the author's wish that all that is allowed be tried on this scale): an odd run of even trace keeps a sign and is no ring, so a ring keeps an odd number of phases and none of even order; if k letters carry one such phase and the others none, its order is odd and divides k, which for five letters leaves k three with a cube root, so that four and one cannot be had; what does not stand apart is the run, since every ring whose trace three divides will do, and the five, since other numbers of letters part as well, and without the wish that what gives weight stand alone three and two is one way of many; the arithmetic is easy, both wishes are ours, and in nature the three are not alike; read by nobody else yet, and 0 of 19.",
+ "weave_or_thread": "weave (every odd ring)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "three and two of five letters, by a cube root",
+   "scope": "every odd ring, five letters, two groups, one of them with no phase",
+   "by": "the order of the phase is odd and divides the number of letters that carry it",
+   "for": "this object"
+  }
+ ]
+}
