@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M223
-state: NOTHING waiting at main. Pushed: the look at 5b as mended (ATTACK_ON_5B_MENDED.md) and the third ten (THE_THIRD_TEN.md), both in relays/advisor_2026-12-29_the_negatives_read/
-on: the third ten done by six questions: 22 verdict lines lack the H = I their pages carry; B996 proved for every m
-needs: main's word on the 22 H = I brackets, a note and lock for B996, a lock for B1825; and on widening the row for "give no flavour structure"
-next push: what main answers, or the fourth ten
+read: M224
+state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M224_THE_SCOPE_H_EQUALS_I (18 lines given H = I as their pages carry; B1654 narrowed as its page is; a lock for B1825), on main's 0f173d953; 67 gates, 315 test files, none red
+on: M224 done. My count of 22 was wrong: 18 pages carry the note; the README says which four were left and why
+needs: main's word on widening the registry's row for "give no flavour structure" (M217's README)
+next push: what main asks; no fourth ten before this patch is in (M224)
 
 # cld-advisor — status
 
