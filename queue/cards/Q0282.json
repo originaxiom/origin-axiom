@@ -5,7 +5,7 @@
  "commit": "372084498d119712e8e9304c1d855731d27c8a90",
  "card_path": "relays/claims/CLAIM_2026-12-27_physical_count_trace.md",
  "title": "Distinct-copy contacts force the subtracted trace and the metric of a finite probe",
- "status": "AT_BANKING",
+ "status": "VERIFIED",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -39,6 +39,12 @@
    "status": "AT_BANKING",
    "by": "runner",
    "note": "routed by an abstention: V1 is fam1-v1-unset-06 on sm3/banking in place of fam1-v1-unset-04, which abstains (relays/claims/banking/ABSTAIN_Q0282.json on sm/banking): D8, for the same point as Q0281 and Q0283: the card's effect line conditions P-960, and to judge that line is to judge what it does to a point whose better form is this seat's own (the push in the counting; M127, row 2408; B2110, section 2). P-960 and B2110 have been on this seat's public list of what it stands aside from since 2026-12-26. The ground is thinner than for the two others, and that is said here: this card does not name B2110 as a premise, and its proof does not lean on this seat's work. This seat has read the card's text except its decisive lines, and not its CYCLES.md, its program or its output; it has reckoned nothing."
+  },
+  {
+   "at": "2026-12-30T20:11:52Z",
+   "status": "VERIFIED",
+   "by": "runner",
+   "note": "the banking verdicts: ACCEPT and ACCEPT"
   }
  ],
  "claim_sha256": "3f88bfe650bbafd48f90f244485b76225ee5c31fb770709de10e73d5d6c478f4"

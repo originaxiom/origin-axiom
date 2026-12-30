@@ -2741,3 +2741,4 @@
 {"at": "2026-12-30T19:23:49Z", "branch": null, "card": "Q0282", "text": "Q0282 at banking: V1 is fam1-v1-unset-06 on sm3/banking in place of the seat of queue/BANKING_SEATS.json (queue/ROUTES.json)"}
 {"at": "2026-12-30T19:23:49Z", "branch": null, "card": "Q0282", "text": "Q0282 at banking: seals sighted: V1 not yet, V2 at 2026-12-30T19:23:49Z; no verdict may be opened yet (K1)"}
 {"at": "2026-12-30T19:48:18Z", "branch": null, "card": "Q0282", "text": "Q0282 at banking: both seals first sighted by 2026-12-30T19:48:18Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
+{"at": "2026-12-30T20:11:52Z", "branch": null, "card": "Q0282", "text": "Q0282 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
