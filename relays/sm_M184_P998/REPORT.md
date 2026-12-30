@@ -42,6 +42,12 @@ A family has three counts: of the ten, of the five-bar, of the neutral one. Once
 
 Without the neutral ones it would be otherwise. Then gravity leaves - 5 for each family, with the sign of the hand that the uneven space had (Gibbons 1979 has the like). *Then space's hand would have become a surplus of matter.* That is the only road I see by which anything of the rhythm would come down to us.
 
+**There is a plainer reason, and it holds for any matter** *(added 15:33 UTC, seen while checking).* A weight joins a thing of the one hand to one of the other. A count that it keeps is opposite on the two, so over everything that has a weight it sums to nothing, and gravity's twist, which makes of all alike, makes none of it.
+
+> *So once everything has a weight, nothing is kept of what gravity's twist has made. Only what never gets a weight of that kind could carry the hand of space down to us.*
+
+Of all that is known only the light neutral ones come into question.
+
 ## 4. The two roads beside each other
 
 > **In the room the word lasts, and does not rest. In time it need not rest, and does not last.**
@@ -57,3 +63,9 @@ If something is to have both, it is the last row of the table: a line, and the w
 - Space is closed throughout. In one without end a surplus of anything can be left.
 - "Not kept" rests on row e. Who refuses it may have a count that lasts and that nobody hears.
 - That no count has the word is said of the counts that I know.
+
+## Tried and looked up (15:33 UTC)
+
+- `what_is_left.py`, exact: the count that weights keep is + 1, - 3, + 5, and it is the *only* mixture of a family's three that both twists leave at nothing. Without the neutral one gravity's twist makes - 5 of it. The neutral ones' own weight changes it by ten.
+- *An uneven closed space does make things of one hand on its way to an even one,* the same number of every kind. One length stretched by 3.9, 4.1, 6, 8.3 and 10.7: 0, 2, 8, 30, 82 waves go through nought, each time as many as Hitchin's condition of 1974 says. With the hand of space turned over as many the other way.
+- *Books* (one search, extracts only): Gibbons, *Cosmological fermion-number non-conservation* (1979; its text not seen); Gibbons and Steif, hep-th/9311098; and a paper of 2025 that asks just this for matter and its opposite in an uneven closed space, arXiv:2507.12164. *So the one road left open in section 3 is known, and others are on it.*

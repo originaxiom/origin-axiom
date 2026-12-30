@@ -1,0 +1,12 @@
+1. counts that stay once there are weights: one, with {'ten': 1, 'five-bar': -3, 'neutral': 5}
+   gravity's twist makes of it 0 in a family, the force's twist 0 ; without the neutral one gravity's makes -5
+   the neutral one's own weight changes it by 10 ; what each twist makes of matter as such: 16 and 4 (so that count is not kept)
+   other mixtures of the three that both twists leave at nothing: (1/5, -3/5, 1) times any number
+2. one length stretched: waves gone through nought | the books' condition | the smooth part (l l - 1)^2 / 12
+   3.9        0      0       16.8   all counted
+   4.1        2      2       20.8   all counted
+   6.0        8      8      102.1   all counted
+   8.3       30     30      384.1   all counted
+   10.7      82     82     1073.3   all counted
+   three unlike lengths, as gravity leaves them: {(1.0, 1.5, 7.0): (2, 0), (1.0, 2.0, 10.0): (12, 0), (1.0, 3.0, 3.2): (0, 0), (1.0, 1.0, 0.2): (0, 0)}
+   the same with the hand of space turned over: as many, the other way (the step goes to its opposite)
