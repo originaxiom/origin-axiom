@@ -1,0 +1,4 @@
+any term at all: 5.64
+the same made blind to the three half-turns: 0e+00; it still has 36 free numbers
+the three steps weighed 1, 2, 5: blind to the half-turns True; 0e+00
+one step taken into another: blind False; 2.00
