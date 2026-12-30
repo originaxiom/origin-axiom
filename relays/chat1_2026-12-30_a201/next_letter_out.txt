@@ -1,0 +1,7 @@
+(1) add: w/(w + 1) | exchange first: 1/(w + 1)
+(2) largest and mean distance from the share, 4000 starts:
+Traceback (most recent call last):
+  File "/home/claude/origin-axiom/relays/chat1_2026-12-30_a201/next_letter.py", line 26, in <module>
+    row.append(f"{max(dist):.3f}/{sum(dist)/len(dist):.4f}")
+                  ~~~^^^^^^
+ValueError: max() iterable argument is empty

@@ -7,7 +7,7 @@ import sympy as sp, random, math
 u, w = sp.symbols('u w', positive=True); d = 1/(u + w)**2
 print("(1) add:", sp.simplify(sp.integrate(d, (u, 1, sp.oo))/sp.integrate(d, (u, 0, sp.oo))), "| exchange first:", sp.simplify(sp.integrate(d, (u, 0, 1))/sp.integrate(d, (u, 0, sp.oo))))
 random.seed(3)
-spreads = {"even in r/(r+s)": lambda x: x/(1+x), "bell in ln(r/s)": lambda x: 0.5*(1+math.erf(math.log(x)/1.3)) if 0 < x < math.inf else float(x > 0),
+spreads = {"even in r/(r+s)": lambda x: x/(1+x) if x < math.inf else 1.0, "bell in ln(r/s)": lambda x: 0.5*(1+math.erf(math.log(x)/1.3)) if 0 < x < math.inf else float(x > 0),
            "lopsided": lambda x: 1 - math.exp(-x**1.0) if x < math.inf else 1.0}
 print("(2) largest and mean distance from the share, 4000 starts:")
 for name, F in spreads.items():
