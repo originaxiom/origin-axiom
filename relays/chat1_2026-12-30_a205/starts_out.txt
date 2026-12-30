@@ -1,0 +1,7 @@
+T4 empty       runs that reached a greatest size 300; there a <= b+c 300; sqrt rule 300; starts outside the sqrt rule 222; law kept to 1e-06
+T4 dust        runs that reached a greatest size 300; there a <= b+c 300; sqrt rule 300; starts outside the sqrt rule 236; law kept to 1e-05
+T4 light       runs that reached a greatest size 300; there a <= b+c 300; sqrt rule 300; starts outside the sqrt rule 219; law kept to 8e-07
+T4 dust, much  runs that reached a greatest size 299; there a <= b+c 299; sqrt rule 299; starts outside the sqrt rule 225; law kept to 3e+05
+T6 golden share of starts with nothing made, stretch by stretch: 0e+00 3e-02 4e-03 6e-07 6e-14 4e-34 1e-83
+T6 two and two share of starts with nothing made, stretch by stretch: 0e+00 1e-02 4e-04 2e-07 8e-15 5e-39 1e-78
+T6 a random one share of starts with nothing made, stretch by stretch: 0e+00 2e-02 8e-04 5e-75 6e-165 8e-255 0e+00
