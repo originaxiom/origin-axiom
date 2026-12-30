@@ -1,0 +1,27 @@
+0. known answers: round space, radius 2: steps times radius [-2.5, -1.5, 1.5, 2.5, 3.5] (books: 3/2, 5/2, 7/2 ... of either sign)
+   stretched to 4 a wave without a step: 0.0 (Hitchin 1974: at 4)
+1. phase, in eighths of a whole turn, half way after each turn of gravity (two unlike hands: the same with minus)
+   start u = 1.6180  1.000000  2.000000  3.000000  4.000000  5.000000
+   start u = 2.7000  1.000000  2.000000  3.000000  4.000000  5.000000
+   start u = 3.3028  1.000000  2.000000  3.000000  4.000000  5.000000
+   start u = 1.2300  1.000000  2.000000  3.000000  4.000000  5.000000
+2. the law is left alone by it: off by 0e+00; the change of the one hand is the mirror picture of the other's on any path: True
+3. 251 closed histories with up to ten adds; a hand alone comes back on 0 of them
+   exchanges, names, adds modulo 4 : waves that come back (one hand, other hand), without a label | with a direction carried along
+   even  as they were     0 : [((2, 2), (6, 6))]
+   even  as they were     2 : [((1, 1), (3, 3))]
+   even  round in a ring  0 : [((0, 0), (2, 2))]
+   even  round in a ring  2 : [((0, 0), (0, 0))]
+   even  two exchanged    1 : [((1, 1), (2, 2))]
+   even  two exchanged    3 : [((1, 1), (2, 2))]
+   odd   as they were     1 : [((0, 0), (0, 0))]
+   odd   as they were     3 : [((0, 0), (0, 0))]
+   odd   round in a ring  1 : [((0, 0), (0, 0))]
+   odd   round in a ring  3 : [((0, 0), (0, 0))]
+   odd   two exchanged    0 : [((0, 0), (0, 0))]
+   odd   two exchanged    2 : [((1, 1), (3, 3))]
+   one tick             adds 1, names round in a ring back without a label (0, 0), with a direction (0, 0)
+   three ticks          adds 3, names as they were    back without a label (0, 0), with a direction (0, 0)
+   L F                  adds 2, names two exchanged   back without a label (1, 1), with a direction (3, 3)
+   the tick done twice  adds 2, names round in a ring back without a label (0, 0), with a direction (0, 0)
+4. a direction moved by gravity itself, sizes after one round: {'(1,)': [0.382, 1.0, 2.618], '(2,)': [0.172, 1.0, 5.828], '(1, 1, 1)': [0.056, 1.0, 17.944], '(3,)': [0.092, 1.0, 10.908]}
