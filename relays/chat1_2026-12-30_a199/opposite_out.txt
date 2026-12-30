@@ -1,0 +1,3 @@
+(1) products: 626 | neither stop nor repeat: 450 | not a run nor minus a run: 0 | kinds with +: 21  with -: 15
+(2) minus the run is the run read backwards, gone the other way: odd runs yes/no [1023, 0] | even runs yes/no [0, 1013]
+(3) a ray along the curved part sees (time) 0 + (curved) -2/L^2 + (round) 0: the round part does not come in, at rest
