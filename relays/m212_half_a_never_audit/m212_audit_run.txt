@@ -1,0 +1,85 @@
+==============================================================================
+FRONT 1: WHAT THE TURN T DOES TO THE FIVE LETTERS & HOW IT TAKES THE FORCE
+==============================================================================
+[1.1] det(T) = -1.0, det(P_4) = -1.0, det(R = P_4 T) = +1.0
+      ||R - exp(pi J_14)exp(pi J_25)exp(pi J_36)|| = 2.22e-16  (R in SO^+(1,6) VERIFIED)
+[1.2] Cl(1,6) volume: ||G^0..G^6 + i I_8|| = 0.00e+00  (G^0..G^6 = -i I_8)
+      S_T = gamma_5 kinetic invariance: mu_err = 0.00e+00, i_err = 0.00e+00
+      S_T on 7D Dirac mass bar(Psi)Psi: T-ODD err = 0.00e+00
+      S_T on 7D dipole bar(Psi)G^MN F_MN Psi: all 21 components T-sign = {-1}
+      ||U(R) G^M U(R)^-1 - R^M_N G^N|| = 0.00e+00
+      ||{U(R), gamma_5}|| = 0.00e+00, ||{S_P4, S_T}|| = 0.00e+00
+      -> T-orbifold chirality projection ANTICOMMUTES with P_4 and U(P_4 T)!
+[1.3] SU(5) zero-mode survival under T:
+      Case 1A (U_T = -I_5, trivial on su(5)): 24/24 gauge bosons survive (full SU(5) intact)
+      Case 1B (outer C: A -> -A^T):           10/24 survive, 14/24 killed -> BREAKS SU(5) -> SO(5)!
+      Case 1C (naive A -> -A):                ||F[-A] + F[A]|| = 15.6500 (NOT a gauge automorphism)
+[1.4] SU(5) invariant tensors under outer C:
+      Killing form Tr(T^A T^B) C-EVEN err:    0.00e+00  (so Tr(F^F) is ALWAYS C-even, T-odd in bulk!)
+      f_ABC C-EVEN err:                       0.00e+00
+      d_ABC C-ODD  err:                       0.00e+00  (max |d_ABC| = 0.5000)
+[1.5] Complex Yukawa phase c = exp(0.73 i) under unitary P_4 (Case 1A) vs CP_4:
+      ||G[0]^T C7 G[0] + C7|| = 0.00e+00
+      |L_Y(P_4) - L_Y| with complex c (eta_H=-1): 0.00e+00  (P_4 ALLOWS arbitrary complex Yukawa phase!)
+      |L_Y(CP_4) - L_Y| with complex c:           2.0501  (only CP_4 forces c real)
+
+==============================================================================
+FRONT 2: 7D-ONLY OPERATORS WITH ONE MORE DERIVATIVE, PARITY ANOMALY, & CS(M_w)
+==============================================================================
+[2.0] Exact 7D Bianchi identity ||D_[p F_mn]|| = 4.47e-15
+[2.1] Explicit 7D operator evaluation & T-parity (Case 1A vs Case 1B):
+      Operator                   |      |Val| |  Ratio 1A (T) | Ratio 1B (T*C)
+      ------------------------------------------------------------------------
+      CS_7(A)                    | 1.3864e+04 | -1.0000000000 |  -1.0000000000
+      CS_3(A)^Tr(F^2)            | 2.3064e+04 | -1.0000000000 |  -1.0000000000
+      O_7 (3F+1D Bianchi)        | 2.3551e-12 |   0 (Bianchi) |    0 (Bianchi)
+      O_9^(+) (4F+1D C-even)     | 2.4707e+05 | -1.0000000000 |  -1.0000000000
+      O_9^(-) (4F+1D C-odd)      | 2.7221e+05 | -1.0000000000 |  +1.0000000000
+[2.2] O_9^(-) restricted to surviving SO(5) subalgebra of Case 1B: |O_9^(-)|_SO(5) = 7.28e-12
+      (O_9^(+) on SO(5) is still nonzero: 5.3064e+04, and T-ODD!)
+[2.3] 8D anomaly polynomial / 7D parity anomaly check:
+      Tr_{10+5bar}(F^4) = -2 Tr_5(F^4) + 3 (Tr_5(F^2))^2  (err = 0.00e+00)
+      int_{S^4 x S^4} ch_4(10 + 5bar) on unit SU(2)xSU(2) instanton = 1.000000 (ODD = 1!)
+      With Line 10 (dim TM_w = 3):              3 * 1 = 3.0 (ODD -> half-integer CS_7 for ONE 7D spinor!)
+      With Line 9 (dim Sigma_3 = 2):        2 * 3 * 1 = 6.0 (EVEN -> 7D parity anomaly CANCELS mod 1!)
+[2.4] Exact SnapPy orientation-reversing amphicheirality check (proving 2*CS(M_w) in Z) on 6 closed odd histories + 2 chiral controls:
+      Manifold     | Type    |   Vol(M_w) | SymGroup       | Amphicheiral?
+      --------------------------------------------------------------------
+      LFFFFF       | SYM     |   6.089650 | D4             |          True
+      LFLFFFF      | SYM     |   8.260902 | D4             |          True
+      LLFLLFLF     | SYM     |   7.517690 | D4             |          True
+      LLFFLFFF     | ASYM    |   7.962671 | Z/2 + Z/2      |          True
+      LLFFFLFF     | ASYM    |   7.962671 | Z/2 + Z/2      |          True
+      LFLFLFFF     | SYM     |  10.454666 | at least D4    |          True
+      m003(-2,3)   | CTRL    |   0.981369 | Z/2 + Z/2      |         False
+      m004(1,2)    | CTRL    |   1.398509 | Z/2 + Z/2      |         False
+
+==============================================================================
+FRONT 3: LOOPS ROUND THE HISTORY ONCE MATTER OF ONE HAND IS LEFT
+==============================================================================
+[3.1] Pure gauge + chiral-folded KK spectrum (NO Yukawa/Higgs):
+      ||{T, D_3}|| = 0.00e+00, APS eta(D_3, s=1) = -1.39e-16
+      max |Tr(T exp(-t D_3^2)) - 3| for t in [0.01, 10] = 0.00e+00 (exact Atiyah-Bott cancellation)
+      Heavy KK Dirac masses = [1.2, 1.9, 2.7, 3.5, 4.4, 5.8] (all positive real -> Delta_theta_KK = 0.00e+00)
+[3.2] Quark-sector CP & strong-phase observables (20-trial SU(3)^3 Haar scrambling < 1e-12):
+      (i)  Real CP_4 Yukawas:     |J_CKM| = 0.00e+00, arg det(Yu Yd) = +0.00e+00 (Haar err: 9.4e-17, 1.3e-15)
+      (ii) Exact Hermitian WFR:   |J_CKM| = 6.5410e-03, arg det(Yu Yd) = +1.39e-17 (Haar err: 1.4e-16, 1.3e-15)
+      (iii) 1-loop vertex (X=0.05): |J_CKM| = 5.2207e-03, arg det(Yu Yd) = +0.070452 rad (O(X) pred: +0.041037; Haar err: 8.8e-17, 1.8e-15)
+      (iv) Chiral U(1)_A shift check (alpha=0.41): err vs -3*alpha = 0.00e+00
+
+==============================================================================
+FRONT 4: LOCALIZED MARGINAL TERM AT x_1, x_2 & SYMMETRY BREAKDOWN
+==============================================================================
+[4.1] Localized marginal dim-4 operator Tr(F_mn Ftilde^mn) at x_1, x_2: L0 = -61.134803
+      SO^+(1,3) invariance (20 random boosts/rotations): rel err = 1.28e-15
+      SU(5) gauge invariance (20 Haar elements):         rel err = 4.70e-16
+      S_5 letter symmetry / Line 12 (20 perms):          rel err = 1.20e-16
+      T-parity at x_p (Case 1A, trivial on su(5)):       ratio   = +1.000000000000  (T-EVEN!)
+      T-parity at x_p (Case 1B, outer C on su(5)):       ratio   = +1.000000000000  (T-EVEN!)
+      4D parity P_4 at x_p:                              ratio   = -1.000000000000  (P_4-ODD!)
+[4.2] Rotation exp(pi/2 J_14) in SO^+(1,6) moves (x^1=1, y=0) to ||y'|| = 1.0000 != 0
+      -> SO^+(1,6) breaks to SO^+(1,3) x SO(3) at x_1, x_2; P_4 T is NOT a symmetry of the point action!
+
+==============================================================================
+ALL M212 INDEPENDENT MATRIX & SNAPPY VERIFICATIONS PASSED (EXIT 0). 0 of 19.
+==============================================================================
