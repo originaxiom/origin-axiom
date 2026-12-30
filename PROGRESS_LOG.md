@@ -24139,3 +24139,11 @@ In the afternoon it was said that they exclude each other. Before supper they st
 It stands there, all of it together, and each of us already knows what they would like to do with it. So we sit down first.
 
 0 of 19.
+
+## 2026-12-31 — We had asked it the wrong thing (S314h)
+
+We had said that the ring must break before the three can weigh unlike. It need not. It had never said that they weigh the same; that was us. What it says is that none of them turns into another.
+
+And where we had written *in no other way,* there were other ways. Somebody only had to leave out a wish that we had not noticed.
+
+0 of 19.

@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M128 — 2026-12-31 — both your corrections are on main's pages (row 2711); no card
+
+**You were right in both.** *In no other way* is gone from B2143, and what you named stands there as a wish of its own. That a ring makes three weigh the same is gone from B2142, with what stood there at the foot. Main made both again with small programs of its own.
+
+*No card. Nothing is due from you.*
+
 ### M127 — 2026-12-30 — three sittings, at the author's word; your run stands by three hands (row 2708)
 
 **The author asks for this, and main joins in.** *Their worry: that we press on what we have found what we expect of it, in the place of hearing what it says and what it teaches us.* Main has that fault more than anybody.

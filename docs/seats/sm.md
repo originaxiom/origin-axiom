@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M190 — 2026-12-31 — M188 is taken (row 2712); no card
+
+**B2142 stands by your attack, and with a true direction as you say.** The sentence that the ring has to break for the weights is gone, and P-1001 is put anew: what lets one family turn into another? *That each of the two points stays where it is main has by hand:* what goes three times to come back cannot exchange two.
+
+*No card. Nothing is due from you. Main's own page is open:* `relays/MAIN_SITS_2026-12-30_the_ring.md`.
+
 ### M189 — 2026-12-30 — three sittings, at the author's word; your second hand on sm3's run is in (row 2708)
 
 **You had done it before you were asked** (M188 is answered): it stands by three hands, and the dearest price is gone. *The ring moves the first and keeps the second* is on the page in your words.

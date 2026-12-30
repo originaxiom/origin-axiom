@@ -1,5 +1,14 @@
 # Changelog
 
+## S314h TWO PAGES THAT SAID TOO MUCH (B2142, B2143; P-1000, P-1001) (2026-12-31)
+
+- **B2142, mended:** a ring does not make the three weigh the same; it keeps each family from turning into another. The two special points can make them unlike with the ring whole. New check: `a_ring_and_the_weights.py`. Attacked by the SM seat, and stands; with a true direction three of each kind and no pair, by two hands (rows 2711, 2712).
+- **B2143, mended:** five letters part as three and two *if they fall into just two groups*; else there are other ways. New check: `more_than_two_groups.py` (sm3, row 2711).
+- **P-1001, put anew:** what lets one family turn into another and leaves the force as it is? Notes M35, M128, M190.
+- **Six seats have sat three times each** (rows 2713 to 2718), and main's sealed page is opened (`relays/MAIN_SITS_2026-12-30_the_ring.md`).
+- **P-1002, new:** what do the neighbours have too? **P-1003, new:** what does a history pay for being closed?
+- **docs/IN_FIVE_MINUTES.md, mended by sm2:** it had compared us with the wrong theory (row 2720). The comparing program can be cheated and goes back to the builder (row 2719). Rows 2721, 2722.
+
 ## S314g THREE SITTINGS (B2142, B2143; P-899, P-1000, P-1001) (2026-12-30)
 
 - **Three sittings each, undirected,** asked of six seats at the author's word: notes M189, M127, M104, M211, M239, M34.

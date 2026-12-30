@@ -28,9 +28,9 @@ Mathematics has known for long that such a bracelet of steps describes a small c
 
 - **The three.** The small space has three directions. If each particle carries one of them with it, there are three sorts of each. *We have traded a number for a word.*
 - **That each family is whole,** with no member missing: because we say that the small space treats all members alike.
-- **The three forces.** We begin with one force and split it, by a choice of ours. The known theory can be told in the same way.
+- **The three forces.** We begin with one force and split it, by a choice of ours. The older theory of which we speak below does the same.
 
-Counted strictly, **we assume more than the known theory does:** fourteen things where it has nine. We have no new number. Of the nineteen that it cannot explain we have explained none. Most of our choices were made by people who knew what was to come out.
+There is an older theory that also begins with one force; it is the simplest of its kind, and it has never been seen to hold. Counted strictly, **we assume more than that one does:** fourteen things where it has nine or ten. We have no new number. Of the nineteen that the known theory cannot explain we have explained none. Most of our choices were made by people who knew what was to come out.
 
 *And what do the two numbers do that a small space alone would not do?* As far as we can see, nothing. They are where we came from.
 

@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1840** |
-| words of findings prose | **1,845,566** |
+| words of findings prose | **1,846,401** |
 | test lock files referenced | **957** |
 | arcs carrying an authored verdict | **1840** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
@@ -63,8 +63,8 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2143`** (842 words, 0 locks)  
-“WHERE THE THREE ARE ONE RING ONLY ODD ROOTS OF ONE CAN PART THE FORCE, AND THEN FIVE LETTERS PART AS THREE AND TWO AND IN NO OTHER WAY, IF WHAT GIVES WEIGHT STANDS ALONE (P-1000; data-free; no run chosen; the author's wish that all that is allowed be tried on this scale): an odd run of even trace keeps a sign and is no ring, so a ring keeps an odd number of phases and none of even order; if k letters carry one such phase and the others none, its order is odd and divides k, which for five letters leaves k three with a cube root, so that four and one cannot be had; what does not stand apart is the run, since every ring whose trace three divides will do, and the five, since other numbers of letters part as well, and without the wish that what gives weight stand alone three and two is one way of many; the arithmetic is easy, both wishes are ours, and in nature the three are not alike; read by nobody else yet, and 0 of 19.”  
+**PROVED — `B2143`** (1239 words, 0 locks)  
+“WHERE THE THREE ARE ONE RING ONLY PHASES OF ODD ORDER CAN PART THE FORCE, AND IF FIVE LETTERS THEN FALL INTO TWO GROUPS, ONE OF WHICH HEARS NOTHING, THEY ARE THREE AND TWO (P-1000; data-free; no run chosen; the author's wish that all that is allowed be tried on this scale): an odd run of even trace keeps a sign and is no ring, so a ring keeps an odd number of phases and none of even order; if k letters carry one such phase and the others none, its order is odd and divides k, which for five letters leaves k three with a cube root; that there are just two groups is a wish of its own, named by sm3, without which there are other ways for every ring but the tick, and what stands for any ring is that four letters that hear nothing and one that carries a phase cannot be had; what does not stand apart is the run, since every ring whose trace three divides will do, and the five, since other numbers of letters part as well; the arithmetic is easy, the wishes are ours, and in nature the three are not alike; 0 of 19.”  
 `B2143_where_the_three_are_one_ring_only_odd_roots_of_one_can_part_the_force_and_then_five_letters_part_as_three_and_two_and_in_no_other_way_if_what_gives_weight_stands_alone/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  

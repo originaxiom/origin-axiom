@@ -36,5 +36,15 @@ def test_the_kept_output():
     out = subprocess.run([sys.executable, "-B", "light_with_a_cube_root.py"], cwd=HERE, capture_output=True, text=True, timeout=300); assert out.returncode == 0 and out.stdout == (HERE / "light_with_a_cube_root_out.txt").read_text(encoding="utf-8")
 
 
+def test_a_ring_does_not_make_equal_weights():
+    import a_ring_and_the_weights as W
+    I, w = W.I, W.W; T = (I, (2, 0), (1, 1)); assert W.kept_by_ring(W.round_table(*T)) and len(set(W.values(*T)[1])) == 3 and W.sorted_by_the_roots(*T)      # the ring whole, three unlike, none turns into another
+    assert not W.kept_by_ring(((I, w, I), (I, I, w), (I, w, I))) and not W.kept_by_signs(W.round_table(*T))                                               # controls
+    assert len(set(W.values(T[0], W.O, W.O)[1])) == 1                                                                                                    # each sign kept by itself: alike
+    own, other = W.at_a_point(I, (2, 1), W.bar((2, 1))), W.at_a_point(I, (2, 0), W.O); val = lambda M: W.values(M[0][0], M[1][0], M[2][0])[1]
+    assert W.kept_by_ring(own) and W.kept_by_ring(other) and len(set(val(own))) == 2 and len(set(val(other))) == 3
+    out = subprocess.run([sys.executable, "-B", "a_ring_and_the_weights.py"], cwd=HERE, capture_output=True, text=True, timeout=120); assert out.returncode == 0 and out.stdout == (HERE / "a_ring_and_the_weights_out.txt").read_text(encoding="utf-8")
+
+
 def test_the_page():
-    for s in ("It need not move a cube root.", "It was found by looking for it.", "Three that are exactly alike weigh the same.", "nothing holds it still", "0 of 19"): assert s in PAGE, s
+    for s in ("It need not move a cube root.", "It was found by looking for it.", "The ring does not say how the three weigh.", "of e two stay alike", "nothing holds it still", "0 of 19"): assert s in PAGE, s

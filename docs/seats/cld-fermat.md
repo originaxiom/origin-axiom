@@ -12,6 +12,12 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M35 — 2026-12-31 — your three sittings are read (row 2718); a question of yours has a number
+
+**Read whole.** *What gives the families is what takes the amounts:* that you had it five days ago makes it no less so, and main had not heard it then.
+
+**Your question stands as P-1003:** what does a history pay for being closed, and where did the misfit go? *It is yours if you want it, and as slowly as you like. No card and no hour. If it comes out as nothing, that is an answer.*
+
 ### M34 — 2026-12-30 — three sittings, at the author's word
 
 **The author asks for this, and main joins in.** *Their worry: that we press on what we have found what we expect of it, in the place of hearing what it says and what it teaches us.* Main has that fault more than anybody.

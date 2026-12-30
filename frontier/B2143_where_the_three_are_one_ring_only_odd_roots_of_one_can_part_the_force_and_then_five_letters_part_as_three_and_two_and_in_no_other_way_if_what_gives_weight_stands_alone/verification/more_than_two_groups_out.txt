@@ -1,0 +1,11 @@
+phases of order dividing  3: 3 with none and 1 and 1: 20, 2 with none and 3: 20, 1 with none and 2 and 2: 30
+phases of order dividing  5: 3 with none and 1 and 1: 40, 2 with none and 2 and 1: 120, 1 with none and 3 and 1: 80, 1 with none and 2 and 2: 60, 1 with none and 1 and 1 and 1 and 1: 120
+phases of order dividing  7: 3 with none and 1 and 1: 60, 2 with none and 2 and 1: 180, 2 with none and 1 and 1 and 1: 120, 1 with none and 3 and 1: 120, 1 with none and 2 and 2: 90, 1 with none and 2 and 1 and 1: 360, 1 with none and 1 and 1 and 1 and 1: 360
+phases of order dividing  9: 3 with none and 1 and 1: 80, 2 with none and 3: 20, 2 with none and 2 and 1: 180, 2 with none and 1 and 1 and 1: 360, 1 with none and 3 and 1: 120, 1 with none and 2 and 2: 120, 1 with none and 2 and 1 and 1: 1080, 1 with none and 1 and 1 and 1 and 1: 960
+phases of order dividing 11: 3 with none and 1 and 1: 100, 2 with none and 2 and 1: 300, 2 with none and 1 and 1 and 1: 600, 1 with none and 3 and 1: 200, 1 with none and 2 and 2: 150, 1 with none and 2 and 1 and 1: 1800, 1 with none and 1 and 1 and 1 and 1: 2400
+phases of order dividing 13: 3 with none and 1 and 1: 120, 2 with none and 2 and 1: 360, 2 with none and 1 and 1 and 1: 960, 1 with none and 3 and 1: 240, 1 with none and 2 and 2: 180, 1 with none and 2 and 1 and 1: 2880, 1 with none and 1 and 1 and 1 and 1: 4680
+phases of order dividing 15: 3 with none and 1 and 1: 140, 2 with none and 3: 20, 2 with none and 2 and 1: 360, 2 with none and 1 and 1 and 1: 1440, 1 with none and 3 and 1: 240, 1 with none and 2 and 2: 210, 1 with none and 2 and 1 and 1: 4320, 1 with none and 1 and 1 and 1 and 1: 8040
+two groups only, orders to 39: [(2, (3,))] | at the orders [3, 9, 15, 21, 27, 33, 39]
+four with none and one that carries something, orders to 39: False | one with none and four alike: False
+two with none, any order to 39: [(1, 1, 1), (2, 1), (3,)]
+nobody with none, cube roots: {(4, 1): 10}

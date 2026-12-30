@@ -21134,7 +21134,7 @@
     "eisenstein"
    ],
    "refs": [],
-   "obstacle": "units_scale",
+   "obstacle": "cancellation",
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "arithmetic"

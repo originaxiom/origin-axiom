@@ -27,9 +27,9 @@ nothing in this block is typed by hand.*
 | Standard-Model parameters derived | **0 of 19** (`docs/MAIN_GOAL.md`) |
 | the foundations | `GENESIS.md` (v1.71) of 2026-12-26 |
 | arcs with a verdict | 1840: 1370 PROVED, 407 NEGATIVE, 50 OPEN, 13 RETRACTED |
-| points in the register | 1001: 291 open (queued work, leads, and questions not yet decided), 710 closed |
+| points in the register | 1003: 293 open (queued work, leads, and questions not yet decided), 710 closed |
 | the last review | Review 104 (2026-12-30), anchor `25a97edc8` |
-| the last landing | 2026-12-30; its entry heads `CHANGELOG.md` (the working record) |
+| the last landing | 2026-12-31; its entry heads `CHANGELOG.md` (the working record) |
 <!-- STATE:END -->
 
 ## Start here

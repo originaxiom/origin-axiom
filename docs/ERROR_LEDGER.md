@@ -453,3 +453,7 @@ cited by arc/PR — the full record stays in the arcs (append-only).*
   *What to do:* a check is first given nothing at all, and then a thing with one part taken out.
 - **Fetched before a landing and not taken in (main's own, 2026-12-30).** A landing was stopped by the harvest gate, since two seats' newest work had been fetched after the trial and stood in no row.
   *What to do:* the heads are read before the trial, and nothing is fetched between the trial and the push.
+- **A question put on a sentence that nobody had tried (main's own, 2026-12-31; sm3, row 2711; the SM seat, row 2712; B2142, P-1001).** *Three that are exactly alike weigh the same:* sm3 wrote it in passing, main took it over, put it to the author as what is left to ask, and entered a point on it. A ring asks no such thing, by three lines of school algebra; and it was on record in an older setting, where a ring leaves two alike and one apart (B1415, the row of the SM seat's B1362).
+  *What to do:* before a question is made of a sentence, try the sentence; and ask of each *so* what exactly the thing before it asks for.
+- **A wish that was not named, in a result that pleased (main's own, 2026-12-31; sm3, row 2711; B2143).** *And in no other way* held only if the letters fall into just two groups. Main had written beside it that it was to be believed no more for coming out well, and had not looked for what was put in.
+  *What to do:* where *no other way* stands, let a program run over all ways without the words of the page, and see which ones are missing.

@@ -1,0 +1,9 @@
+1. tables that the ring keeps, of small whole numbers: 729 ; all kept: True
+   the three weights are all alike in 73 , two alike in 512 , all unlike in 144
+   sorted by the same three columns, so that no family turns into another: True
+2. if each sign is kept by itself as well: 9 tables, and the three alike in 9
+3. tables of plain numbers, which do not know which way round the ring goes: 27 ; all three unlike in 0
+4. at a point that the ring leaves where it is: kept by the ring in 729 of 729
+   a wave that is its own mirror number (the kinds that hear no root): 21 ; all three unlike in 0 , two alike in 8
+   any wave (the kinds that hear the root): 729 ; all three unlike in 72
+5. what goes three times to come back leaves each of two points where it is: True
