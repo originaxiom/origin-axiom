@@ -1,0 +1,11 @@
+second special point found: True at distance 1.594 from the first
+cube roots that carry a light step: 2 (two are wanted, one and its opposite)
+   no root       first  point: the three stand alike there to 1e-16 | unlike signs are joined: True, alike to 4e-05 | the table's three values unlike: False
+   no root       second point: the three stand alike there to 3e-03 | unlike signs are joined: True, alike to 1e-02 | the table's three values unlike: False
+       (the wave fits the walls to 1e-06 of the largest, the next would to 5e-03)
+   root          first  point: the three stand alike there to 1e-16 | unlike signs are joined: True, alike to 5e-05 | the table's three values unlike: True
+   root          second point: the three stand alike there to 2e-03 | unlike signs are joined: True, alike to 2e-02 | the table's three values unlike: True
+       (the wave fits the walls to 1e-06 of the largest, the next would to 5e-03)
+   its opposite  first  point: the three stand alike there to 0e+00 | unlike signs are joined: True, alike to 5e-05 | the table's three values unlike: True
+   its opposite  second point: the three stand alike there to 2e-03 | unlike signs are joined: True, alike to 2e-02 | the table's three values unlike: True
+       (the wave fits the walls to 1e-06 of the largest, the next would to 5e-03)

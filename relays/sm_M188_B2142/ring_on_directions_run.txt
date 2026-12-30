@@ -1,0 +1,4 @@
+turnings by a third that take every wall to a wall: 2 (a ring has two, there and back)
+   no root       the ring keeps the phase to 0e+00 | light waves 3, moved by the roots [0, 1, 2] (sizes 1 to 1e-14)
+   root          the ring keeps the phase to 2e-14 | light waves 3, moved by the roots [0, 1, 2] (sizes 1 to 1e-14)
+   its opposite  the ring keeps the phase to 5e-14 | light waves 3, moved by the roots [0, 1, 2] (sizes 1 to 1e-14)

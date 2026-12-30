@@ -1,0 +1,11 @@
+1. the turn done twice is one: True | the joint of two of matter's fields (like hand with like) keeps its sign under it: True | the plain weight (hand with other hand) changes it: True
+2. runs that keep the three signs and a cube root, by their trace: [(12, (1, 1, 5)), (24, (1, 1, 1, 2, 2)), (24, (1, 1, 11)), (24, (1, 3, 5)), (24, (1, 5, 3)), (36, (1, 5, 5)), (36, (3, 3, 3)), (48, (1, 1, 2, 2, 3)), (48, (1, 1, 3, 2, 2)), (48, (1, 3, 11)), (48, (1, 5, 7)), (48, (1, 7, 5)), (48, (1, 11, 3)), (60, (1, 5, 9))]
+   rows (1, 1, 5)          trace   12, a ring: False roots 2, light waves of every sign with every root: {(1, 0, 1)}
+   rows (1, 1, 1, 2, 2)    trace   24, a ring: False roots 2, light waves of every sign with every root: {(1, 0, 1)}
+   rows (1, 1, 11)         trace   24, a ring: False roots 2, light waves of every sign with every root: {(1, 0, 1)}
+   rows (1, 3, 5)          trace   24, a ring: False roots 2, light waves of every sign with every root: {(1, 0, 1)}
+   rows (1, 5, 3)          trace   24, a ring: False roots 2, light waves of every sign with every root: {(1, 0, 1)}
+   rows (1, 5, 5)          trace   36, a ring: False roots 2, light waves of every sign with every root: {(1, 0, 1)}
+   rows (3, 3, 3)          trace   36, a ring: True  roots 2, light waves of every sign with every root: {(1, 0, 1)}
+   rows (1, 1, 2, 2, 3)    trace   48, a ring: False roots 2, light waves of every sign with every root: {(1, 0, 1)}
+   rows (1, 1, 3, 2, 2)    trace   48, a ring: False roots 2, light waves of every sign with every root: {(1, 0, 1)}

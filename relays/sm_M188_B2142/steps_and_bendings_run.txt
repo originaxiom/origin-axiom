@@ -1,0 +1,2 @@
+LLFLLFLLF trace 36; phases that the turn keeps, from the motions: 36; the same as the run's by rows: True, by columns: True
+          motions walked through 49, roads that meet 312 | steps that weigh nothing: 0 for 1 phases (no phase); 1 for 35 phases | bendings: 2 for 36 phases | smallest that is not nothing 2e-04 of the largest
