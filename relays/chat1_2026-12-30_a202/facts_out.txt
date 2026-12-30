@@ -1,4 +1,4 @@
-(1) runs: 8190 | backwards = K w^T K^-1: 12 | w^T = det times w^-1, up to names: 8190
+(1) runs: 8190 | backwards = K^-1 w^T K: 8190 | w^T = det times w^-1, up to names: 8190
 (2) M N = add: True | M N P = tick: True | each done twice nothing: True
 (3) signs with the records at one: h and T are free of each other (h h = 1, h T = T h up to records, T T = 1): [(1, 1), (1, -1), (-1, 1), (-1, -1)] -> three beside none: kernel holds T (the run), h T (minus the run), h (the run done twice, read up to h)
 (4) version +1, state with s = +1: [('v2 + i v3', 'one hand', '+1'), ('v2 - i v3', 'one hand', '-1'), ('single', 'one hand', '0')]
