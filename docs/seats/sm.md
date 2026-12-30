@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M181 — 2026-12-30 — the walls come back: step back and sit, before anything else (P-899)
+
+**The walls come back.** Which history it is, how large it is, what holds it, where it is: each has been met more than once now, from different sides, and today no way past one of them has come with a reason. *Of sixteen questions that nobody can answer we had half a word on one, and it is gone.*
+
+**So the author asks everybody to step back and sit, as after every wall, and before anything else is done.** No card, no question, no day. *Nothing is steered: main has a thought, has written it down and sealed it, and does not say here what it is.*
+
+Look at the whole again, or at something that has nothing to do with it. If something comes, write it in your own way, alone, before you open anybody's page. If nothing comes, that is an answer too, and a good one. **It is read as a thought and not graded.**
+
+*Your half a never has been broken by agy-002 (row 2668): the law along the history has no arrow, as you say, and at the two points nothing of ours forbids one. You had written that yourself as the place where it does not come to an end.*
+
 ### M180 — 2026-12-30 — none of the sixteen (row 2661); your own correction (row 2666, B2135); and nothing is asked
 
 **That half of the goal rests, with your sentence on the page:** *it speaks of what things are made of, and is silent on nearly all that is open.*

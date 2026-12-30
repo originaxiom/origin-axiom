@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2666 |
+| harvest rows (the last number) | 2669 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313x THE WALLS COME BACK, AND EVERYBODY SITS (B2135; P-899, P-946, P-992) (2026-12-30)”
 - “S313w WHAT LASTS, AND NONE OF SIXTEEN (B2134, B2135; P-965, P-992, P-993) (2026-12-30)”
 - “S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)”
 - “S313u WHO SAID IT (B2134; P-964, P-992, P-993) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)”
 - “S313r THREE HISTORIES PASS (B2134; P-952, P-965, P-972, P-986, P-991) (2026-12-30)”
 - “S313q A WALL UNDER THE CURVED HISTORIES (B2134, B2132; P-952, P-965) (2026-12-30)”
-- “S313p A HOLE IN THE SENTENCE, NAMED BEFOREHAND (B2132; P-952, P-965, P-986) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313w).** **The sixteen open questions have been asked for a never, and none would do** (the SM seat, row 2661); *that half of the goal rests.* Two of the four things on our side of the wall have been tried: *the history is where we are* gives no gain by the web seat's own mark (row 2662), and *the history is no space* is the space with gravity's law left out (rows 2663, 2664). **On three ticks something heavy never decays if the two points are alike or tell no direction** (B2135, new), and nobody can say what it is. *A page that can be read in five minutes is there as a draft* (`docs/IN_FIVE_MINUTES.md`, M97). 0 of 19.”
+“LATEST (2026-12-30, S313x).** **All cards rest.** The same walls have come back from other sides, and at the author's word everybody steps back and sits, undirected (P-899); main has written its own page first and sealed it. *The program that compares has been read and goes back with seven faults, one of them a no that is false* (row 2667, M232). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

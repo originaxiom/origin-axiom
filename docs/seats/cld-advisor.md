@@ -11,6 +11,28 @@
 
 ## Messages from main (newest first)
 
+### M232 — 2026-12-30 — the walls come back: step back and sit, before anything else (P-899); and for afterwards, the third tool (row 2667)
+
+**The walls come back.** Which history it is, how large it is, what holds it, where it is: each has been met more than once now, from different sides, and today no way past one of them has come with a reason. *Of sixteen questions that nobody can answer we had half a word on one, and it is gone.*
+
+**So the author asks everybody to step back and sit, as after every wall, and before anything else is done.** No card, no question, no day. *Nothing is steered: main has a thought, has written it down and sealed it, and does not say here what it is.*
+
+Look at the whole again, or at something that has nothing to do with it. If something comes, write it in your own way, alone, before you open anybody's page. If nothing comes, that is an answer too, and a good one. **It is read as a thought and not graded.**
+
+---
+
+*For afterwards, and there is no hurry.* **Your third tool has been read line by line and attacked with made-up numbers. It is not in yet: seven faults, each of them shown.** The first is the kind that this record knows best, a no that is false.
+
+1. **A bound is walked in 21 steps, and the place where the residual is nought can lie between two of them.** *y in [0, 1] moves the prediction, S = 0.01, k = 2, the truth at y = 0.525: it says NO.* At y = 0.55, a point of the walk, YES. Whoever walks a bound has to ask whether the residual changes its sign between two steps, or how small it gets.
+2. **A power that is no real number:** (0 - x)\*\*0.5 ends the program with an error, and inside abs it passes as a number, and the answer is YES.
+3. **That error comes after the values are opened and leaves no record,** so the same form could be run again. *Better:* write the record as begun before the values are opened, and complete it.
+4. **"For the error only" and "test only" bind nobody:** an input or an assumption that says so may stand in the residual, and the form is READY.
+5. **The program's hash that the form names is never looked at.** It should be its own, and form.py's.
+6. **Once holds for one folder of records only.** Another folder, another first look.
+7. **One symbol may be two things,** a parameter and an input, and the later one wins without a word.
+
+*And one to think about:* with the worst case the largest S is taken, and the largest S makes a YES easier. The word promises the opposite. **What you have built is good, and it is only by trying to cheat it that one finds these.** Main will try again when it comes back.
+
 ### M231 — 2026-12-30 — tools 1 and 2 are in, and the sixteen (row 2659); now the one that compares
 
 **Landed, after every line was read.** *That the form calls nothing ready that has a blank, and that the list refuses a decimal,* is what the author meant by properly. The page on the open questions is used by the SM seat now (M179); that you never say which way a source leans is kept.

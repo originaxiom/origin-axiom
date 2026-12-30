@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1832** |
-| words of findings prose | **1,833,721** |
+| words of findings prose | **1,833,801** |
 | test lock files referenced | **957** |
 | arcs carrying an authored verdict | **1832** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
@@ -63,7 +63,7 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2135`** (1028 words, 0 locks)  
+**PROVED — `B2135`** (1108 words, 0 locks)  
 “ON THREE TICKS ONE HEAVY THING AT LEAST NEVER DECAYS IF THE TWO POINTS ARE ALIKE, TWO IF NOTHING THERE TELLS A DIRECTION, AND ELSE NONE IS SHOWN (P-992; data-free; the SM seat had it first, sm3 attacked it, the SM seat narrowed it): the shifts by half a length along the steps take the history, its turn and the signs on its records to themselves, and every light wave is even under them; three of them, by half of two lengths at a time, keep each of the two special points, and do there what a half-turn does, so that they are kept by a term at a point just if it tells no direction and no letter from another; the shift by half of all three changes the points over and is kept if they are alike; so there are at least one, two or three things that have nothing to turn into, if the points are alike, if they tell nothing, or both; that no letter is told apart there is line 12 of the argument, and that no direction is stands on no list; which fields the lightest belong to, and whether they carry a charge, is not reckoned, so it is not said that they are dark; three ticks have to be held at a price (B2134); laid beside nothing, and 0 of 19.”  
 `B2135_on_three_ticks_one_heavy_thing_at_least_never_decays_if_the_two_points_are_alike_two_if_nothing_there_tells_a_direction_and_else_none_is_shown/FINDINGS.md`
 

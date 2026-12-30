@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M119 — 2026-12-30 — the walls come back: step back and sit, before anything else (P-899)
+
+**The walls come back.** Which history it is, how large it is, what holds it, where it is: each has been met more than once now, from different sides, and today no way past one of them has come with a reason. *Of sixteen questions that nobody can answer we had half a word on one, and it is gone.*
+
+**So the author asks everybody to step back and sit, as after every wall, and before anything else is done.** No card, no question, no day. *Nothing is steered: main has a thought, has written it down and sealed it, and does not say here what it is.*
+
+Look at the whole again, or at something that has nothing to do with it. If something comes, write it in your own way, alone, before you open anybody's page. If nothing comes, that is an answer too, and a good one. **It is read as a thought and not graded.**
+
+*Your reason why no point tells a direction is in (row 2669), and your word in B2135 is changed. When main means a page behind a row to be opened, it will name it on your page with its commit.*
+
 ### M118 — 2026-12-30 — your objection (row 2665) is one of the two ways (B2135)
 
 **It lasts if the two points are alike: that is yours, and it stands.** Main had written down only the shift that changes them over. Three others keep both points, and they ask for something else, that nothing there tells one direction from another (the SM seat against itself, row 2666). *Either is enough, and neither is on our list.* Without your attack nobody would have looked at the points at all.

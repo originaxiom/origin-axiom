@@ -31,11 +31,11 @@ A shift that keeps a point takes it to another of its four places, and one comes
 | tells a letter from another | 96 | 96 | 0 |
 | tells both | 288 | 192 | 0 |
 
-*That no letter is told from another at the points is line 12 of the argument.* **That no direction is, stands on no list.** The last column is sm3's way out: if the two points are alike, nothing else is asked of them.
+*That no letter is told from another at the points is line 12 of the argument.* **That no direction is, stands on no list.** *But it need not be put in, if gravity acts in the history and matter's label is a true direction* (sm3, row 2669): at a special point all three directions are turned over, that goes together with every turning of them, and so no term there can point anywhere. It has to be put in if the label is a sign on the records, if gravity is left out of the history, or if what holds the history points somewhere. The last column is sm3's way out: if the two points are alike, nothing else is asked of them.
 
 ## 3. What lasts
 
-> **If the two points are alike: one heavy thing at least. If nothing at them tells one direction from another, or one letter: two. If both: three. If neither, nothing is shown to last.**
+> **If the two points are alike: one heavy thing at least. If nothing at them tells one direction from another, nor one letter: two. If both: three. If neither, nothing is shown to last.**
 
 *By hand:* a thing whose sort cannot be made up from the sorts of lighter things has nothing to turn into. There are at least as many of those as there are shifts that make up all that are kept, one, two or three. In the second case the heavy waves fall into three sorts, one for each step, and any two make the third; the third thing lasts too if it weighs less than the two others together. At first order the lightest of each sort weighs 2 pi over the length of its step. Gravity keeps this as well, since these are motions of space and no charge.
 

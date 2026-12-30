@@ -1,5 +1,12 @@
 # Changelog
 
+## S313x THE WALLS COME BACK, AND EVERYBODY SITS (B2135; P-899, P-946, P-992) (2026-12-30)
+
+- **P-899, again:** all cards rest; a note of time to think on every seat's page, nothing steered; main's own page sealed before.
+- **The half a never is broken** (agy-002, row 2668); *why no point tells a direction* (sm3, row 2669), in B2135.
+- **The program that compares** (row 2667): read line by line and attacked with made-up numbers; seven faults, one a false no; back to the builder.
+- Notes M181 (the SM seat), M119 (sm3), M205 (the web seat), M213 (agy-002), M98 (sm2), M166 (agy-exp), M91 (agy), M31 (the closed line), M62 (the physical seat), M232 (the builder).
+
 ## S313w WHAT LASTS, AND NONE OF SIXTEEN (B2134, B2135; P-965, P-992, P-993) (2026-12-30)
 
 - **B2135, new:** on three ticks something heavy never decays if the two points are alike, or if nothing at them tells a direction; which thing it is is not said (the SM seat, rows 2652, 2666; sm3, row 2665).
