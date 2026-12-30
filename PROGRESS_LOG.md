@@ -23981,3 +23981,13 @@ One said, hardly anything moves it, for it is one thing over another and what pu
 So we read each other, and that is all the method there is.
 
 0 of 19.
+
+## 2026-12-30 — The door at the back (S313p)
+
+The number is steady. Two have pushed at it from two sides and it hardly moves.
+
+But there is a second small thing beside the first, and nothing says how large it is. If the answer were a no, somebody would come and say, it was the second thing.
+
+So we write down now how large it may be. That is not knowledge. It is a door that we shut while we do not know who will want to go through it.
+
+0 of 19.

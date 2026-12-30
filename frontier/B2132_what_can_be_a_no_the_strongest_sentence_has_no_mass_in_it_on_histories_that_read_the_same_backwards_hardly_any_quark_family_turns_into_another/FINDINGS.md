@@ -1,5 +1,20 @@
 # B2132 — What can be a no: by the law that was to be asked about, the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history
 
+> **THE FORCE'S PART OF THE ERROR HAS TWO HANDS, AND THE SECOND BREAK IS A FREE NUMBER (2026-12-30; agy-002, M204, row 2630, blind; the SM seat, M173, row 2631).**
+>
+> - **The force going round:** the SM seat has - 0.4 X, within 3 X; agy-002, blind, by the sum over the group from three cut-outs, no more than 0.4 X either way. *Both say why: what does the same to both entries drops out.* It has taken back that what goes round breaks the charge by itself.
+> - **The second break, y11 beside y33, is tied by nothing.** A turn never brings a label 1/2 into a 3/2, so it cannot tie them, and the force hands on what the term with two differences has. Its phase is free as well. *Here stood that the share might be fixed; it is not.*
+>
+> | what the term turns | y11/y33 | R on the named history, *if nothing has a phase of its own and the heaviest d and e weigh alike* |
+> |---|---|---|
+> | the whole label | + 0.45 | 0.51 x (1 + 7 X - 2 U + 18 Y - 2 N') |
+> | its own spin alone | - 0.45 | 0.51 x (1 - 7 X - 12 U - 2 Y - 5 N') |
+> | its direction alone | + 0.89 | 0.51 x (1 + 15 X + 3 U + 28 Y - N') |
+> | *any mixture* | *anything, without end* | *anything* |
+>
+> - **So whoever does not like a no can always say that the second break was large.** *That is a way out, and it has to be shut before anybody looks:* either the band holds the three plain ones and no more, **and that is one assumption more, said as such;** or the sentence is not asked. *The SM seat would put no line for the sake of the band. Main takes the band over all three, as an assumption on its face* (docs/THE_PLAN.md, section 5b, row nought).
+> - Before the share stands, too, the heaviest e over the heaviest d at the size of the history, since the line is the charge and no longer *it does not count.*
+
 > **R HAS ITS ERROR NOW, IN LETTERS (2026-12-30; the SM seat, M172, row 2629, one hand).** *X: the force's strength over 4 pi; U, Y, N': the squares of the weights of the heaviest u-kind, d-kind and neutral one over 4 pi v; a: the shortest length over the curving; all at the size of the history.* For L F L F L F F F with 01:
 >
 > | what moves R | by how much of itself |
@@ -9,9 +24,9 @@
 > | two differences by the way round, the u-table's share in it | up to 15 a^5 |
 >
 > - **Why so little:** on its own reverse the light block falls into two entries, and R is the one over the other. *Whatever does the same to both drops out:* the row, all strengths, all that stands at one place, and nearly all that the force does.
-> - **The second line is the error that counts.** *If both breaks are the label's own turning, y11/y33 is 0.45.* agy-002 has it by hand that the force, at one place, makes just that (M203, its first part). **If this is right the ratio is no free number;** the SM seat is asked (M173).
+> - **The second line is the error that counts.** *If both breaks are the label's own turning, y11/y33 is 0.45.* agy-002 has it by hand that the force, at one place, makes just that (M203, its first part). *That holds only if the term has the whole label's turning to begin with; it is a free number (row 2631, see above).*
 > - **The corner has a second hand** (agy-002, M202, row 2628): by a sum over the group, from three cut-outs, it lies where the reversal puts it, and R is 0.50 to 0.52. *It has left out the ways that turn space over; those move it by 0.06 degrees (the SM seat).* The seat has taken main's four points on its three tables, and has shown that the u-table is nothing at one place.
-> - **What the seat said besides does not hold here:** that what goes round breaks the charge by itself, by 0.11 to 0.20 X beside the heaviest and with no small number before it (M203, its second part). *It puts the turning of the motion on the label's own spin.* By line 9 matter has that spin **beside** its spin in all directions, and force and motion act on the latter. There they join no like labels (`which_spin.py`: nothing, and 1.15 the other way); *the seat had proved it itself in M197 and M199, to all orders.* It is asked (M204).
+> - **What the seat said besides does not hold here:** that what goes round breaks the charge by itself, by 0.11 to 0.20 X beside the heaviest and with no small number before it (M203, its second part). *It puts the turning of the motion on the label's own spin.* By line 9 matter has that spin **beside** its spin in all directions, and force and motion act on the latter. There they join no like labels (`which_spin.py`: nothing, and 1.15 the other way); *the seat had proved it itself in M197 and M199, to all orders, and has taken it back* (M204, row 2630).
 > - *Which measured numbers would have to be put in, beside the turning and the two weights, is a part of what the author is asked:* the strengths and the heaviest weights, for the error alone (docs/THE_PLAN.md, section 5b).
 
 > **THE NAMED HISTORY BY A SECOND HAND, BLIND: 0.50 BESIDE 0.51; AND R IS A NUMBER OF THE FIRST ORDER (2026-12-30; agy-002, M201, row 2624, handed in before it could have read the next box).** On L F L F L F F F with 01 the seat has the floor 0.504, by a hundred waves of each sort, 0.512 by eighty-one; it had not opened this page, nor the numbers.

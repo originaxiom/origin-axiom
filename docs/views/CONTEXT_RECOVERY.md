@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2629 |
+| harvest rows (the last number) | 2632 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313p A HOLE IN THE SENTENCE, NAMED BEFOREHAND (B2132; P-952, P-965, P-986) (2026-12-30)”
 - “S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)”
 - “S313n THE NAMED HISTORY BY A SECOND HAND (B2132, B996; P-952, P-979, P-986, P-990) (2026-12-30)”
 - “S313m TRIED ON WAVES, AND IT STANDS SO FAR (B2132; P-952) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313k ONE NUMBER OF THE HISTORY, SIX ANSWERS, AND WHICH NO ENDS WHAT (B2132, B854; P-952, P-965, P-977, P-986, P-989) (2026-12-29)”
 - “S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)”
 - “S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)”
-- “S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313o).** **The number of the named history has its error, in letters** (the SM seat, row 2629, one hand), and its corner a second hand (agy-002, row 2628): 0.50 to 0.52. What goes round once hardly moves it, since it is one entry over another; what counts is a second break, whose share may be fixed (M173). *Left before the author can be asked for a look:* that share, the band by sm2's rule (M92), sm3's numbers (M112), all of row nought sealed. The stopping lines are with the author. 0 of 19.”
+“LATEST (2026-12-30, S313p).** **The force's part of the number's error has two hands** (agy-002, blind, row 2630), *and a hole has been found in the sentence:* a second break that nothing in the law ties, by which a no could always be explained away (the SM seat, row 2631; B2132). It is bounded beforehand, as an assumption said as such, or the sentence is not asked. The sheet that is to be sealed is drawn up (the builder, M225), the ways out are looked for (agy-002, M205), and a first try is asked for at what keeps a curved history still (the SM seat, M174). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

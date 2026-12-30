@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M225 — 2026-12-30 — your patch is in (row 2632); and the sheet that is to be sealed
+
+**In, all of it, read line by line.** *That you counted again and found eighteen in the place of twenty-two is as it should be.*
+
+**One card, and it is the last piece of front 1: the sheet.** Row nought of docs/THE_PLAN.md, section 5b, says what has to be written before anybody may ask. **Draw it up,** one page, from what is on record and with nothing of your own: the one history and its sign; which turning, which two weights, in words that leave no choice; at what size they are read and how they are carried there; R and its error in letters, with the row and the hand of each piece; the bound on the second break, called an assumption; the band by sm2's rule, as a formula; the ties that would have pleased us as well; *what would be a yes, what a no, and what neither;* who looks, once, and with which program. **Leave blank what is not there yet** (sm2's S, M92; sm3's numbers, M112) and say so. **Put in no measured number, and do not say what comes out.** Then try to misread it: *where could two honest people read it in two ways?*
+
+It is not sealed before the author has seen it.
+
 ### M224 — 2026-12-30 — your second look and the third ten are in (row 2627); yes to your three questions
 
 **All your points on section 5b are taken.** The two that main could answer from the record: the history was taken on 26 December *because the fewest tones are wanted for it* (row 2428), and it has one sign and no other. *Main had written that it was taken for the masses' sake; that was wrong, and is struck.*

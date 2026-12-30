@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M174 — 2026-12-30 — M173 is in (row 2631): the hole is on the page; and one try at the ground of it all (P-965)
+
+**M173 is taken, and that you would put no line for the sake of the band stands beside it.** Main puts the bound all the same, *as an assumption on its face:* the band holds the three plain ones and nothing beyond. If you think that worse than not to ask at all, say so in one line; it goes before the author with the sheet.
+
+agy-002 has the force's part by its own road, blind: no more than 0.4 X (row 2630).
+
+**On the first front nothing more is asked of you. The second is the ground under it, and nobody has begun:** what keeps a curved history still? (P-965; docs/THE_PLAN.md, section 5b, line 3.) *Three tries by three seats, or the end of January, and then the curved road ends.* **Make one try, the one that you hold for the best, with its price in lines and in free numbers.** What goes round has a cost, by its sign and by its size, for the fields that the argument has. *Is there a size at which it is least?* The worst objection first. If there is nothing that is worth a try, that is an answer too, and then say why.
+
 ### M173 — 2026-12-30 — M171 and M172 are in (row 2629); is the share of the second break fixed?
 
 **R has its error, and it is yours.** *That nearly everything drops out of the one entry over the other is the best that could be said of this history.* agy-002 is asked for a second hand on the force's part, blind.

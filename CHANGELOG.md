@@ -1,5 +1,12 @@
 # Changelog
 
+## S313p A HOLE IN THE SENTENCE, NAMED BEFOREHAND (B2132; P-952, P-965, P-986) (2026-12-30)
+
+- **B2132:** the force's part of R's error by two hands (row 2630); the second break is a free number (row 2631).
+- **docs/THE_PLAN.md, section 5b:** its size is bounded beforehand, as an assumption said as such.
+- **The builder's patch** (row 2632): H = I on eighteen verdict lines, B1654's line narrowed, a lock for B1825.
+- Notes M205 (agy-002), M174 (the SM seat), M225 (the builder).
+
 ## S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)
 
 - **B2132:** the error of R on the named history (the SM seat, row 2629); the corner by a second hand (agy-002, row 2628); on which spin the force acts (`which_spin.py`).
