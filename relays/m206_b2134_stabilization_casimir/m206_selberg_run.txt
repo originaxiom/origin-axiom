@@ -1,0 +1,48 @@
+==================================================================================================================================
+CARD M206 STEP 2: EXACT CUT-OUT-FREE HARISH-CHANDRA / SELBERG 7D CASIMIR EVALUATION ON LFLFLFFF (01) + COMPARISONS
+  Convention: V_Cas^{Jordan}(L) = C / L^4,  V_Cas^{Einstein}(L) = C L_0^6 / L^{10}  (C < 0 pulls, C > 0 pushes!)
+==================================================================================================================================
+1. LFLFLFFF (01) [Vol = 10.4547, 51 primitive geodesics up to L <= 3.2, unmatched=0, ambig=0]:
+   Shortest distinct primitive geodesic families (ell, |twist|, chi, mult, tr(R), tr(S x S' x TM)):
+     ell=0.7050 | |th|=105.8 deg | chi=+1.00 | mult= 4 | tr(R)=+0.455 | tr(S x S' x TM)=+0.663
+     ell=0.9161 | |th|=113.0 deg | chi=-1.00 | mult= 2 | tr(R)=+0.219 | tr(S x S' x TM)=+0.266
+     ell=1.2120 | |th|=123.1 deg | chi=-1.00 | mult= 4 | tr(R)=-0.092 | tr(S x S' x TM)=-0.084
+     ell=1.5903 | |th|=133.6 deg | chi=-1.00 | mult= 2 | tr(R)=-0.379 | tr(S x S' x TM)=-0.235
+     ell=1.8015 | |th|=140.5 deg | chi=-1.00 | mult= 4 | tr(R)=-0.543 | tr(S x S' x TM)=-0.248
+     ell=2.5224 | |th|=170.1 deg | chi=-1.00 | mult= 4 | tr(R)=-0.970 | tr(S x S' x TM)=-0.029
+     ell=2.6185 | |th|=  0.0 deg | chi=+1.00 | mult= 1 | tr(R)=+3.000 | tr(S x S' x TM)=+12.000
+     ell=2.6725 | |th|=157.2 deg | chi=-1.00 | mult= 4 | tr(R)=-0.844 | tr(S x S' x TM)=-0.132
+     ell=2.8387 | |th|=148.9 deg | chi=+1.00 | mult= 4 | tr(R)=-0.713 | tr(S x S' x TM)=-0.205
+     ell=2.8775 | |th|=137.1 deg | chi=+1.00 | mult= 4 | tr(R)=-0.465 | tr(S x S' x TM)=-0.249
+
+   EXACT HARISH-CHANDRA / SELBERG CONVERGENCE ON LFLFLFFF (01):
+   L_cut  |  C_SM(12) |  C_XY(12) |   C_grav |     C_H5 |  C_F15(HC) |  C_F15(HS) | C_tot(HC15) | C_tot(HS15) | C_tot(pln)
+   ----------------------------------------------------------------------------------------------------------------------------
+   L<=1.5 |  -12.5570 |   -9.0135 |  -1.0661 |  -3.9119 |    +7.9246 |    +4.1884 |    -18.6239 |    -22.3601 |  +118.2577
+   L<=2.0 |  -12.6109 |   -8.9702 |  -1.0637 |  -3.9272 |    +7.9220 |    +4.1671 |    -18.6501 |    -22.4049 |  +118.3685
+   L<=2.5 |  -12.6411 |   -9.0004 |  -1.0693 |  -3.9330 |    +8.1125 |    +4.2960 |    -18.5315 |    -22.3479 |  +118.6894
+   L<=3.2 |  -12.6524 |   -9.0061 |  -1.0697 |  -3.9383 |    +8.1905 |    +4.2938 |    -18.4760 |    -22.3728 |  +119.0470
+
+   MASSIVE HIGGS 5_H SCAN C_H5(m_H L) & EXACT MINKOWSKI-VALLEY CHECK (L <= 3.2):
+   C_H5(m_H L): mL=0:-3.9383 | mL=0.5:-3.8582 | mL=1:-3.6371 | mL=2:-2.9458 | mL=3:-2.1787 | mL=5:-1.0003 | mL=10:-0.0840
+   [HC (m_eff=0, 15)]: C_tot(0)=-18.4760 (< 0) => 80/80 extrema, V''(u_*) in [-10.3034, -10.0001] (strictly < 0!) => ANY VALLEY? False
+   [HS (s=0 sh, 15) ]: C_tot(0)=-22.3728 (< 0) => 80/80 extrema, V''(u_*) in [-10.2440, -10.0001] (strictly < 0!) => ANY VALLEY? False
+   [HC (m_eff=0, 16)]: C_tot(0)=-17.9017 (< 0) => 80/80 extrema, V''(u_*) in [-10.3147, -10.0001] (strictly < 0!) => ANY VALLEY? False
+   [Plain (no hol)  ]: C_tot(0)=+119.0470 (> 0) => ZERO Minkowski extrema (denom = 7F - xF' > 0 everywhere)! ANY VALLEY? False
+
+2. EXACT SELBERG COMPARISON ACROSS OTHER HISTORIES (L <= 3.0):
+   History:z      |    Vol |  ell_0 |  |th0| |  chi |  C_SM(12) |  C_XY(12) |  C_F15(HC) | C_tot(HC15) | C_tot(HS15) | C_tot(pln)
+   ------------------------------------------------------------------------------------------------------------------------------
+   LFLFLFFF:z0       |  10.45 | 0.7050 | 105.8d | +1.0 |  -12.6451 |   -9.0064 |    +8.1694 |    -18.4879 |    -22.3580 |  +118.9367
+   LFFFFF:z0       |   6.09 | 0.4313 | 103.2d | -1.0 |  -50.8454 |  +49.8294 |    -2.4552 |    -11.8920 |    -12.3957 |   -34.8521
+   LFLFFFF:z0       |   8.26 | 0.6513 | 108.6d | -0.1 |  -16.3695 |   +3.5245 |    +3.4850 |    -13.8244 |    -15.9353 |   +64.6681
+   LFLFFFF:z2       |   8.26 | 0.6513 | 108.6d | -1.0 |  -16.3695 |  +12.4777 |    -0.2784 |     -7.4565 |     -8.7468 |   +15.7897
+   LLFLLFLF:z0       |   7.52 | 0.4192 |  96.3d | -1.0 | -134.2872 | +132.3328 |   -10.6613 |    -35.0224 |    -35.5502 |   -91.2716
+   LLFFLFFF:z0       |   7.96 | 0.2586 |  78.6d | -1.0 | -869.3767 | +860.5000 |  -135.7252 |   -303.2573 |   -303.4753 |  -577.4797
+
+3. EXACT ALGEBRAIC CHECK OF TWO-TERM DOORS V(u) = a u^3 + b u^5 + c_1 u^6 + c_2 u^{10} (b=1, u_*=1):
+   c_2= 0.1 (>1/14) => c_1=-0.9000 (<0), a=-0.2000 | V(1)=2.8e-17, V'(1)=0.0e+00, V''(1)=+0.800 > 0 [MINKOWSKI VALLEY!]
+   c_2= 0.5 (>1/14) => c_1=-1.8333 (<0), a=+0.3333 | V(1)=0.0e+00, V'(1)=0.0e+00, V''(1)=+12.000 > 0 [MINKOWSKI VALLEY!]
+   c_2= 2.0 (>1/14) => c_1=-5.3333 (<0), a=+2.3333 | V(1)=0.0e+00, V'(1)=0.0e+00, V''(1)=+54.000 > 0 [MINKOWSKI VALLEY!]
+
+M206 STEP 2 (EXACT SELBERG) COMPLETE — EXIT 0 (0 of 19).
