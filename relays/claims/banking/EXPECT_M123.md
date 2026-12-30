@@ -1,0 +1,15 @@
+# EXPECT M123 (sm3, 2026-12-30), hostile: is the no of docs/THE_RHYTHM.md too large?
+
+*By hand, before any program. I have read the page, rows 2686 to 2698, and B2136 to B2139 as they stand now. Not the seats' own pages behind the rows. No data. **Bias, said beforehand:** one of the two reasons of the no is mine, and I would like the answer to be yes.*
+
+**0. The no stands for our own three directions, and there it can be made stronger.** *By hand:* the turn that brings a hand turns space inside out at its points. A space whose uneven lengths turn by its own curving (the round kind) has no such symmetry: inside out, its curving changes sign, and no turning brings that back. **So where gravity alone writes the word there is no turn that folds, and no hand can be carried in the same three directions.**
+
+**1. Too large: "nothing of matter comes of it", as an answer to "does matter live there".** The question was of living and the answer is of making. With the folded room beside: ours and the room have seven directions with time, and there the turn acts on a spin as the hand itself, and as nothing else. So *at the two points only one hand is there, at every moment, exactly,* also when the heavy ones are as light as the light ones, for the other hand is nought there. The break of B2138 ("both hands of them") is said of the room as a whole and not of the points.
+
+**2. Too large: "no reason" for the small directions (question 3).** It is said, by its own words, of every place but the two. At the two the turn forbids: the force along a further direction; a field between one of ours and one further; and three of the six kinds of gravity's own walls. *Is there a quiet way to begin there?* I do not know: two tries by hand came out just on the edge.
+
+**3. Too large: "as many of every kind" (question 5).** That is a round space with no ways round. With ways round, the space of the round kind divided by the eight (the signs on it are the three signs on two records), a kind that carries a sign is made at other steps than one that does not. *Foretold, for two lengths alike and the third 6 times as long: two of every kind that carries the sign (the doublets), none of the others.* In the large the two differ by little beside the whole.
+
+**4. A road.** Our two moves need not come of curving. In a *flat* folded room let three force fields stand that go round, one over each pair of the room's directions. They pass the turn (two directions are turned, so nothing changes sign). *By hand:* near a beginning the turning then has an end, and **in every such end all ours grow** (if d = the sum of the room's powers less one were not below nothing, each power would be above d, and then their squares are too small). Also all three of the room can shrink there. *What it costs:* the fields are put in; they part the force while they are there; and a force along the room, which is allowed at every place but the points, breaks it as agy-002 broke B2138. So 2 decides over 4.
+
+**What would show me wrong:** a symmetry in 0; the other hand not nought at a point in 1; other numbers in 3; a quiet end in 4 in which one of ours shrinks.
