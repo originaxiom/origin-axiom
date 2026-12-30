@@ -1,0 +1,12 @@
+one and one (golden)   who turns: abcabcabcabcab
+   log of the number at the turns: 18.5 41.9 116 298 786 2.05e+03 5.37e+03 1.41e+04 3.68e+04 9.64e+04 2.52e+05 6.61e+05 1.73e+06 4.53e+06
+   from turn to turn, factor of that log: 2.268 2.773 2.562 2.640 2.610 2.621 2.617 2.618 2.618 2.618 2.618 2.618 2.618
+two and two   who turns: abacabacabacab
+   log of the number at the turns: 19.7 41 85.6 229 528 1.34e+03 3.05e+03 7.81e+03 1.78e+04 4.56e+04 1.04e+05 2.65e+05 6.04e+05 1.55e+06
+   from turn to turn, factor of that log: 2.084 2.089 2.670 2.310 2.543 2.270 2.564 2.277 2.560 2.276 2.561 2.276 2.561
+three and three   who turns: ababcbcacababc
+   log of the number at the turns: 21.2 45.9 75 152 451 804 1.74e+03 4.97e+03 8.78e+03 1.89e+04 5.42e+04 9.58e+04 2.06e+05 5.91e+05
+   from turn to turn, factor of that log: 2.164 1.634 2.029 2.967 1.781 2.163 2.860 1.766 2.150 2.869 1.768 2.151 2.868
+one and two   who turns: abacbcabacbcab
+   log of the number at the turns: 20.2 42.5 75.4 281 592 1.05e+03 3.92e+03 8.24e+03 1.46e+04 5.46e+04 1.15e+05 2.04e+05 7.6e+05 1.6e+06
+   from turn to turn, factor of that log: 2.103 1.775 3.732 2.103 1.775 3.732 2.103 1.775 3.732 2.103 1.775 3.732 2.103
