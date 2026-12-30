@@ -1,0 +1,4 @@
+1. what goes with all three: a = 0, b = 0, s = 0, c is free: True
+2. at one point: (even less odd forms) over |det(1 - g)| = 1; times the direction, half for the turn: -cos(w) - 1/2; the two points: -2*cos(w) - 1
+3. the half-turn that takes the one point into the other, on a wave of turning number j with no charge: j = 0: +1, j = 1: -1; so a weight between them is forbidden while the two points are alike
+4. three flat ticks, all lengths alike: at rest beside four flat the points weigh -7*k/3, the second change is 28*k: a valley if what goes round pushes (k > 0) and the points weigh below nothing, a top if it pulls

@@ -1,5 +1,12 @@
 # Changelog
 
+## S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)
+
+- **B2134, section 7:** L F by three seats, each alone (rows 2640 to 2642; `what_lf_keeps.py`): it can be held, it has a turning left that is a force more, and a pair of both hands beside its three. Closed by its first mark.
+- **docs/THE_ARGUMENT.md, line 7, and docs/THE_PLAN.md:** with the known law of lengths and no more than the list no history keeps all lines at once.
+- The builder's list of eight places where the argument's page and its notes part (row 2643).
+- **Time to think for every seat, undirected** (P-899): notes M208, M177, M201, M228, M95, M114, M165, M90, M30, M61.
+
 ## S313r THREE HISTORIES PASS (B2134; P-952, P-965, P-972, P-986, P-991) (2026-12-30)
 
 - **B2134, section 6:** of all closed odd histories without an axis three pass the wall, F, L F, F F F (the web seat; made again by main, `which_pass.py`). The wall itself read by three, and stands.

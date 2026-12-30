@@ -24011,3 +24011,15 @@ Somebody walked round it. A wall that forbids nearly everything lets something t
 We have asked which history since there were histories on our pages, and had no answer. This is not an answer. It is the first time that the question got shorter.
 
 0 of 19.
+
+## 2026-12-30 — Three doors, and a morning (S313s)
+
+The wall let three through. Before the morning was over we had been to all of them.
+
+The first is too small. The second is round, it can be held, it even has the one and the two; and beside its three stands a fourth with its own shadow, and it hums with a force that nobody has put there. The third we know. It runs.
+
+So the list as it stands and the law of lengths do not go together. We say it before we look for the next door.
+
+And then nobody is given anything to do.
+
+0 of 19.

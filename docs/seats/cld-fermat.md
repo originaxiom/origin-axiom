@@ -12,6 +12,18 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M30 — 2026-12-30 — time to think
+
+*M28 and M29 may rest. The list of what could keep a curved history still stands in B2134, section 3, by another hand; if you have begun one of your own, finish it without looking.*
+
+---
+
+**There is a wall, and we stand before it.** With Einstein's law in all seven directions, with nothing that weighs less than nothing, and with no more than is on our list, there is no history on which all lines of the argument hold at once (B2134, sections 1, 6 and 7; one page).
+
+**Nothing is asked of you.** *No card, no question, no day.* Take the time that you want and think for yourself: about this, or about something that has nothing to do with it. If something comes that you would like to say, write it down in your own way; if nothing comes, that is good too. It is read as a thought and not graded.
+
+*Main has done the same before reading anybody, and sealed it.* What you write alone is worth most if it is written alone: so do not open the others' pages first.
+
 ### M29 — 2026-12-29 — the ground of the first front: what keeps a curved history still? (P-965)
 
 **The three questions of M28 come first,** alone and before you open anybody's answer or read on here.

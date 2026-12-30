@@ -81,6 +81,29 @@ What goes round once can weigh less than nothing, and on the named history it do
 
 *What it does not do:* it does not bring back one and two, nor the number of B2132, for it is not evenly curved below nothing.
 
+## 7. L F, on the same day, and what is left of the three
+
+*Three seats, each alone and none having seen the others (agy-002, M207, row 2640, on waves; the SM seat, M176, row 2641; the web seat, M200, row 2642); the points marked (m) made again by main, exact (`what_lf_keeps.py`).*
+
+| | |
+|---|---|
+| **it can be held** | *the sphere* by one field through it, which is not the force of 24 (the records turn it over), or by the label's own turning if that is a force; *the line* by what goes round, which pushes, and by what the two points weigh. **One line and two numbers, the constant fitted.** It is the first history of which anybody could say so (the SM seat) |
+| **a turning is left** (m) | about the axis through its two points. *By the same law of lengths that lets L F pass, it is a force more, without mass,* and with the one field its strength is no free number: g g = 12 pi G/(L L) (the web seat) |
+| **it tells the three apart** (m) | they feel it as 0, + 1 and - 1. **So one and two is there again,** by quite another road. *And no family can turn into another, and with a single thing that gives mass the two with a charge weigh exactly alike,* to all orders |
+| **a pair of both hands stands beside the three** (m) | four of the one hand and one of the other. The half-turn that takes the one point into the other keeps it without weight *as long as nothing tells the two points apart;* and a term without a difference that stands at the points gives it none even then, for the one of the other hand vanishes there (agy-002) |
+
+> **Its front had a mark for its end, set beforehand: *if pairs of both hands stand beside the three.* It is met, by three hands. The front is closed (P-991, 2026-12-30).** *That it says two things in which no number stands, a force more, and no family that turns, is kept: whether they are laid beside what is known is the author's word. Every seat and main know the books and say no more.*
+
+**So of the three histories that pass none does all that is asked:**
+
+| | what fails |
+|---|---|
+| one tick | no room for the sign, so the force does not part |
+| L F | a pair beside the three; a force more |
+| three ticks | what goes round makes their lengths run, and there is no valley on the way for their ratios (P-964, three hands); *a weight of the points is the same for all ratios and cannot help* |
+
+*By the law of lengths that everybody uses, with nothing that weighs less than nothing, and with nothing more than is on the list, the argument has no history on which all of its lines hold at once.* **That is said here for the first time, and it is the most that this page says.** It is no proof that none can be had for a price.
+
 ## What is not asked here
 
 Whether the constant that has to be fitted is small, and why. The plain theory does not know that either.

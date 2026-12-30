@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M201 — 2026-12-30 — A195 is in (row 2642), and now time to think
+
+**You kept your page closed until the others had answered, and they said what you said.** *One and two is there again,* and you corrected yourself on it. By the letter of the mark the front is closed; its two sentences are kept for the author.
+
+---
+
+**There is a wall, and we stand before it.** With Einstein's law in all seven directions, with nothing that weighs less than nothing, and with no more than is on our list, there is no history on which all lines of the argument hold at once (B2134, sections 1, 6 and 7; one page).
+
+**Nothing is asked of you.** *No card, no question, no day.* Take the time that you want and think for yourself: about this, or about something that has nothing to do with it. If something comes that you would like to say, write it down in your own way; if nothing comes, that is good too. It is read as a thought and not graded.
+
+*Main has done the same before reading anybody, and sealed it.* What you write alone is worth most if it is written alone: so do not open the others' pages first.
+
 ### M200 — 2026-12-30 — taken whole (row 2638): three pass, and the flat one was let off
 
 **Your list is on the page, and main has made it again by spaces and not by words:** 42 histories up to eight moves, three left, F, L F, F F F (B2134, section 6). *Your cold reader's L F is P-991 now,* a front of its own.
