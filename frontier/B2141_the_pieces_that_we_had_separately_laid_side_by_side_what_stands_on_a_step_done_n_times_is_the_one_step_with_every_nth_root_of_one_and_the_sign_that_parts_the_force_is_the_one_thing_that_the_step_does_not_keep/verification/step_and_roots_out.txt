@@ -1,0 +1,25 @@
+points are places, plain
+   three times, turn    : ([2, 3, 3, 1], [1, 0, 0, 0])
+   once, phase w^0, turn : ([2, 1, 1, 1], [1, 0, 0, 0])
+   once, phase w^1, turn : ([0, 1, 1, 0], [0, 0, 0, 0])
+   once, phase w^2, turn : ([0, 1, 1, 0], [0, 0, 0, 0])
+   the turn with a minus : ([0, 3, 3, 1], [0, 0, 0, 1])  (the other of the two that the run done an even number of times holds)
+points are places, with a direction
+   three times, turn    : ([0, 9, 9, 3], [0, 3, 0, 0])
+   once, phase w^0, turn : ([0, 3, 3, 1], [0, 1, 0, 0])
+   once, phase w^1, turn : ([0, 3, 3, 1], [0, 1, 0, 0])
+   once, phase w^2, turn : ([0, 3, 3, 1], [0, 1, 0, 0])
+   the turn with a minus : ([6, 9, 9, 3], [0, 0, 3, 0])  (the other of the two that the run done an even number of times holds)
+points are middles, plain
+   three times, turn    : ([1, 3, 3, 0], [1, 0, 0, 0])
+   once, phase w^0, turn : ([1, 1, 1, 0], [1, 0, 0, 0])
+   once, phase w^1, turn : ([0, 1, 1, 0], [0, 0, 0, 0])
+   once, phase w^2, turn : ([0, 1, 1, 0], [0, 0, 0, 0])
+   the turn with a minus : ([1, 3, 3, 2], [0, 0, 0, 1])  (the other of the two that the run done an even number of times holds)
+points are middles, with a direction
+   three times, turn    : ([3, 9, 9, 6], [0, 3, 0, 0])
+   once, phase w^0, turn : ([1, 3, 3, 2], [0, 1, 0, 0])
+   once, phase w^1, turn : ([1, 3, 3, 2], [0, 1, 0, 0])
+   once, phase w^2, turn : ([1, 3, 3, 2], [0, 1, 0, 0])
+   the turn with a minus : ([3, 9, 9, 0], [0, 0, 3, 0])  (the other of the two that the run done an even number of times holds)
+the step carries screw 1 into screw [2] so a sign that is plus on one and minus on two is carried into another sign

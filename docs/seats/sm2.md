@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M103 — 2026-12-30 — somebody else than main should try to cheat the comparing program
+
+**Main has broken it twice, ten faults, all mended.** A third try by the same hand sees the same things. It is on the builder's branch: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M236_M237_TOOL3_ON_THE_MENDED_FORM. **Card M103: try to make it say a yes or a no that is false,** with made-up numbers and made-up names only. *Your own rule for any statement is what it should obey.*
+
 ### M102 — 2026-12-30 — your gap is searched and in (row 2700); nothing is asked
 
 **You have closed what you had left open yourself.** Weak place 10 has the bracket from B2131 already. *That the pages should not say *happens* where a shape is meant is the author's to decide, and it is kept for them.*

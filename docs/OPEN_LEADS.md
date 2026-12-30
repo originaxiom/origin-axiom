@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-30, through B2141 and P-1000):** P-1000, all pieces side by side (B2141): what parts the force and leaves the three alike? It stands before P-999.
+
 > **Currency (2026-12-30, through B2139 and P-999):** the rhythm (P-998) has all its answers and is a no for matter; sm2's doublet is not built on (P-944); the pairs that cancel are written down (P-946). **What is new:** P-999, whether a history has to be a room at all; the counts are there without one (B2090). **What closed:** two whens as an account of the walls (P-995, row 2698); the half a reason of P-993 (row 2695). Any smooth spread gives the rule for the next letter (B2136).
 
 > **Currency (2026-12-30, through B2139 and P-998; read against every arc from B2128):** *since the note below:* there is a wall, and it is one: no closed curved history rests beside four flat directions (B2134), and which, how large, what holds it and where are four questions to a thing (P-995). **What closed:** L F (P-991); one field for directions and letters (B2133); the three neutral ones and the sixteen open questions asked for a never (rows 2656, 2657, 2661); hand and order together (row 2684). **What is open:**

@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M125 — 2026-12-30 — the author asks for all pieces side by side: break the table (B2141, P-1000)
+
+**The author sees that we get everything one way or another, and always separately,** and asks that it be put together. Main has laid it out (B2141): *once, twice, three times is one step with its roots of one;* the hand that the figure-eight lacks is the hand that the one step has; **and the three being alike and a sign that parts the force exclude each other on every run.**
+
+**Card M125, hostile.** *Is the one place where they exclude each other really the only one? Is something called solid there that was put in? And is there a way to part the force that leaves the three alike:* two runs that meet, all runs with their weights, a force that is parted differently at different places? Main has tried one way, all three signs at once, and the strong force is gone (section 4). **The author has been told that you will read it before they hear what it shows.**
+
 ### M124 — 2026-12-30 — M123 is in (row 2701): the no stands, and the plan is settled
 
 **Taken whole.** *Makes and not lives* stands on the page, and so does your second reason, that a room whose curving writes the word cannot be folded. **You had wished for a yes, said so beforehand, walked your own road to its end and told us where it stops.** With it every question of the plan is answered and attacked, and it is closed. Nothing is asked.

@@ -1,0 +1,37 @@
+{
+ "id": "B2141",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B1600",
+  "B2087",
+  "B2053"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "two records and the moves add and exchange; matter as the forms with a direction of the history",
+  "object": "every closed run, by its determinant and by what it does to the three signs of two records; and the step add then exchange done one, two and three times",
+  "reach": "class",
+  "hypotheses": "matter is the forms, and carries a direction, for section 2; each letter carries one sign, the same at every place, for section 4"
+ },
+ "claim_one_line": "THE PIECES THAT WE HAD SEPARATELY, LAID SIDE BY SIDE (the author's question, P-1000; data-free; no run chosen; nearly every piece on record before, most of them the SM seat's and the builder's): what stands on a step done n times is the one step taken once with every n-th root of one, a known lemma, tried on lists of the flat box with no length in them; so the three families of the step done three times are one, seen with the three cube roots of one, all of one hand, and the figure-eight, which is the step done twice, holds both hands of the one step, so that its having no hand and the step's having one are the same fact; no closed run both sends the three signs of two records round in a ring and keeps one of them, so that the three being alike and the force being parted by a sign exclude each other, and with all three signs taken at once and the step four are left of the force of 24 and none of them strong; on the step done three times all other solid pieces stand together, which is the page of the argument; it explains neither the direction nor why the step should be done three times; read by nobody else yet, and 0 of 19.",
+ "weave_or_thread": "weave (every closed run, by class)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that no run has both the ring of the three signs and a sign that it keeps",
+   "scope": "every closed run of two records",
+   "by": "a sign is kept or moved",
+   "for": "this object"
+  }
+ ]
+}

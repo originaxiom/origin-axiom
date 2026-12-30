@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1837** |
-| words of findings prose | **1,841,924** |
+| research arcs with findings | **1838** |
+| words of findings prose | **1,843,372** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1837** (100.0 %) |
+| arcs carrying an authored verdict | **1838** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1367 |
+| PROVED | 1368 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2140`** (1280 words, 0 locks)  
-“REVIEW 104 ENTERED: ELEVEN OF THE FIFTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL FIVE OF THE CODE AND SIX OF TEN ON THE PAGES, WHAT PASSED BEING COUNTS AND A SCOPE WITH NOTHING BESIDE THEM; SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED, THE WORST AN EMPTY FORM THAT COUNTED AS READY; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND ASKED TO BREAK IT FOUND NO FALSE STEP IN ITS COUNT AND TWO SENTENCES THAT SAY MORE THAN THEIR GROUND: that the space does not rest by what is on the list was not in its summary, and that the three strengths come from one holds at lowest order. The window 78d2ad7fc..a9f04f804; the hash of the planted list was public before any reader started. 0 of 19.”  
-`B2140_review_104_entered_eleven_of_fifteen_planted_faults_caught_what_passed_unseen_was_a_scope_left_out_and_a_count_with_nothing_beside_it_and_the_reader_of_the_whole_argument_found_no_false_step_in_the_count/FINDINGS.md`
+**PROVED — `B2141`** (1448 words, 0 locks)  
+“THE PIECES THAT WE HAD SEPARATELY, LAID SIDE BY SIDE (the author's question, P-1000; data-free; no run chosen; nearly every piece on record before, most of them the SM seat's and the builder's): what stands on a step done n times is the one step taken once with every n-th root of one, a known lemma, tried on lists of the flat box with no length in them; so the three families of the step done three times are one, seen with the three cube roots of one, all of one hand, and the figure-eight, which is the step done twice, holds both hands of the one step, so that its having no hand and the step's having one are the same fact; no closed run both sends the three signs of two records round in a ring and keeps one of them, so that the three being alike and the force being parted by a sign exclude each other, and with all three signs taken at once and the step four are left of the force of 24 and none of them strong; on the step done three times all other solid pieces stand together, which is the page of the argument; it explains neither the direction nor why the step should be done three times; read by nobody else yet, and 0 of 19.”  
+`B2141_the_pieces_that_we_had_separately_laid_side_by_side_what_stands_on_a_step_done_n_times_is_the_one_step_with_every_nth_root_of_one_and_the_sign_that_parts_the_force_is_the_one_thing_that_the_step_does_not_keep/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

@@ -1,5 +1,11 @@
 # Changelog
 
+## S314e ALL PIECES SIDE BY SIDE (B2134, B2135, B2136, B2141; P-942, P-999, P-1000) (2026-12-30)
+
+- **B2141, new:** what stands on a step done n times is the one step with every n-th root of one; no run has both the ring of three signs and one that it keeps. **P-1000, new.**
+- Tests of B2134 to B2136: the kept output is compared but for rounding (the builder, row 2706).
+- Harvest rows 2703 to 2706. Notes M125 (sm3), M103 (sm2).
+
 ## S314d REVIEW 104 IS ENTERED, AND THE RHYTHM IS SETTLED (B2137, B2140; P-995, P-998, P-999) (2026-12-30)
 
 - **B2140 (Review 104):** eleven of fifteen planted faults caught; some twenty corrections (S314c); tools R104-1 to R104-6 to the builder.

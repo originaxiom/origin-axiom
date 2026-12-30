@@ -24121,3 +24121,9 @@ Eleven questions, eleven answers, and the sum of them is no. Our two moves are i
 We had built a page that must be full before anybody may look. Somebody handed it in empty, and it said: ready.
 
 0 of 19.
+
+## 2026-12-30 — Side by side (S314e)
+
+Once, twice, three times. We had written about each of them for months as if they were three things.
+
+0 of 19.

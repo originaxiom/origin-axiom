@@ -1,0 +1,22 @@
+classes met: 6 of 6; a sign is kept just if the trace is even, failures: 0
+det  signs            one hand | three as one ring | a sign to part the force | three kept apart | shortest that grows
+-1   all kept         yes      | -                 | yes                      | yes              | ((1, 2), (2, 3)) trace 4
+-1   two exchanged    yes      | -                 | yes                      | -                | ((0, 1), (1, 2)) trace 2
+-1   round in a ring  yes      | yes               | -                        | -                | ((0, 1), (1, 1)) trace 1
++1   all kept         -        | -                 | yes                      | yes              | ((1, 2), (2, 5)) trace 6
++1   two exchanged    -        | -                 | yes                      | -                | ((3, 1), (2, 1)) trace 4
++1   round in a ring  -        | yes               | -                        | -                | ((1, 1), (1, 2)) trace 3
+both the ring and a sign: 0
+the one step taken n times:
+   1  hand yes ring yes sign -   apart -   trace 1
+   2  hand -   ring yes sign -   apart -   trace 3
+   3  hand yes ring -   sign yes apart yes trace 4
+   4  hand -   ring yes sign -   apart -   trace 7
+   5  hand yes ring yes sign -   apart -   trace 11
+   6  hand -   ring -   sign yes apart yes trace 18
+   7  hand yes ring yes sign -   apart -   trace 29
+   8  hand -   ring yes sign -   apart -   trace 47
+   9  hand yes ring -   sign yes apart yes trace 76
+  10  hand -   ring yes sign -   apart -   trace 123
+  11  hand yes ring yes sign -   apart -   trace 199
+  12  hand -   ring -   sign yes apart yes trace 322

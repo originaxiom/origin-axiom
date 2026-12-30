@@ -21100,6 +21100,22 @@
    "status": "dead",
    "domain": "dynamics"
   },
+  "B2141": {
+   "slug": "the pieces that we had separately laid side by side what stands on a step done n times is the one step with every nth root of one and the sign that parts the force is the one thing that the step does not keep",
+   "motifs": [
+    "figure_eight",
+    "eisenstein",
+    "z3_generation",
+    "amphichiral_cp"
+   ],
+   "refs": [
+    "B993"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 3,
+   "status": "banked",
+   "domain": "topology"
+  },
   "B214": {
    "slug": "general word period law",
    "motifs": [
