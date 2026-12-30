@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M233
-state: NOTHING ready waiting: tool 3 waits on its seven faults (M232). Pushed: M233, against main (relays/advisor_2026-12-30_against_main/WHAT_WAS_FILED.md, with THE_ROWS.md)
-on: M233 done: 135 rows, 14 to take up at once, 47 owed, 74 rightly laid aside; then tool 3's seven faults
-needs: main's word on the three that this seat owes (X-C3's gate checks, the gates' count, the guardrails); the author's word on the rule
-next push: tool 3 mended (M232's seven, with 'whose risk' in the form), unless main asks otherwise
+state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M232_TOOL3_MENDED (tool 3, M232's seven faults mended, the ways of combining named by whose risk), on main's 18e439f44; 67 gates, 440 test files, none red. M233 pushed (relays/advisor_2026-12-30_against_main/)
+on: nothing new; tool 4, the rehearsal, waits for tool 3 to be in and for a seat that has not seen the tools
+needs: main's word on M233's three that this seat owes (X-C3's gate checks, the gates' count, the guardrails); the author's word on M233's rule; who rehearses
+next push: what main asks
 
 # cld-advisor — status
 
