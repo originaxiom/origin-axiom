@@ -1,0 +1,11 @@
+DECISIVE: the crossings of (1,0), (0,1), (1,2): yes
+insertion and size law off by 4e-16, the doubling law by 2e-16 (three gases, two with self-crossings)
+DECISIVE: m = W on every row and log m = - k I m + R: yes
+DECISIVE: R(2a) - 2 R(a) = log(1 + Var/W^2) above nought: yes
+k = 0.9: N R at N = 20, 40, 80: [[0.9379, 0.2221, 0.9379], [0.9476, 0.2152, 0.9476], [0.9521, 0.2115, 0.9521]]; carried on [0.9564, 0.2076, 0.9564]; by hand [0.9563, 0.2076, 0.9563]
+   N (m - x): carried on [0.2189, -0.1021, 0.2189]; by hand [0.2188, -0.102, 0.2188]
+DECISIVE: N R goes to k^2 a H^-1 a/2, and N (m - x) to H^-1 of it: yes
+small k: 2 N (m - x)/k^2 = [4.996, 1.998, 4.996], 2 N shift of the sizes/k^3 = [11.989, 9.991, 11.989]
+DECISIVE: (5, 2, 5) and (12, 10, 12): yes
+R(s a)/s for s = 1, 4, .. 4096: [0.09536, 0.30757, 0.66839, 0.89456, 0.95934, 0.97555, 0.9796]; the gap times s at the end 5.531, minus the log of the chance of none 5.531, going to E X = 0.98095; of the first order at last, and below it always
+DECISIVE: R grows like E X and never reaches it, so it is no integral along the way: yes

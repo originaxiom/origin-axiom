@@ -1,0 +1,21 @@
+{
+  "card": "Q0258",
+  "card_commit": "5a3af2b3d514774c84cdaafc2ad5afc9cabd7ca9",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: every number on the card that decides comes out in my own code, written from the card's definitions alone, in about 70 seconds. Method: the equation y'' + (wp/4 + c) y = 0 by its series at the puncture and Taylor steps; c by Newton on the three traces, continued from c = 0 at tau = i (traces real to 7e-15, Markov's relation to 3e-14, beta the same from both turns to 3e-15); the norms by Gauss points in angle and log r over the Dirichlet cell, cut at its corners; a finer net changes m1/m3 at a tested point after the tenth digit. - Counts: 3672 lines, 12 of order 5, 1200 with 3 | N; 9600 and 19680 values; none dropped (least ratio 2.3e-9). - Row 324: median log R2 0.1291 (R2 1.138) with 3 | N and 0.0257 without; within 0.1 of log 3 5.0 and 4.0 %; above it 21.5 and 19.7 %; largest gap 0.0656. All as filed. - K7: at each of the eight settings (point, horocycle, reading) the median with 3 | N lies between 0.03 and 0.35, so the negative does not hang on the choice. The gap below 0.1 does hang on the pooling: it is 0.117 at one setting (-0.45 + 3.05i, L_2, S~) and 0.114 on the orders to 21, and the median with 3 | N is above the other at every setting. 'Close to that on the other lines' is therefore true of the pool, as the card states it, and should not be read setting by setting. - Row 313: 36 lines of order 9, m1/m3 from 1.052e-7 up, not zero. - Row 316: 48 lines of order 12, m1/m3 at most 1.5e-16. Row 315: 27 points, m1/m3 and m2/m3 - 1 at most 8e-16. - The identities: I went through those of order 5 and row 315 by hand (the transpose; an antisymmetric matrix times signs), and tried orders 5 and 12 with four Higgs at random, three horoballs and another tau: 2e-15. The half steps that the reduction mod 5 brings in are even, so the units' relative sign does not move. - The Higgs is 12 th2 th3 th4 times the Serre derivative named, to 2e-12. Scope: the points named, as filed; the card says which rows it does not read. K8: my control moves c by 0.001 and halves one norm; the traces, order 12 and the random test fail and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0258_rows.py",
+    "sha256": "0f74c6f6d940d1ae",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0258_rows.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0258_rows.py --control"
+  },
+  "decisive": {
+    "lines": 10,
+    "sha256": "5a83f853b5e6f81a"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "card": "Q0283",
+  "card_commit": "34545bc186bd73b15b7aef012549da746beb1906",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: I derived the theorem again from the card's definitions alone, without SOURCE.md or END.md, and tried it by finite elements of my own. - Walls: the add is the mirrors x = 1/2 and x = 0 one after the other, the exchange is the arc, and x = 1/2 is the arc's image: (se, e, e), as in B2124, section 6. - Variation: with T = 2 G w, dT = 2 T h and dF = Tr[h T^2/(1 + T)], so - lap u + w - 1 = eps q w, that is K = - 1 + eps q. - Bound for e = -: the flat Green function lies below the strip's; with 1/y^2 at most 4/3 the summed row squares are at most 4 zeta(3)/(3 pi^3) = 0.0517, below the card's 5/81 = 0.0617. (On the triangle the greatest is 0.013.) With w at most 2, q is at most 40/81, and the maximum principle keeps w between 1 and 81/41. - One solution: the second variation is |grad h|^2 + 2 w h^2 less eps (2 q w h^2 + 2 Tr[h R h R]), R = T/(1 + T), and the last two are at most 160/81 of w h^2, below 162/81; so the action is convex on 1 <= w <= 2. - Seen at eps = 1: w to 1.004, 1.016 and 1.019 for one, the other and both sectors; K from - 1 up to - 0.99 and - 0.95, not constant; least second variation 1.93 to 1.99. - (+, +): f(t) = t^2/(1 + t) is convex, so a bump at height Y has a mean of f(T) above a constant, on an area like 1/Y, and the diagonal grows at least like Y in the mean, for every bounded w; a bounded u would then have a mean across the strip whose second derivative lies below - c/y, which is impossible. Seen: q/y 0.31, 1.05, 1.79 near y = 3, 10, 30; by hand 8/3 far out. - Identification: with p = q0/2 it is B2110's second form, K = - 1 + 2 e p, at first order; no more is said. Scope as filed: scalar copies, trace prescription, action and coupling are put in, and nothing selects a sign; that the title says 'conditional' and 'positive sum' is needed and enough. The maximum at eps = 1 is far from the bound, so nothing here is sharp. My control frees the wall x = 1/2: the row squares pass the bound, no bounded solution is found, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0283_triangle.py",
+    "sha256": "d1d9e0f39a078258",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0283_triangle.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0283_triangle.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "c1602408bddaad8f"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}

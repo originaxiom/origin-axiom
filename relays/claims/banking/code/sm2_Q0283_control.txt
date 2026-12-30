@@ -1,0 +1,13 @@
+by hand: the summed row squares at most (4/3)(7 zeta(3)/8 + zeta(3)/8)/pi^3 = 0.05169 ; 5/81 = 0.06173 ; then q at most 8 times that, 1/(1 - q) at most 1.7051 ; second variation at least 2 - 4 q = 0.3459
+DECISIVE: the strip bound lies below 5/81: yes
+14 x 40, up to y = 5: area 0.4240 (pi/6 = 0.5236), greatest summed row square 3.27758 | add +: w 1.0118 to 1.0175, K -1.000 to -0.947, second var. 1.940 | add -: w 0.0000 to 0.0000, K -1.000 to 5.246, 1.999 | both: w 0.0000 to 0.0000, K -1.000 to 5.258, 1.999
+18 x 52, up to y = 5: area 0.4239 (pi/6 = 0.5236), greatest summed row square 3.27787 | add +: w 1.0118 to 1.0174, K -1.000 to -0.947, second var. 1.940 | add -: w 0.0000 to 0.0000, K -1.000 to 5.246, 1.999 | both: w 0.0000 to 0.0000, K -1.000 to 5.258, 1.999
+18 x 58, up to y = 7: area 0.4525 (pi/6 = 0.5236), greatest summed row square 6.08257 | add +: w 1.0088 to 1.0171, K -1.000 to -0.947, second var. 1.943 | add -: w 0.0000 to 22026.4658, K -1.000 to 9.193, -48.828 | both: w 0.0000 to 22026.4658, K -1.000 to 9.199, -55.160
+DECISIVE: the greatest summed row square lies below 5/81: NO
+DECISIVE: eps = 1: a solution with w between 1 and 2 on either sector and on both: NO
+DECISIVE: the second variation is positive there: NO
+DECISIVE: its curving is not constant: yes
+(+, +), 5 x 110, cut at y = 1000: the mean of q over y, near y = 3, 10, 30: [0.3057, 1.0558, 1.7905] (by hand, far out: 8/3, from the waves that are the same across)
+(+, +), 5 x 160, cut at y = 10000: the mean of q over y, near y = 3, 10, 30: [0.3099, 1.0451, 1.7938] (by hand, far out: 8/3, from the waves that are the same across)
+(+, +), 8 x 110, cut at y = 10000: the mean of q over y, near y = 3, 10, 30: [0.3063, 1.0236, 1.6856] (by hand, far out: 8/3, from the waves that are the same across)
+DECISIVE: (+, +): the diagonal grows with y at least about as y: yes

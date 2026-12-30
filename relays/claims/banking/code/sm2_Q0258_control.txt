@@ -1,0 +1,36 @@
+tau (0.35+2.75j): c = 0.633554666461-0.000000622995i, traces real to 1e-02, Markov to 8e-05, beta 0.7845955279 (the two agree to 3e-03), least trace 2.19190561, L_max 0.64867451, L_2 2.35699713
+tau (-0.45+3.05j): c = 0.661950339434+0.000000036151i, traces real to 6e-03, Markov to 1e-04, beta 0.8058472969 (the two agree to 3e-03), least trace 2.16267546, L_max 0.64679445, L_2 2.33574536
+tau 3.5j: c = 0.693853822931-0.000000000000i, traces real to 1e-02, Markov to 2e-04, beta 0.8302508531 (the two agree to 3e-03), least trace 2.12999757, L_max 0.64467696, L_2 2.31134180
+tau 3.1j: c = 0.666051252599-0.000000000000i, traces real to 1e-02, Markov to 1e-04, beta 0.8089526912 (the two agree to 3e-03), least trace 2.15846518, L_max 0.64652256, L_2 2.33263996
+tau 1.6j: c = 0.402416903108+0.000000000000i, traces real to 4e-03, Markov to 2e-05, beta 0.6270093829 (the two agree to 2e-03), least trace 2.43383208, L_max 0.66379152, L_2 2.51458327
+tau (0.5+2.4j): c = 0.589638080860-0.000000000000i, traces real to 1e-02, Markov to 5e-05, beta 0.7525596633 (the two agree to 2e-03), least trace 2.23738881, L_max 0.65157387, L_2 2.38903299
+DECISIVE: the turns are real at all six points: NO
+lines: 3672 of order 5: 12 with 3 | N: 1200
+DECISIVE: 3672 lines: yes
+least ratio of all 2.3e-10; order 5, greatest |log R| 1.1e-09
+DECISIVE: order 5: R1 = R2 = 1: yes
+DECISIVE: nothing dropped: yes
+values: 9600 with 3 | N, 19680 without; median of log R2 -0.0128 (R2 = 0.987) and -0.0894; within 0.1 of log 3: 2.2 and 2.5 %; above log 3: 22.0 and 19.8 %; largest gap 0.0532
+DECISIVE: 3 | N: the median of log R2 is more than 0.5 from log 3: yes
+DECISIVE: the largest gap between the two distributions is below 0.1: yes
+   (0.35+2.75j) L_max S: medians -0.0504 -0.0661, gap 0.0834
+   (0.35+2.75j) L_max S~: medians -0.0937 -0.3672, gap 0.0812
+   (0.35+2.75j) L_2 S: medians -0.0083 -0.0125, gap 0.0866
+   (0.35+2.75j) L_2 S~: medians 0.0059 -0.0871, gap 0.0937
+   (-0.45+3.05j) L_max S: medians -0.0352 -0.0650, gap 0.0896
+   (-0.45+3.05j) L_max S~: medians -0.0662 -0.3885, gap 0.0869
+   (-0.45+3.05j) L_2 S: medians -0.0031 -0.0100, gap 0.0915
+   (-0.45+3.05j) L_2 S~: medians 0.0023 -0.0660, gap 0.0956
+   orders to 21: medians -0.0040 -0.1378, gap 0.0885
+   orders from 22: medians -0.0170 -0.0763, gap 0.0472
+   9 | N: medians 0.0285 -0.0894, gap 0.1171
+   3 | N, not 9: medians -0.0416 -0.0894, gap 0.0278
+order 9: 36 lines, m1/m3 of the lepton from 4.251e-08 to 1.207e-03
+DECISIVE: order 9: the electron is not massless on any line: yes
+order 12: 48 lines, m1/m3 at most 2.8e-03
+DECISIVE: order 12: the electron is massless on every line: NO
+four chosen at random for the Higgs, three horoballs, tau (0.5+2.4j): order 5, lepton less down at most 2.2e-15; order 12, m1/m3 at most 1.6e-01
+DECISIVE: the identities of orders 5 and 12 hold for any Higgs of the form: NO
+the Higgs against 12 th2 th3 th4 times the Serre derivative at weight -1/2: off by 2.3e-12
+row 315: 27 points, m1/m3 at most 1.9e-16, m2/m3 from 1 at most 6.7e-16
+DECISIVE: row 315: m1 = 0 and m2 = m3 at all 27 points: yes

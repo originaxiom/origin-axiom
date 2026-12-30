@@ -1,0 +1,21 @@
+{
+  "card": "Q0281",
+  "card_commit": "0377b7bf3b71f448032240c5ad912dc16cd15555",
+  "seat": "fam1-v1-unset-05",
+  "verdict": "ACCEPT",
+  "reason": "ACCEPT: I derived every step again from the card's definitions alone, without PROOF.md, and tried the finite ones by plain sums. - Insertion: one more of type i costs k(In)_i/N, since the d-term takes the self-pair off; so E n_i/N = W(I_i) and log m_i = - k(Im)_i + R(I_i). The doubling law is the variance of e^-X. Both to 1e-15 on three gases, two of them with self-crossings. - Large N, at a unique nondegenerate rest point: the spread is H^-1/N, so N R(a) goes to k^2 a H^-1 a^T/2 and N (m - x) to H^-1 of these. Sums at N = 20, 40, 80 for k = 0.9, carried on, give 0.9564, 0.2076 and 0.2189, - 0.1021; by hand 0.9563, 0.2076 and 0.2188, - 0.1020. - The slopes: crossings 1, 2, 1, the diagonal of I I is (5, 2, 5), and k I takes it to (12, 10, 12), as filed. *Those are the leading terms for small k as well as for large N; the card says 'to leading order', and the k^2 and k^3 say which. At k = 0.9 the middle type falls below the rest branch, so 'exceeds' must not be read for every k.* - Periods, the coefficient: it is of the second degree in the current and an integral of a function of the first. With primitives c_n and t_n to nothing, t_n c_n to any current, the coefficient would vanish on every current, and H is positive; against 'nonzero'. - Periods, the exact R: since no ring at all has a chance above nothing, R(s a)/s goes to E X; so the integral along any c would be E X, then W = 1, X = 0 for sure and R = 0. This needs no large N. Seen: R(s a)/s rises to E X and stays below, the gap falling like 1/s. What is borrowed (K4): that weighted primitive closed curves are dense among currents, with weights that may go to nothing, and that crossing is continuous there (Bonahon); the verdict on the last two points is conditional on these, as the card says. Scope as filed: a closed surface, finitely many types, a scalar continuous function; a projection, another state or a cusp is not excluded, and the card says so. My control leaves the self-pairs in; the insertion fails where d is not nought, and it exits 1.",
+  "script": {
+    "path": "relays/claims/banking/code/sm2_Q0281_gas.py",
+    "sha256": "c50f476828021d1b",
+    "run_as": "python3 relays/claims/banking/code/sm2_Q0281_gas.py",
+    "control": "python3 relays/claims/banking/code/sm2_Q0281_gas.py --control"
+  },
+  "decisive": {
+    "lines": 6,
+    "sha256": "4b482412b76c8517"
+  },
+  "labels": [
+    "recomputed independently",
+    "expectations committed first"
+  ]
+}
