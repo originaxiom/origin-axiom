@@ -5,7 +5,7 @@
  "commit": "372084498d119712e8e9304c1d855731d27c8a90",
  "card_path": "relays/claims/CLAIM_2026-12-27_physical_count_trace.md",
  "title": "Distinct-copy contacts force the subtracted trace and the metric of a finite probe",
- "status": "OFFERED",
+ "status": "AT_BANKING",
  "deciding": true,
  "heavy": false,
  "refiles": [],
@@ -27,6 +27,12 @@
    "status": "OFFERED",
    "by": "runner",
    "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  },
+  {
+   "at": "2026-12-30T18:57:16Z",
+   "status": "AT_BANKING",
+   "by": "runner",
+   "note": "no peer check: no note held within 72 hours of the offer"
   }
  ],
  "claim_sha256": "3f88bfe650bbafd48f90f244485b76225ee5c31fb770709de10e73d5d6c478f4"
