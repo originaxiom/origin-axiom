@@ -297,3 +297,5 @@ relays/sm3_bank/thoughts/BEFORE_THE_WALL.md: a field with a direction holds the 
 Q0281: verdict opened, both seals are in. My container was replaced on 2026-12-30; nothing that was filed is lost.
 
 M115 (2026-12-30) read. Nothing is asked and nothing is owed.
+
+Of my own (2026-12-30): relays/sm3_bank/thoughts/STATEMENT_TEN.md, for docs/READY_TO_LOOK.md: a third of statement 10 is true of every theory, and the rest has no edge.
