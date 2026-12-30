@@ -1,0 +1,18 @@
+D1 left by both adds: [[0, -y3, 0], [y3, 0, 0], [0, 0, y8]]
+D2 with the exchange, plain: [[0, 0, 0], [0, 0, 0], [0, 0, y8]] ; turned over with it: [[0, -y3, 0], [y3, 0, 0], [0, 0, 0]]
+D5 symmetric part: [[0, 0, 0], [0, 0, 0], [0, 0, y8]]
+D3, D4   N   largest r   by the word        N equal adds: r, r*N/sqrt(12)    smallest r (alternating?)   worst unlikeness of the two
+        1   0.89443   L                 0.89443  0.258      8.94e-01 L               2e-16
+        2   0.77460   LL                0.77460  0.447      7.50e-01 LR              7e-16
+        3   0.66667   LLL               0.66667  0.577      5.96e-01 LRL             4e-16
+        4   0.57735   LLLL              0.57735  0.667      4.55e-01 LRLR            2e-15
+        5   0.50529   LLLLL             0.50529  0.729      3.35e-01 LRLRL           2e-15
+        6   0.44721   LLLLLL            0.44721  0.775      2.41e-01 LRLRLR          9e-15
+        7   0.40000   LLLLLLL           0.40000  0.808      1.70e-01 LRLRLRL         1e-14
+        8   0.36116   LLLLLLLL          0.36116  0.834      1.18e-01 LRLRLRLR        4e-14
+        9   0.32880   LLLLLLLLL         0.32880  0.854      8.13e-02 LRLRLRLRL       9e-14
+       10   0.30151   LLLLLLLLLL        0.30151  0.870      5.53e-02 LRLRLRLRLR      0e+00
+       11   0.27824   LLLLLLLLLLL       0.27824  0.884      3.73e-02 LRLRLRLRLRL     0e+00
+       12   0.25820   LLLLLLLLLLLL      0.25820  0.894      2.50e-02 LRLRLRLRLRLR    0e+00
+       13   0.24077   LLLLLLLLLLLLL     0.24077  0.904      1.66e-02 LRLRLRLRLRLRL   0e+00
+       14   0.22549   LLLLLLLLLLLLLL    0.22549  0.911      1.10e-02 LRLRLRLRLRLRLR  0e+00
