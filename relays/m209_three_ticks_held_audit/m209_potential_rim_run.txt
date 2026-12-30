@@ -1,0 +1,55 @@
+================================================================================================================================
+CARD M209 STEP 1: INDEPENDENT AUDIT OF sm3's STABILIZED THREE FLAT TICKS (HANTZSCHE-WENDT G_6)
+================================================================================================================================
+
+1. INDEPENDENT BENCHMARK CHECK ON G_6 AT EQUAL LENGTHS (1, 1, 1):
+   shifts = 7.4671 (main: 7.47) | 3 half-turns = 242.37 (main: 242.4) | 3 mirrors = 417.44 (main: 417.4)
+
+2. EXACT VALLEY THRESHOLD F_crit / P (INCLUDING sm3's OMITTED 1-LOOP CONTRIBUTION OF ITS OWN NEW FIELD!):
+   Model                                          | P(1,1,1) | F_crit / P |             L(F_crit) | w / F at crit
+   ----------------------------------------------------------------------------------------------------------------
+   Standard (3 copies + sign, sm3 baseline)       |   7118.8 |     50.881 | (1.055, 0.856, 1.108) |       -1.2133
+   + sm3's OWN 3 flux gauge fields (1-loop!)      |   5736.1 |     60.646 | (1.056, 0.853, 1.110) |       -1.2172
+   + graviton (sm3 baseline w/ grav)              |  10212.7 |     38.763 | (1.053, 0.862, 1.102) |       -1.2062
+   + graviton + sm3's OWN 3 flux gauge fields!    |   8830.0 |     43.239 | (1.054, 0.859, 1.104) |       -1.2096
+   Force whole (no Z_2 sign)                      |  31033.7 |      7.003 | (1.000, 1.000, 1.000) |       -1.0001
+
+3. EXACT 3D MOUNTAIN-PASS SADDLE POINTS (grad V = 0, index 1 = TRUE ESCAPE RIMS!) FOR STANDARD MODEL (P = 7119):
+
+   >>> F =   56.0 P  [min L = (1.037, 0.895, 1.078), w/F = -1.2479, d/F = +0.2845, min_eig(H)/F = 0.3644]:
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.045,0.781,1.111) [ratio (1.01,0.87,1.03)] | V_rim/F =  0.001511 | V_rim/P =      0.086 | |dx|=0.140
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.521,1.483,1.535) [ratio (1.47,1.66,1.42)] | V_rim/F =  0.032228 | V_rim/P =      1.827 | |dx|=0.726
+       [idx-2 stationary       ] L_rim=(1.792,0.729,2.049) [ratio (1.73,0.82,1.90)] | V_rim/F =  0.045627 | V_rim/P =      2.587 | |dx|=0.868
+
+   >>> F =   60.0 P  [min L = (1.031, 0.909, 1.067), w/F = -1.2606, d/F = +0.2917, min_eig(H)/F = 0.5008]:
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.048,0.747,1.120) [ratio (1.02,0.82,1.05)] | V_rim/F =  0.004830 | V_rim/P =      0.292 | |dx|=0.203
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.515,1.479,1.528) [ratio (1.47,1.63,1.43)] | V_rim/F =  0.033463 | V_rim/P =      2.026 | |dx|=0.717
+       [idx-2 stationary       ] L_rim=(1.773,0.713,2.031) [ratio (1.72,0.78,1.90)] | V_rim/F =  0.048601 | V_rim/P =      2.943 | |dx|=0.876
+
+   >>> F =   70.0 P  [min L = (1.023, 0.930, 1.052), w/F = -1.2790, d/F = +0.3023, min_eig(H)/F = 0.7019]:
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.069,0.689,1.156) [ratio (1.05,0.74,1.10)] | V_rim/F =  0.018697 | V_rim/P =      1.316 | |dx|=0.317
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.507,1.477,1.519) [ratio (1.47,1.59,1.44)] | V_rim/F =  0.035230 | V_rim/P =      2.479 | |dx|=0.707
+       [idx-2 stationary       ] L_rim=(1.727,0.677,1.985) [ratio (1.69,0.73,1.89)] | V_rim/F =  0.054899 | V_rim/P =      3.864 | |dx|=0.883
+
+   >>> F =  100.0 P  [min L = (1.013, 0.957, 1.032), w/F = -1.3016, d/F = +0.3152, min_eig(H)/F = 0.9556]:
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.499,1.478,1.507) [ratio (1.48,1.54,1.46)] | V_rim/F =  0.037358 | V_rim/P =      3.743 | |dx|=0.697
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.248,0.600,1.397) [ratio (1.23,0.63,1.35)] | V_rim/F =  0.072590 | V_rim/P =      7.274 | |dx|=0.595
+       [idx-2 stationary       ] L_rim=(1.502,0.601,1.722) [ratio (1.48,0.63,1.67)] | V_rim/F =  0.074775 | V_rim/P =      7.492 | |dx|=0.796
+
+   >>> F =  200.0 P  [min L = (1.005, 0.981, 1.014), w/F = -1.3199, d/F = +0.3257, min_eig(H)/F = 1.1687]:
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.493,1.482,1.497) [ratio (1.48,1.51,1.48)] | V_rim/F =  0.039039 | V_rim/P =      7.811 | |dx|=0.692
+
+   >>> F = 1000.0 P  [min L = (1.001, 0.996, 1.003), w/F = -1.3309, d/F = +0.3320, min_eig(H)/F = 1.3033]:
+       [TRUE RIM (idx-1 saddle)] L_rim=(1.489,1.487,1.490) [ratio (1.49,1.49,1.49)] | V_rim/F =  0.040038 | V_rim/P =     40.038 | |dx|=0.689
+
+4. DIRECT COMPARISON OF THE THREE ESCAPE BARRIERS AT F = 100 P (standard model):
+   (a) Uniform inward collapse   (L_i -> 0):   L_rim = 0.309 L_* | V_rim/F =  520.24464  (V_rim/P =    52128.7)
+   (b) Uniform decompactification (L_i -> inf): L_rim = 1.493 L_* | V_rim/F =    0.03742  (V_rim/P =        3.7)
+   (c) TRUE 3D Anisotropic L_2 saddle (L_2->0): L_2   = 0.626 L_2*| V_rim/F =    0.07259  (V_rim/P =        7.3)
+   ==> Ratio of uniform inward rim to TRUE anisotropic L_2 rim: 7166.9x HIGHER (anisotropic rim is 7166.9x LOWER!)
+
+5. IMPACT OF INCLUDING sm3's OWN 3 NEW 7D GAUGE FIELDS (A^(1), A^(2), A^(3)) IN THE 1-LOOP CASIMIR SUM:
+   At F = 60 P (without flux 1-loop, P=7118.8): VALLEY? True (min_eig = 215911)
+   At F = 60 P (WITH flux 1-loop,    P=5736.1): VALLEY? False (min_eig = -39627)
+
+M209 STEP 1 COMPLETE — EXIT 0 (0 of 19).

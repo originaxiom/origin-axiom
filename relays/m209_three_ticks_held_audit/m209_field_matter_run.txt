@@ -1,0 +1,56 @@
+==============================================================================================================================
+CARD M209 STEP 2: EXACT AUDIT OF sm3's FLUX FIELD (LIGHT MODES, T-PARITY, SO(3)) & MATTER IN FLUX ON G_6
+==============================================================================================================================
+1. EXACT T-PARITY CATCH-22 OF sm3's DIRECTION-CARRYING FLUX FIELD A^i_M (i = 1, 2, 3):
+
+   >>> Vector direction (Line 10, TM^3: T_label = -1):
+       Fluxes kept by G_6 alone:      [[0], [1], [2]]
+       Fluxes kept by G_6 AND fold T: [[], [], []]
+       Massless 4D gauge bosons:      0
+       Massless 4D scalars (A^i_a):   [[0], [1], [2]] (total = 3)
+
+   >>> Axial/pseudovector (so(3) / Lambda^2: T_label = +1):
+       Fluxes kept by G_6 alone:      [[0], [1], [2]]
+       Fluxes kept by G_6 AND fold T: [[0], [1], [2]]
+       Massless 4D gauge bosons:      0
+       Massless 4D scalars (A^i_a):   [[], [], []] (total = 0)
+
+   >>> Non-Abelian SO(3) Yang-Mills & Nielsen-Olesen Stability Check (for T_label = +1 'one field'):
+       Simultaneous SO(3) fluxes (B1=B2=B3=1): ||[A_i, F_ab^{ij}]|| = 1.0000 != 0  ==> DOES NOT SOLVE YANG-MILLS!
+       Single SO(3) flux F^(1) = 2 pi n / (L2 L3) J_1: Nielsen-Olesen LLL for W^{+-} has M^2 = k_x^2 - 2 pi n / (L2 L3):
+         * For n >= 2: T-odd LLL mode exists on T^2_23 with k_x = 0 ==> M^2 = -2 pi n / (L2 L3) < 0 (ALWAYS TACHYONIC!)
+         * For n = 1:  unique LLL mode is T-even, forcing k_x = 2 pi / L1 ==> M^2 = (2 pi/L1)^2 - 2 pi/(L2 L3) (< 0 if L2 L3 < L1^2 / (2 pi)!)
+
+2. QUESTION (3): EXACT MATTER SPECTRUM ON G_6 WHEN MATTER CARRIES THE DIRECTION TM^3 AND FEELS FLUX F^(1):
+   Under J_1 in so(3) acting on TM^3 = R_{chi_1} (+) (R_{chi_2} (+) R_{chi_3}):
+     * Family 1 (chi_1, J_1 = 0): neutral under F^(1) => ALWAYS stays (N_L, N_R) = (0, 1) [1 family, net -1]!
+     * Families (2, 3) (O(2) doublet chi_2 (+) chi_3, J_1 = +-1, swapped by g_2, g_3!):
+       On T^2_{23} x S^1_1, covariant Kähler-Dirac D_A = d_A + d_A^* has TWO exact LLL zero-mode branches:
+         - Branch 1 (Omega^0 (+) Omega^2: psi_k (1 + i vol_2), from d_A^2+(d_A^*)^2 canceling +B!): g_1 = -M_R1
+         - Branch 2 (Omega^{1,0}:         psi_k (dy + i dz)):                                       g_1 = +M_R1
+       Together they span BOTH M_R1 = +1 and M_R1 = -1 (100% exact Atiyah-Bott index net = -2 on doublet => -3 total!)
+
+   n (T^2) | G_6 valid?   |  Branch 1 (L,R) |  Branch 2 (L,R) |    Doublet (L,R) | Total w/ Fam 1: (N_L, N_R), net & extra pairs
+   --------------------------------------------------------------------------------------------------------------------------
+   n = 0   | YES (flat)   |              -- |              -- | ( 0,  2) [net -2] | ( 0,  3), net = -3  [3 families, 0 pairs]
+   n = 1   | NO (OBSTR!)  |     R1_err=1.00 |   (obstructed!) |     (half-turn!) | OBSTRUCTED on G_6 (requires EVEN n = 2m!)
+   n = 2   | YES (n=2m)   | ( 0,  1) [net -1] | ( 0,  1) [net -1] | ( 0,  2) [net -2] | ( 0,  3), net = -3  [3 net + 0 VECTOR-LIKE PAIR(S)!]
+   n = 3   | NO (OBSTR!)  |     R1_err=0.39 |   (obstructed!) |     (half-turn!) | OBSTRUCTED on G_6 (requires EVEN n = 2m!)
+   n = 4   | YES (n=2m)   | ( 0,  1) [net -1] | ( 1,  2) [net -1] | ( 1,  3) [net -2] | ( 1,  4), net = -3  [3 net + 1 VECTOR-LIKE PAIR(S)!]
+   n = 6   | YES (n=2m)   | ( 1,  2) [net -1] | ( 1,  2) [net -1] | ( 2,  4) [net -2] | ( 2,  5), net = -3  [3 net + 2 VECTOR-LIKE PAIR(S)!]
+   n = 8   | YES (n=2m)   | ( 1,  2) [net -1] | ( 2,  3) [net -1] | ( 3,  5) [net -2] | ( 3,  6), net = -3  [3 net + 3 VECTOR-LIKE PAIR(S)!]
+
+   EXACT THEOREM ON MATTER IN FLUX F^(1) ON G_6 (100% ATIYAH-BOTT CONSISTENT!):
+   1. Odd flux n = 1, 3, 5, ... on the covering torus T^2_{23} is TOPOLOGICALLY OBSTRUCTED by half-turn g_1!
+   2. For EVERY allowed even flux n = 2m (m = 1, 2, 3, 4, ...), the Atiyah-Bott chiral index stays net = -3,
+      AND the exact spectrum of the 3 families (neutral chi_1 + charged O(2) doublet chi_2 (+) chi_3) is:
+        (N_L, N_R) = (m - 1,  m + 2)  ==>  3 net families PLUS (m - 1) = (n/2 - 1) EXTRA VECTOR-LIKE PAIRS!
+        * n = 2 (m = 1): (0, 3) [3 net, 0 pairs — ONLY for ONE face! Cannot hold 3 ticks, and W^{+-} is tachyonic!]
+        * n = 4 (m = 2): (1, 4) [3 net + 1 vector-like pair!]
+        * n = 6 (m = 3): (2, 5) [3 net + 2 vector-like pairs!]
+        * n = 8 (m = 4): (3, 6) [3 net + 3 vector-like pairs!]
+      (Note: for ALL n >= 4, the extra (m - 1) vector-like pairs sit inside the SAME flat Landau level!)
+   3. AND turning on ALL THREE fluxes F^(1), F^(2), F^(3) in SO(3) simultaneously violates Yang-Mills D_i F^{ij} = 0
+      (and even at n = 2 on a single face, W^{+-} has a Nielsen-Olesen tachyon M^2 = -4 pi / (L_2 L_3) < 0!).
+
+M209 STEP 2 COMPLETE — EXIT 0 (0 of 19).
