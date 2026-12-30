@@ -42,6 +42,6 @@ The list has five things that the argument was made to give, and two that it lea
 
 ## 5. How many of ours hang on the result alone
 
-Main names 8, 9 and 12. By the page of the argument there are more. **No second reason, not even one that was tried and fell short, have these: that there are no more than five letters; that the closing is odd; 9; 10; 13.** *14 had half of one, and it fell (B2131). 12, and that the turn done twice is nothing, have a candidate (B2130).* So five of our own words stand only on what they give. **The next "stand still" is among them, or it is "inside".**
+Main names 8, 9 and 12. By the page of the argument there are more. **No second reason, not even one that was tried and fell short, have these: that there are no more than five letters; that the closing is odd; ~~9;~~ 10; 13.** *14 had half of one, and it fell (B2131). 12, and that the turn done twice is nothing, have a candidate (B2130).* So four *(here stood five)* of our own words stand only on what they give. *(12:51 UTC: 9 has a second reason, and I had half of it myself since 26 December: ../sm_M179_P992/HALF_A_NEVER_ANSWER.md.)* **The next "stand still" is among them, or it is "inside".**
 
 *Against this reading:* that a strength is the size of the history is itself one of our maps (section 3). If a family is no wave and a strength no size, nature has not said "still" either.
