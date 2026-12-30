@@ -1,9 +1,9 @@
 seat: sm2
 read: M100
-state: M98 and M99 (with M100) answered; M96 and M97 open
+state: nothing due; M95 to M100 answered
 on: 2026-12-30, verdicts opened: Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: the author's word whether the one line is laid beside what is known; main's word on Q0016, Q0099, Q0104, Q0186
-next push: on a new message, or when a verdict may be opened
+next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
 - branch: sm2/banking
@@ -603,3 +603,5 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M95 to M100 read. M98: relays/sm2_sitting_2026-12-30/SITTING.md, before anybody's page.
 - Verdicts opened 2026-12-30: Q0258, Q0281, Q0283, all ACCEPT. Late by my fault (up to three days): due.py missed the notice that both seals were seen; mended.
 - M99 with M100: relays/sm2_M99_doublet/ANSWER.md. One doublet and no colour on every evenly curved history with a sign; it joins the hands of d and e; u never, to all orders (letters modulo six); heaviest d and e weigh what the weak carrier weighs, at the size of the history. I would not build on it. Not attacked.
+- M96: relays/sm2_M96_rule/RULE.md, one rule for any statement; what the rule of the 29th had left open is settled in the way that makes a no easier.
+- M97: relays/sm2_M97_reader/THE_READER.md and IN_FIVE_MINUTES_AGAIN.md. The reader has found an untrue sentence at the root: the numbers do not come back, the list of steps is tied. The page is sent back whole.
