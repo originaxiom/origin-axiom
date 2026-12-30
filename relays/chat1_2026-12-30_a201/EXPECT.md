@@ -31,3 +31,13 @@ moment only; that a scalar ends it; that matter does not hear it; that nothing i
 themselves.
 
 0 of 19.
+
+---
+
+**Added at 13:15 UTC, after the first two programs had been run and before the third is written.** B2123 (main, sm3)
+has a rule for the next letter that had to be put in: *each record grows with the chance of its own share.* I expect
+that gravity brings it. The motion between bounces keeps an even spread over all the ways that space may start
+(Liouville's measure, d u d w/(u + w)^2 for the two ends). Given all that has been done, w, the chance of the next
+letter should then be exactly w/(1 + w) and 1/(1 + w), the shares. And whoever starts with *any* smooth spread of r/s
+should come to the same rule after a few letters. *Against it:* that few letters fit into any finite time. I expect
+some ten for a time that is 10^60 times longer than the shortest.

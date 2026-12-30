@@ -1,0 +1,8 @@
+(1) new conorms: -v1 | 2*v1 + v2 | 2*v1 + v3 | sum of the new three: (0, 0, 0)
+(2) det Q = v1*v2 + v1*v3 + v2*v3
+    rates for the line r x + s y: [s*(r + s), r*(r + s), -r*s] sum: r**2 + r*s + s**2
+    sum of the shares: 1 sum of their squares: 1
+(4) minus twice det Q is the measure on lengths, sum of squares less square of the sum: True
+(3) 400 runs of 60 bounces: each direction keeps its sign, and a bounce takes the smaller amount from the larger: True | how many directions go against the rest: {1}
+    ticks only: the direction that goes against, one after another: [3, 1, 2, 3, 1, 2, 3, 1, 2, 3, 1, 2]
+    adds 5, 1, 4, 2, ...: [3, 1, 3, 1, 3, 1, 2, 3, 2, 3, 2, 1, 2, 3, 2, 3]
