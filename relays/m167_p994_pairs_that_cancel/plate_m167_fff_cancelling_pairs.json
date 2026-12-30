@@ -1,0 +1,163 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m167_p994_pairs_that_cancel/m167_pairs_that_cancel.py"
+  },
+  "x": {
+    "label": "Squared KK rung |k|^2 = m^2 / (2 pi / L)^2 on three flat ticks (FFF)"
+  },
+  "y": {
+    "label": "Mode multiplicity in Omega^*(FFF; TM) per SU(5) state"
+  },
+  "series": [
+    {
+      "name": "H (even rung: deg 0 + deg 2)",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          36
+        ],
+        [
+          6,
+          36
+        ],
+        [
+          8,
+          18
+        ]
+      ]
+    },
+    {
+      "name": "H (odd rung: deg 1 + deg 3; +3 unpaired at |k|^2=0)",
+      "points": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          36
+        ],
+        [
+          6,
+          36
+        ],
+        [
+          8,
+          18
+        ]
+      ]
+    },
+    {
+      "name": "B2074 h-even sector (u,d,e,n in ver+; Q,L in ver-; odd rung)",
+      "points": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          6,
+          36
+        ],
+        [
+          8,
+          18
+        ]
+      ]
+    },
+    {
+      "name": "B2074 h-odd sector (Q,L in ver+; u,d,e,n in ver-; 0 at |k|^2=0)",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          12
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          5,
+          36
+        ],
+        [
+          6,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ]
+    }
+  ]
+}

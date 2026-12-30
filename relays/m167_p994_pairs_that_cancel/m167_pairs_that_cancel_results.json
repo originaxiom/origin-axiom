@@ -1,0 +1,1394 @@
+{
+  "card": "M167",
+  "problem": "P-994",
+  "seat": "agy-exp",
+  "data_used_of_19": 0,
+  "fff_geometry_and_half_turn": {
+    "group_closure_err": 0.0,
+    "n_isolated_T_fixed_orbits": 2,
+    "orbit_1_rep": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "orbit_2_rep": [
+      0.0,
+      0.0,
+      0.5
+    ],
+    "giT_glide_obstructions": [
+      {
+        "elem": "g1*T",
+        "unobstructed_shift": 0.5
+      },
+      {
+        "elem": "g2*T",
+        "unobstructed_shift": 0.5
+      },
+      {
+        "elem": "g3*T",
+        "unobstructed_shift": 0.5
+      }
+    ],
+    "half_turn_comm_err": 1.1102230246251565e-16,
+    "half_turn_swaps_special_points": 1,
+    "borromean_fixed_axes": [
+      {
+        "elem": "g1*h",
+        "axis_coord": 0,
+        "shift_along_axis": 0.0
+      },
+      {
+        "elem": "g2*h",
+        "axis_coord": 1,
+        "shift_along_axis": 0.0
+      },
+      {
+        "elem": "g3*h",
+        "axis_coord": 2,
+        "shift_along_axis": 0.0
+      }
+    ]
+  },
+  "fff_plain_forms": {
+    "L": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "bundle": "plain",
+    "t_lift": 1,
+    "h_parity": 0,
+    "max_P_D_comm_err": 0.0,
+    "max_U_unitarity_err": 1.3323337733509524e-15,
+    "max_nonzero_parity_mismatch": 0,
+    "n_shells": 19,
+    "zero_rung": {
+      "m2_over_4pi2": 0.0,
+      "deg_counts": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "even_dim": 1,
+      "odd_dim": 0,
+      "even_minus_odd": 1,
+      "pair_channels": {
+        "0_to_1": 0,
+        "2_to_1": 0,
+        "2_to_3": 0
+      }
+    },
+    "first_eight_rungs": [
+      {
+        "m2_over_4pi2": 0.0,
+        "deg_counts": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "even_dim": 1,
+        "odd_dim": 0,
+        "even_minus_odd": 1,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 0,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 1.0,
+        "deg_counts": [
+          0,
+          3,
+          3,
+          0
+        ],
+        "even_dim": 3,
+        "odd_dim": 3,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 3,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 2.0,
+        "deg_counts": [
+          0,
+          3,
+          6,
+          3
+        ],
+        "even_dim": 6,
+        "odd_dim": 6,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 3,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 3.0,
+        "deg_counts": [
+          1,
+          3,
+          3,
+          1
+        ],
+        "even_dim": 4,
+        "odd_dim": 4,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 1,
+          "2_to_1": 2,
+          "2_to_3": 1
+        }
+      },
+      {
+        "m2_over_4pi2": 4.0,
+        "deg_counts": [
+          3,
+          3,
+          0,
+          0
+        ],
+        "even_dim": 3,
+        "odd_dim": 3,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 0,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 5.0,
+        "deg_counts": [
+          3,
+          9,
+          9,
+          3
+        ],
+        "even_dim": 12,
+        "odd_dim": 12,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 6,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 6.0,
+        "deg_counts": [
+          3,
+          9,
+          9,
+          3
+        ],
+        "even_dim": 12,
+        "odd_dim": 12,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 6,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 8.0,
+        "deg_counts": [
+          3,
+          6,
+          3,
+          0
+        ],
+        "even_dim": 6,
+        "odd_dim": 6,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 3,
+          "2_to_3": 0
+        }
+      }
+    ],
+    "total_nonzero_pairs_checked": 171
+  },
+  "fff_tm_equal_L": {
+    "L": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "bundle": "TM",
+    "t_lift": 1,
+    "h_parity": 0,
+    "max_P_D_comm_err": 0.0,
+    "max_U_unitarity_err": 2.9976021664879227e-15,
+    "max_nonzero_parity_mismatch": 0,
+    "n_shells": 19,
+    "zero_rung": {
+      "m2_over_4pi2": 0.0,
+      "deg_counts": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "even_dim": 0,
+      "odd_dim": 3,
+      "even_minus_odd": -3,
+      "pair_channels": {
+        "0_to_1": 0,
+        "2_to_1": 0,
+        "2_to_3": 0
+      }
+    },
+    "first_eight_rungs": [
+      {
+        "m2_over_4pi2": 0.0,
+        "deg_counts": [
+          0,
+          3,
+          0,
+          0
+        ],
+        "even_dim": 0,
+        "odd_dim": 3,
+        "even_minus_odd": -3,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 0,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 1.0,
+        "deg_counts": [
+          3,
+          6,
+          6,
+          3
+        ],
+        "even_dim": 9,
+        "odd_dim": 9,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 3,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 2.0,
+        "deg_counts": [
+          3,
+          12,
+          15,
+          6
+        ],
+        "even_dim": 18,
+        "odd_dim": 18,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 9,
+          "2_to_3": 6
+        }
+      },
+      {
+        "m2_over_4pi2": 3.0,
+        "deg_counts": [
+          3,
+          9,
+          9,
+          3
+        ],
+        "even_dim": 12,
+        "odd_dim": 12,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 6,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 4.0,
+        "deg_counts": [
+          3,
+          9,
+          6,
+          0
+        ],
+        "even_dim": 9,
+        "odd_dim": 9,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 6,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 5.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 6.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 8.0,
+        "deg_counts": [
+          6,
+          15,
+          12,
+          3
+        ],
+        "even_dim": 18,
+        "odd_dim": 18,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 6,
+          "2_to_1": 9,
+          "2_to_3": 3
+        }
+      }
+    ],
+    "total_nonzero_pairs_checked": 513
+  },
+  "fff_tm_unequal_L": {
+    "L": [
+      1.0,
+      1.37,
+      1.81
+    ],
+    "bundle": "TM",
+    "t_lift": 1,
+    "h_parity": 0,
+    "max_P_D_comm_err": 0.0,
+    "max_U_unitarity_err": 2.4424906541753444e-15,
+    "max_nonzero_parity_mismatch": 0,
+    "n_shells": 27,
+    "zero_rung": {
+      "m2_over_4pi2": 0.0,
+      "deg_counts": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "even_dim": 0,
+      "odd_dim": 3,
+      "even_minus_odd": -3,
+      "pair_channels": {
+        "0_to_1": 0,
+        "2_to_1": 0,
+        "2_to_3": 0
+      }
+    },
+    "first_eight_rungs": [
+      {
+        "m2_over_4pi2": 0.0,
+        "deg_counts": [
+          0,
+          3,
+          0,
+          0
+        ],
+        "even_dim": 0,
+        "odd_dim": 3,
+        "even_minus_odd": -3,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 0,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 0.305241,
+        "deg_counts": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "even_dim": 3,
+        "odd_dim": 3,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 1,
+          "2_to_1": 1,
+          "2_to_3": 1
+        }
+      },
+      {
+        "m2_over_4pi2": 0.532793,
+        "deg_counts": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "even_dim": 3,
+        "odd_dim": 3,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 1,
+          "2_to_1": 1,
+          "2_to_3": 1
+        }
+      },
+      {
+        "m2_over_4pi2": 0.838034,
+        "deg_counts": [
+          1,
+          4,
+          5,
+          2
+        ],
+        "even_dim": 6,
+        "odd_dim": 6,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 1,
+          "2_to_1": 3,
+          "2_to_3": 2
+        }
+      },
+      {
+        "m2_over_4pi2": 1.0,
+        "deg_counts": [
+          1,
+          2,
+          2,
+          1
+        ],
+        "even_dim": 3,
+        "odd_dim": 3,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 1,
+          "2_to_1": 1,
+          "2_to_3": 1
+        }
+      },
+      {
+        "m2_over_4pi2": 1.220964,
+        "deg_counts": [
+          1,
+          3,
+          2,
+          0
+        ],
+        "even_dim": 3,
+        "odd_dim": 3,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 1,
+          "2_to_1": 2,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 1.305241,
+        "deg_counts": [
+          1,
+          4,
+          5,
+          2
+        ],
+        "even_dim": 6,
+        "odd_dim": 6,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 1,
+          "2_to_1": 3,
+          "2_to_3": 2
+        }
+      },
+      {
+        "m2_over_4pi2": 1.532793,
+        "deg_counts": [
+          1,
+          4,
+          5,
+          2
+        ],
+        "even_dim": 6,
+        "odd_dim": 6,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 1,
+          "2_to_1": 3,
+          "2_to_3": 2
+        }
+      }
+    ],
+    "total_nonzero_pairs_checked": 186
+  },
+  "fff_tm_wilson_3plus2": {
+    "L": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "bundle": "TM",
+    "t_lift": 1,
+    "h_parity": 0,
+    "max_P_D_comm_err": 0.0,
+    "max_U_unitarity_err": 2.9976021664879227e-15,
+    "max_nonzero_parity_mismatch": 0,
+    "n_shells": 19,
+    "zero_rung": {
+      "m2_over_4pi2": 0.0,
+      "deg_counts": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "even_dim": 0,
+      "odd_dim": 3,
+      "even_minus_odd": -3,
+      "pair_channels": {
+        "0_to_1": 0,
+        "2_to_1": 0,
+        "2_to_3": 0
+      }
+    },
+    "first_eight_rungs": [
+      {
+        "m2_over_4pi2": 0.0,
+        "deg_counts": [
+          0,
+          2,
+          0,
+          1
+        ],
+        "even_dim": 0,
+        "odd_dim": 3,
+        "even_minus_odd": -3,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 0,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 1.0,
+        "deg_counts": [
+          2,
+          7,
+          7,
+          2
+        ],
+        "even_dim": 9,
+        "odd_dim": 9,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 2,
+          "2_to_1": 5,
+          "2_to_3": 2
+        }
+      },
+      {
+        "m2_over_4pi2": 2.0,
+        "deg_counts": [
+          5,
+          14,
+          13,
+          4
+        ],
+        "even_dim": 18,
+        "odd_dim": 18,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 5,
+          "2_to_1": 9,
+          "2_to_3": 4
+        }
+      },
+      {
+        "m2_over_4pi2": 3.0,
+        "deg_counts": [
+          3,
+          9,
+          9,
+          3
+        ],
+        "even_dim": 12,
+        "odd_dim": 12,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 6,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 4.0,
+        "deg_counts": [
+          2,
+          6,
+          7,
+          3
+        ],
+        "even_dim": 9,
+        "odd_dim": 9,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 2,
+          "2_to_1": 4,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 5.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 6.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 8.0,
+        "deg_counts": [
+          4,
+          13,
+          14,
+          5
+        ],
+        "even_dim": 18,
+        "odd_dim": 18,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 4,
+          "2_to_1": 9,
+          "2_to_3": 5
+        }
+      }
+    ],
+    "total_nonzero_pairs_checked": 513
+  },
+  "fff_tm_opposite_Hbar": {
+    "L": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "bundle": "TM",
+    "t_lift": -1,
+    "h_parity": 0,
+    "max_P_D_comm_err": 0.0,
+    "max_U_unitarity_err": 2.9976021664879227e-15,
+    "max_nonzero_parity_mismatch": 0,
+    "n_shells": 19,
+    "zero_rung": {
+      "m2_over_4pi2": 0.0,
+      "deg_counts": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "even_dim": 3,
+      "odd_dim": 0,
+      "even_minus_odd": 3,
+      "pair_channels": {
+        "0_to_1": 0,
+        "2_to_1": 0,
+        "2_to_3": 0
+      }
+    },
+    "first_eight_rungs": [
+      {
+        "m2_over_4pi2": 0.0,
+        "deg_counts": [
+          0,
+          0,
+          3,
+          0
+        ],
+        "even_dim": 3,
+        "odd_dim": 0,
+        "even_minus_odd": 3,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 0,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 1.0,
+        "deg_counts": [
+          3,
+          6,
+          6,
+          3
+        ],
+        "even_dim": 9,
+        "odd_dim": 9,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 3,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 2.0,
+        "deg_counts": [
+          6,
+          15,
+          12,
+          3
+        ],
+        "even_dim": 18,
+        "odd_dim": 18,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 6,
+          "2_to_1": 9,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 3.0,
+        "deg_counts": [
+          3,
+          9,
+          9,
+          3
+        ],
+        "even_dim": 12,
+        "odd_dim": 12,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 6,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 4.0,
+        "deg_counts": [
+          0,
+          6,
+          9,
+          3
+        ],
+        "even_dim": 9,
+        "odd_dim": 9,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 6,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 5.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 6.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 8.0,
+        "deg_counts": [
+          3,
+          12,
+          15,
+          6
+        ],
+        "even_dim": 18,
+        "odd_dim": 18,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 9,
+          "2_to_3": 6
+        }
+      }
+    ],
+    "total_nonzero_pairs_checked": 513
+  },
+  "hodge_star_zero_mode_pairing_H_Hbar": {
+    "star_T_odd_err": 0.0,
+    "star_unitarity_err": 0.0,
+    "H_zero_deg_counts": [
+      0,
+      3,
+      0,
+      0
+    ],
+    "Hbar_zero_deg_counts": [
+      0,
+      0,
+      3,
+      0
+    ],
+    "combined_net_index": 0
+  },
+  "fff_tm_b2074_h_even_tower": {
+    "L": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "bundle": "TM",
+    "t_lift": 1,
+    "h_parity": 1,
+    "max_P_D_comm_err": 0.0,
+    "max_U_unitarity_err": 2.6645352591003757e-15,
+    "max_nonzero_parity_mismatch": 0,
+    "n_shells": 10,
+    "zero_rung": {
+      "m2_over_4pi2": 0.0,
+      "deg_counts": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "even_dim": 0,
+      "odd_dim": 3,
+      "even_minus_odd": -3,
+      "pair_channels": {
+        "0_to_1": 0,
+        "2_to_1": 0,
+        "2_to_3": 0
+      }
+    },
+    "first_eight_rungs": [
+      {
+        "m2_over_4pi2": 0.0,
+        "deg_counts": [
+          0,
+          3,
+          0,
+          0
+        ],
+        "even_dim": 0,
+        "odd_dim": 3,
+        "even_minus_odd": -3,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 0,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 2.0,
+        "deg_counts": [
+          3,
+          12,
+          15,
+          6
+        ],
+        "even_dim": 18,
+        "odd_dim": 18,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 9,
+          "2_to_3": 6
+        }
+      },
+      {
+        "m2_over_4pi2": 4.0,
+        "deg_counts": [
+          3,
+          9,
+          6,
+          0
+        ],
+        "even_dim": 9,
+        "odd_dim": 9,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 6,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 6.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 8.0,
+        "deg_counts": [
+          6,
+          15,
+          12,
+          3
+        ],
+        "even_dim": 18,
+        "odd_dim": 18,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 6,
+          "2_to_1": 9,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 10.0,
+        "deg_counts": [
+          6,
+          24,
+          30,
+          12
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 6,
+          "2_to_1": 18,
+          "2_to_3": 12
+        }
+      },
+      {
+        "m2_over_4pi2": 12.0,
+        "deg_counts": [
+          3,
+          9,
+          9,
+          3
+        ],
+        "even_dim": 12,
+        "odd_dim": 12,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 6,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 14.0,
+        "deg_counts": [
+          18,
+          54,
+          54,
+          18
+        ],
+        "even_dim": 72,
+        "odd_dim": 72,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 18,
+          "2_to_1": 36,
+          "2_to_3": 18
+        }
+      }
+    ],
+    "total_nonzero_pairs_checked": 255
+  },
+  "fff_tm_b2074_h_odd_tower": {
+    "L": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "bundle": "TM",
+    "t_lift": 1,
+    "h_parity": -1,
+    "max_P_D_comm_err": 0.0,
+    "max_U_unitarity_err": 2.9976021664879227e-15,
+    "max_nonzero_parity_mismatch": 0,
+    "n_shells": 10,
+    "zero_rung": {
+      "m2_over_4pi2": 0.0,
+      "deg_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "even_dim": 0,
+      "odd_dim": 0,
+      "even_minus_odd": 0,
+      "pair_channels": {
+        "0_to_1": 0,
+        "2_to_1": 0,
+        "2_to_3": 0
+      }
+    },
+    "first_eight_rungs": [
+      {
+        "m2_over_4pi2": 0.0,
+        "deg_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "even_dim": 0,
+        "odd_dim": 0,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 0,
+          "2_to_1": 0,
+          "2_to_3": 0
+        }
+      },
+      {
+        "m2_over_4pi2": 1.0,
+        "deg_counts": [
+          3,
+          6,
+          6,
+          3
+        ],
+        "even_dim": 9,
+        "odd_dim": 9,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 3,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 3.0,
+        "deg_counts": [
+          3,
+          9,
+          9,
+          3
+        ],
+        "even_dim": 12,
+        "odd_dim": 12,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 3,
+          "2_to_1": 6,
+          "2_to_3": 3
+        }
+      },
+      {
+        "m2_over_4pi2": 5.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 9.0,
+        "deg_counts": [
+          12,
+          33,
+          33,
+          12
+        ],
+        "even_dim": 45,
+        "odd_dim": 45,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 12,
+          "2_to_1": 21,
+          "2_to_3": 12
+        }
+      },
+      {
+        "m2_over_4pi2": 11.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 13.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      },
+      {
+        "m2_over_4pi2": 17.0,
+        "deg_counts": [
+          9,
+          27,
+          27,
+          9
+        ],
+        "even_dim": 36,
+        "odd_dim": 36,
+        "even_minus_odd": 0,
+        "pair_channels": {
+          "0_to_1": 9,
+          "2_to_1": 18,
+          "2_to_3": 9
+        }
+      }
+    ],
+    "total_nonzero_pairs_checked": 258
+  },
+  "b2074_halves_and_anomalies": {
+    "version_plus_zero_states": [
+      "d",
+      "e",
+      "n",
+      "u"
+    ],
+    "version_minus_zero_states": [
+      "L",
+      "Q"
+    ],
+    "version_plus_anomalies_per_family": {
+      "n_states": 8,
+      "SU3_cubed": -2.0,
+      "SU3_sq_Y": -2.0,
+      "SU2_sq_Y": 0.0,
+      "Y_cubed": 48.0,
+      "Y_sum": 0.0
+    },
+    "version_minus_anomalies_per_family": {
+      "n_states": 8,
+      "SU3_cubed": 2.0,
+      "SU3_sq_Y": 2.0,
+      "SU2_sq_Y": 0.0,
+      "Y_cubed": -48.0,
+      "Y_sum": 0.0
+    },
+    "both_versions_anomalies_per_family": {
+      "n_states": 16,
+      "SU3_cubed": 0.0,
+      "SU3_sq_Y": 0.0,
+      "SU2_sq_Y": 0.0,
+      "Y_cubed": 0.0,
+      "Y_sum": 0.0
+    },
+    "anomaly_free_multiplicity_pairs_up_to_4": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "xy_same_version_transitions": 0,
+    "xy_cross_version_transitions": 48,
+    "h_odd_scalar_5_zero_mode_components": [
+      3,
+      4
+    ],
+    "h_odd_scalar_5_heavy_components": [
+      0,
+      1,
+      2
+    ]
+  },
+  "curved_snappy_hyperbolic_complexes": [
+    {
+      "run": "LFLFLFFF",
+      "volume_2sided": 10.45466605707376,
+      "n_generators": 2,
+      "n_relators": 2,
+      "relator_holonomy_err": 1.1763981788703859e-08,
+      "d1_d0_err": 1.429412144204889e-14,
+      "d2_d1_err": 5.238864897449957e-16,
+      "b0_cover": 0,
+      "b1_cover": 2,
+      "b2_cover": 2,
+      "b3_cover": 0,
+      "nonzero_even_count": 10,
+      "nonzero_odd_count": 10,
+      "max_even_odd_eigenvalue_diff": 5.551115123125783e-16,
+      "lowest_6_nonzero_lambdas": [
+        0.00015,
+        0.00252,
+        0.014413,
+        0.250712,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "run": "LFLFFFF",
+      "volume_2sided": 8.260902266126227,
+      "n_generators": 2,
+      "n_relators": 2,
+      "relator_holonomy_err": 3.625117983574455e-10,
+      "d1_d0_err": 5.814793091474257e-15,
+      "d2_d1_err": 1.5959455978986625e-16,
+      "b0_cover": 0,
+      "b1_cover": 2,
+      "b2_cover": 2,
+      "b3_cover": 0,
+      "nonzero_even_count": 10,
+      "nonzero_odd_count": 10,
+      "max_even_odd_eigenvalue_diff": 5.551115123125783e-16,
+      "lowest_6_nonzero_lambdas": [
+        0.013113,
+        0.048733,
+        0.090439,
+        0.346692,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "curved_connection_mixing_theorem": {
+    "dims_H0_H1_H2_H3": [
+      6,
+      9,
+      6,
+      6
+    ],
+    "curvature_norm_R02": 16.807462672805396,
+    "curvature_norm_R13": 14.755481508518598,
+    "D2_deg0_deg2_mixing_norm": 16.807462672805396,
+    "D2_deg1_deg3_mixing_norm": 14.755481508518598,
+    "anticomm_D_Gamma_err": 0.0,
+    "nonzero_even_count": 12,
+    "nonzero_odd_count": 12,
+    "max_nonzero_spec_diff": 4.263256414560601e-14,
+    "zero_even_count": 0,
+    "zero_odd_count": 3,
+    "unpaired_index_even_minus_odd": -3
+  }
+}
