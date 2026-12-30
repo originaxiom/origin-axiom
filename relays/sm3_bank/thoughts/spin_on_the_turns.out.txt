@@ -1,0 +1,20 @@
+ok   the four matrices are right
+ok   the frame is carried along without a twist
+psi_t = -( -H1/2 - H2/2 - H3/2 ) psi - I*(a1**2 + a2**2 + a3**2)/(4*a1*a2*a3) times [1, 1, -1, -1]
+ok   all that is left is a phase, the sum of the squares over 4 abc, + for one hand and - for the other
+start u = 2.618: turned by direction [1, 2, 1, 3]; phase of each turn in units of pi/4: [1.0, 1.0, 1.0, 1.0]
+ok     the run went to its end, T = 12000
+start u = 3.37: turned by direction [1, 2, 1, 2]; phase of each turn in units of pi/4: [1.0, 1.0, 1.0, 1.0]
+ok     the run went to its end, T = 12000
+start u = 1.83: turned by direction [1, 2, 3]; phase of each turn in units of pi/4: [1.0, 1.0, 1.0]
+ok     the run went to its end, T = 12000
+ok   11 turns, each pi/4 (largest miss 8.4e-08)
+ok   all three directions have had their turn
+in place       (8 ways to lay it): most states that come back, N mod 8 = 0..7: [2, 0, 1, 0, 2, 0, 1, 0]
+two exchanged  (24 ways to lay it): most states that come back, N mod 8 = 0..7: [0, 1, 1, 1, 0, 1, 1, 1]
+a ring         (16 ways to lay it): most states that come back, N mod 8 = 0..7: [0, 0, 0, 0, 0, 0, 0, 0]
+ok   a ring: never
+ok   left and right come back equally often, always
+one tick (add, then exchange) mod 2 has order 3 = a ring; three ticks have order 1 = in place, with N = 3: states that come back: 0
+the single tick gone round again and again: the wave is as it was after [24, 24, 24, 24] rounds, however it is laid
+DECISIVE: each turn an eighth of a round, the same for all, and never one hand alone
