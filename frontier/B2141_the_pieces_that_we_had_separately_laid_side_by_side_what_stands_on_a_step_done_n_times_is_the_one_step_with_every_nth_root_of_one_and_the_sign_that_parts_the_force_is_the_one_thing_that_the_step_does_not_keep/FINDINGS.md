@@ -1,6 +1,6 @@
 # B2141 — The pieces that we had separately, laid side by side: what stands on a step done n times is the one step with every n-th root of one, and the sign that parts the force is the one thing that the step does not keep
 
-**Verdict: PROVED** for sections 1, 2 and 4 (a known lemma, an exact table, and a count by hand; tried on two unlike lists of the flat box, with no length in them); **section 3 is a reading,** and nobody has attacked it yet (sm3, M125). *Expected before each program* (SHA-256 `335308c52a2393810edc4922ee0b4c836ac362aad0cae0db22eb1b28075395a4` and `bfdbc535c6917a2692f4e76a964c309fef1d1cf6574b76689fbbc64ce97eb628`, in `verification/`). Data-free. **0 of 19.**
+**Verdict: PROVED** for sections 1, 2 and 4 (a known lemma, an exact table, and a count by hand; tried on two unlike lists of the flat box, with no length in them); **section 3 was a reading, and its answer has been broken** by sm3 (M125, row 2707; B2142). *Expected before each program* (SHA-256 `335308c52a2393810edc4922ee0b4c836ac362aad0cae0db22eb1b28075395a4` and `bfdbc535c6917a2692f4e76a964c309fef1d1cf6574b76689fbbc64ce97eb628`, in `verification/`). Data-free. **0 of 19.**
 
 ## The question
 
@@ -48,9 +48,11 @@ A run done n times lies n times over the run done once, and the step moves the n
 
 ## 3. The answer, as far as it goes
 
+> **BROKEN WITHIN THE HOUR, AND FOR THE BETTER (sm3, M125, row 2707; B2142).** *This section takes a sign for the only thing that can part the force.* A ring moves every sign, and it need not move a cube root of one: on the step of this page it keeps no phase at all, but the ring of *add add add exchange* keeps one, and three letters that carry it part the five as three and two. **So on that run, done three times, the three are one thing and the force is parted, with one hand and whole families.** What stands here is said of signs, and of three ticks. *And two words were too short:* one hand asks also that the turn done twice is nothing, and *once* in section 2 is closed with an axis of order three.
+
 **There is one place where the solid pieces stand together, but for one: the step done three times,** and that is the page of the argument. One hand, three, whole families, room for the sign.
 
-**What cannot be there is that the three are alike.** With the sign in place the step is no symmetry any more. *So the pieces exclude each other in just one spot:* **either the three are one thing, or the force is parted.**
+**What cannot be there is that the three are alike.** With the sign in place the step is no symmetry any more. ~~*So the pieces exclude each other in just one spot:* **either the three are one thing, or the force is parted.**~~ *(By a sign, yes; see the box.)*
 
 | piece | solid, or put in? |
 |---|---|

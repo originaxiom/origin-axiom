@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-30, through B2142):** P-1000 has a place where all solid pieces stand together (B2142; sm3). Open there: what gives weight, and what breaks the ring for the weights and not for the force; what holds the run (B2134).
+
 > **Currency (2026-12-30, through B2141 and P-1000):** P-1000, all pieces side by side (B2141): what parts the force and leaves the three alike? It stands before P-999.
 
 > **Currency (2026-12-30, through B2139 and P-999):** the rhythm (P-998) has all its answers and is a no for matter; sm2's doublet is not built on (P-944); the pairs that cancel are written down (P-946). **What is new:** P-999, whether a history has to be a room at all; the counts are there without one (B2090). **What closed:** two whens as an account of the walls (P-995, row 2698); the half a reason of P-993 (row 2695). Any smooth spread gives the rule for the next letter (B2136).

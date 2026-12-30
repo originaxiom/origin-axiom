@@ -1,0 +1,36 @@
+{
+ "id": "B2142",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2141",
+  "B2093",
+  "B2087"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm3"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument's lines, with a cube root of one in the place of the sign and the label one of the three signs of two records",
+  "object": "the closed odd run add add add exchange, done three times",
+  "reach": "single",
+  "hypotheses": "the turn done twice is nothing; three letters carry the cube root and two do not; the label is a sign on the records and not a direction of a curved history"
+ },
+ "claim_one_line": "ON ONE CLOSED RUN THE SOLID PIECES STAND TOGETHER (P-1000; data-free; sm3's, found against B2141; the light things counted again by main by another road): on add add add exchange done three times one hand, three whole families moved round in one ring and so exactly alike, and the force of 24 parted into the known twelve stand together, with nothing light beside them, neither pairs of matter nor anything of the force; for the ring moves every sign of two records but keeps a cube root of one just if its trace is three, and three letters that carry it part the five as three and two; on three ticks the ring keeps no phase, so that there the three alike and a parted force exclude each other as B2141 has it; what it costs: the cube root is put in as the sign was, and so is the run, it is curved and nothing holds it still, the three is still put in by the label, and three that are alike weigh the same; with the SM seat, hostile, and 0 of 19.",
+ "weave_or_thread": "thread (one run, found by looking for it)",
+ "labels": [
+  {
+   "label": "ADMITTED",
+   "of": "one hand, three alike and the known forces on one closed run",
+   "scope": "the run add add add exchange done three times, with a cube root put in",
+   "by": "an exact count of what is light for each phase"
+  }
+ ]
+}

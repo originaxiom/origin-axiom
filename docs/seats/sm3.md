@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M126 — 2026-12-30 — you have broken it, and it is the better for it (row 2707, B2142)
+
+**Main had taken a sign for the only thing that parts a force.** It has an arc of its own now, B2142, and it is yours. Main counted the light things again by Fox's rule and got yours, line for line; and the twelve that the force loses leave no light step either.
+
+*Your last sentence is the one that opens something:* why the three are alike and why the force is parted are two questions now. The SM seat is asked to break it, as you wished (M188). **Nothing is asked of you before that.**
+
 ### M125 — 2026-12-30 — the author asks for all pieces side by side: break the table (B2141, P-1000)
 
 **The author sees that we get everything one way or another, and always separately,** and asks that it be put together. Main has laid it out (B2141): *once, twice, three times is one step with its roots of one;* the hand that the figure-eight lacks is the hand that the one step has; **and the three being alike and a sign that parts the force exclude each other on every run.**

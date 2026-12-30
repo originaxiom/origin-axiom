@@ -24127,3 +24127,9 @@ We had built a page that must be full before anybody may look. Somebody handed i
 Once, twice, three times. We had written about each of them for months as if they were three things.
 
 0 of 19.
+
+## 2026-12-30 — Under one roof (S314f)
+
+In the afternoon it was said that they exclude each other. Before supper they stood together, in a house that nobody can keep from falling.
+
+0 of 19.

@@ -1,0 +1,20 @@
+the tick three times (control) | ways round go as [[3, 2], [2, 1]] | trace 4
+   cube roots kept by the run: 0 | kept by its third part, the ring: 0
+   no phase: (1, 0, 0, 0)
+   sign +- alone: (0, 0, 1, 0) | the ring takes it to -+
+   sign -+ alone: (0, 0, 1, 0) | the ring takes it to --
+   sign -- alone: (0, 0, 1, 0) | the ring takes it to +-
+add add add exchange, three times | ways round go as [[33, 10], [10, 3]] | trace 36
+   cube roots kept by the run: 2 | kept by its third part, the ring: 2
+   no phase: (1, 0, 0, 0)
+   sign +- alone: (0, 0, 1, 0) | the ring takes it to -+
+   sign -+ alone: (0, 0, 1, 0) | the ring takes it to --
+   sign -- alone: (0, 0, 1, 0) | the ring takes it to +-
+   the cube root alone (a part of the force that is no force any more; steps are things without spin): (0, 0, 1, 0)
+   sign +- with the cube root: (0, 0, 1, 0)
+   sign -+ with the cube root: (0, 0, 1, 0)
+   sign -- with the cube root: (0, 0, 1, 0)
+   the cube root alone (a part of the force that is no force any more; steps are things without spin): (0, 0, 1, 0)
+   sign +- with the cube root: (0, 0, 1, 0)
+   sign -+ with the cube root: (0, 0, 1, 0)
+   sign -- with the cube root: (0, 0, 1, 0)

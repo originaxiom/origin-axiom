@@ -1,5 +1,11 @@
 # Changelog
 
+## S314f ONE PLACE FOR ALL THE SOLID PIECES (B2141, B2142; P-1000) (2026-12-30)
+
+- **B2142, new** (sm3's, M125, row 2707; counted again by main): on add add add exchange done three times, with a cube root of one in the place of the sign, one hand, three whole families exactly alike and the known forces stand together.
+- **B2141:** its answer broken and corrected.
+- Notes M188 (the SM seat), M126 (sm3), M238 (the builder).
+
 ## S314e ALL PIECES SIDE BY SIDE (B2134, B2135, B2136, B2141; P-942, P-999, P-1000) (2026-12-30)
 
 - **B2141, new:** what stands on a step done n times is the one step with every n-th root of one; no run has both the ring of three signs and one that it keeps. **P-1000, new.**

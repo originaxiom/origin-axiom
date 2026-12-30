@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1838** |
-| words of findings prose | **1,843,372** |
+| research arcs with findings | **1839** |
+| words of findings prose | **1,844,528** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1838** (100.0 %) |
+| arcs carrying an authored verdict | **1839** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1368 |
+| PROVED | 1369 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2141`** (1448 words, 0 locks)  
-“THE PIECES THAT WE HAD SEPARATELY, LAID SIDE BY SIDE (the author's question, P-1000; data-free; no run chosen; nearly every piece on record before, most of them the SM seat's and the builder's): what stands on a step done n times is the one step taken once with every n-th root of one, a known lemma, tried on lists of the flat box with no length in them; so the three families of the step done three times are one, seen with the three cube roots of one, all of one hand, and the figure-eight, which is the step done twice, holds both hands of the one step, so that its having no hand and the step's having one are the same fact; no closed run both sends the three signs of two records round in a ring and keeps one of them, so that the three being alike and the force being parted by a sign exclude each other, and with all three signs taken at once and the step four are left of the force of 24 and none of them strong; on the step done three times all other solid pieces stand together, which is the page of the argument; it explains neither the direction nor why the step should be done three times; read by nobody else yet, and 0 of 19.”  
-`B2141_the_pieces_that_we_had_separately_laid_side_by_side_what_stands_on_a_step_done_n_times_is_the_one_step_with_every_nth_root_of_one_and_the_sign_that_parts_the_force_is_the_one_thing_that_the_step_does_not_keep/FINDINGS.md`
+**PROVED — `B2142`** (1003 words, 0 locks)  
+“ON ONE CLOSED RUN THE SOLID PIECES STAND TOGETHER (P-1000; data-free; sm3's, found against B2141; the light things counted again by main by another road): on add add add exchange done three times one hand, three whole families moved round in one ring and so exactly alike, and the force of 24 parted into the known twelve stand together, with nothing light beside them, neither pairs of matter nor anything of the force; for the ring moves every sign of two records but keeps a cube root of one just if its trace is three, and three letters that carry it part the five as three and two; on three ticks the ring keeps no phase, so that there the three alike and a parted force exclude each other as B2141 has it; what it costs: the cube root is put in as the sign was, and so is the run, it is curved and nothing holds it still, the three is still put in by the label, and three that are alike weigh the same; with the SM seat, hostile, and 0 of 19.”  
+`B2142_on_one_closed_run_the_solid_pieces_stand_together_one_hand_three_whole_families_in_one_ring_and_exactly_alike_and_the_force_parted_into_the_known_three_by_a_cube_root_of_one_that_the_ring_keeps/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
