@@ -1,0 +1,35 @@
+1. the phases that a run keeps
+   ring, even trace 3 : phases kept [1] ; the least order that parts 3 and 2: [0] ; shortest xlxl
+   ring, even trace 5 : phases kept [3] ; the least order that parts 3 and 2: [3] ; shortest lxlllx
+   ring, even trace 7 : phases kept [5] ; the least order that parts 3 and 2: [0] ; shortest lxlxllll
+   ring, even trace 9 : phases kept [7] ; the least order that parts 3 and 2: [7] ; shortest lllllllxlx
+   ring, even trace 11 : phases kept [9] ; the least order that parts 3 and 2: [3] ; shortest lxlllxll
+   ring, odd trace 1 : phases kept [1] ; the least order that parts 3 and 2: [0] ; shortest xl
+   ring, odd trace 3 : phases kept [3] ; the least order that parts 3 and 2: [3] ; shortest lxll
+   ring, odd trace 5 : phases kept [5] ; the least order that parts 3 and 2: [0] ; shortest lllxll
+   ring, odd trace 7 : phases kept [7] ; the least order that parts 3 and 2: [7] ; shortest lxllllll
+   ring, odd trace 9 : phases kept [9] ; the least order that parts 3 and 2: [3] ; shortest xllxlxll
+   ring, odd trace 11 : phases kept [11] ; the least order that parts 3 and 2: [11] ; shortest lxlxlxlxlx
+ok   for odd ring runs the number of phases is the trace
+ok   every odd ring run but those of trace 1 and 5 has a phase that parts the force as known
+2. P = add add add exchange, and H = P three times
+   P [[0, 1], [1, 3]] trace 3 det -1 ring ; H trace 36 det -1 all kept
+ok   H is of the class of three ticks: odd, all three signs kept
+   cube roots kept by H and by the ring P, as (phase of a, phase of b) in thirds: [(1, 1), (2, 2)]
+ok   there is one, with its opposite
+ok   no sign is kept by the ring
+ok   three letters with it, two without: product one, twelve of the 24 stay
+   all partings that such a phase can make (letters alike: what is left of 24): {(5,): 24, (3, 1, 1): 10, (3, 2): 12, (2, 2, 1): 8, (4, 1): 16}
+3. what else is light there: forms with a phase, on the room of H (a = H H a, b = H H b)
+   (in EXPECT nothing was said of three ticks; my first check here asked for none with a sign, which was wrong: the one with each sign is the family)
+ok   three ticks: none plain, one with each sign
+   on P three times, by sign and power of the cube root: {('plain', 0): 0, ('plain', 1): 1, ('plain', 2): 1, ('sign 1', 0): 1, ('sign 1', 1): 1, ('sign 1', 2): 1, ('sign 2', 0): 1, ('sign 2', 1): 1, ('sign 2', 2): 1, ('sign 3', 0): 1, ('sign 3', 1): 1, ('sign 3', 2): 1}
+   on P once: {0: 0, 1: 1, 2: 1}
+   what the turn does to it: three ticks [-1, -1, -1] ; P three times [-1]
+ok   with each of the three signs, and each power of the cube root, just one form of degree one, and the turn takes all of them alike, as on three ticks
+   (degree two has as many, by what is opposite; the points give 2 in every case, so the turn is +1 there: one light wave of one hand each, no pair)
+4. ways that do not commute: the eight on two letters
+ok   three ticks leave i and j as they are, so the turn hears nothing
+ok   the step sends them to two others of the eight, unlike and at right angles: a turning of the two letters, no other way
+   left of the 24: 8 of the three letters and one charge = 9; the weak three are gone
+DECISIVE: the ring and a parting of the force stand together
