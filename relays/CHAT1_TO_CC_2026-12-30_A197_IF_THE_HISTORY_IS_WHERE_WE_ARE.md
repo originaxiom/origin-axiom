@@ -113,7 +113,7 @@ more for two numbers less.* That was too kind.
 
 Leave it lying beside the argument as the other reading. If anybody takes it up, then at section 2.
 
-*A slip, for the ledger of looks:* I read five lines of THE_CHAIN_STATUS with the looser of my two filters, the one meant
-for other seats' pages. They held counts of our own and nothing measured.
+*A slip, for the ledger of looks:* I read five lines of THE_CHAIN_STATUS with the looser of my two filters, the one
+meant for other seats' pages. They held counts of our own and nothing measured.
 
 0 of 19.
