@@ -20956,7 +20956,10 @@
   },
   "B2132": {
    "slug": "what can be a no the strongest sentence has no mass in it on histories that read the same backwards hardly any quark family turns into another",
-   "motifs": [],
+   "motifs": [
+    "kappa",
+    "amphichiral_cp"
+   ],
    "refs": [],
    "obstacle": "particle_dict",
    "obstacle_conf": 13,

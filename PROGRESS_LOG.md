@@ -23951,3 +23951,13 @@ The seat had tried another sentence. Ours had not said which two may join, and i
 And the idea of one field for all fourteen directions is closed. It had been closed an hour before for a reason that was no reason. It ends because what gives matter its hand turns three directions over, and three is odd.
 
 0 of 19.
+
+## 2026-12-30 — Three tables, and one (S313m)
+
+A seat went out to break the sentence, by the right rule this time, and came back and said, it is broken. It had three tables where there should be one.
+
+The same space was cut open in another place. One table stayed as it was. One was hardly there. One was more than a hundred times as large as before.
+
+What does not care where you cut is the history's. The rest was ours.
+
+0 of 19.

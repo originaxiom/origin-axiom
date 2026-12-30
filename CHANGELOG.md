@@ -1,5 +1,10 @@
 # Changelog
 
+## S313m TRIED ON WAVES, AND IT STANDS SO FAR (B2132; P-952) (2026-12-30)
+
+- **B2132:** agy-002's waves on fourteen histories (row 2623), run again by main from other cut-outs (`one_table_on_waves.py`): one table breaks the charge and no other; the floor under R agrees with the four numbers. *However strongly* is struck (`how_strong_it_may_be.py`); a second way out is named.
+- Notes M202 (agy-002), M171 (the SM seat).
+
 ## S313l WHICH PAIRS MAY JOIN, AND ONE FIELD ENDS AT THE TURN (B2132, B2133, B2126; P-952, P-979, P-986, P-989, P-589) (2026-12-30)
 
 - **B2133, new:** one field for the history's directions and the letters ends at the turn (the SM seat's reason, made again by main), and not at its price: one five-form is rid of the forty mixed pieces and of the count at once.

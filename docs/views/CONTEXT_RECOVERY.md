@@ -124,7 +124,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2622 |
+| harvest rows (the last number) | 2623 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313m TRIED ON WAVES, AND IT STANDS SO FAR (B2132; P-952) (2026-12-30)”
 - “S313l WHICH PAIRS MAY JOIN, AND ONE FIELD ENDS AT THE TURN (B2132, B2133, B2126; P-952, P-979, P-986, P-989, P-589) (2026-12-30)”
 - “S313k ONE NUMBER OF THE HISTORY, SIX ANSWERS, AND WHICH NO ENDS WHAT (B2132, B854; P-952, P-965, P-977, P-986, P-989) (2026-12-29)”
 - “S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)”
 - “S313g A LAW TO ASK ABOUT, A FRONT THAT ENDED, AND TEN NEGATIVES READ (B2126, B2130; P-952, P-977, P-979, P-982, P-984, P-986, P-987, P-988) (2026-12-29)”
 - “S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)”
-- “S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313l).** **What is to be asked is narrower** (B2132, at its head): one history named beforehand, one number with its error, a narrow band, for *about as small* is no test (the web seat, row 2620); the form is any theory's with that charge, and the number alone is the history's (agy, row 2622). **It has not been tried on waves yet:** the first trial was of the rule turned round (agy-002, row 2616), since the page had not said which pairs may join. **P-989, one layer beneath, ends at the turn** (B2133; the SM seat, row 2618), *and not at its price.* Which no ends what is mended by the builder's seven points (docs/THE_PLAN.md, section 5b) and goes to the author after one m…”
+“LATEST (2026-12-30, S313m).** **The sentence has been tried on waves by the law's own rule and stands so far** (B2132; agy-002, row 2623). The seat had read it the other way; its programs run again by main show one table that belongs to the history and two that do not. *A second hand's waves give the floor under the four numbers, and agree.* One word is struck, *however strongly.* Awaited: that seat's answer, sm3's own numbers, the corner by a second hand. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

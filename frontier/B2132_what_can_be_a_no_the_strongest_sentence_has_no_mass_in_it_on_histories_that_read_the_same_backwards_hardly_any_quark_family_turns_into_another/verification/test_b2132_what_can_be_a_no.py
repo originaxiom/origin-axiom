@@ -37,6 +37,27 @@ def test_which_pairs_may_join():
     assert "WHICH PAIRS MAY JOIN" in PAGE
 
 
+def test_one_table_on_waves_as_kept():
+    """the kept run: the first table is the same from every cut-out; the second is small beside it everywhere; the third moves by more than ten on some history"""
+    runs = {}
+    for l in (HERE / "one_table_on_waves_out.txt").read_text(encoding="utf-8").splitlines():
+        m = re.match(r"(\w+) +sign (\d) .*M0: size ([\d.]+), \|M p\|/\|M p across\| ([\d.]+).*M1: size ([\d.]+),.*M2: size ([\d.]+),", l)
+        if m: runs.setdefault(m[1] if m[1] == "LFLFFFF" else m[1] + m[2], []).append([float(x) for x in m.groups()[2:]])
+    assert len(runs) == 7 and all(r[2] < .04 * r[0] for x in runs.values() for r in x)
+    assert all(max(r[0] for r in x) / min(r[0] for r in x) < 1.03 for w, x in runs.items() if w != "LFLFFFF") and max(max(r[3] for r in x) / min(r[3] for r in x) for w, x in runs.items() if w != "LFLFFFF") > 10
+    assert all(.5 < r[1] < .54 for r in runs["LFLFLFFF0"]) and all(.43 < r[1] < .45 for r in runs["LFFFFF0"])
+
+
+def test_a_direction_from_two_bendings_in_one_way():
+    """spin two with spin two holds spin one once"""
+    J = range(abs(2 - 2), 2 + 2 + 1); assert sum(j == 1 for j in J) == 1
+
+
+def test_how_strong_it_may_be():
+    r = subprocess.run([sys.executable, "-B", str(HERE / "how_strong_it_may_be.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0
+    off = {l.split(" (")[0][-13:]: float(l.split("nine in ten below ")[1][:-1]) for l in r.stdout.splitlines()}; low = [float(l.split("nine in ten below ")[1][:-1]) for l in r.stdout.splitlines() if "middle 0.30 " in l]; high = [float(l.split("nine in ten below ")[1][:-1]) for l in r.stdout.splitlines() if "middle 1.00 " in l]; assert off and len(low) == len(high) == 3 and max(low) < .05 < .2 < min(high)
+
+
 def test_two_keepers_by_hand():
     """rows step, bending, lone bending; columns size, bending, lone. the reversal leaves the lone one with the lone one; the charge leaves step with bending and bending with size: every row and every column has one entry, so that nothing turns"""
     kept = {(0, 1), (1, 0)}; assert len({r for r, _ in kept}) == len({c for _, c in kept}) == 2 and not any(2 in k for k in kept)

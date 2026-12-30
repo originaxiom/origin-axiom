@@ -1,0 +1,29 @@
+LFFFFF    sign 0 | faces 50, out to 1.77, faults 4e-03 6e-03 2e-03 | row 0.1855 | M0: size 0.3952, |M p|/|M p across| 0.437, shares 0.437 | M1: size 0.0024, |M p|/|M p across| 5.205, shares 0.067 | M2: size 0.0623, |M p|/|M p across| 4.174, shares 0.238 | square? 0.001
+LFFFFF    sign 0 | faces 50, out to 1.77, faults 5e-03 7e-03 2e-03 | row 0.1857 | M0: size 0.3964, |M p|/|M p across| 0.437, shares 0.437 | M1: size 0.0027, |M p|/|M p across| 3.816, shares 0.059 | M2: size 0.0629, |M p|/|M p across| 4.242, shares 0.233 | square? 0.001
+LFLFFFF   sign 0 | faces 74, out to 1.99, faults 9e-03 1e-02 8e-03 | row 0.2317 | M0: size 0.2726, |M p|/|M p across| 0.267, shares 0.264 | M1: size 0.0006, |M p|/|M p across| 3.013, shares 0.049 | M2: size 0.0013, |M p|/|M p across| 0.934, shares 0.266 | square? 0.130
+LFLFFFF   sign 1 | faces 74, out to 1.99, faults 1e-02 1e-02 7e-03 | row 0.2042 | M0: size 0.2250, |M p|/|M p across| 1.713, shares 0.583 | M1: size 0.0039, |M p|/|M p across| 0.893, shares 0.213 | M2: size 0.0074, |M p|/|M p across| 1.120, shares 0.843 | square? 0.031
+LFLFFFF   sign 2 | faces 74, out to 1.99, faults 1e-02 1e-02 1e-02 | row 0.2334 | M0: size 0.2714, |M p|/|M p across| 0.268, shares 0.265 | M1: size 0.0036, |M p|/|M p across| 1.155, shares 0.641 | M2: size 0.0015, |M p|/|M p across| 0.145, shares 0.128 | square? 0.134
+LFLFFFF   sign 0 | faces 54, out to 1.94, faults 4e-03 4e-03 2e-03 | row 0.2332 | M0: size 0.2759, |M p|/|M p across| 0.269, shares 0.265 | M1: size 0.0026, |M p|/|M p across| 1.104, shares 0.068 | M2: size 0.0737, |M p|/|M p across| 1.825, shares 0.542 | square? 0.149
+LFLFFFF   sign 1 | faces 54, out to 1.94, faults 1e-02 4e-03 2e-03 | row 0.2055 | M0: size 0.2304, |M p|/|M p across| 1.703, shares 0.586 | M1: size 0.0053, |M p|/|M p across| 0.213, shares 0.210 | M2: size 0.0007, |M p|/|M p across| 1.049, shares 0.650 | square? 0.053
+LFLFFFF   sign 2 | faces 54, out to 1.94, faults 7e-03 4e-03 8e-03 | row 0.2355 | M0: size 0.2756, |M p|/|M p across| 0.271, shares 0.267 | M1: size 0.0097, |M p|/|M p across| 1.744, shares 0.078 | M2: size 0.0005, |M p|/|M p across| 2.152, shares 0.175 | square? 0.153
+LFLFLFFF  sign 0 | faces 66, out to 2.11, faults 2e-02 1e-02 3e-03 | row 0.1791 | M0: size 0.1859, |M p|/|M p across| 0.514, shares 0.514 | M1: size 0.0042, |M p|/|M p across| 1.743, shares 0.513 | M2: size 0.0007, |M p|/|M p across| 4.132, shares 0.024 | square? 0.026
+LFLFLFFF  sign 0 | faces 76, out to 2.09, faults 7e-03 1e-02 5e-03 | row 0.1767 | M0: size 0.1888, |M p|/|M p across| 0.519, shares 0.519 | M1: size 0.0043, |M p|/|M p across| 0.260, shares 0.187 | M2: size 0.0012, |M p|/|M p across| 1.292, shares 0.094 | square? 0.007
+LLFFFFLF  sign 0 | faces 70, out to 2.18, faults 9e-03 1e-02 4e-03 | row 0.2604 | M0: size 0.2366, |M p|/|M p across| 0.132, shares 0.131 | M1: size 0.0047, |M p|/|M p across| 1.188, shares 0.799 | M2: size 0.0392, |M p|/|M p across| 1.638, shares 0.602 | square? 0.118
+LLFFFFLF  sign 0 | faces 72, out to 2.28, faults 1e-02 7e-03 4e-03 | row 0.2557 | M0: size 0.2339, |M p|/|M p across| 0.139, shares 0.135 | M1: size 0.0028, |M p|/|M p across| 5.118, shares 0.151 | M2: size 0.0559, |M p|/|M p across| 1.913, shares 0.521 | square? 0.235
+LLFFFLFF  sign 0 | faces 50, out to 1.99, faults 5e-03 1e-02 3e-03 | row 0.2107 | M0: size 0.2599, |M p|/|M p across| 0.641, shares 0.366 | M1: size 0.0046, |M p|/|M p across| 0.142, shares 0.141 | M2: size 0.0532, |M p|/|M p across| 2.803, shares 0.163 | square? 0.704
+LLFFFLFF  sign 0 | faces 66, out to 1.63, faults 4e-03 8e-03 4e-03 | row 0.2103 | M0: size 0.2564, |M p|/|M p across| 0.643, shares 0.370 | M1: size 0.0011, |M p|/|M p across| 0.357, shares 0.259 | M2: size 0.0003, |M p|/|M p across| 16.462, shares 0.052 | square? 0.698
+LLFFLFFF  sign 0 | faces 66, out to 1.63, faults 4e-03 3e-03 2e-03 | row 0.2103 | M0: size 0.2573, |M p|/|M p across| 0.640, shares 0.367 | M1: size 0.0008, |M p|/|M p across| 0.417, shares 0.128 | M2: size 0.0003, |M p|/|M p across| 0.493, shares 0.473 | square? 0.701
+LLFFLFFF  sign 0 | faces 50, out to 1.95, faults 2e-03 3e-03 1e-03 | row 0.2103 | M0: size 0.2567, |M p|/|M p across| 0.651, shares 0.369 | M1: size 0.0023, |M p|/|M p across| 0.384, shares 0.105 | M2: size 0.0534, |M p|/|M p across| 2.838, shares 0.167 | square? 0.704
+LLFLFFFF  sign 0 | faces 62, out to 1.77, faults 8e-03 2e-02 3e-03 | row 0.2687 | M0: size 0.2374, |M p|/|M p across| 0.132, shares 0.130 | M1: size 0.0045, |M p|/|M p across| 1.020, shares 0.218 | M2: size 0.0006, |M p|/|M p across| 2.323, shares 0.246 | square? 0.178
+LLFLFFFF  sign 0 | faces 66, out to 1.77, faults 1e-02 6e-03 5e-03 | row 0.2701 | M0: size 0.2330, |M p|/|M p across| 0.135, shares 0.132 | M1: size 0.0045, |M p|/|M p across| 0.229, shares 0.147 | M2: size 0.0003, |M p|/|M p across| 0.126, shares 0.101 | square? 0.193
+
+the seat's stand-in for the corner, three cut-outs each (360 directions)
+LFLFLFFF  sign 0 | faces 78 | corner stand-in size 0.0071, ratio by it: 1.016 | floor 0.530 | square? 0.075
+LFLFLFFF  sign 0 | faces 84 | corner stand-in size 0.0017, ratio by it: 2.577 | floor 0.523 | square? 0.009
+LFLFLFFF  sign 0 | faces 68 | corner stand-in size 0.0192, ratio by it: 0.604 | floor 0.517 | square? 0.007
+LLFLFFFF  sign 0 | faces 66 | corner stand-in size 0.0606, ratio by it: 0.818 | floor 0.133 | square? 0.156
+LLFLFFFF  sign 0 | faces 64 | corner stand-in size 0.0074, ratio by it: 0.305 | floor 0.136 | square? 0.240
+LLFLFFFF  sign 0 | faces 70 | corner stand-in size 0.0453, ratio by it: 0.279 | floor 0.136 | square? 0.118
+LLFLLFLF  sign 0 | faces 56 | corner stand-in size 0.0021, ratio by it: 1.374 | floor 1.329 | square? 0.009
+LLFLLFLF  sign 0 | faces 56 | corner stand-in size 0.0228, ratio by it: 1.407 | floor 1.396 | square? 0.009
+LLFLLFLF  sign 0 | faces 56 | corner stand-in size 0.0011, ratio by it: 8.982 | floor 1.309 | square? 0.002
