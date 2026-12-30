@@ -1,0 +1,54 @@
+1. L F sends the records to {1: (2, 1, 2), 2: (1, 2)}
+the closing holds with one record a shift, the other the opposite point with the line turned round, and T a half-turn: True; 8 ways to write it
+   shift: record 1 ; the sign: carried by record 2 ; T keeps two points of the sphere at one place of the line; det of T on the three directions -1.0
+matter's heat begins as twelve plain states: True; 0.99967
+and each charge has the next term -1/3, as the curving asks: True
+   (2/t) x (1 - t/6): R/6 less R/4 with R = 2
+   light states of a wave of the force: 2.000000 plain, 0.000000 with the sign
+two and none: True
+each special point is heard as -1 of one state an eighth, for either sort: True
+3. light ones on the sphere: 10; b changes q for -q, so half of them are left: 5; T has the trace -3 there
+four of the one hand and one of the other: three net, and one pair beside: True
+   their charges under the turning of the sphere about the axis: the one hand [-1, 0, 0, 1] , the other [0]
+net: + 1, - 1 and 0; the pair beside them has none: True
+that turning goes along with all four sorts of motion: True
+   a field that runs through the sphere comes back with the sign of the motion's determinant there: shift +1, b -1, T +1, b T -1
+so it has to carry the sign of the records itself: True
+4. a short line, L = 0.05: force 4.646e+11 and matter 2.974e+12, by flat space 4.646e+11 and 2.974e+12
+for a short line it is M67's 120 and 768: True
+   L (in sphere radii) | force, shifts | matter, shifts | force, half shifts | cost that hears L, x 32 pi^2: with the sign | force whole
+     0.5     4.639e+05    2.962e+06    2.367e+06      2.498e+06    1.308e+05
+     1.0          7221    4.593e+04    7.442e+04      3.871e+04   -3.571e+04
+     1.5         632.6         4036         9900           3403        -6496
+     2.0         113.3        736.3         2383            623        -1760
+     2.5         30.41        205.3        795.2          174.9       -620.4
+     3.0          10.7        76.12        326.9          65.42       -261.5
+     4.0         2.296         18.2        82.15           15.9       -66.25
+     5.0        0.7911        6.713        28.93          5.922       -23.01
+     6.0        0.3573        3.124        12.64          2.767       -9.869
+     8.0        0.1097       0.9737        3.603         0.8639       -2.739
+    10.0       0.04481       0.3982        1.418         0.3534       -1.065
+    14.0       0.01166       0.1037       0.3623        0.09199      -0.2703
+    20.0        0.0028      0.02489       0.0868        0.02209     -0.06471
+with the sign it pushes the line open, at every length tried, and bends upward: True
+with the force whole it pushes when short and pulls when long: True; least cost near L = 1.0
+for a long line by powers: 4630 against 1178: True; 3.930 and 3.930
+5. the part that goes as L, for each unit of L: force 0.0180, matter -9.8471; cost -9.8650 x L / (32 pi^2)
+   the two points: 3 A - 2 with A = 1/2 + t/4 + 0.1250 t^2
+so a logarithm of the size, 9/2 ln r: True
+   at the two points: Omega 1.636 (+ 9/2 ln of the size over that of the term at the points); the opposite point: 6.146 with the force whole, 0 with the sign
+6. the sphere held, one constant fitted, the four flat: w = L c' - c, in 1/(32 pi^2) of the sphere's size
+   L = 1: the points have to cost -2.687e+05; the second change is 1.59e+06
+   L = 2: the points have to cost -4214; the second change is 1.58e+03
+   L = 3: the points have to cost -408; the second change is 27.8
+   L = 5: the points have to cost -31.26; the second change is 0.23
+   L = 8: the points have to cost -4.288; the second change is 0.00418
+a valley, and only if the two points weigh less than nothing: True
+   if nothing is put in at the points, w = - (1.64 + 9/2 ln(r/a)), a the length at which that is said:
+      ln(r/a) =  0: the line rests at L = 10.22 sphere radii
+      ln(r/a) =  2: the line rests at L = 6.40 sphere radii
+      ln(r/a) =  5: the line rests at L = 5.29 sphere radii
+      ln(r/a) = 10: the line rests at L = 4.59 sphere radii
+   force whole: with next to nothing at the points it rests at L = 0.615, second change 1.35e+07; there what sits at the points (-7.8) is nothing beside c = -1.22e+05
+a valley there as well: True
+ALL: True
