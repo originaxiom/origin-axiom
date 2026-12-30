@@ -1,0 +1,2 @@
+ways that grew for ever 1500, that fell in 5512
+largest at rest 0.772, past the edge at rest: 0; largest on the way 0.889, past the edge on the way: 0
