@@ -17,5 +17,5 @@ for m in range(1, 13):
         for c in w: W.append(mul(c, W[-1]))
         g = [sum(x[0]**2+x[2]**2 for x in W), sum(x[0]*x[1]+x[2]*x[3] for x in W), sum(x[1]**2+x[3]**2 for x in W)]
         d = g[0]*g[2]-g[1]**2; low = sp.Rational((m+1)**2*(m*m+2*m+12), 12); n += 1
-        bad += d < low; eq += d == low
+        bad += bool(d < low); eq += bool(d == low)
 print('words of 1 to 12 adds, whole numbers:', n, '; below the bound:', bad, '; on it:', eq, '(two for each length)')

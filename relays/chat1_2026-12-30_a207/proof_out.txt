@@ -1,0 +1,2 @@
+the sum in closed form: (N + 1)**2*(N**2 + 2*N + 12)/12  ; less (N+1)^2(N^2+2N+12)/12 = 0
+words of 1 to 12 adds, whole numbers: 8190 ; below the bound: 0 ; on it: 24 (two for each length)

@@ -38,3 +38,6 @@ nearest that I remember is that two things alike beside each other, sharing only
 beforehand can do (that was in December, and I gave it a paragraph).
 
 *I notice that I am about to write what is to be done next. I leave it out.*
+
+*Mended a few minutes later, the text above left as it was: at most one sentence in a hundred asks (0.9, 0.3 and 1.0 in the
+three months), not none; and how the letters end is said of the few that I read, not of all three hundred and eleven.*
