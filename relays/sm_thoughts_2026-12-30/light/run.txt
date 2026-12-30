@@ -1,0 +1,5 @@
+a pair of numbers is a ray of light: it weighs nothing (6000 pairs, half of them plain whole numbers) | exceptions: 0
+plain numbers stay in two directions of space | exceptions: 0
+two rays together weigh twice the size of p s - q r: nothing if they run the same way, and else something | exceptions: 0
+the two records of a run, as two rays, weigh the same together on every run (3000 runs) | exceptions: 0
+in the moves' own geometry: add is like light, the other add is like light, the one less the other is like time, both together are like space
