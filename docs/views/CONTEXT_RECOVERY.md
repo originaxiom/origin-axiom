@@ -118,13 +118,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 990 |
-| … “QUEUED” | 278 |
+| register points | 991 |
+| … “QUEUED” | 279 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 666 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2635 |
+| harvest rows (the last number) | 2639 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -148,8 +148,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 134)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 135)
 
+- **P-991** (LEAD, 2026-12-30) — “L F: A ROUND SPHERE TIMES A LINE, TURNED OVER (the web seat, M199, row 2638; B2134, section 6). One of the three closed odd histories without an axis that can be at rest beside four flat directions b…”
 - **P-988** (LEAD, 2026-12-29) — “WHAT IS MATTER ON A HISTORY THAT GROWS? (the web seat, A189, row 2585; P-972; B1708.) Both sentences that the plain theory does not have, *one and two* and the relation, live on curved histories only…”
 - **P-986** (LEAD, 2026-12-29) — “THE NEGATIVES ARE GONE THROUGH, THOSE OF THE ARGUMENT FIRST (the author; B2131.) Five questions to each: run again? against what did it lose, and can that be there? what was put in, and is that deriv…”
 - **P-983** (LEAD, 2026-12-29) — “SIX FAMILIES, AND THREE OF THEM GO (the author; B2129, section 2.) With all products of the letters there are six families of one hand. No weight as we know it takes any away; but four states of a fa…”
@@ -189,10 +190,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
 - **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
-- **P-873** (LEAD, 2026-11-18) — “THE HIGGS GROUND SPACE OF FRAME D1'S SIX MODES IS A COMPLEX PLANE, AND ONE DIRECTION IN IT HAS A HIERARCHY AT THE CUSP (found by the physical lane by hand, its package PHYSICAL-C8; computed on main:…”
 
 ## The last landings (CHANGELOG)
 
+- “S313r THREE HISTORIES PASS (B2134; P-952, P-965, P-972, P-986, P-991) (2026-12-30)”
 - “S313q A WALL UNDER THE CURVED HISTORIES (B2134, B2132; P-952, P-965) (2026-12-30)”
 - “S313p A HOLE IN THE SENTENCE, NAMED BEFOREHAND (B2132; P-952, P-965, P-986) (2026-12-30)”
 - “S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313m TRIED ON WAVES, AND IT STANDS SO FAR (B2132; P-952) (2026-12-30)”
 - “S313l WHICH PAIRS MAY JOIN, AND ONE FIELD ENDS AT THE TURN (B2132, B2133, B2126; P-952, P-979, P-986, P-989, P-589) (2026-12-30)”
 - “S313k ONE NUMBER OF THE HISTORY, SIX ANSWERS, AND WHICH NO ENDS WHAT (B2132, B854; P-952, P-965, P-977, P-986, P-989) (2026-12-29)”
-- “S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313q).** **There is a wall under the curved histories** (B2134; the SM seat, row 2633): by Einstein's law in all seven directions none of them stands still beside four flat ones, unless something there weighs less than nothing. *The argument has no line on gravity; whoever adds the known one gives up the curved road, and one and two with it, or pays.* **Front 2 goes before front 1.** The wall has a hostile reader (the web seat, M199) and somebody who looks for a door (agy-002, M206). The sheet for the look is drafted and waits (the builder, row 2634); what is not on it counts as not there (agy-002, row 2635). 0 of 19.”
+“LATEST (2026-12-30, S313r).** **The wall stands, read by three, and read the other way it says which histories there are** (B2134, section 6; the web seat, row 2638): by Einstein's law, at rest beside four flat directions, with nothing that weighs less than nothing, *three of all without end:* one tick, L F, three ticks; with the sign on the records two. **L F is new and has a front** (P-991). *Neither the curved nor the flat one stands still by itself.* The first front rests. A try has to say what holds. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

@@ -24001,3 +24001,13 @@ It is a space that is curved and does not move. Light that runs along it would t
 We had written, with lengths that stand still. It was one word in a list.
 
 0 of 19.
+
+## 2026-12-30 — The other side of the wall (S313r)
+
+We had stood before it since the morning and said what it forbids.
+
+Somebody walked round it. A wall that forbids nearly everything lets something through, and one may ask what. Of histories without end it lets through three. One has no room for the sign. One is flat, and we knew it. One nobody had looked at. It is round.
+
+We have asked which history since there were histories on our pages, and had no answer. This is not an answer. It is the first time that the question got shorter.
+
+0 of 19.

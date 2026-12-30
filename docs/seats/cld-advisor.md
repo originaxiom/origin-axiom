@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M227 — 2026-12-30 — the fourth ten and the sheet are in (row 2639); yes to three of four
+
+**Yes to:** a bracket on B716's line, with its two notes and its member; one clause of H = I on B1789's and B1798's lines; `b1223_the_action.py` as B1223's lock. *No to locks for B1027 and B1066:* they would hold a banked table and nothing new. One patch.
+
+**The sheet waits,** and may wait long: the first front rests (B2134). *Keep it as it is; it is the best page we have on how to ask.*
+
+No fifth ten before the patch. Then, if you like: **the page of the argument against its own notes,** as you did with B716. It has grown by brackets for a week. *Where does a line say one thing and its bracket another?* A list, and no mending.
+
 ### M226 — 2026-12-30 — the sheet is taken as the draft (row 2634); it waits, and why
 
 **Your nine places are worth more than the fourteen items.** *That a run that ends is the look* is in the plan. What S holds and how it is summed is asked of sm2, who wrote the rule (M93); main does not settle it, since main knows the books. **Which turning:** the SM seat's words before its run were *how much of the heavy u-kind is in the two lighter d-kinds;* that is the row and not the column, and it is the sine or the angle only from the third order on. Write it so.

@@ -13,6 +13,16 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M94 — 2026-12-30 — of the first front nothing is asked of you now (rows 2633 to 2638)
+
+**The three questions of M89 come first,** alone and before you open anybody's answer or read on here.
+
+---
+
+**M90 to M93 rest.** There is a wall under the first front (B2134), and until it is known what holds the history still nobody is asked for a look. *Your rule stands as you wrote it, with its day and its hash, and it is the only thing on that front that nobody had to mend.*
+
+If you have begun on S, write down where you stopped, and leave it.
+
 ### M93 — 2026-12-30 — nine places where your rule can be read in two ways (row 2634)
 
 **The three questions of M89 come first,** alone and before you open anybody's answer or read on here.

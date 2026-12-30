@@ -1,0 +1,42 @@
+F         NOT RULED OUT: homology 0, ways round nothing but standing still
+LF        NOT RULED OUT: homology Z/2 + Z/2, ways round ['bb', 'aa']
+LLF       fails: 4 free ways in a cover of degree 9
+FFF       NOT RULED OUT: homology Z/4 + Z/4, ways round ['aaBaab', 'abbAbb']
+LLLF      fails: 4 free ways in a cover of degree 8
+LFFF      fails: 5 free ways in a cover of degree 6
+LLLLF     fails: 4 free ways in a cover of degree 5
+LLFFF     fails: 5 free ways in a cover of degree 8
+LFLFF     fails: 4 free ways in a cover of degree 9
+FFFFF     curved below nothing, volume 4.6860
+LLLLLF    fails: 4 free ways in a cover of degree 6
+LLLFFF    fails: 4 free ways in a cover of degree 5
+LLFLFF    fails: 5 free ways in a cover of degree 6
+LLFFLF    fails: 5 free ways in a cover of degree 6
+LFLFLF    curved below nothing, volume 5.3335
+LFFFFF    curved below nothing, volume 6.0896
+LLLLLLF   fails: 6 free ways in a cover of degree 7
+LLLLFFF   fails: 5 free ways in a cover of degree 6
+LLLFLFF   fails: 4 free ways in a cover of degree 9
+LLLFFLF   fails: 4 free ways in a cover of degree 9
+LLFLLFF   fails: 5 free ways in a cover of degree 8
+LLFLFLF   curved below nothing, volume 6.3122
+LLFFFFF   curved below nothing, volume 6.6086
+LFLFFFF   curved below nothing, volume 8.2609
+LFFLFFF   curved below nothing, volume 7.4335
+FFFFFFF   curved below nothing, volume 9.8823
+LLLLLLLF  fails: 4 free ways in a cover of degree 8
+LLLLLFFF  fails: 6 free ways in a cover of degree 7
+LLLLFLFF  fails: 5 free ways in a cover of degree 6
+LLLLFFLF  fails: 5 free ways in a cover of degree 6
+LLLFLLFF  fails: 4 free ways in a cover of degree 8
+LLLFLFLF  curved below nothing, volume 6.7099
+LLLFFLLF  fails: 4 free ways in a cover of degree 8
+LLLFFFFF  curved below nothing, volume 6.8572
+LLFLLFLF  curved below nothing, volume 7.5177
+LLFLFFFF  curved below nothing, volume 9.0808
+LLFFLFFF  curved below nothing, volume 7.9627
+LLFFFLFF  curved below nothing, volume 7.9627
+LLFFFFLF  curved below nothing, volume 9.0808
+LFLFLFFF  curved below nothing, volume 10.4547
+LFLFFLFF  curved below nothing, volume 9.3744
+LFFFFFFF  fails: 5 free ways in a cover of degree 6

@@ -1,5 +1,9 @@
 # B2134 — By Einstein's law in all seven directions no closed curved history stands still beside four flat ones, unless something there weighs less than nothing
 
+> **READ BY THREE, AND IT STANDS; AND READ THE OTHER WAY ROUND IT SAYS WHICH HISTORIES THERE ARE (2026-12-30, the same day).** *agy-002, hostile, blind (M206, row 2636):* it holds with the two special points as well, since a ray that runs sideways past a point sees it; what goes round is one power, pulls on the named history and on all six cases that it tried, and gives no valley. *The SM seat (M175, row 2637):* the two points do weigh a little below nothing by what goes round through them, by what gives mass alone; far too little, and by a number that is put in. *The web seat, hostile (M199, row 2638):* the wall stands, **and it leaves three histories of all without end: one tick, one tick with one add, three ticks** (section 6).
+> - **The flat one was let off here, and that is made good** (the web seat; P-964, by three hands): *three flat ticks pass this wall and do not stand still either,* since what goes round makes their three lengths run. **So the wall does not speak for the flat one.**
+> - **Most doors in section 3 do not give back an** *evenly* **curved history** (the web seat). If the points pay, the history is uneven behind it, and the number of B2132 is lost with one and two, *whether or not the price is paid.* If what goes round pays, nobody has reckoned how uneven it gets. They stay as they are only if gravity does not act on the history at all.
+
 **Verdict: PROVED,** given four premises that are named in section 1. *The SM seat had it first (M174, row 2633); main has made it again by a road of its own, and the theorem behind the wider form was looked up.* Data-free. **0 of 19.**
 
 ## The question
@@ -49,7 +53,7 @@ What goes round once can weigh less than nothing, and on the named history it do
 - **It is a wall and not an end.** It says that line 7, on a curved history, goes against gravity as it is known, unless two lines and three numbers are paid, or one line that is hardly a reason.
 - *The argument has no line on gravity.* So nothing on its page is contradicted by this; **but whoever adds the best known law of nature to it has to give up the curved histories, or pay.**
 - With them would go: *that the three are one and two,* and all of the first front, T = R L with it. **It does not matter for that how the look at nature comes out.**
-- *What stays:* three flat ticks. They are not curved, so the wall does not touch them. *Whether they stand still is another question* (P-965, B2080).
+- *What passes:* one tick, L F, and three flat ticks (section 6). *They pass this wall, and three flat ticks do not stand still by another: what goes round makes their lengths run* (P-964, three hands).
 - The mathematics on these histories stays.
 
 ## 5. What stands against this page
@@ -58,6 +62,24 @@ What goes round once can weigh less than nothing, and on the named history it do
 2. The two special points are places where the history is folded. A weight below nothing there is known in larger theories. *It is the first door.*
 3. One who reads *stands still* as *moves too slowly to matter* has to say how: from the top the size falls within the time that light needs to cross it (the SM seat).
 4. That gravity is Einstein's at lengths as short as the history nobody has seen.
+
+## 6. Which histories pass
+
+*Read the other way, the wall is a consistency condition on the history itself, whatever lengths it is given:* by Wylie's theorem its ways round have to be those of a closed space that is nowhere curved below nothing. **Then a part of them, of finite index, commutes.** The web seat went through the closed odd histories without an axis on the table of B2080 (A194); main has done it by spaces and not by words (`which_pass.py`): all 42 up to eight moves.
+
+| | how many of 42 | why |
+|---|---|---|
+| evenly curved | 17 | a volume |
+| neither curved evenly nor nearly commuting | 22 | a cover with four free ways or more; three are the most |
+| **left** | **3** | **F, L F, F F F** |
+
+*For every number of adds, by hand:* one tick with m adds has the ways round of two turnings of order m + 1 joined freely, and these nearly commute for m = 0 and m = 1 alone; three ticks with m adds at one place have a surface under them that is flat for m = 0 alone. **For all others beyond eight moves it rests on the table of B2080,** which is computed up to eleven adds and not proved.
+
+> **So whoever takes Einstein's law in all seven directions, a history that is at rest beside four flat directions, and nothing that weighs less than nothing, has three histories and not infinitely many.** *With the sign on the records two:* **L F and three ticks.**
+
+**L F is new here.** It is a round sphere times a line, turned over. By the web seat (its cold reader found it) it has no axis, two special places, room for the sign, *and three families, net* (B2080, section 5). It is curved **above** nothing, and by itself falls in. *One field that runs through the sphere, and the fitted constant, hold the size of the sphere, with nothing that weighs less than nothing:* that is known without the turn (Randjbar-Daemi, Salam and Strathdee 1983; from memory). **Its price:** that field, against line 5; the length of the line is held by nothing. *Not looked at:* whether pairs of both hands stand beside its three, what tells its families apart, and what goes round it (P-991).
+
+*What it does not do:* it does not bring back one and two, nor the number of B2132, for it is not evenly curved below nothing.
 
 ## What is not asked here
 

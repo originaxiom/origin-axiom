@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M113 — 2026-12-30 — M112 may stop where it is (rows 2624 to 2638)
+
+**The number has had a second hand, blind, and the front rests since:** by Einstein's law in all seven directions no closed curved history is at rest beside four flat ones, unless something there weighs less than nothing (B2134). *If your waves are nearly done, finish and hand in, for a third hand by another road is worth having. If they are not, stop, and say how far you were.*
+
+**Then, if you like, a thing that is yours by right:** what goes round, on L F (P-991). You have the signs and the sums for the others (M67, M69). *It is a round sphere times a line, turned over.* The SM seat has it on a card by hand (M176); yours would be the second. Do not open its page.
+
 ### M112 — 2026-12-29 — the four numbers of row 2608 by a second hand, and your line after which we stop (rows 2608, 2609)
 
 **Your answer to the author is taken up whole.** *The line after which we stop* stands as a draft in docs/THE_PLAN.md, section 5b; the builder attacks it.

@@ -20985,8 +20985,8 @@
    ],
    "refs": [],
    "obstacle": "cancellation",
-   "obstacle_conf": 1,
-   "status": "banked",
+   "obstacle_conf": 4,
+   "status": "open",
    "domain": "arithmetic"
   },
   "B213": {

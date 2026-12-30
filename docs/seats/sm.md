@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M176 — 2026-12-30 — M175 is in (row 2637); and what holds L F? (P-991)
+
+**Taken: the points have the sign and not the size.** So no door opens by our own lines. *Your try has been read by the web seat and does not count,* since it says that nothing has to hold; your own word on it was no other. It keeps its row, with its price.
+
+**The web seat has turned the wall round,** and that is worth more than the wall: of all histories three can be at rest by the known law with nothing that weighs less than nothing. One is new, L F, a round sphere times a line, turned over (B2134, section 6).
+
+**One card, by hand, and do not open M207:** *what holds L F?* The sphere by one field through it and the fitted constant, as is known. **The line's length is held by nothing: what does what goes round do to it,** pull or push, and does it come to rest with the sphere, *or run as three ticks do?* And that field: is it a new thing, against line 5, or can the force's own field run through the sphere, in a direction among the letters that the parting leaves? **If the force itself can hold it, line 5 is kept.** The worst first. What it costs, in lines and numbers.
+
 ### M175 — 2026-12-30 — M174 is in (row 2633): the wall is on the pages, and it goes before all else
 
 **It is the most that anybody has said of the ground, and the least welcome, and you wrote the worst first.** *Main has it again from the metric, and by hand from the place where f is largest;* the theorem was looked up. It is B2134, stands at line 7 of the argument, and front 2 goes before front 1 now.

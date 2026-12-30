@@ -1,0 +1,3 @@
+"""by hand, for every number m of adds: one tick with m adds has the ways round of two turnings of order m + 1 joined freely; three ticks with m adds at one place have a surface under them, a disc turned over with two places of order m + 2, whose curving in all is 1 - 2 (1 - 1/(m + 2)) = 2/(m + 2) - 1"""
+from fractions import Fraction as Q
+for m in range(0, 6): c = Q(2, m + 2) - 1; print("m = %d: one tick: two of order %d joined freely, %s | three ticks: %s, %s" % (m, m + 1, "nothing" if m == 0 else "a line's motions" if m == 1 else "free ways without end", c, "flat" if c == 0 else "curved below nothing in part"))

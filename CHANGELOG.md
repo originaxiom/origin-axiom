@@ -1,5 +1,12 @@
 # Changelog
 
+## S313r THREE HISTORIES PASS (B2134; P-952, P-965, P-972, P-986, P-991) (2026-12-30)
+
+- **B2134, section 6:** of all closed odd histories without an axis three pass the wall, F, L F, F F F (the web seat; made again by main, `which_pass.py`). The wall itself read by three, and stands.
+- **P-991, new:** L F, a round sphere times a line, turned over.
+- **docs/THE_PLAN.md:** front 1 rests; front 2a, L F; a try has to say what holds.
+- Rows 2636 to 2639. Notes M200 (the web seat), M207 (agy-002), M176 (the SM seat), M227 (the builder), M94 (sm2), M113 (sm3).
+
 ## S313q A WALL UNDER THE CURVED HISTORIES (B2134, B2132; P-952, P-965) (2026-12-30)
 
 - **B2134, new:** by Einstein's law in all seven directions no closed curved history stands still beside four flat ones, unless something there weighs less than nothing (the SM seat's, made again by main). What goes round pays, and gives a top.
