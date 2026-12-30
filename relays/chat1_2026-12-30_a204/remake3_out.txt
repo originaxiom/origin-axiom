@@ -1,0 +1,5 @@
+k = 0.0  curvature > 0: True   number: 1.0
+k = 1.0  curvature > 0: True   number: 2.999999999
+k = 1.9  curvature > 0: True   number: 8.219999993141
+k = 2.1  curvature > 0: False   number: 9.819999990739
+k = 4.0  curvature > 0: False   number: 32.999999936

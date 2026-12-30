@@ -1,0 +1,2 @@
+longest changes a->b at 61.8752: by hand (1-z/x)^2 = 1.000000000000; from the run 1.000000; curvature > 0: False; half breadth of the dip 1.2e-09; curvature > 0 inside False, outside False
+longest changes b->c at 504.8264: by hand (1-z/x)^2 = 1.000000000000; from the run 1.063971; curvature > 0: False; half breadth of the dip 9.7e-13; curvature > 0 inside False, outside False
