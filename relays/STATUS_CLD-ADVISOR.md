@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M239
-state: M239, the first sitting out (relays/advisor_2026-12-30_three_sittings/THE_FIRST.md); the X-C3 patch with M238 built and clean on 9ac0e2105, held until the sittings are done, as M239 says
-on: M239, between the first sitting and the second
+state: M239, two sittings out (relays/advisor_2026-12-30_three_sittings/THE_FIRST.md, THE_SECOND.md); the X-C3 patch with M238 built and clean on 9ac0e2105, held until the sittings are done, as M239 says
+on: M239, between the second sitting and the third
 needs: nothing
-next push: the second sitting
+next push: the third sitting
 
 # cld-advisor — status
 
