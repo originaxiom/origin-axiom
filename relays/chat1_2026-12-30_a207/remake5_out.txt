@@ -1,0 +1,4 @@
+LRLLRLR LRLLRRL letters from the left : e kept 1.121  by the formula 1.121  the true sum 1.5
+LRLLRLR LRLLRRL read the other way : e kept 93.554  by the formula 93.554  the true sum 1.5
+LRLLRLR LRLLRLL letters from the left : e kept 1.068  by the formula 1.068  the true sum 5.728
+LRLLRLR LRLLRLL read the other way : e kept 219.418  by the formula 219.418  the true sum 5.728

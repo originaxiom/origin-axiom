@@ -1,0 +1,9 @@
+(1) [[0, I*y], [-I*y, 0]] {-y: 1, y: 1}
+(2) Y = 1: [1. 1. 1.] [1. 1. 1.]  random: [1.6883 0.817  0.2335] [1.1758 0.6528 0.1099]
+(3) words with exchanges: 29523  largest r*sqrt(1+Var n): 1.0
+(4) records cost (1, 1)  pair [0.1629 0.1629]  the draft's bound 0.1629
+(4) records cost (0.3, 3.3)  pair [0.4828 0.4828]  the draft's bound 0.1629
+(4) records cost (0.1, 10)  pair [0.8554 0.8554]  the draft's bound 0.1629
+(5) LRLLRLR with LRLLRLR  ratio of the pair 1.0
+(5) LRLLRLR with LRLLRRL  ratio of the pair 1.121
+(5) LRLLRLR with LRLLRLL  ratio of the pair 1.068
