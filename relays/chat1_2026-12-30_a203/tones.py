@@ -10,15 +10,18 @@ A tone is where the least singular value of these conditions, beside the size of
 known first tone of the sign (odd waves of the modular surface, r = 9.53369526...)."""
 import numpy as np
 from numpy.linalg import qr, svd
-T = np.linspace(0, 7.5, 1501); W = np.full(T.size, T[1]); W[0] *= .5; W[-1] *= .5; C, Sh = np.cosh(T), np.cosh(T)
-def K(r, X):                                                    # K_ir(X) e^{pi r/2} and its derivative
-    E = np.exp(-np.multiply.outer(X, C) + np.pi*r/2)*np.cos(r*T); return E@W, -(E*C)@W
-def basis(r, N, x, y, nx, ny):                                  # values and slopes along (nx, ny)
-    n = np.arange(1, N+1); X = np.pi*np.multiply.outer(y, n); k, dk = K(r, X.ravel()); k, dk = k.reshape(X.shape), dk.reshape(X.shape); s, c = np.sin(np.pi*np.multiply.outer(x, n)), np.cos(np.pi*np.multiply.outer(x, n)); Y = np.sqrt(y)[:, None]
-    f = Y*k*s; fx = Y*k*c*np.pi*n; fy = (.5/Y*k + Y*dk*np.pi*n)*s; return f, fx*nx[:, None] + fy*ny[:, None], n
+T = np.linspace(0, 6.6, 661); W = np.full(T.size, T[1]); W[0] *= .5; W[-1] *= .5; C = np.cosh(T); store = {}
+def points(N, m):                                               # all that does not hang on r is made once
+    if (N, m) in store: return store[(N, m)]
+    a = np.pi/3 + (np.arange(m) + .5)/m*np.pi/6; rng = np.random.RandomState(1); P = [(np.cos(a), np.sin(a)), (rng.rand(3*m)*.5, 1 + rng.rand(3*m)*.9)]; out = []; n = np.arange(1, N+1)
+    for x, y in P:
+        X = np.pi*np.multiply.outer(y, n); E = np.exp(-np.multiply.outer(X.ravel(), C)); out.append((x, y, X.shape, E, E*C, np.sin(np.pi*np.multiply.outer(x, n)), np.cos(np.pi*np.multiply.outer(x, n))))
+    store[(N, m)] = (n, out); return store[(N, m)]
+def basis(r, N, m, which):                                      # values, and slopes along (x, y): on |z| = 1 that is across the mirror
+    n, P = points(N, m); x, y, sh, E, EC, s, c = P[which]; w = W*np.cos(r*T); k, dk = (E@w).reshape(sh), -(EC@w).reshape(sh); Y = np.sqrt(y)[:, None]
+    f = Y*k*s; return f, Y*k*c*np.pi*n*x[:, None] + (.5/Y*k + Y*dk*np.pi*n)*s*y[:, None], n
 def least(r, sort, N, m, sg=1):
-    a = np.pi/3 + (np.arange(m) + .5)/m*np.pi/6; x, y = np.cos(a), np.sin(a); f, d, n = basis(r, N, x, y, x, y); od, ev = n % 2 == 1, n % 2 == 0
-    rng = np.random.RandomState(1); xi, yi = rng.rand(3*m)*.5, 1 + rng.rand(3*m)*.9; g, _, _ = basis(r, N, xi, yi, xi, yi); sc = np.sqrt((g**2).sum(0)) + 1e-300
+    f, d, n = basis(r, N, m, 0); g, _, _ = basis(r, N, m, 1); od, ev = n % 2 == 1, n % 2 == 0; sc = np.sqrt((g**2).sum(0)) + 1e-300
     if sort == "one": B, I = d[:, od]/sc[od], g[:, od]/sc[od]
     elif sort == "sign": B, I = f[:, ev]/sc[ev], g[:, ev]/sc[ev]
     else:
