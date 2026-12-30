@@ -1,0 +1,18 @@
+(1) both formulas right: True
+    least for s from -8 to 8: along s 0.030, along the surface 8.850; slope of w at the ends grows
+(2) second change of f over f, outward and across: 1 1 -> ray sees 3
+(3)
+    power 6, strength 1/100: flat [(116.667, 'top')] | curved [(0.896, 'top')]
+    power 6, strength 5: flat [(0.233, 'top')] | curved [(0.233, 'top')]
+    power 8, strength 1/100: flat [(0.011, 'valley')] | curved [(0.011, 'valley'), (0.896, 'top')]
+    power 8, strength 5: flat [(5.714, 'valley')] | curved no rest
+    power 10, strength 1/100: flat [(0.243, 'valley')] | curved [(0.243, 'valley'), (0.894, 'top')]
+    power 10, strength 5: flat [(1.926, 'valley')] | curved no rest
+    power 12, strength 1/100: flat [(0.443, 'valley')] | curved [(0.446, 'valley'), (0.892, 'top')]
+    power 12, strength 5: flat [(1.537, 'valley')] | curved no rest
+(4) T T = 1: True | T y T = x y y: True | x x = 1: True
+    elements 36 | the sign fits: True
+    an axis or a mirror somewhere: False
+    special places up to the group: 2 | signs heard there: {(1,)}
+    the sphere's own hand under x: -1  under T: 1 -> a field through the sphere has to change its sign with the records, and not with T
+    sphere of size L, constant fitted, a field through it (power 4, the curving pays with power 2): [(1.0, 'valley')]
