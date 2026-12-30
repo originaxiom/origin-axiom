@@ -1,0 +1,108 @@
+==============================================================================================================================
+CARD M202 STEP 2: EXACT SINGLE-VALUED 1-LOOP CORNER (b^I T-even WITH eps & omega; b^II T-odd) + MULTI-CUTOUT 1-LOOP TABLES
+==============================================================================================================================
+
+1. LFLFLFFF (01) ACROSS 3 DISTINCT DIRICHLET CUT-OUTS (faces = 66, 68, 82) + ell<=9 CONVERGENCE:
+
+  >>> LFLFLFFF_cut0 (ell<=8, faces=66, OutR=2.115, #g=3148) | fl(M0)=0.5099 sq?=0.0406 | bI_tree=4.8e-18 bII_tree=3.5e-03
+      [CORNER TYPE I (T-even: eps T h^(t) om) — SM (+1) vs XY (chi) across d_cut = 1.5, 2.0, 2.5, 3.0, 3.5]
+        heat_0.25 bI_SM (|b|=2.2e-02): 13.3d R=0.530 |  7.1d R=0.517 |  5.9d R=0.515 |  5.9d R=0.515 |  5.9d R=0.515
+        heat_0.25 bI_XY (|b|=8.6e-03): 22.4d R=0.543 | 21.4d R=0.540 | 22.5d R=0.543 | 22.6d R=0.544 | 22.6d R=0.544
+        heat_0.50 bI_SM (|b|=6.1e-02): 15.1d R=0.535 |  7.2d R=0.517 |  3.0d R=0.512 |  2.3d R=0.512 |  2.4d R=0.512
+        heat_0.50 bI_XY (|b|=6.1e-03): 31.3d R=0.583 | 49.4d R=0.748 | 71.2d R=1.417 | 84.3d R=8.768 | 83.7d R=7.291
+        prop_7D_s bI_SM (|b|=1.6e-01):  9.7d R=0.521 |  7.6d R=0.518 |  7.1d R=0.517 |  7.0d R=0.517 |  7.0d R=0.517
+        prop_7D_s bI_XY (|b|=1.1e-01):  8.5d R=0.513 |  8.0d R=0.512 |  8.0d R=0.512 |  8.0d R=0.512 |  8.0d R=0.512
+        yuk_m2.5  bI_SM (|b|=4.7e-03): 11.7d R=0.525 |  7.7d R=0.518 |  6.5d R=0.516 |  6.3d R=0.516 |  6.3d R=0.516
+        yuk_m2.5  bI_XY (|b|=2.5e-03): 15.0d R=0.523 | 14.4d R=0.521 | 14.6d R=0.522 | 14.7d R=0.522 | 14.7d R=0.522
+      [CORNER TYPE II (T-odd: K h^(t) nabla om) at d<=3.0] heat_0.25: SM=77.5d(R=2.00) XY=16.3d | prop_7D_s: SM=45.2d(R=0.75) XY=16.2d
+      [1-LOOP (3/2,3/2) TABLES at d<=3.0 (fl, cos0)]
+        heat_0.25: SM_sc=0.481(c0=1.00) SM_an=0.603(c0=1.00) | XY_sc=1.962(c0=0.68) XY_an=0.302(c0=0.97)
+        heat_0.50: SM_sc=0.495(c0=1.00) SM_an=0.593(c0=1.00) | XY_sc=0.371(c0=0.99) XY_an=0.632(c0=1.00)
+        prop_7D_s: SM_sc=0.519(c0=1.00) SM_an=0.687(c0=0.99) | XY_sc=0.691(c0=0.97) XY_an=1.084(c0=0.93)
+        yuk_m2.5 : SM_sc=0.495(c0=1.00) SM_an=0.629(c0=1.00) | XY_sc=0.875(c0=0.94) XY_an=1.492(c0=0.08)
+
+  >>> LFLFLFFF_cut0 (ell<=9, faces=66, OutR=2.115, #g=3148) | fl(M0)=0.5023 sq?=0.0034 | bI_tree=4.3e-18 bII_tree=1.3e-02
+      [CORNER TYPE I (T-even: eps T h^(t) om) — SM (+1) vs XY (chi) across d_cut = 1.5, 2.0, 2.5, 3.0, 3.5]
+        heat_0.25 bI_SM (|b|=2.2e-02): 15.3d R=0.520 |  8.7d R=0.508 |  7.6d R=0.507 |  7.6d R=0.506 |  7.6d R=0.506
+        heat_0.25 bI_XY (|b|=7.7e-03): 24.2d R=0.552 | 20.9d R=0.538 | 22.4d R=0.544 | 22.5d R=0.544 | 22.5d R=0.544
+        heat_0.50 bI_SM (|b|=6.1e-02): 17.3d R=0.525 |  8.6d R=0.508 |  4.8d R=0.504 |  4.1d R=0.503 |  4.2d R=0.504
+        heat_0.50 bI_XY (|b|=5.7e-03): 35.2d R=0.616 | 54.6d R=0.871 | 87.2d R=9.512 | 59.3d R=0.978 | 59.1d R=0.973
+        prop_7D_s bI_SM (|b|=1.6e-01): 11.4d R=0.512 |  9.3d R=0.509 |  8.8d R=0.508 |  8.7d R=0.508 |  8.7d R=0.508
+        prop_7D_s bI_XY (|b|=1.1e-01):  8.0d R=0.508 |  6.9d R=0.506 |  7.0d R=0.506 |  7.0d R=0.506 |  7.0d R=0.506
+        yuk_m2.5  bI_SM (|b|=4.8e-03): 13.5d R=0.516 |  9.2d R=0.509 |  8.2d R=0.507 |  8.0d R=0.507 |  8.0d R=0.507
+        yuk_m2.5  bI_XY (|b|=2.4e-03): 15.5d R=0.522 | 13.5d R=0.517 | 13.8d R=0.518 | 14.0d R=0.518 | 14.1d R=0.518
+      [CORNER TYPE II (T-odd: K h^(t) nabla om) at d<=3.0] heat_0.25: SM=86.3d(R=7.32) XY=26.9d | prop_7D_s: SM=48.5d(R=0.76) XY=30.6d
+      [1-LOOP (3/2,3/2) TABLES at d<=3.0 (fl, cos0)]
+        heat_0.25: SM_sc=0.473(c0=1.00) SM_an=0.586(c0=1.00) | XY_sc=3.286(c0=0.63) XY_an=0.242(c0=0.95)
+        heat_0.50: SM_sc=0.488(c0=1.00) SM_an=0.577(c0=1.00) | XY_sc=0.350(c0=0.99) XY_an=0.584(c0=1.00)
+        prop_7D_s: SM_sc=0.512(c0=1.00) SM_an=0.681(c0=0.99) | XY_sc=0.699(c0=0.98) XY_an=1.222(c0=0.91)
+        yuk_m2.5 : SM_sc=0.488(c0=1.00) SM_an=0.616(c0=1.00) | XY_sc=0.933(c0=0.95) XY_an=1.787(c0=0.09)
+
+  >>> LFLFLFFF_cut1 (ell<=8, faces=68, OutR=2.126, #g=3319) | fl(M0)=0.5143 sq?=0.0063 | bI_tree=1.1e-18 bII_tree=3.4e-02
+      [CORNER TYPE I (T-even: eps T h^(t) om) — SM (+1) vs XY (chi) across d_cut = 1.5, 2.0, 2.5, 3.0, 3.5]
+        heat_0.25 bI_SM (|b|=2.0e-02):  1.7d R=0.514 |  0.3d R=0.514 |  0.7d R=0.514 |  0.8d R=0.514 |  0.8d R=0.514
+        heat_0.25 bI_XY (|b|=7.8e-03): 16.3d R=0.535 | 28.8d R=0.585 | 30.4d R=0.594 | 30.8d R=0.596 | 30.8d R=0.597
+        heat_0.50 bI_SM (|b|=5.5e-02):  4.1d R=0.515 |  2.3d R=0.515 |  0.8d R=0.514 |  1.1d R=0.514 |  1.3d R=0.514
+        heat_0.50 bI_XY (|b|=7.8e-03): 11.3d R=0.524 | 50.7d R=0.806 | 80.4d R=2.985 | 82.9d R=4.367 | 80.7d R=3.325
+        prop_7D_s bI_SM (|b|=1.3e-01):  0.5d R=0.514 |  0.3d R=0.514 |  0.2d R=0.514 |  0.2d R=0.514 |  0.2d R=0.514
+        prop_7D_s bI_XY (|b|=9.5e-02): 10.2d R=0.522 | 12.8d R=0.527 | 13.0d R=0.527 | 13.2d R=0.527 | 13.3d R=0.528
+        yuk_m2.5  bI_SM (|b|=4.1e-03):  1.4d R=0.514 |  0.2d R=0.514 |  0.7d R=0.514 |  0.7d R=0.514 |  0.8d R=0.514
+        yuk_m2.5  bI_XY (|b|=2.1e-03): 14.6d R=0.531 | 21.5d R=0.551 | 22.4d R=0.555 | 22.9d R=0.557 | 23.1d R=0.558
+      [CORNER TYPE II (T-odd: K h^(t) nabla om) at d<=3.0] heat_0.25: SM=16.4d(R=0.54) XY=4.9d | prop_7D_s: SM=39.6d(R=0.67) XY=7.9d
+      [1-LOOP (3/2,3/2) TABLES at d<=3.0 (fl, cos0)]
+        heat_0.25: SM_sc=0.485(c0=1.00) SM_an=0.601(c0=1.00) | XY_sc=5.735(c0=0.29) XY_an=0.068(c0=0.92)
+        heat_0.50: SM_sc=0.498(c0=1.00) SM_an=0.591(c0=1.00) | XY_sc=0.312(c0=0.98) XY_an=0.543(c0=1.00)
+        prop_7D_s: SM_sc=0.541(c0=1.00) SM_an=0.701(c0=0.99) | XY_sc=0.967(c0=0.95) XY_an=2.094(c0=0.78)
+        yuk_m2.5 : SM_sc=0.504(c0=1.00) SM_an=0.631(c0=1.00) | XY_sc=1.655(c0=0.84) XY_an=0.716(c0=0.45)
+
+  >>> LFLFLFFF_cut2 (ell<=8, faces=82, OutR=2.186, #g=3193) | fl(M0)=0.4964 sq?=0.0215 | bI_tree=9.0e-18 bII_tree=8.0e-02
+      [CORNER TYPE I (T-even: eps T h^(t) om) — SM (+1) vs XY (chi) across d_cut = 1.5, 2.0, 2.5, 3.0, 3.5]
+        heat_0.25 bI_SM (|b|=1.7e-02):  0.8d R=0.497 |  2.3d R=0.497 |  2.6d R=0.498 |  2.7d R=0.498 |  2.7d R=0.498
+        heat_0.25 bI_XY (|b|=6.0e-03): 28.5d R=0.559 | 29.2d R=0.562 | 33.8d R=0.589 | 33.9d R=0.590 | 33.9d R=0.590
+        heat_0.50 bI_SM (|b|=5.1e-02):  0.6d R=0.497 |  2.5d R=0.497 |  2.9d R=0.498 |  3.8d R=0.498 |  4.2d R=0.499
+        heat_0.50 bI_XY (|b|=9.9e-03): 39.8d R=0.635 | 66.6d R=1.190 | 69.3d R=1.488 | 54.5d R=0.883 | 53.2d R=0.854
+        prop_7D_s bI_SM (|b|=1.0e-01):  1.8d R=0.496 |  0.9d R=0.496 |  0.7d R=0.496 |  0.5d R=0.496 |  0.4d R=0.496
+        prop_7D_s bI_XY (|b|=7.4e-02): 12.8d R=0.507 | 12.1d R=0.505 | 13.0d R=0.507 | 13.0d R=0.507 | 12.8d R=0.507
+        yuk_m2.5  bI_SM (|b|=3.4e-03):  0.0d R=0.497 |  1.3d R=0.497 |  1.6d R=0.497 |  1.8d R=0.497 |  1.9d R=0.497
+        yuk_m2.5  bI_XY (|b|=1.6e-03): 19.8d R=0.523 | 19.1d R=0.522 | 22.3d R=0.532 | 22.3d R=0.532 | 22.1d R=0.531
+      [CORNER TYPE II (T-odd: K h^(t) nabla om) at d<=3.0] heat_0.25: SM=1.2d(R=0.50) XY=10.6d | prop_7D_s: SM=8.5d(R=0.50) XY=7.7d
+      [1-LOOP (3/2,3/2) TABLES at d<=3.0 (fl, cos0)]
+        heat_0.25: SM_sc=0.461(c0=1.00) SM_an=0.583(c0=1.00) | XY_sc=4.928(c0=0.31) XY_an=0.061(c0=0.91)
+        heat_0.50: SM_sc=0.478(c0=1.00) SM_an=0.569(c0=1.00) | XY_sc=0.347(c0=0.99) XY_an=0.506(c0=1.00)
+        prop_7D_s: SM_sc=0.500(c0=1.00) SM_an=0.693(c0=0.99) | XY_sc=0.738(c0=0.98) XY_an=2.115(c0=0.77)
+        yuk_m2.5 : SM_sc=0.477(c0=1.00) SM_an=0.617(c0=1.00) | XY_sc=1.172(c0=0.91) XY_an=0.634(c0=0.51)
+
+
+2. ASYMMETRIC LLFFLFFF (2 CUT-OUTS) + MIRROR LLFFFLFF + SELF-REVERSE LLFLLFLF (2 CUT-OUTS):
+
+  >>> LLFFLFFF_cut0  (faces=66, OutR=1.628, #g=2886) | fl(M0)=0.6445 sq?=0.6991
+      heat_0.25 | bI_SM:  28.4d R= 0.670 (|b|=3.8e-02) | bI_XY:   2.5d R= 0.942 (|b|=5.7e-02) || SM_an=0.595 XY_an=1.262
+      heat_0.50 | bI_SM:  26.9d R= 0.676 (|b|=7.6e-02) | bI_XY:  10.1d R= 1.108 (|b|=1.3e-01) || SM_an=0.606 XY_an=0.956
+      prop_7D_s | bI_SM:  80.8d R= 1.121 (|b|=1.5e+00) | bI_XY:  85.0d R= 1.017 (|b|=1.4e+00) || SM_an=0.700 XY_an=0.982
+      yuk_m2.5  | bI_SM:  49.8d R= 0.647 (|b|=1.0e-02) | bI_XY:  19.1d R= 0.712 (|b|=1.1e-02) || SM_an=0.704 XY_an=1.554
+
+  >>> LLFFLFFF_cut1  (faces=60, OutR=2.223, #g=2920) | fl(M0)=0.6819 sq?=0.6952
+      heat_0.25 | bI_SM:  34.7d R= 0.691 (|b|=3.4e-02) | bI_XY:   0.9d R= 0.964 (|b|=5.6e-02) || SM_an=0.610 XY_an=1.236
+      heat_0.50 | bI_SM:  27.0d R= 0.713 (|b|=6.7e-02) | bI_XY:   9.4d R= 1.145 (|b|=1.3e-01) || SM_an=0.635 XY_an=0.973
+      prop_7D_s | bI_SM:  74.1d R= 1.444 (|b|=2.3e+00) | bI_XY:  77.1d R= 1.318 (|b|=2.1e+00) || SM_an=0.769 XY_an=1.129
+      yuk_m2.5  | bI_SM:  68.3d R= 0.748 (|b|=1.1e-02) | bI_XY:  33.3d R= 0.694 (|b|=1.1e-02) || SM_an=0.716 XY_an=1.539
+
+  >>> LLFFFLFF       (faces=58, OutR=2.152, #g=2895) | fl(M0)=0.6490 sq?=0.7099
+      heat_0.25 | bI_SM:  29.5d R= 0.674 (|b|=3.8e-02) | bI_XY:   1.2d R= 0.941 (|b|=5.7e-02) || SM_an=0.581 XY_an=1.127
+      heat_0.50 | bI_SM:  30.0d R= 0.673 (|b|=6.9e-02) | bI_XY:   9.0d R= 1.111 (|b|=1.2e-01) || SM_an=0.615 XY_an=0.915
+      prop_7D_s | bI_SM:  81.1d R= 0.801 (|b|=9.3e-01) | bI_XY:  72.9d R= 0.733 (|b|=8.6e-01) || SM_an=0.809 XY_an=1.222
+      yuk_m2.5  | bI_SM:  46.8d R= 0.649 (|b|=1.0e-02) | bI_XY:  19.5d R= 0.720 (|b|=1.2e-02) || SM_an=0.677 XY_an=1.357
+
+  >>> LLFLLFLF_cut0  (faces=56, OutR=1.573, #g=3214) | fl(M0)=1.3173 sq?=0.0094
+      heat_0.25 | bI_SM:   0.2d R= 1.317 (|b|=5.0e-02) | bI_XY:   0.6d R= 1.317 (|b|=6.5e-02) || SM_an=0.884 XY_an=0.552
+      heat_0.50 | bI_SM:   0.1d R= 1.317 (|b|=1.0e-01) | bI_XY:   0.5d R= 1.317 (|b|=1.3e-01) || SM_an=1.095 XY_an=0.608
+      prop_7D_s | bI_SM:   1.0d R= 1.317 (|b|=9.3e-01) | bI_XY:   1.1d R= 1.317 (|b|=1.0e+00) || SM_an=0.882 XY_an=0.823
+      yuk_m2.5  | bI_SM:   0.9d R= 1.317 (|b|=1.4e-02) | bI_XY:   1.1d R= 1.317 (|b|=1.7e-02) || SM_an=0.873 XY_an=0.668
+
+  >>> LLFLLFLF_cut1  (faces=56, OutR=1.974, #g=3128) | fl(M0)=1.3567 sq?=0.0071
+      heat_0.25 | bI_SM:   0.5d R= 1.357 (|b|=4.8e-02) | bI_XY:   0.6d R= 1.357 (|b|=6.3e-02) || SM_an=0.848 XY_an=0.525
+      heat_0.50 | bI_SM:   0.9d R= 1.357 (|b|=1.0e-01) | bI_XY:   0.7d R= 1.357 (|b|=1.2e-01) || SM_an=1.107 XY_an=0.629
+      prop_7D_s | bI_SM:   7.4d R= 1.367 (|b|=9.3e-01) | bI_XY:   7.1d R= 1.366 (|b|=1.0e+00) || SM_an=0.686 XY_an=0.634
+      yuk_m2.5  | bI_SM:   2.0d R= 1.357 (|b|=1.4e-02) | bI_XY:   2.0d R= 1.357 (|b|=1.6e-02) || SM_an=0.797 XY_an=0.600
+
+M202 STEP 2 COMPLETE — EXIT 0 (0 of 19).

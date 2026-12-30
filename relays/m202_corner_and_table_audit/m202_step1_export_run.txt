@@ -1,0 +1,15 @@
+========================================================================================================
+CARD M202 STEP 1: MULTI-CUTOUT DIRICHLET EXPORT — 3 DISTINCT CUT-OUTS OF LFLFLFFF (01) + MIRROR PAIRS
+========================================================================================================
+  LFLFLFFF_cut0    | Vol=10.4547 | faces=66 | OutR=2.115 | align=9.98e-08 | #z=1
+  LFLFLFFF_cut1    | Vol=10.4547 | faces=68 | OutR=2.126 | align=1.65e-07 | #z=1
+  LFLFLFFF_cut2    | Vol=10.4547 | faces=82 | OutR=2.186 | align=1.34e-07 | #z=1
+  LLFFLFFF_cut0    | Vol=7.9627 | faces=66 | OutR=1.628 | align=8.44e-09 | #z=1
+  LLFFLFFF_cut1    | Vol=7.9627 | faces=60 | OutR=2.223 | align=2.37e-07 | #z=1
+  LLFFFLFF         | Vol=7.9627 | faces=58 | OutR=2.152 | align=2.96e-07 | #z=1
+  LFLFFFF          | Vol=8.2609 | faces=72 | OutR=1.880 | align=7.33e-09 | #z=3
+  LFFFFF           | Vol=6.0896 | faces=54 | OutR=1.721 | align=5.13e-08 | #z=1
+  LLFLLFLF_cut0    | Vol=7.5177 | faces=56 | OutR=1.573 | align=2.57e-12 | #z=1
+  LLFLLFLF_cut1    | Vol=7.5177 | faces=56 | OutR=1.974 | align=1.33e-09 | #z=1
+
+Saved 10 exact closed Dirichlet cut-outs to relays/m202_corner_and_table_audit/m202_dirichlet_cache.json!
