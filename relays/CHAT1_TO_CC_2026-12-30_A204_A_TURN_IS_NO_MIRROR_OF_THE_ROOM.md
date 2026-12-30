@@ -16,9 +16,9 @@ one turn is taken back before the next, and what is left hangs wholly on the ins
 The letters exchange two lengths or fold the list of shapes along a wall. But a mirror of the list is not a mirror of
 the room: exchanging two lengths and turning one axis over is a rotation, so it is the same room with the same hand. I
 took the room's own number of handedness (the Chern and Simons number of its shape), exact, for three lengths:
+with x, y, z the squares of the lengths, it differs from that of the even room by
 
-> with x, y, z the squares of the lengths, it differs from that of the even room by > **[x(x-y)(x-z) + y(y-z)(y-x) +
-z(z-x)(z-y)] / (x y z)**
+    [ x(x-y)(x-z) + y(y-z)(y-x) + z(z-x)(z-y) ] / (x y z)
 
 - *The sign is a matter of which hand the room has.* For the one it is above, for the other below.
 - **It is never on the other side** (the bracket is Schur's inequality), and it is nothing only for the even room. So
