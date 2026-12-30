@@ -1,0 +1,7 @@
+inside the force of 24, what gives weight alone:
+   a step   orders of the phase on the three and on the two: {(1, 2): 'the neutral one may have a weight of its own'}
+   a plain  orders of the phase on the three and on the two: {(3, 1): 'the neutral one may have a weight of its own'}
+with one phase more over all: order of the difference between the two and the three, and whether the neutral one may have a weight of its own
+   a step   {2: [True], 3: [False], 4: [False], 6: [False], 7: [False], 8: [False], 9: [False], 11: [False], 12: [False], 13: [False], 14: [False], 16: [False], 17: [False], 18: [False], 19: [False], 21: [False], 22: [False], 23: [False], 24: [False]}
+   a plain  {2: [False], 3: [True], 4: [False], 6: [False], 7: [False], 8: [False], 9: [False], 11: [False], 12: [False], 13: [False], 17: [False], 19: [False], 21: [False], 23: [False]}
+the neutral one with itself carries the difference twice (backwards) where the coloured companion of a step is mute, three times where a plain doublet is: exceptions 0
