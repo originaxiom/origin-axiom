@@ -1,0 +1,67 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m163_p989_one_layer_reckoning/m163_p989_reckoning.py"
+  },
+  "x": {
+    "label": "f-structure rank index k (J^3 + J = 0, rank 2k in so(14), k = 0..7)"
+  },
+  "y": {
+    "label": "Centralizer dimension in so(14) by sector"
+  },
+  "series": [
+    {
+      "name": "Total centralizer dim (min = 31 at k=4,5; never reaches target 30)",
+      "points": [
+        [0, 91],
+        [1, 67],
+        [2, 49],
+        [3, 37],
+        [4, 31],
+        [5, 31],
+        [6, 37],
+        [7, 49]
+      ]
+    },
+    {
+      "name": "Internal sector dim (25 = su(5) + u(1)_X at k=5; never 24)",
+      "points": [
+        [0, 45],
+        [1, 29],
+        [2, 19],
+        [3, 15],
+        [4, 17],
+        [5, 25],
+        [6, 25],
+        [7, 25]
+      ]
+    },
+    {
+      "name": "Unwanted space-letter mixed generators remaining (0 only at k=5)",
+      "points": [
+        [0, 40],
+        [1, 32],
+        [2, 24],
+        [3, 16],
+        [4, 8],
+        [5, 0],
+        [6, 10],
+        [7, 20]
+      ]
+    },
+    {
+      "name": "Motion sector dim (6 = so(4) / so(3,1) preserved for k <= 5)",
+      "points": [
+        [0, 6],
+        [1, 6],
+        [2, 6],
+        [3, 6],
+        [4, 6],
+        [5, 6],
+        [6, 2],
+        [7, 4]
+      ]
+    }
+  ]
+}
