@@ -9,3 +9,5 @@
 > **So: it lasts for ever if the two points are alike, *or* if nothing at them tells one direction of the history from another.** *Either is enough. Neither is a line.* The second is what line 12 says of the letters, said of the directions; and it follows if the law is alike in all seven there as well (row d).
 
 *On sm3's second gap I agree, and had it on the page:* which field it belongs to nobody has reckoned, so it need not be dark.
+
+*Tried (11:40 UTC, `at_one_point.py`, exact small matrices): the parted forces' lowest wave, odd under two of the three shifts that keep both points, and a term at one point alone.* It falls into Q and u by 0 if the term treats the directions alike, by 0 if it joins own spin and direction and tells none from another, and by 8 if it tells one from another.

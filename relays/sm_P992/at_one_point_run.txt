@@ -1,0 +1,7 @@
+the two points, one place of each: [(0.75, 0.25, 0.75), (0.25, 0.25, 0.75)]
+sign 1: the wave runs along step 2; under the three shifts that keep both points: [-1, -1, 1]; at the two points [4.0, 4.0]
+   a term at one point alone: directions alike 0e+00; own spin and direction joined, but no direction told from another 0e+00; one direction told from another 8.00
+sign 2: the wave runs along step 3; under the three shifts that keep both points: [1, -1, -1]; at the two points [-4.0, -4.0]
+   a term at one point alone: directions alike 0e+00; own spin and direction joined, but no direction told from another 0e+00; one direction told from another 8.00
+sign 3: the wave runs along step 1; under the three shifts that keep both points: [-1, 1, -1]; at the two points [-4.0, 4.0]
+   a term at one point alone: directions alike 0e+00; own spin and direction joined, but no direction told from another 0e+00; one direction told from another 8.00

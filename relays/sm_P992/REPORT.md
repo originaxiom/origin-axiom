@@ -28,7 +28,8 @@
 
 - *Every light wave is the same everywhere,* so all that we know is even under them. What gives mass is a light wave too, so its value breaks nothing.
 - *Heavy waves that are odd are there,* already among the lowest, one whole length long.
-- **So the lightest of the odd ones has nothing that it could turn into.** No law can change that which is alike at every place, and the two points may even differ. *And gravity keeps it as well, since these are motions of space and no charge.*
+- **So the lightest of the odd ones has nothing that it could turn into.** No law can change that which is alike at every place. *And gravity keeps it as well, since these are motions of space and no charge.*
+- *(11:40 UTC, after sm3's attack:* here stood "and the two points may even differ". **They may, but only if nothing at them tells one direction of the history from another; or else they have to be alike.** NEVER_DECAYS_ANSWER.md.)
 
 **It weighs 2 pi over the longest of the three lengths, but for what goes round.** *Which field it belongs to I cannot say:* at first order the parted forces, matter with its neutral ones, and what gives mass all have one there.
 
