@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M225
-state: NOTHING waiting at main as a patch. Pushed: the sheet for row nought, relays/advisor_2026-12-30_the_sheet/THE_SHEET.md (from the record, no measured number, blanks named, nine places where it can be read two ways)
-on: M225 done; the sheet goes to the author after main
-needs: sm2's S (M92), sm3's numbers (M112), and the blanks the sheet names; main's word on the row for "give no flavour structure"
-next push: what main asks
+read: M226
+state: NOTHING waiting at main as a patch. The sheet, mended by M226, waits on B2134 (relays/advisor_2026-12-30_the_sheet/THE_SHEET.md)
+on: the fourth ten negatives, as M226 allows, no hurry
+needs: sm2's S and its sum (M92, M93), sm3's numbers (M112), the price of standing still (B2134); main's word on the row for "give no flavour structure"
+next push: the fourth ten
 
 # cld-advisor — status
 
