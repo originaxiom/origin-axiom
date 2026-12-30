@@ -1,0 +1,44 @@
+{
+ "id": "B2134",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2080",
+  "B1708"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat: a wall for a curved history that stands still beside four flat directions, and one try with its price (row 2633)",
+  "sm3: the size on fifteen histories, with a law of lengths and one constant (row 2415)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument, frame E, with Einstein's law added in all seven directions",
+  "object": "closed histories of three directions beside four flat ones",
+  "reach": "class",
+  "hypotheses": "Einstein's law in all seven directions; the history closed; the four flat and everything at rest, with weights that may change from place to place; energy and pressure along a light ray nowhere add up to less than nothing"
+ },
+ "claim_one_line": "BY EINSTEIN'S LAW IN ALL SEVEN DIRECTIONS NO CLOSED CURVED HISTORY STANDS STILL BESIDE FOUR FLAT ONES, UNLESS SOMETHING THERE WEIGHS LESS THAN NOTHING (P-965; data-free; the SM seat had it first, made again by main by a road of its own): a light ray along the history sees the history's own curving and five times the second change of f over f, and where f is largest that is no more than the curving, which is below nothing on an evenly curved history; for any other lengths on the same history it follows from a known theorem on the ways round (Wylie 2017); what goes round once can pay for the curving, but whatever pays by one power of the size alone gives a top and no valley, so that it takes one thing that pays with a low power, one that pushes with a higher one, and a constant that is fitted; the argument has no line on gravity, so nothing on its page is contradicted, but whoever adds the known law gives up the curved histories, and with them one and two and the sentence on the heaviest quark family, or pays two lines and three numbers, or one line that is hardly a reason; flat histories are not touched; laid beside nothing, and 0 of 19.",
+ "weave_or_thread": "weave (no history picked)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that a closed evenly curved history beside four flat directions at rest needs something that weighs less than nothing along a light ray",
+   "scope": "Einstein's law in all seven directions, any weights along the history",
+   "by": "the place where f is largest",
+   "for": "this object"
+  },
+  {
+   "label": "OTHER",
+   "of": "the doors and their prices",
+   "scope": "section 3",
+   "by": "the SM seat's list",
+   "why": "one hand, and nobody has shown that there are no others"
+  }
+ ]
+}

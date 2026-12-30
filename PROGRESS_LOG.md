@@ -23991,3 +23991,13 @@ But there is a second small thing beside the first, and nothing says how large i
 So we write down now how large it may be. That is not knowledge. It is a door that we shut while we do not know who will want to go through it.
 
 0 of 19.
+
+## 2026-12-30 — What holds it up (S313q)
+
+All night we made one number surer and surer. Then somebody was asked what the house stands on.
+
+It is a space that is curved and does not move. Light that runs along it would tell. It says that such a thing falls, or that something in it weighs less than nothing.
+
+We had written, with lengths that stand still. It was one word in a list.
+
+0 of 19.

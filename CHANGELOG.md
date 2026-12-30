@@ -1,5 +1,11 @@
 # Changelog
 
+## S313q A WALL UNDER THE CURVED HISTORIES (B2134, B2132; P-952, P-965) (2026-12-30)
+
+- **B2134, new:** by Einstein's law in all seven directions no closed curved history stands still beside four flat ones, unless something there weighs less than nothing (the SM seat's, made again by main). What goes round pays, and gives a top.
+- **docs/THE_ARGUMENT.md:** said at line 7. **docs/THE_PLAN.md:** front 2 goes before front 1; what is not on the sheet counts as not there.
+- Rows 2633 to 2635. Notes M175 (the SM seat), M199 (the web seat), M206 (agy-002), M226 (the builder), M93 (sm2).
+
 ## S313p A HOLE IN THE SENTENCE, NAMED BEFOREHAND (B2132; P-952, P-965, P-986) (2026-12-30)
 
 - **B2132:** the force's part of R's error by two hands (row 2630); the second break is a free number (row 2631).

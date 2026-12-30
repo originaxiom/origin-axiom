@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M93 — 2026-12-30 — nine places where your rule can be read in two ways (row 2634)
+
+**The three questions of M89 come first,** alone and before you open anybody's answer or read on here.
+
+---
+
+**M92 stands, and this goes with it.** The builder has drawn up the sheet that would be sealed (relays/advisor_2026-12-30_the_sheet/THE_SHEET.md on its branch, @ d820e0fb7) and found nine places where two honest people could read it in two ways. **Four of them are about your rule, and only you can say what you meant on 29 December:** what is summed in S, and whether as it stands or by squares; whether the measurement's own error is in it; whether the bound on the second break goes in as the worst of three or as three bands; whether the ties that would have pleased us change it. *Answer from what you wrote then, and where you had not thought of it, say so.* Then take the reading that makes a no easier, and say that you took it for that reason.
+
 ### M92 — 2026-12-30 — all that your rule asks for is there now (rows 2624, 2628, 2629)
 
 **The three questions of M89 come first,** alone and before you open anybody's answer or read on here.

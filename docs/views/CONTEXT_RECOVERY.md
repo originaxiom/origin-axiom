@@ -113,24 +113,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1830 |
-| … PROVED | 1360 |
+| arcs with a verdict file | 1831 |
+| … PROVED | 1361 |
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
 | register points | 990 |
-| … “QUEUED” | 277 |
+| … “QUEUED” | 278 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 667 |
+| … “DONE” | 666 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2632 |
+| harvest rows (the last number) | 2635 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2134 | PROVED | “BY EINSTEIN'S LAW IN ALL SEVEN DIRECTIONS NO CLOSED CURVED HISTORY STANDS STILL BESIDE FOUR FLAT ONES, UNLESS SOMETHING THERE WEIGHS LESS THAN NOTHING (P-965; data-free; the SM seat had it first, made again by main by a…” |
 | B2133 | PROVED | “ONE FIELD FOR THE HISTORY'S DIRECTIONS AND THE LETTERS ENDS AT THE TURN, AND NOT AT ITS PRICE (the author's question of 2026-12-29, P-989; data-free): the turn gives matter its hand because it turns an odd number of dir…” |
 | B2132 | PROVED | “WHAT CAN BE A NO (data-free; every seat knows the books and says no more; corrected twice on its first evening by the SM seat, rows 2605 and 2608): by the law in which the light ones are light, on evenly curved closed o…” |
 | B2131 | PROVED | “THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been…” |
@@ -142,13 +143,12 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2125 | PROVED | “THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the clo…” |
 | B2124 | PROVED | “LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-…” |
 | B2123 | PROVED | “WHICH LETTER COMES NEXT: IF THE RECORDS ARE TO SAY BY THEMSELVES HOW LIKELY THEIR HISTORY WAS, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): if how likely a stretch of history was ca…” |
-| B2122 | PROVED | “WITH PHASES FREE ONE LOOP HAS NO FLOOR AMONG HISTORIES, WITH THE ARGUMENT'S SIGN ON TWO LETTERS IT HAS ONE, AND THE CURVING OF SPACE COUNTS BEFORE EITHER (data-free; no history picked): the more often a closed curved hi…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 133)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 134)
 
 - **P-988** (LEAD, 2026-12-29) — “WHAT IS MATTER ON A HISTORY THAT GROWS? (the web seat, A189, row 2585; P-972; B1708.) Both sentences that the plain theory does not have, *one and two* and the relation, live on curved histories only…”
 - **P-986** (LEAD, 2026-12-29) — “THE NEGATIVES ARE GONE THROUGH, THOSE OF THE ARGUMENT FIRST (the author; B2131.) Five questions to each: run again? against what did it lose, and can that be there? what was put in, and is that deriv…”
@@ -163,6 +163,7 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-973** (LEAD, 2026-12-27) — “WHICH LETTER COMES NEXT? (sm3, before the wall, row 2448.) *Somebody in the middle of a history would not ask which history it is. He would ask which letter comes next.* Everybody who has been asked…”
 - **P-972** (LEAD, 2026-12-26) — “WHICH HISTORY? NOTHING THAT HAS BEEN ASKED SAYS (a wall.) The closing selects nothing (GENESIS). The sums leave a row and not a member (B2119). A crowd in which a meeting counts shrinks a ring (B2111…”
 - **P-967** (LEAD, 2026-12-26) — “WHY SHOULD A CROWD COUNT MORE WHAT A HISTORY MAKES? (the SM seat, IF_TIME_COMES_WITH_THE_SHAPE, sections 3 and 7; row 2412.) If the rings that a history makes of others, done for ever, forwards and b…”
+- **P-965** (LEAD, 2026-12-26) — “ON A CURVED HISTORY: DOES WHAT GOES ROUND PULL OR PUSH, AND WHAT HOLDS THE SIZE? (sm3, M67, section 4; B2076, B2079.) The shape of an evenly curved history cannot move, its size can. What goes round…”
 - **P-959** (LEAD, 2026-12-26) — “WHAT IS LIGHT IS WHAT CAN ALMOST BE BENT? (B2109, sections 5 and 6.) Where a disturbance comes back whole nothing pulls, and in books a wave that nothing pulls back weighs nothing; where nearly all o…”
 - **P-955** (LEAD, 2026-12-26) — “WHAT HAPPENS WHEN TWO HISTORIES MEET? (Meditation of 2026-12-26: the web seat, A173, row 2363.) On every page of this line one history stands alone, and what is alone can only be counted; how much is…”
 - **P-954** (LEAD, 2026-12-26) — “A HOME AT SHORT LENGTHS (Meditation of 2026-12-26: agy-002, angle 3A; the page of the argument, weak place 6): a force in seven dimensions needs something behind it. Is a closed odd history a place i…”
@@ -189,10 +190,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
 - **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
 - **P-873** (LEAD, 2026-11-18) — “THE HIGGS GROUND SPACE OF FRAME D1'S SIX MODES IS A COMPLEX PLANE, AND ONE DIRECTION IN IT HAS A HIERARCHY AT THE CUSP (found by the physical lane by hand, its package PHYSICAL-C8; computed on main:…”
-- **P-872** (LEAD, 2026-11-18) — “THE AUTHOR ASKED TWICE ABOUT THE MENGER SPONGE: WHERE IT MEETS THE PROGRAMME'S MATHEMATICS, AND WHETHER IT TEACHES ANYTHING (entered in plain words, with main's answer). WHERE IT MEETS IT: at one pla…”
 
 ## The last landings (CHANGELOG)
 
+- “S313q A WALL UNDER THE CURVED HISTORIES (B2134, B2132; P-952, P-965) (2026-12-30)”
 - “S313p A HOLE IN THE SENTENCE, NAMED BEFOREHAND (B2132; P-952, P-965, P-986) (2026-12-30)”
 - “S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)”
 - “S313n THE NAMED HISTORY BY A SECOND HAND (B2132, B996; P-952, P-979, P-986, P-990) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313l WHICH PAIRS MAY JOIN, AND ONE FIELD ENDS AT THE TURN (B2132, B2133, B2126; P-952, P-979, P-986, P-989, P-589) (2026-12-30)”
 - “S313k ONE NUMBER OF THE HISTORY, SIX ANSWERS, AND WHICH NO ENDS WHAT (B2132, B854; P-952, P-965, P-977, P-986, P-989) (2026-12-29)”
 - “S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)”
-- “S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313p).** **The force's part of the number's error has two hands** (agy-002, blind, row 2630), *and a hole has been found in the sentence:* a second break that nothing in the law ties, by which a no could always be explained away (the SM seat, row 2631; B2132). It is bounded beforehand, as an assumption said as such, or the sentence is not asked. The sheet that is to be sealed is drawn up (the builder, M225), the ways out are looked for (agy-002, M205), and a first try is asked for at what keeps a curved history still (the SM seat, M174). 0 of 19.”
+“LATEST (2026-12-30, S313q).** **There is a wall under the curved histories** (B2134; the SM seat, row 2633): by Einstein's law in all seven directions none of them stands still beside four flat ones, unless something there weighs less than nothing. *The argument has no line on gravity; whoever adds the known one gives up the curved road, and one and two with it, or pays.* **Front 2 goes before front 1.** The wall has a hostile reader (the web seat, M199) and somebody who looks for a door (agy-002, M206). The sheet for the look is drafted and waits (the builder, row 2634); what is not on it counts as not there (agy-002, row 2635). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

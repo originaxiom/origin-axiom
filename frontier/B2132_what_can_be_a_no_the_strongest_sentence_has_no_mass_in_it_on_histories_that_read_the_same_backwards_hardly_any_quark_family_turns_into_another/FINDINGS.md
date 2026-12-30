@@ -1,5 +1,7 @@
 # B2132 — What can be a no: by the law that was to be asked about, the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history
 
+> **THE GROUND UNDER THIS PAGE HAS A WALL (2026-12-30; B2134; the SM seat, M174, row 2633).** *By Einstein's law in all seven directions no closed curved history stands still beside four flat ones, unless something there weighs less than nothing.* All of this page is said of one that does. **So before anybody is asked for a look, it has to be said what is paid for that, or that gravity is left out.** The number and its error are not touched by it.
+
 > **THE FORCE'S PART OF THE ERROR HAS TWO HANDS, AND THE SECOND BREAK IS A FREE NUMBER (2026-12-30; agy-002, M204, row 2630, blind; the SM seat, M173, row 2631).**
 >
 > - **The force going round:** the SM seat has - 0.4 X, within 3 X; agy-002, blind, by the sum over the group from three cut-outs, no more than 0.4 X either way. *Both say why: what does the same to both entries drops out.* It has taken back that what goes round breaks the charge by itself.

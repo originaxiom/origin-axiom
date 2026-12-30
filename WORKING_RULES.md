@@ -29,7 +29,7 @@ closure.
    "never repeat", stop. If it has no row, add the row first. It says where each step of the plan stands; the plan is
    `docs/THE_ROADMAP_2026-12-01.md`. **Before writing "the object does not supply X", find X there** and in `GENESIS.md` §§ 7
    and 8. Not present ⟹ the honest words are **"not checked"**.
-3. **`docs/THE_ARGUMENT.md`** — what the line in work has (the closed histories, B2064 to B2093), everything it puts in, and where it is weak.
+3. **`docs/THE_ARGUMENT.md`** — what the line in work has (the closed histories, B2064 to B2134), everything it puts in, and where it is weak (at line 7 there is a wall, B2134).
 4. **`GENESIS.md`** — the foundations, each with its status. New work singles out no knot and no history (P-893).
 
 **The pre-compute protocol P0–P6 holds as before:** `docs/COMPUTE_THE_PROGRAM.md` § 2, on a page that is otherwise frozen since

@@ -1,0 +1,6 @@
+evenly curved       A = 0,               the ray sees -2.000000, by the formula -2.000000; the history's own curving -2.000000
+evenly curved       A = x*z/5 + y**2/7,  the ray sees -2.699296, by the formula -2.699296; the history's own curving -2.000000
+some other lengths  A = 0,               the ray sees -1.775011, by the formula -1.775011; the history's own curving -1.775011
+some other lengths  A = x*z/5 + y**2/7,  the ray sees -2.335802, by the formula -2.335802; the history's own curving -1.775011
+one thing alone that pays, as L^-p: c = -2*a/(p + 3), so below nothing; second change of E there: -2*a*(p + 1), so a top for every p above -1
+two things: second change - ((p+1)(p+3) c1 + (q+1)(q+3) c2) = 0
