@@ -1,0 +1,31 @@
+1. the lines and no more
+the count + 1 for the ten, - 3 for the five-bar is kept by the force, loops and all: True
+the neutral one hears nothing of the force: True
+two light neutral ones together carry - 6, so they have no weight; nor has one with a neutral partner, - 3: True
+2. the page's doublets, the label a sign
+   pairing 1, own weights (1, 1, 1): how many weigh anything 0: True
+   pairing 1, own weights (1, 7, 3): how many weigh anything 0: True
+   pairing 1, own weights (9, 2, 5): how many weigh anything 0: True
+   pairing 2, own weights (1, 1, 1): how many weigh anything 0: True
+   pairing 2, own weights (1, 7, 3): how many weigh anything 0: True
+   pairing 2, own weights (9, 2, 5): how many weigh anything 0: True
+   pairing 3, own weights (1, 1, 1): how many weigh anything 1: True
+   pairing 3, own weights (1, 7, 3): how many weigh anything 1: True
+   pairing 3, own weights (9, 2, 5): how many weigh anything 1: True
+   pairing 4, own weights (1, 1, 1): how many weigh anything 1: True
+   pairing 4, own weights (1, 7, 3): how many weigh anything 1: True
+   pairing 4, own weights (9, 2, 5): how many weigh anything 1: True
+3. every law at a place, the doublet on the step along the axis
+   the law does not hear the label: numbers for the own weights 1, for what gives mass 2
+      4000 laws at chance: the lightest stands alone in 0.34 of them, the heaviest in 0.66; lightest over heaviest, in the middle 0.29
+      both orders occur: True
+      one of the three turns into no other, and the turning has no arrow: True; greatest 0e+00, 0e+00
+      the two beside the axis weigh alike, and nothing joins unlike labels: True
+   the law hears that the label is a direction: numbers for the own weights 2, for what gives mass 5
+      4000 laws at chance: the lightest stands alone in 0.12 of them, the heaviest in 0.88; lightest over heaviest, in the middle 0.08
+      both orders occur: True
+      one of the three turns into no other, and the turning has no arrow: True; greatest 1e-19, 8e-17
+   a quarter turn about the axis on the three waves: of u, d, e, nu [ 1. -1.  1.]; of Q, L [ 1. -1.  1.]
+4. a term at the special points
+it joins unlike labels of the neutral ones: True
+ALL AS SAID

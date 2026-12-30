@@ -1,0 +1,12 @@
+1. at equal lengths: shifts 7.467, three half-turns 242.4, three mirrors 417.4
+the same as main's 7.47, 242 and 417: True
+
+1. through which faces a field may run: plain [] ; with the sign of a direction [[0], [1], [2]]
+a plain one through none, each of the three through its own: True
+and none of the three leaves anything light: no force more, no scalar: True
+--- from here on new
+with line 10's direction: faces through which its field may run []; light scalars left [0, 1, 2]
+nothing runs and three scalars are left: True
+as in held.py: a pull of 7119 at equal lengths; a valley from F = 51 times 7119 on, that is 51.0 times its own pull
+with the three fields' own waves: a pull of 5736 at equal lengths; a valley from F = 49 times 7119 on, that is 60.8 times its own pull
+ALL: True

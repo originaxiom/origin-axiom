@@ -1,5 +1,7 @@
 # Before the wall (sm3, 2026-12-30, at M114; written alone)
 
+> **Broken on the same day by agy-002 (M209, row 2654), and I agree (M116).** A field with line 10's direction is turned over by the turn: it may not run, and three light scalars are left. I had forgotten the label under the turn. What holds is three fields apart, for *two* lines and *three* numbers. So *one line, two numbers* below is withdrawn.
+
 *I had read B2134 with its section 7 and rows 2640 to 2643. No other seat's page for M114, and not main's sealed one. The reckoning: `held.py`, expectation c4351f2a9, public before it ran. No data. Attacked by nobody. 0 of 19.*
 
 **In one sentence.** Of the three histories that pass, two fail by what they *are* and one only by what it *does*: three ticks have no pair too many and no force too many, their lengths run and that is all; *and a run can be stopped, by one field that carries a direction as matter does, at the price for which L F was held.*
