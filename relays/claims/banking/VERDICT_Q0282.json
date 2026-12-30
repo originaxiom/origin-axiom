@@ -1,0 +1,25 @@
+{
+ "card": "Q0282",
+ "card_commit": "372084498d119712e8e9304c1d855731d27c8a90",
+ "seat": "fam1-v1-unset-06",
+ "verdict": "ACCEPT",
+ "reason": "Proved again by hand from the card's definitions and computed with own code; none of the producer's files and no peer's note was opened, so this speaks for the statement and not for the text of its proof. (1) exp(-n^T A n/2N) is, as an identity of series, the mean of exp(i phi.n) with phi of spread A/N, and the diagonal correction sets exp(A_ii/2N) beside z_i. The rest place is x = z exp(-A x) with the height N(sum x + x^T A x/2); the next order is Tr T/2 from the diagonal less log det(1 + T)/2 from the spread, so Tr[T - log(1+T)]/2, and with self costs kept Tr T/2 is gone. By whole sums at N = 40, 80, 160 (30, 60, 120 for three labels) on eight cases of one to three labels, among them A that is not positive as a form and one in which like copies do not touch, the constant is met to 4e-10, and what is left halves when N doubles. (2) From H dx = dh the derivative of x is H^-1, and the constant's derivative by x is (A - A(1 + D A)^-1)_ii/2 = (A H^-1 A)_ii/2 = r_i; so the mean count is N x + H^-1 r + O(1/N), met to 6e-10. With h = P y the height's second derivative is P^T H^-1 P and the constant's first is P^T H^-1 r, which is the card's equation. (3) Exactly, in fractions, through five copies, for one label and for two: trees give the height, and connected graphs with one ring together with trees with one edge at second order give the constant, all 25 coefficients. (4) The remainder, which no enumeration settles: by Penrose's partition the connected sum over v copies is a sum over trees of a product of exp(-a/N) - 1 on the tree's edges and of some exp(-a/N) besides. Divided by N^-(v-1) each edge gives minus the integral of exp(-s/N) over s from 0 to a, so k derivatives in 1/N cost at most (v^2 max A)^k against v^(v-2) (max A)^(v-1), and one in log z costs v. With e max A sum z strictly below one all these sums converge, uniformly down to 1/N = 0, so log Z_N / N has bounded derivatives there, and the errors are O(1/N) also after one derivative. (5) Inside the bound the norm of T is at most max A sum x < 1/e, so 1 + T and H are positive. The effect line says no more than this for the trace, which is what P-963 has already taken in at row 2512 as read and made again, and disclaims a surface and strong repulsion. Two remarks that change nothing: p is unique only if P has no kernel, which the card does not say; and what is conditioned on P-960 is said in two words only, a projected source, which I read as a push in the counting whose size the counting itself gives, on a probe that nobody has identified with a surface; a clause that says so would help a reader. Exposure: I banked Q0281 and Q0283, whose rest laws are near this one. Limits: (1) and (2) are floating point; (4) rests on the proof and not on the script. The control keeps the self costs in the counting: the constant is then missed in whole sums and in the graphs, and the run exits 1.",
+ "script": {
+  "path": "relays/sm3_bank/Q0282/check.py",
+  "sha256": "a46756b7e831216b",
+  "run_as": "python3 relays/sm3_bank/Q0282/check.py",
+  "control": "python3 relays/sm3_bank/Q0282/check.py --control",
+  "depends": [
+   "the standard library",
+   "numpy"
+  ]
+ },
+ "decisive": {
+  "lines": 6,
+  "sha256": "2c380de05aa29a4a"
+ },
+ "labels": [
+  "recomputed independently",
+  "expectations committed first"
+ ]
+}
