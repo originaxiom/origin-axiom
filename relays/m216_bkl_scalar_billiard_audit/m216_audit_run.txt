@@ -1,0 +1,57 @@
+============================================================================================
+MODULE 1: EXACT KASNER-BILLIARD WALL MAXIMIN (d = 3, 6, 9, 10) — INDEPENDENT VERIFICATION
+============================================================================================
+  Model                                        |  d | maximin wall mu |   q_opt | Status    
+  ----------------------------------------------------------------------------------------
+  Pure gravity (vacuum)                        |  3 |       +0.000000 |  0.0000 | GOES ON   
+  Gravity + 1-form gauge field                 |  3 |       +0.000000 |  0.0000 | GOES ON   
+  Gravity + plain neutral scalar               |  3 |       +0.666667 |  0.8165 | ENDS (mu>0)
+  Gravity + gauge + CHARGED scalar H           |  3 |       +0.333333 |  0.8165 | ENDS (mu>0)
+  Pure gravity (vacuum)                        |  6 |       -0.000000 |  0.0000 | GOES ON   
+  Gravity + 1-form gauge field                 |  6 |       -0.000000 |  0.0000 | GOES ON   
+  Gravity + plain neutral scalar               |  6 |       +0.833333 |  0.9129 | ENDS (mu>0)
+  Gravity + gauge + CHARGED scalar H           |  6 |       +0.166667 |  0.9129 | ENDS (mu>0)
+  Pure gravity (control: d=9 chaotic)          |  9 |       +0.000000 |  0.0000 | GOES ON   
+  Pure gravity (control: d=10 quiescent!)      | 10 |       +0.048950 |  0.0000 | ENDS (mu>0)
+  Gravity + 1-form gauge (d=10 chaotic!)       | 10 |       -0.077722 |  0.0000 | GOES ON   
+  Gravity + gauge + CHARGED scalar (d=10)      | 10 |       +0.100000 |  0.9487 | ENDS (mu>0)
+
+============================================================================================
+MODULE 2 & 3 (QUESTIONS 2 & 3): EXACT COUPLED D = 4 BKL ODE INTEGRATIONS (tau = -ln t -> +infty)
+============================================================================================
+  ODE Test Case                                |    H_err | Bnc | Flip | p_min_end |   q_end | Verdict
+  ------------------------------------------------------------------------------------------------------
+  Q2: Charged scalar H (Q=0.5, E+grad walls)   |  3.9e-15 |   0 |    0 |   +0.3333 | +0.8164 | ENDS (quiescent)
+  Q3a: Mass potential V = 1/2 m^2 phi^2        |  9.8e-16 |   0 |    0 |   +0.1561 | +0.7799 | ENDS (quiescent)
+  Q3b: Quartic Higgs V = lam(phi^2 - v^2)^2    |  8.1e-16 |   0 |    0 |   +0.1561 | +0.7799 | ENDS (quiescent)
+  Q3c: Subcritical cosh (kap=1.5 < sqrt(6))    |  7.6e-16 |   0 |    0 |   +0.3333 | +0.8165 | ENDS (quiescent)
+  Q3d: Supercritical cosh (kap=5.0, aniso!)    |  3.9e-15 |   3 |    2 |   -0.0046 | +0.1992 | BOUNCES ON!
+  Q3e: Supercritical cosh (kap=3.5, edge!)     |  5.1e-16 |   0 |    0 |   +0.0501 | +0.5148 | ENDS (quiescent)
+  Q3f: Super-exp V0 exp(0.5 phi^2) (iso!)      |  3.0e-13 |   4 |    4 |   +0.3333 | +0.8165 | BOUNCES ON!
+  Q3g: Super-exp V0 exp(0.5 phi^2) (aniso!)    |  2.9e-13 |   2 |    2 |   +0.1029 | +0.7081 | BOUNCES ON!
+
+============================================================================================
+MODULE 4 (QUESTION 4): EXACT D = 5 EINSTEIN-MAXWELL ODE — DYNAMICAL y vs STANDING-STILL y (p_y=0)
+============================================================================================
+  [4A] Dynamical extra direction (g_yy(t) free, A_y electric wall):
+       H_err = 7.9e-16, bounces = 1 (GOES ON!), Delta(ln L) = 25.93 (L(t) varies by e^25.9 -> VIOLATES Line 7!)
+       p_start = [ 0.5    0.5    0.499 -0.499] -> p_end = [ 0.001  0.001 -0.001  1.   ]
+  [4B] Standing-still extra direction (g_yy = L^2 = const, p_y = 0, Line 7!):
+       H_err = 8.9e-16, bounces = 0 (ENDS!), U_end = 8.1e-20, p_end = [0.3333 0.3333 0.3333], q_end = 0.8165
+       -> Once the further direction stands still, A_y IS a plain 4D scalar and ENDS the turns!
+
+============================================================================================
+MODULE 5: BONUS CHECK ON docs/THE_ARGUMENT.md — DOES SU(5) A_i OR GRAVITY g_ij CONTAIN A HIGGS?
+============================================================================================
+  Decomposition of all 24 SU(5) gauge components A_i under SU(3) x SU(2) x U(1)_Y (Lines 13-14):
+    (1, 1)_Y=+0.0000 [chi=+1]        : dim =  1
+    (1, 3)_Y=+0.0000 [chi=+1]        : dim =  3
+    (3, 2)_Y=-0.8333 [chi=-1]        : dim =  6
+    (3bar, 2)_Y=+0.8333 [chi=-1]     : dim =  6
+    (8, 1)_Y=+0.0000 [chi=+1]        : dim =  8
+  -> Color-singlet weak doublets (1, 2)_{+1/2} inside SU(5) gauge A_i : 0
+  -> Color-singlet weak doublets (1, 2)_{+1/2} inside 7D gravity g_ij : 0 (all SU(5)-neutral singlets!)
+
+============================================================================================
+ALL M216 INDEPENDENT BILLIARD, ODE, & SU(5) VERIFICATIONS PASSED (EXIT 0). 0 of 19.
+============================================================================================
