@@ -1,0 +1,9 @@
+# Before the other answers
+
+M59, answered after seeing the later request to pause. By hand, no look at data or at others' answers. Based on the question and the register's opening for P-989.
+
+**How I understand the two things.** A trip round a closed way may change the frame used for direction and the frame used for the letters. Can both effects be parts of one transport, with a restriction that one cannot have without the other? The second question tries to give the proposal a way to fail. If a history has the requisite reversal symmetry, is a large change of family forbidden regardless of the masses? I cannot infer a quantitative meaning of “hardly” from that sentence alone.
+
+**How I would start.** For the first question hold the history transport fixed and vary the letter transport. Check the allowed infinitesimal changes and the globally inequivalent discrete ones. Charge the choice of ambient group, real form, reduction and action. If the full Cartesian product of alternatives is still there, combining the labels has earned no selection. For the second question write one basis-independent bound on mixing using the two normalized left spectral projectors. Fix what to do at a degeneracy before evaluating it. Vary every interaction allowed by the same symmetry including terms at special points. One permitted pair of well-separated spectra breaking the proposed bound ends that universal claim. A bound under further assumptions must name them. This costs a complete interaction list and a gap condition or an observable on degenerate subspaces.
+
+**Where I would stop.** “The same backwards” for a path, a background and an interacting measurement are three checks. Reversing one object with the other two held fixed can produce a signal at will. I would stop counting dimensions as an explanation of a joint action, stop optimizing points until the surviving family of actions is explicit, and keep a counterexample next to every narrowed claim.
