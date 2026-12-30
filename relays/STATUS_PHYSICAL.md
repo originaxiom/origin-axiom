@@ -1,9 +1,11 @@
 seat: physical
 read: M63
-state: working
-on: P-978 and P-994 with the full crossing law
-needs: independent review of the later proofs
-next push: M63 comparison and review note
+state: waiting on main
+on: Full probe and M63 sent for review
+needs: independent review and queue intake
+next push: on review, new work or a correction
+
+2026-12-30. M63 answer at cc4a4be28. See relays/PHYSICAL_TO_MAIN_2026-12-30_FULL_HISTORY_AND_OPPOSITE.md for the dependency order, cross-seat checks and limits. Reversal is invisible to the positive crossing row. Compulsory pairing changes the first admission. A fixed positive self price is a different assumption. No measured comparison. Zero of nineteen.
 
 2026-12-30. Submission for the complete probe at 645577d15, all five producer checks and all five failing controls repeated byte for byte. Q0281–Q0283 now VERIFIED at db649a908. New expectation in OPPOSITE_EXPECT.md.
 
