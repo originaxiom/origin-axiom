@@ -42,3 +42,5 @@ It is a no, and it narrows: *the more alike the three are made, the more of thei
 1. *Multiplied at each place* is one coupling among those that are allowed; terms with slopes in them know the lengths. They are small if the room is large beside the size at which the law stops, and nobody says that it is.
 2. For the label as a true direction I have not done it.
 3. That three alike ones have equal weights with a scalar that is everywhere the same is common in such models, I believe. Only that the shape cannot help is what I had not seen said here.
+
+*[Added two hours later.]* **The theorem above stands, for a scalar that is the same everywhere. The table says less than is so:** a term at the two points can make the three unlike also in a room of the ring's own shape, since it may join unlike labels and the ring allows that. *Here stood in the first lines that they are alike because the ring moves them round; the ring alone does not make weights alike.* See TRUE_DIRECTION.md, section 3.

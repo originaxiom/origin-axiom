@@ -62,3 +62,5 @@ What a letter can carry round a run is any phase that the run keeps, and a sign 
 3. The run was found by looking for it.
 
 *[Added the same evening.]* **Section 3, point 2, is said too widely.** It holds for the changes that the argument's algebra has. A scalar put in as a function has the doublet alone there, since the doublet does not hear the cube root (agy-exp; B2087, section 4). See thoughts/WHAT_MAKES_THEM_UNLIKE.md.
+
+*[Added the same evening, second.]* **Section 3, point 4, is wrong as it stands:** a ring of three does not make three weights the same, and unlike weights need no broken ring. What needs one is that the families turn into one another. And the gap named under the table of section 2 (the label as a true direction) is closed: no pairs. See thoughts/TRUE_DIRECTION.md.

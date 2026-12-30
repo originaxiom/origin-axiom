@@ -1,0 +1,25 @@
+1. the shape, by opening the angle to a third of a round
+   the tick (control), nearly there: largest part that is not real [0.8681, 0.9453, 0.9984, 0.8325] 0.2684
+ok   the tick closes up at the end (it is flat there)
+   llx three times: [1.4156, 1.4768, 1.6054, 1.757] 1.8708 ; residue 4.07e-60
+ok   llx: the shape is reached and does not close up
+     traces of a, b, ab: ['(0.978318343479 + 0.676096724727j)', '(0.978318343479 - 0.676096724727j)', '(0.707106781187 + 1.87082869339j)']
+   lllx three times: [1.6999, 1.7564, 1.8967, 2.13] 2.4403 ; residue 5.8e-60
+ok   lllx: the shape is reached and does not close up
+     traces of a, b, ab: ['(1.33446945757 + 0.413113140632j)', '(1.33446945757 - 0.413113140632j)', '(0.975735600074 + 2.44028959994j)']
+2. bendings (a sixth of a round is written 2; the ring done three times is the turn)
+   control, add add exchange three times, no phase: 2 [-4.0, 4.0] comes back to 2.98e-55 gap ['5.14e-27', '5.82']
+   P three times, cube root to the 0 : 2 bendings; the ring on them, in twelfths of a round: [-4.0, 4.0] ; comes back to 9.11e-52 ; gap ['4.27e-25', '7.68']
+   P three times, cube root to the 1 : 2 bendings; the ring on them, in twelfths of a round: [-4.0, 4.0] ; comes back to 1.18e-51 ; gap ['2.19e-27', '8.89']
+   P three times, cube root to the 2 : 2 bendings; the ring on them, in twelfths of a round: [-4.0, 4.0] ; comes back to 3.94e-52 ; gap ['3.14e-27', '8.89']
+ok   two for each power of the cube root
+ok   the ring moves the two bendings by a third of a round, one each way, and the turn takes both alike
+   the closed step with the cube root: the ring takes it by [-1.+0.j] (-1 is the turn's own sign for a step, B2142)
+ok   so the ring gives the three the three cube roots
+3. does a ring of three make equal weights?
+ok   two laws that the ring keeps
+   weights: [2.901 1.451 1.138] [3.528 2.    0.895]
+ok   the three are unlike all the same
+   how the families of the one go over into those of the other: [[0.0, 0.0, 1.0], [0.0, 1.0, 0.0], [1.0, 0.0, 0.0]]
+ok   and none turns into another
+DECISIVE: {0: (2, [-4.0, 4.0]), 1: (2, [-4.0, 4.0]), 2: (2, [-4.0, 4.0])}
