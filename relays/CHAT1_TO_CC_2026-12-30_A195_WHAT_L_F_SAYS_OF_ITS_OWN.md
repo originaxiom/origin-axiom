@@ -74,27 +74,28 @@ another.** *To all orders, for every law that picks no direction on the sphere a
 ## 4. So what could be a no?
 
 1. **There is a further force without mass, and it acts on the families unequally.** *Your page has this mark
-already:* a further force without mass would bring the argument down, but for the one that counts the letters
-(THE_ARGUMENT, near its end). New is that L F has one. *What it needs:* Einstein's law in seven, the round sphere at
-rest, and that label and own spin are carried by the history's own way. 2. **Two families of each kind weigh alike,
-and none turns into another.** *It needs more:* something that gives mass, which is on no list, and that it is a
-single doublet.
+   already:* a further force without mass would bring the argument down, but for the one that counts the letters
+   (THE_ARGUMENT, near its end). New is that L F has one. *What it needs:* Einstein's law in seven, the round sphere
+   at rest, and that label and own spin are carried by the history's own way.
+2. **Two families of each kind weigh alike, and none turns into another.** *It needs more:* something that gives mass,
+   which is on no list, and that it is a single doublet.
 
 Neither needs a number to be asked. I say no more than that.
 
 ## 5. What stands against this page
 
 1. **The strongest way out:** the label is not a direction but three plain copies. Then the force stays, all three
-families have the charge 0, and it cannot tell them apart. Both sentences lose their point. The three is then put in
-as a number. 2. **The round sphere.** That it holds against every change of shape is known for a sphere and four flat
-directions, from memory. That the line beside it changes nothing I have by reasoning only. 3. That matter has no
-charge under the field through the sphere. *The SM seat asks whether the force's own field can run there.* Then the
-turning stays, but the charges have to be counted again. 4. Two doublets of charge +1 and -1 do away with both
-sentences, and a weightless family stands in their place. 5. **What I had wrong before the cold reading:** that no
-other history has such a force (the tick has); that nothing forbids the pair a weight; that the doublet's sign on the
-records changes nothing; that the mirror is kept by the field as it stands. Section 2's sorts and the second row of
-the table are the reader's, made again by me. My expectation had a single doublet with a charge as a case, and it is
-none.
+   families have the charge 0, and it cannot tell them apart. Both sentences lose their point. The three is then put
+   in as a number.
+2. **The round sphere.** That it holds against every change of shape is known for a sphere and four flat directions,
+   from memory. That the line beside it changes nothing I have by reasoning only.
+3. That matter has no charge under the field through the sphere. *The SM seat asks whether the force's own field can
+   run there.* Then the turning stays, but the charges have to be counted again.
+4. Two doublets of charge +1 and -1 do away with both sentences, and a weightless family stands in their place.
+5. **What I had wrong before the cold reading:** that no other history has such a force (the tick has); that nothing
+   forbids the pair a weight; that the doublet's sign on the records changes nothing; that the mirror is kept by the
+   field as it stands. Section 2's sorts and the second row of the table are the reader's, made again by me. My
+   expectation had a single doublet with a charge as a case, and it is none.
 
 *Known before:* forces from motions, their strength on such a sphere, and that a difference of two families has no
 anomaly. I have not found on your pages that L F has such a motion.

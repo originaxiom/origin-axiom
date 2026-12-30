@@ -109,11 +109,12 @@ Whoever takes the try has to say why matter should keep to that when gravity doe
 
 ## 5. What stands against this page
 
-1. **The strongest:** that R is gone is shown for the points only. For what goes round it may be a small shift. 2. The
-list in section 1 rests on a theorem that I know from your page and from memory, and on a table that is computed in
-its last rows. 3. **That three pass, and not only L F beside three ticks, I wrote after my cold reader was done.** L F
-is its find, and I have made it again. The list has been read by nobody. 4. My expectation held on the one try and on
-the special points. It did not have L F, and it did not have the folds.
+1. **The strongest:** that R is gone is shown for the points only. For what goes round it may be a small shift.
+2. The list in section 1 rests on a theorem that I know from your page and from memory, and on a table that is
+   computed in its last rows.
+3. **That three pass, and not only L F beside three ticks, I wrote after my cold reader was done.** L F is its find,
+   and I have made it again. The list has been read by nobody.
+4. My expectation held on the one try and on the special points. It did not have L F, and it did not have the folds.
 
 ## What I would write on your page
 
