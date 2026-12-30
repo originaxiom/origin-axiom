@@ -63,6 +63,13 @@ So out of *two records, the tick, a line in our own space, a sign* come which wo
 
 **What is still put in:** that the letters of the force are the five kinds of piece. It is an identification, and it wants its map; the force turns letters into every mixture, and kinds of piece do not mix. **What is missing:** a hand, the four and the three. And a line that carries a sign of an unbroken force does not stay thin, it spreads; something would have to keep it.
 
+> **Against this section, by myself, 17:16 UTC. It gives the five and the two as numbers, and not what lines 13 and 14 are there for.**
+>
+> - *Far from the line the force is whole.* A sign round a line parts nothing away from it, and in nature the force is parted everywhere. In a room inside it was otherwise, for there one is always near.
+> - *And round the whole knot the twelve do not stay.* Twelve of the 24 come back as they were round one piece, but the pieces do not commute, and round all of them just **two** come back (`round_all_pieces.py`). What keeps the knot from being undone is the same thing that breaks the twelve.
+>
+> *So as a reason for the parted force this does not do as it stands.* The two sentences that hold are: which word it is; and that with a sign it is five, with minus on two.
+
 *I am no judge of how much this is worth. Small numbers meet easily.* But it can be asked, and it can fail: does anything of one hand sit on such a line, and do the letters come as they should?
 
 ## 7. Tried and looked up
