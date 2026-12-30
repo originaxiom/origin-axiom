@@ -1,0 +1,3 @@
+(1) (P N)^2 = ((-1, 0), (0, -1)) | (P M)^3 = ((-1, 0), (0, -1)) | (M N)^k, k up to 50, ever one or minus one: False | any two that commute: []
+(2) odd products of two mirrors that are no mirror: 0
+(3) odd runs 2047 | records over and backwards has the trace of the run: 0 | and undone as well: 2047

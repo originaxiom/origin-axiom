@@ -41,3 +41,9 @@ for there to be a difference, and a perfect balance shows nothing.
 nothing, and what does it cost?
 
 0 of 19.
+
+---
+
+*Corrected on the same day (A202):* "an odd history has its opposite in it already" is too much. Its opposite is the same
+ring of letters read the other way, and that is the same history only if the ring reads alike both ways. The others were
+on the list all along. And it was not new: B2074, section 1.3 (sm3, M37).
