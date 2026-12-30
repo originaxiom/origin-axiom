@@ -1,0 +1,14 @@
+the turn's trace on matter's spin, before any label: 0e+00
+   the force, 24 waves                                                                        trace -24, weight +24
+   what gives mass: 5 letters, 2 parts, 3 directions, each letter and each direction turned   trace +30, weight -30
+   gravity's own waves                                                                        trace  +2, weight  -2
+   matter                                                                                     trace  +0, weight  -0
+in all: weight -8; without what gives mass +22; without gravity's own -6
+heat of the turn at its point, time 0.001: flat 0.125000 (1/8), curved 0.124813
+heat of the turn at its point, time 0.010: flat 0.125000 (1/8), curved 0.123144
+heat of the turn at its point, time 0.050: flat 0.125000 (1/8), curved 0.116070
+a point weighs 9.9e-05/a^4 for each 1, so -7.9e-04/a^4 in all
+size 1.12 (gravity's length in seven = 1): to pay for the curving the shortest length has to be 0.108, that is 0.81 of the one at which gravity's loops grow large
+size 2.00 (gravity's length in seven = 1): to pay for the curving the shortest length has to be 0.093, that is 0.70 of the one at which gravity's loops grow large
+size 5.00 (gravity's length in seven = 1): to pay for the curving the shortest length has to be 0.074, that is 0.55 of the one at which gravity's loops grow large
+size 20.00 (gravity's length in seven = 1): to pay for the curving the shortest length has to be 0.052, that is 0.39 of the one at which gravity's loops grow large
