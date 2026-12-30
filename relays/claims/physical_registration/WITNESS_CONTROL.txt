@@ -1,0 +1,3 @@
+DECISIVE: disjoint inverse columns 91
+DECISIVE: displaced witness zero rows 15
+FAILED: cross-return with responding background
