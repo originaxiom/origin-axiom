@@ -1,0 +1,33 @@
+{
+ "id": "Q0286",
+ "seat_code": "fam2-v1-unset-01",
+ "branch": "audit/physical-bridge-2026-09-05",
+ "commit": "3a6eee1446d6a49412ccf2a0153c918af41b5cb5",
+ "card_path": "relays/claims/CLAIM_2026-12-30_physical_opposite.md",
+ "title": "Reversal keeps the divergent square and compulsory contact makes a finite count at fixed population scale",
+ "status": "OFFERED",
+ "deciding": true,
+ "heavy": false,
+ "refiles": [],
+ "history": [
+  {
+   "at": "2026-12-30T22:15:34Z",
+   "status": "FILED",
+   "by": "runner",
+   "note": "found on its branch"
+  },
+  {
+   "at": "2026-12-30T22:15:34Z",
+   "status": "REPRODUCED",
+   "by": "runner",
+   "note": "the rerun at the sealed commit: 3 decisive lines, hash a948de2ba844958b; the control exited 1; guard: sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]"
+  },
+  {
+   "at": "2026-12-30T22:15:34Z",
+   "status": "OFFERED",
+   "by": "runner",
+   "note": "offered to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (the runner, by the offers tool's rule)"
+  }
+ ],
+ "claim_sha256": "f0140230cc3dc283d2ef1696d469059530dfd2ecc51c239fb915a8a4c18435f9"
+}

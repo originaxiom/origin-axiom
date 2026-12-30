@@ -2743,3 +2743,9 @@
 {"at": "2026-12-30T19:48:18Z", "branch": null, "card": "Q0282", "text": "Q0282 at banking: both seals first sighted by 2026-12-30T19:48:18Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-30T20:11:52Z", "branch": null, "card": "Q0282", "text": "Q0282 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
 {"at": "2026-12-30T21:49:00Z", "branch": null, "card": "Q0258", "text": "Q0258 RETURNED (settled by the author's rule (main wrote no VERIFIED after a recomputation); V1's RETURN: RETURN, for the effect line alone (K9); every number and every identity of the card holds. With code of my own from the card's written definitions, none of the producer's files opened: the accessory parameter by the three real traces, both horoballs (each inside the Dirichlet cell), the)"}
+{"at": "2026-12-30T22:15:34Z", "branch": null, "card": "Q0285", "text": "Q0285: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-30_physical_full_probe.md (found on its branch)"}
+{"at": "2026-12-30T22:15:34Z", "branch": null, "card": "Q0286", "text": "Q0286: origin/audit/physical-bridge-2026-09-05 relays/claims/CLAIM_2026-12-30_physical_opposite.md (found on its branch)"}
+{"at": "2026-12-30T22:15:34Z", "branch": null, "card": "Q0285", "text": "Q0285 REPRODUCED (deciding: True)"}
+{"at": "2026-12-30T22:15:34Z", "branch": null, "card": "Q0286", "text": "Q0286 REPRODUCED (deciding: True)"}
+{"at": "2026-12-30T22:15:34Z", "branch": null, "card": "Q0285", "text": "Q0285 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2026-12-30T22:15:34Z", "branch": null, "card": "Q0286", "text": "Q0286 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}

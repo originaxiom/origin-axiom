@@ -1,0 +1,128 @@
+{
+ "terms": {
+  "codes": [
+   "B2106",
+   "B2111",
+   "P-978",
+   "P-994"
+  ],
+  "words": [
+   "compulsory",
+   "contact",
+   "count",
+   "divergent",
+   "finite",
+   "fixed"
+  ],
+  "words_left_out": [
+   "keeps",
+   "makes",
+   "population",
+   "reversal",
+   "scale",
+   "square"
+  ]
+ },
+ "producer_sweep": "P-978 and docs/THE_OPPOSITE.md at d6122df95 ask this directly. The earlier full sweep for crossing tails and Hilbert.Schmidt at 79740bb91 returned 7 of 1867. The comparison with sm2_two_pushes/RESULT.md extends the self price test to both parities, powers and interactions.",
+ "topic": {
+  "regex": "B2106|B2111|P\\-978|P\\-994|compulsory|contact|count|divergent|finite|fixed",
+  "verdict": "VERDICT topic-sweep /B2106|B2111|P\\-978|P\\-994|compulsory|contact|count|divergent|finite|fixed/ (aliases: a history): 665 of 1884 arcs on main match (NEGATIVE 97, OPEN 21, PROVED 546, RETRACTED 1); 431 register rows match (DECLINED 23, DONE 252, LEAD 1, QUEUED 155)",
+  "matches": [
+   "B2076",
+   "B2079",
+   "B2106",
+   "B2107",
+   "B211",
+   "B2111",
+   "B2112",
+   "B2116",
+   "B2124",
+   "B2130",
+   "B2134",
+   "B58",
+   "B862",
+   "B869",
+   "B884",
+   "B949",
+   "B96",
+   "B968",
+   "B975",
+   "B976",
+   "B977",
+   "B978",
+   "B979",
+   "B982",
+   "B983",
+   "B985",
+   "B987",
+   "B989",
+   "B99",
+   "B990",
+   "B991",
+   "B992",
+   "B993",
+   "B994",
+   "B995",
+   "B996",
+   "B997",
+   "P-965",
+   "P-967",
+   "P-968",
+   "P-969",
+   "P-972",
+   "P-973",
+   "P-974",
+   "P-975",
+   "P-976",
+   "P-977",
+   "P-978",
+   "P-979",
+   "P-980",
+   "P-981",
+   "P-984",
+   "P-990",
+   "P-992",
+   "P-993",
+   "P-995",
+   "P-999"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE ADVISOR SEAT'S TOP-DOWN READING OF THE PRINCIPLE AND ITS LINE-OR-LOOP RULE, SCRUTINISED (the refetch the owner ordered; three notes read in full, none of the seat's code run, data-free): every fac",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "3a6eee1446d6a49412ccf2a0153c918af41b5cb5",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.9,
+  "output_sha256": "a948de2ba844958b",
+  "decisive": {
+   "lines": 3,
+   "sha256": "a948de2ba844958b"
+  },
+  "control_exit": 1
+ }
+}

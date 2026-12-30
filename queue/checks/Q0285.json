@@ -1,0 +1,126 @@
+{
+ "terms": {
+  "codes": [
+   "B2106",
+   "B2111",
+   "B2124",
+   "P-960",
+   "P-963",
+   "P-978"
+  ],
+  "words": [
+   "closed",
+   "common",
+   "fluctuation",
+   "histories",
+   "infinite",
+   "positive"
+  ],
+  "words_left_out": [
+   "response",
+   "trace"
+  ]
+ },
+ "producer_sweep": "At 79740bb91 topic_sweep.py --full on run.profile, crossing (tail|profile), pressure at infinity, infinite crowd, Hilbert.Schmidt, all.ring or crossing (energy|entropy) found 7 of 1867 and one register row. Closest B2111. The independent audit followed my initial push.",
+ "topic": {
+  "regex": "B2106|B2111|B2124|P\\-960|P\\-963|P\\-978|closed|common|fluctuation|histories|infinite|positive",
+  "verdict": "VERDICT topic-sweep /B2106|B2111|B2124|P\\-960|P\\-963|P\\-978|closed|common|fluctuation|histories|infinite|positive/ (aliases: the lowest geodesic): 538 of 1884 arcs on main match (NEGATIVE 88, OPEN 15, PROVED 434, RETRACTED 1); 317 register rows match (DECLINED 10, DONE 203, LEAD 4, QUEUED 100)",
+  "matches": [
+   "B1708",
+   "B1710",
+   "B2106",
+   "B2107",
+   "B211",
+   "B2111",
+   "B2112",
+   "B2124",
+   "B2131",
+   "B2134",
+   "B2142",
+   "B500",
+   "B700",
+   "B942",
+   "B947",
+   "B949",
+   "B957",
+   "B959",
+   "B962",
+   "B963",
+   "B967",
+   "B969",
+   "B972",
+   "B975",
+   "B978",
+   "B979",
+   "B980",
+   "B981",
+   "B983",
+   "B985",
+   "B986",
+   "B989",
+   "B990",
+   "B991",
+   "B995",
+   "B997",
+   "P-1001",
+   "P-968",
+   "P-969",
+   "P-970",
+   "P-972",
+   "P-974",
+   "P-975",
+   "P-976",
+   "P-978",
+   "P-979",
+   "P-980",
+   "P-981",
+   "P-985",
+   "P-988",
+   "P-989",
+   "P-991",
+   "P-992",
+   "P-995",
+   "P-996",
+   "P-998",
+   "P-999"
+  ]
+ },
+ "banked": {
+  "settled_or_scheduled": true,
+  "lines": [
+   "THE AXIOM PRICES ARE PAID: FIVE ROBUST, TWO FRAGILE -- AND B998 IS CORRECTED. B998 found THEOREM_LEDGER citing test_b749_genesis_forks.py as the lock for C1-C4 while that file tests only F4-F7, with n",
+   "",
+   "*** SETTLED OR SCHEDULED MATERIAL EXISTS FOR THESE TERMS. Read it BEFORE writing MISSING/OPEN."
+  ]
+ },
+ "retracted": {
+  "premises": [],
+  "phrases": []
+ },
+ "deciding": true,
+ "waits_on": [],
+ "premises_refiled": [],
+ "firewall": [],
+ "rerun": {
+  "status": "REPRODUCED",
+  "reasons": [],
+  "commit": "3f747a049a5eed883f413012e6cabb571e34f8d6",
+  "guard": "sudo -n unshare -n -m -i -p -f --kill-child --mount-proc -- /usr/bin/python3 -I -c import json, os, subprocess, sys\nrun, cover, argv = sys.argv[1], json.loads(sys.argv[2]), sys.argv[3:]\nsubprocess.run(['mount', '--bind', run, '/mnt'], check=True)\ndone = []\nfor d in cover:\n    if os.path.isdir(d) and not os.path.islink(d):\n        subprocess.run(['mount', '-t', 'tmpfs', '-o', 'mode=1777,size=512m', 'tmpfs', d], check=True)\n        done.append(d)\nos.environ['SANDBOX_COVERED'] = '\\n'.join(done)\nos.setgroups([])\nos.setgid(65534)\nos.setuid(65534)\nos.chdir('/mnt')\nos.execvp(argv[0], argv)\n {RUN} [\"/var/tmp\", \"/var/crash\", \"/tmp\", \"/opt\", \"/run/screen\", \"/run/lock\", \"/run/cloud-init/tmp\", \"/usr/local/.ghcup\", \"/usr/local/lib/node_modules\", \"/usr/local/lib/android/sdk\", \"/usr/local/share/vcpkg\", \"/usr/local/bin\", \"/usr/lib/jvm\", \"/usr/share\", \"/dev/mqueue\", \"/dev/shm\"]",
+  "versions": {
+   "python": "3.14.4",
+   "mpmath": "1.3.0",
+   "sympy": "1.14.0",
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "python-flint": "0.9.0"
+  },
+  "pins_differ": [],
+  "seconds": 0.6,
+  "output_sha256": "b73f996033643bae",
+  "decisive": {
+   "lines": 5,
+   "sha256": "b73f996033643bae"
+  },
+  "control_exit": 1
+ }
+}
