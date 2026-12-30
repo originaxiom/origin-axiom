@@ -1,0 +1,79 @@
+1. at equal lengths: shifts 7.467, three half-turns 242.4, three mirrors 417.4
+the same as main's 7.47, 242 and 417: True
+
+1. through which faces a field may run: plain [] ; with the sign of a direction [[0], [1], [2]]
+a plain one through none, each of the three through its own: True
+and none of the three leaves anything light: no force more, no scalar: True
+2. the field together (F) beside what goes round (P, a pull), at volume one
+   three copies, the sign: P at equal lengths 7119
+      F =   1 P: no bottom for the ratios near by, they run
+      F =   7 P: no bottom for the ratios near by, they run
+      F =   8 P: no bottom for the ratios near by, they run
+      F =  10 P: no bottom for the ratios near by, they run
+      F =  20 P: no bottom for the ratios near by, they run
+      F =  40 P: no bottom for the ratios near by, they run
+      F =  50 P: no bottom for the ratios near by, they run
+      F =  60 P: lengths 1.031 0.909 1.067; the points cost  -543428 (-76.3 of P); second changes [215834. 502610. 657029.] VALLEY
+      F =  65 P: lengths 1.026 0.921 1.058; the points cost  -592322 (-83.2 of P); second changes [287590. 555536. 701964.] VALLEY
+      F =  70 P: lengths 1.023 0.930 1.052; the points cost  -640791 (-90.0 of P); second changes [351624. 606791. 747891.] VALLEY
+      F =  75 P: lengths 1.020 0.937 1.046; the points cost  -689013 (-96.8 of P); second changes [411314. 657090. 794334.] VALLEY
+      F =  80 P: lengths 1.018 0.943 1.042; the points cost  -737074 (-103.5 of P); second changes [468253. 706777. 841078.] VALLEY
+      F =  90 P: lengths 1.015 0.951 1.036; the points cost  -832889 (-117.0 of P); second changes [577022. 804993. 935082.] VALLEY
+      F = 100 P: lengths 1.013 0.957 1.032; the points cost  -928449 (-130.4 of P); second changes [ 681649.  902259. 1029461.] VALLEY
+      F = 200 P: lengths 1.005 0.981 1.014; the points cost -1879959 (-264.1 of P); second changes [1664774. 1859988. 1977582.] VALLEY
+a valley in all three lengths once the field is strong enough: True; from about F = 60 P
+   the same, the other way of turning space over: P at equal lengths 7119
+      F =   1 P: no bottom for the ratios near by, they run
+      F =   7 P: no bottom for the ratios near by, they run
+      F =   8 P: no bottom for the ratios near by, they run
+      F =  10 P: no bottom for the ratios near by, they run
+      F =  20 P: no bottom for the ratios near by, they run
+      F =  40 P: no bottom for the ratios near by, they run
+      F =  50 P: no bottom for the ratios near by, they run
+      F =  60 P: lengths 1.031 1.067 0.909; the points cost  -543428 (-76.3 of P); second changes [215834. 502610. 657029.] VALLEY
+      F =  65 P: lengths 1.026 1.058 0.921; the points cost  -592322 (-83.2 of P); second changes [287589. 555536. 701963.] VALLEY
+      F =  70 P: lengths 1.023 1.052 0.930; the points cost  -640791 (-90.0 of P); second changes [351623. 606790. 747891.] VALLEY
+      F =  75 P: lengths 1.020 1.046 0.937; the points cost  -689013 (-96.8 of P); second changes [411314. 657092. 794333.] VALLEY
+      F =  80 P: lengths 1.018 1.042 0.943; the points cost  -737074 (-103.5 of P); second changes [468253. 706778. 841078.] VALLEY
+      F =  90 P: lengths 1.015 1.036 0.951; the points cost  -832889 (-117.0 of P); second changes [577022. 804993. 935083.] VALLEY
+      F = 100 P: lengths 1.013 1.032 0.957; the points cost  -928449 (-130.4 of P); second changes [ 681649.  902260. 1029460.] VALLEY
+      F = 200 P: lengths 1.005 1.014 0.981; the points cost -1879959 (-264.1 of P); second changes [1664774. 1859988. 1977582.] VALLEY
+a valley in all three lengths once the field is strong enough: True; from about F = 60 P
+   with gravity's own waves: P at equal lengths 10213
+      F =   1 P: no bottom for the ratios near by, they run
+      F =   7 P: no bottom for the ratios near by, they run
+      F =   8 P: no bottom for the ratios near by, they run
+      F =  10 P: no bottom for the ratios near by, they run
+      F =  20 P: no bottom for the ratios near by, they run
+      F =  40 P: lengths 1.044 0.880 1.089; the points cost  -507383 (-49.7 of P); second changes [ 70165. 435595. 624666.] VALLEY
+      F =  50 P: lengths 1.024 0.927 1.054; the points cost  -649518 (-63.6 of P); second changes [319885. 594147. 743525.] VALLEY
+      F =  60 P: lengths 1.017 0.945 1.040; the points cost  -787726 (-77.1 of P); second changes [491429. 737493. 875121.] VALLEY
+      F =  65 P: lengths 1.015 0.951 1.036; the points cost  -856443 (-83.9 of P); second changes [570164. 807765. 941937.] VALLEY
+      F =  70 P: lengths 1.013 0.956 1.033; the points cost  -925023 (-90.6 of P); second changes [ 646480.  877555. 1009081.] VALLEY
+      F =  75 P: lengths 1.012 0.959 1.030; the points cost  -993507 (-97.3 of P); second changes [ 721141.  947006. 1076442.] VALLEY
+      F =  80 P: lengths 1.011 0.963 1.028; the points cost -1061922 (-104.0 of P); second changes [ 794611. 1016218. 1143952.] VALLEY
+      F =  90 P: lengths 1.009 0.968 1.024; the points cost -1198607 (-117.4 of P); second changes [ 939098. 1154138. 1279274.] VALLEY
+      F = 100 P: lengths 1.008 0.971 1.021; the points cost -1335160 (-130.7 of P); second changes [1081405. 1291614. 1414849.] VALLEY
+      F = 200 P: lengths 1.003 0.987 1.010; the points cost -2698345 (-264.2 of P); second changes [2466483. 2658499. 2774605.] VALLEY
+a valley in all three lengths once the field is strong enough: True; from about F = 40 P
+   force whole: P at equal lengths 31034
+      F =   1 P: no bottom for the ratios near by, they run
+      F =   7 P: lengths 1.000 1.000 1.000; the points cost  -217236 (-7.0 of P); second changes [  -79. 16384. 16384.] 
+      F =   8 P: lengths 1.000 1.000 1.000; the points cost  -258614 (-8.3 of P); second changes [41311. 57765. 57765.] VALLEY
+      F =  10 P: lengths 1.000 1.000 1.000; the points cost  -341371 (-11.0 of P); second changes [124089. 140527. 140527.] VALLEY
+      F =  20 P: lengths 1.000 1.000 1.000; the points cost  -755154 (-24.3 of P); second changes [537979. 554339. 554339.] VALLEY
+      F =  40 P: lengths 1.000 1.000 1.000; the points cost -1582719 (-51.0 of P); second changes [1365761. 1381962. 1381962.] VALLEY
+      F =  50 P: lengths 1.000 1.000 1.000; the points cost -1996502 (-64.3 of P); second changes [1779652. 1795773. 1795773.] VALLEY
+      F =  60 P: lengths 1.000 1.000 1.000; the points cost -2410285 (-77.7 of P); second changes [2193543. 2209584. 2209584.] VALLEY
+      F =  65 P: lengths 1.000 1.000 1.000; the points cost -2617176 (-84.3 of P); second changes [2400488. 2416490. 2416490.] VALLEY
+      F =  70 P: lengths 1.000 1.000 1.000; the points cost -2824068 (-91.0 of P); second changes [2607433. 2623396. 2623396.] VALLEY
+      F =  75 P: lengths 1.000 1.000 1.000; the points cost -3030959 (-97.7 of P); second changes [2814379. 2830302. 2830302.] VALLEY
+      F =  80 P: lengths 1.000 1.000 1.000; the points cost -3237850 (-104.3 of P); second changes [3021324. 3037207. 3037207.] VALLEY
+      F =  90 P: lengths 1.000 1.000 1.000; the points cost -3651633 (-117.7 of P); second changes [3435215. 3451019. 3451019.] VALLEY
+      F = 100 P: lengths 1.000 1.000 1.000; the points cost -4065416 (-131.0 of P); second changes [3849106. 3864830. 3864830.] VALLEY
+      F = 200 P: lengths 1.000 1.000 1.000; the points cost -8203244 (-264.3 of P); second changes [7988013. 8002945. 8002945.] VALLEY
+a valley in all three lengths once the field is strong enough: True; from about F = 8 P
+3. at F = 100 P: of 300 straight ways out 52 come below nothing within e^5; the first at e^0.7, toward (-0.11, -0.99, 0.09)
+3. at F = 1000 P: of 300 straight ways out 24 come below nothing within e^5; the first at e^1.7, toward (-0.3, -0.95, 0.1)
+4. by hand, for the size alone: second change 4 F - 28 P, w = (7 P - 4 F)/3
+ALL: True
