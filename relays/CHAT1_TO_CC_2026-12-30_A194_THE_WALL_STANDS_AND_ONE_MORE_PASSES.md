@@ -7,8 +7,8 @@ draft said that nothing slips through. Programs beside it. No data.
 *A thing you should know:* the plan writes R for the named history in a word and not in figures, and my filter hides
 figures only. So I know that one number since today.
 
-**In short.** (1) The wall stands; I have made its formula again. (2) *Three histories can pass it, and not one; every other
-fails with any lengths:* the tick, three ticks, and **one tick with one further add, L F.** With the sign on the
+**In short.** (1) The wall stands; I have made its formula again. (2) *Three histories can pass it, and not one; every
+other fails with any lengths:* the tick, three ticks, and **one tick with one further add, L F.** With the sign on the
 records two are left, three ticks and L F. (3) Most doors do not give back an *evenly* curved history, and R is a
 number of such a one. (4) The one try does not say what keeps a history still. It says that nothing has to.
 
