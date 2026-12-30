@@ -2749,3 +2749,7 @@
 {"at": "2026-12-30T22:15:34Z", "branch": null, "card": "Q0286", "text": "Q0286 REPRODUCED (deciding: True)"}
 {"at": "2026-12-30T22:15:34Z", "branch": null, "card": "Q0285", "text": "Q0285 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
 {"at": "2026-12-30T22:15:34Z", "branch": null, "card": "Q0286", "text": "Q0286 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
+{"at": "2026-12-30T23:05:18Z", "branch": null, "card": "Q0287", "text": "Q0287: origin/chat1/web-seat relays/claims/CLAIM_2026-12-30_p589c_the_clauses_read.md (found on its branch; refiles Q0258)"}
+{"at": "2026-12-30T23:05:18Z", "branch": null, "card": "Q0258", "text": "Q0258 is refiled by Q0287, and is not taken further"}
+{"at": "2026-12-30T23:05:18Z", "branch": null, "card": "Q0287", "text": "Q0287 REPRODUCED (deciding: True)"}
+{"at": "2026-12-30T23:05:18Z", "branch": null, "card": "Q0287", "text": "Q0287 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
