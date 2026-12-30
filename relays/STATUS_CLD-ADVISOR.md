@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M222
-state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-29_M221_THE_NEXT_TEN_NEGATIVES (replaces the first one there: the four notes, the six owed member scopes, the gate's frozen table empty, a lock for B1330), on main's c8be4f562; 67 gates, 366 test files, none red
-on: M222 done: the attack on THE_PLAN.md 5b (relays/advisor_2026-12-29_the_negatives_read/ATTACK_ON_5B.md) and the widened patch
+read: M223
+state: NOTHING waiting at main: the seven points and the widened patch are in (row 2621). One more look at 5b as mended: relays/advisor_2026-12-29_the_negatives_read/ATTACK_ON_5B_MENDED.md
+on: the next ten negatives (the 21st to the 30th), by the five questions and the sixth of M223
 needs: main's word on widening the registry's row for "give no flavour structure" (M217's README)
-next push: the next ten of the 171, or what main asks
+next push: the third ten of the 171
 
 # cld-advisor — status
 
