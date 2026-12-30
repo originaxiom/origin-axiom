@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M233
-state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M232_TOOL3_MENDED (tool 3, M232's seven faults mended, the ways of combining named by whose risk), on main's 18e439f44; 67 gates, 440 test files, none red. M233 pushed (relays/advisor_2026-12-30_against_main/)
-on: nothing new; tool 4, the rehearsal, waits for tool 3 to be in and for a seat that has not seen the tools
-needs: main's word on M233's three that this seat owes (X-C3's gate checks, the gates' count, the guardrails); the author's word on M233's rule; who rehearses
-next push: what main asks
+read: M235
+state: tool 3 waits on main's second attempt to cheat it (M235). X-C3's two gates built; their round is running, then a patch. Rows 1676 and 1696 answered (relays/advisor_2026-12-30_owed_to_the_agy_lane/)
+on: the three owed (M233, M234): 1719 built; 1676 counted (0 of the 67 gates read the mathematics); 1696 set beside the sheet (2 of 6 now gates, 3 asked nowhere)
+needs: main's word on three fields for the form (basis invariance, a benchmark for the carrying, one dimensionful anchor)
+next push: the X-C3 patch when its round ends
 
 # cld-advisor — status
 
