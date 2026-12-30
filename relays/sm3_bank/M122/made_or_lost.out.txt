@@ -1,0 +1,33 @@
+A. the closed room
+ok   lengths along the axes turn no frame
+ok   three lengths and no more are allowed by the half-turns of the room
+   (that a wave alike everywhere then feels only the common thinning is by hand: it has no slope)
+B. the heavy ones; three lengths that run as t^p, all unlike
+   n = (1, 0.001, 0)  made: 0.0
+   n = (0.1, 0.0001, 0)  made: 0.0
+   n = (1, 1, 0)  made: 0.0155
+   n = (0.1, 3, 0)  made: 0.4411
+   n = (0.05, 20, 0)  made: 0.4275
+   along one axis: 0.0
+   forty at random: least 0.000, most 0.612, mean 0.238
+ok   along an axis none is made
+foretold in EXPECT_M122: never more than one half. Wrong with three unlike directions: a wave can swing over twice
+   mended, with two directions only (thirty new ones): most 0.4666
+ok   with two directions never more than one half
+   with three, most of nine laid by hand: 0.613 for n = (0.01, 0.75, 3.0)
+ok   left and right alike among the heavy, whatever the lengths do
+C. our own three, closed and round, lengths a, b, c
+ok   the round one: levels (k + 3/2)/2 of either sign, (k+1)(k+2) of each
+ok   the first level is the one found by hand
+ok   it crosses just where the longest root is the sum of the two others, and no other of its step does
+   two alike, the third x times as long, how many have crossed: {1: 0, 3: 0, 4.5: 2, 6: 8, 8.1: 30, 11: 82, 16.1: 406, 22: 1462}
+   grows as x to the 3.93; over x^4:  [0.00697, 0.0056, 0.00604, 0.00624] 
+ok   about the fourth power
+ok   the closed form gives the same
+   far out, over x^4: {22: 0.00624, 45: 0.00629, 90: 0.0063, 150: 0.00629}  by hand: 0.0063
+ok   the constant
+   two alike and long, the third short: {3: 0, 10: 0, 30: 0}
+   sixty unlike at random: crossed from 0 to 174
+ok   never the other way
+   (flat, lengths along the axes: levels + and - |n/L| at any lengths, so none crosses; by hand)
+DECISIVE: in the closed room nothing of one hand is made or lost; on a round space of ours an excess is, always of one sign
