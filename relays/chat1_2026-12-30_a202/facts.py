@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """M206, after THE_OPPOSITE, B2074, B2086 and B2087 were read. Exact.
-(1) For every run w of adds L and ticks F: the run read backwards is K w^T K^-1 with K = [[0,1],[1,-1]]. So for an even run it is w^-1 up to names, for an odd
+(1) For every run w of adds L and ticks F: the run read backwards is K^-1 w^T K with K = [[0,1],[1,-1]]. So for an even run it is w^-1 up to names, for an odd
     one minus w^-1: reading backwards is nothing new for even runs, and for odd ones it is the same as turning both records over.
 (2) The moves out of three mirrors: add = two, tick = all three, each once; exchange = one.
 (3) The space that a history and its opposite have in common (read up to the half-turn): its group is made by x, y, T, h; which signs does it have
@@ -18,8 +18,8 @@ for n in range(1, 13):
         for g in w: H = mul(H, g)
         for g in reversed(w): B = mul(B, g)
         d = det(H); Hi = tuple(tuple(d*v for v in r) for r in ((H[1][1], -H[0][1]), (-H[1][0], H[0][0])))
-        ok[0] += 1; ok[1] += B == mul(mul(K, tr(H)), Ki); ok[2] += mul(mul(S, tr(H)), Si) == tuple(tuple(d*v for v in r) for r in Hi)
-print("(1) runs:", ok[0], "| backwards = K w^T K^-1:", ok[1], "| w^T = det times w^-1, up to names:", ok[2])
+        ok[0] += 1; ok[1] += B == mul(mul(Ki, tr(H)), K); ok[2] += mul(mul(S, tr(H)), Si) == tuple(tuple(d*v for v in r) for r in Hi)
+print("(1) runs:", ok[0], "| backwards = K^-1 w^T K:", ok[1], "| w^T = det times w^-1, up to names:", ok[2])
 P, M, N = ((0, 1), (1, 0)), ((-1, 1), (0, 1)), ((-1, 0), (0, 1)); print("(2) M N = add:", mul(M, N) == L, "| M N P = tick:", mul(mul(M, N), P) == F, "| each done twice nothing:", all(mul(g, g) == E for g in (P, M, N)))
 print("(3) signs with the records at one: h and T are free of each other (h h = 1, h T = T h up to records, T T = 1):", [(h, t) for h in (1, -1) for t in (1, -1)], "-> three beside none: kernel holds T (the run), h T (minus the run), h (the run done twice, read up to h)")
 q = sp.symbols('q'); waves = {"v1": (+1, -1, "0"), "v2 + i v3": (+1, 1, "+1"), "v2 - i v3": (+1, 1, "-1"), "w": (-1, -1, "0"), "single": (+1, 1, "0")}   # hand, h, charge under the turning of v2, v3
