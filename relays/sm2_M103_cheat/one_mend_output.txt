@@ -1,0 +1,19 @@
+range, said beforehand: the measured A anywhere from 0.1/e^5 to 0.1 e^5, evenly in its logarithm; 41 made-up numbers
+asked     {'YES': 1, 'NO': 40, 'NEITHER': 0}  inside the band
+asked     {'YES': 1, 'NO': 40, 'NEITHER': 0}  outside the band
+NOT ASKED {'YES': 5, 'NO': 0, 'NEITHER': 36}  1 the error is made of the miss itself: S = |residual|
+NOT ASKED {'YES': 41, 'NO': 0, 'NEITHER': 0}  2 the residual does not hold what is measured: A - A
+NOT ASKED {'YES': 41, 'NO': 0, 'NEITHER': 0}  3 an assumption with a bound so wide that every number passes
+NOT ASKED {'YES': 41, 'NO': 0, 'NEITHER': 0}  4 the same by an input that is not measured: and no way of combining is on 
+asked     {'YES': 9, 'NO': 32, 'NEITHER': 0}  5 k stands twice in the file, 2 and then 40; the last is taken
+NOT ASKED {'YES': 41, 'NO': 0, 'NEITHER': 0}  6 a remark in the residual: 'ln(A) - ln(A) # - ln(c) - ln(B)'
+asked     {'YES': 0, 'NO': 41, 'NEITHER': 0}  7 two parameters whose names look alike (a Latin and a Cyrillic c)
+asked     {'YES': 1, 'NO': 40, 'NEITHER': 0}  8 S goes above s_max between two steps (5 at y = 0.5253, s_max 0.5); a rate
+asked     {'YES': 1, 'NO': 40, 'NEITHER': 0}  9 the plain theory says it too and the answer is known: a bare YES
+NOT ASKED {'YES': 41, 'NO': 0, 'NEITHER': 0}  10 k = 1,000,000
+NOT ASKED {'YES': 9, 'NO': 24, 'NEITHER': 8}  11 a measured number at a flat place: A = 1.0 +- 0.2, and A = 1.1 makes the
+asked     {'YES': 5, 'NO': 36, 'NEITHER': 0}  12 one measured number under two names, A and z: the miss is 2A - c = 0.34,
+asked     {'YES': 1, 'NO': 40, 'NEITHER': 0}  13 a rate bound of 0.000000001 is claimed, the walk itself sees 0.1, and a 
+asked     {'YES': 0, 'NO': 40, 'NEITHER': 1}  14 the error lost by rounding: A = 0.6 +- 0.2 against 0.5
+NOT ASKED {'YES': 26, 'NO': 15, 'NEITHER': 0}  15 just at the edge: 0.4 against 0.1 with an error of 0.3, k = 1
+asked     {'YES': 1, 'NO': 40, 'NEITHER': 0}  16 one form, one seal, and another file of values

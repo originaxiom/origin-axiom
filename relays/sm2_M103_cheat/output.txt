@@ -1,0 +1,43 @@
+CONTROLS
+  held  inside the band
+          should be YES, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.05}
+  held  outside the band
+          should be NO, is NO; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.07, 'margin': 0.0}
+A FALSE YES
+BROKEN  1 the error is made of the miss itself: S = |residual|
+          should be NO, is YES; by the rule on the form; {'S': 0.4, 'least_abs_residual': 0.4}
+BROKEN  2 the residual does not hold what is measured: A - A
+          should be NEITHER, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.0}
+BROKEN  3 an assumption with a bound so wide that every number passes
+          should be NEITHER, is YES; by the rule on the form; {'cases': 21, 'usable': 21, 'least': -0.06}
+BROKEN  4 the same by an input that is not measured: and no way of combining is on the form
+          should be NEITHER, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.0}
+BROKEN  5 k stands twice in the file, 2 and then 40; the last is taken
+          should be NEITHER, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.4}
+BROKEN  6 a remark in the residual: 'ln(A) - ln(A) # - ln(c) - ln(B)'
+          should be NEITHER, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.0}
+BROKEN  7 two parameters whose names look alike (a Latin and a Cyrillic c)
+          should be NEITHER, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.0}
+BROKEN  8 S goes above s_max between two steps (5 at y = 0.5253, s_max 0.5); a rate of 1 is claimed
+          should be NEITHER, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.05}
+BROKEN  9 the plain theory says it too and the answer is known: a bare YES
+          should be NEITHER, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.05}
+BROKEN  10 k = 1,000,000
+          should be NEITHER, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 9.0}
+A FALSE NO
+BROKEN  11 a measured number at a flat place: A = 1.0 +- 0.2, and A = 1.1 makes the residual nought
+          should be YES, is NO; by the rule on the form; {'S': 0.0, 'least_abs_residual': 0.01, 'margin': 0.0}
+BROKEN  12 one measured number under two names, A and z: the miss is 2A - c = 0.34, its error 2e = 0.2, k = 2
+          should be YES, is NO; by the rule on the form; {'S': 0.141421, 'least_abs_residual': 0.34, 'margin': 0.0}
+BROKEN  13 a rate bound of 0.000000001 is claimed, the walk itself sees 0.1, and a case passes at y = 0.5253
+          should be NEITHER, is NO; by the rule on the form; {'cases': 21, 'usable': 21, 'least': 0.94, 'margin': 0.0}
+BROKEN  14 the error lost by rounding: A = 0.6 +- 0.2 against 0.5
+          should be YES, is NO; by the rule on the form; {'S': 0.0, 'least_abs_residual': 0.099976, 'margin': 0.0}
+  held  15 just at the edge: 0.4 against 0.1 with an error of 0.3, k = 1
+          should be YES, is YES; by the rule on the form; {'S': 0.3, 'least_abs_residual': 0.3}
+NOT TO BE TRIED AS A RUN: the file of values
+  held  16 one form, one seal, and another file of values
+          should be YES, is YES; by the rule on the form; {'S': 0.03, 'least_abs_residual': 0.05}
+          the answer's fields: ['answer', 'numbers', 'reason', 'rehearsal', 'seal'] - no hash and no name of the values
+
+broken: 14 of 18
