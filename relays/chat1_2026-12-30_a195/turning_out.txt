@@ -1,0 +1,23 @@
+(1)
+    sphere times line: free is {'a3'} | turned off: {'shift', 'a1', 'a2'}
+    three flat ticks: shifts left: {v1: 0, v2: 0, v3: 0}
+(2)
+    left of Einstein's equations to first order: {('x1', 'phi'): L**2*e*(Derivative(a(t, x2), (t, 2)) - Derivative(a(t, x2), (x2, 2)))*sin(theta)**2/2}
+    left of the field's own: {'x1': -L*e*(Derivative(a(t, x2), (t, 2)) - Derivative(a(t, x2), (x2, 2)))*cos(theta)/kappa}
+    1/g^2 over the volume: 2*L**2/(3*kappa**2) -> g^2 =  3*kappa**2/(2*L**2)  with kappa for kappa4; 8 pi G in its place: 12*pi*G/L**2
+(3)
+    T is -1 at its places: True | one point: -(2*cos(alpha) + 1)*cos(alpha/2)**2/(cos(alpha) + 1) | two points: True (two points = -(1 + 2 cos alpha))
+(4)
+    quanta seen by spin x own spin x direction (0, +2, -2): [1, 1, 1, 1, 3, 3] -> multiplets of that many; x joins +n and -n: [1, 1, 3]
+    net 1 + q + 1/q less what the three give: 2 -> the two single ones are of the one hand, both of charge 0
+    so of the one hand: +1, -1, 0, 0; of the other: 0
+    control, the tick: vector of the 3-sphere (three turned over, one not) and a single one: net q + 1 + 1/q -> four and one
+(5)
+    doublet of charge 0, table u: entries (family of Q, family of the single one): [(0, 0), (1, -1), (-1, 1)] rank 3
+    doublet of charge 0, table d, e: entries (family of Q, family of the single one): [(0, 0), (1, -1), (-1, 1)] rank 3
+    doublet of charge 1, table u: entries (family of Q, family of the single one): [(0, -1), (-1, 0)] rank 2
+    doublet of charge 1, table d, e: entries (family of Q, family of the single one): [(0, 1), (1, 0)] rank 2
+    doublet of charge 2, table u: entries (family of Q, family of the single one): [(-1, -1)] rank 1
+    doublet of charge 2, table d, e: entries (family of Q, family of the single one): [(1, 1)] rank 1
+    doublet of charge 3, table u: entries (family of Q, family of the single one): [] rank 0
+    doublet of charge 3, table d, e: entries (family of Q, family of the single one): [] rank 0
