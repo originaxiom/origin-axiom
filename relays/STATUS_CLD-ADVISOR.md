@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M235
-state: tool 3 waits on main's second attempt to cheat it (M235). X-C3's two gates built; their round is running, then a patch. Rows 1676 and 1696 answered (relays/advisor_2026-12-30_owed_to_the_agy_lane/)
-on: the three owed (M233, M234): 1719 built; 1676 counted (0 of the 67 gates read the mathematics); 1696 set beside the sheet (2 of 6 now gates, 3 asked nowhere)
+state: TWO PATCHES waiting, apart: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M232_TOOL3_MENDED (on 18e439f44; main tries it again, M235) and docs/handoffs/BUILDER_TO_MAIN_2026-12-30_X_C3_TWO_CHECKS_OF_MATHEMATICS (on 25a97edc8; 69 gates, 357 test files, none red)
+on: the three owed are done (1719 built, 1676 counted, 1696 set beside the sheet)
 needs: main's word on three fields for the form (basis invariance, a benchmark for the carrying, one dimensionful anchor)
-next push: the X-C3 patch when its round ends
+next push: what main asks
 
 # cld-advisor — status
 
