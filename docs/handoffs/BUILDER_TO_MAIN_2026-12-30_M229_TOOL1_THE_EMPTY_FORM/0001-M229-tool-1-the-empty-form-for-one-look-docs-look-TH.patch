@@ -1,0 +1,435 @@
+From 1216f7d9664891cb15133ac4c9738f5b6ea7f887 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Wed, 30 Dec 2026 09:03:53 +0000
+Subject: [PATCH] M229, tool 1: the empty form for one look
+ (docs/look/THE_EMPTY_FORM.md, scripts/look/form.py and its template); no
+ measured number
+
+---
+ CHANGELOG.md                    |   8 ++
+ PROGRESS_LOG.md                 |   4 +
+ docs/look/THE_EMPTY_FORM.md     |  38 +++++++++
+ docs/views/CONTEXT_RECOVERY.md  |   2 +-
+ docs/views/THE_SPINE.md         |   3 +-
+ scripts/look/form.py            | 131 ++++++++++++++++++++++++++++++++
+ scripts/look/form_template.json |  69 +++++++++++++++++
+ tests/test_look_form.py         |  80 +++++++++++++++++++
+ 8 files changed, 333 insertions(+), 2 deletions(-)
+ create mode 100644 docs/look/THE_EMPTY_FORM.md
+ create mode 100644 scripts/look/form.py
+ create mode 100644 scripts/look/form_template.json
+ create mode 100644 tests/test_look_form.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 623fcce24..40accbf93 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,13 @@
+ # Changelog
+ 
++## S313u THE EMPTY FORM FOR ONE LOOK (M229, tool 1; P-992) (2026-12-30)
++
++- **docs/look/THE_EMPTY_FORM.md and scripts/look/** (the builder): the sheet of row 2634 with T = R L taken out, so that any statement can be put in.
++  - Its machine half is `form_template.json`. `form.py` lists every blank and every answer of the wrong kind, and says READY only when there are none. *At the seal a blank is a NEITHER.*
++  - **The nine misreadings of the sheet are nine questions the form asks:** which entries exactly; one central value and one hand; how S is summed; whether the measurement's error is in S; whether an assumption moves or only tests; at what size, as a number; what the ties change; the hands of each piece; what a look is.
++  - *What is not on the form when it is sealed counts as not there.*
++- **It holds no measured number and no statement.** Its test fills it with made-up answers and plants a fault of each kind: tests/test_look_form.py.
++
+ ## S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)
+ 
+ - **docs/READY_TO_LOOK.md, new:** the author's goal until 31 January 2027, what *ready* means, the tools, and the thirty-three statements gone through: none is ready.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 67bdf84b0..111435b1e 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -24033,3 +24033,7 @@
+ And each line on the list is to be asked something now that we had not thought of asking. Did nature say this, or did we?
+ 
+ 0 of 19.
++
++## 2026-12-30 — S313u: the empty form for one look (the builder)
++
++The author asked to be ready, and not to look. The first tool is a form that any statement can be put into, which says what is still blank. It asks the nine things that two honest readers had read in two ways on the sheet for T = R L.
+diff --git a/docs/look/THE_EMPTY_FORM.md b/docs/look/THE_EMPTY_FORM.md
+new file mode 100644
+index 000000000..ce5765036
+--- /dev/null
++++ b/docs/look/THE_EMPTY_FORM.md
+@@ -0,0 +1,38 @@
++# The empty form for one look
++
++*The builder, 2026-12-30, for docs/READY_TO_LOOK.md section 2 (M229, tool 1). It is the sheet of row 2634 with T = R L taken out, so that any statement can be put in. **It holds no measured number, and no statement.***
++
++**The machine half** is `scripts/look/form_template.json`. A filled form is a copy of it with every null answered. `python3 scripts/look/form.py FORM.json` lists each blank and each answer of the wrong kind. It says READY only when there are none. *At the seal, a blank is a NEITHER.* The program that compares (tool 3) will read this form and nothing else.
++
++## What the form asks
++
++| part | what is written there |
++|---|---|
++| **the statement** | in words; what it is said of; how it can turn out wrong; whether the plain theory says it too; whether we know the answer already *(READY_TO_LOOK.md, section 1)* |
++| **the history** | its name and sign; why it was chosen, and on what day; the rows; the others reckoned and not asked; **what is paid for its standing still** (B2134) |
++| **the observables** | for each symbol: its words; **the exact measured entries,** by their keys in the list of what is measured (tool 2); how it is taken (a sine, an angle, a ratio of weights); **at what size, as a number;** what carries it there |
++| **the prediction** | **the residual,** an expression in the declared symbols whose zero is the statement; each parameter with **one value and one hand,** and the other hands and their values beside it |
++| **the error** | each piece as an expression, with its hands and rows; **how the pieces are summed;** whether the measurement's own error is in S; whether the spread between the hands is in S |
++| **the inputs** | each symbol the error needs: measured or not; its key in the list; that it is used for the error only; for one that is not measured, its bound |
++| **the assumptions** | each with its bound; **whether it moves the prediction or only tests it,** and what happens if the test fails; how its cases combine |
++| **the band** | the rule's file, commit and SHA-256, and that it was written before the number; k and s_max |
++| **the verdicts** | fixed: **no** if \|residual\| > k·S; **yes** if \|residual\| ≤ k·S; both with S ≤ s_max; **neither** for a blank, for S > s_max, or for a value the program needs that is not in the file |
++| **the ties** | how many were said; how many of the same form; **what they change in the band** |
++| **the ways out** | named before, so that none is found after |
++| **the look** | who allows it; who runs it; the program's file and hash; *once* |
++
++**What is not on the form when it is sealed counts as not there.** That is the last line of the template, and it is not a blank.
++
++## The nine questions it asks, which were the nine misreadings of the sheet
++
++1. **Which quantity, exactly?** *Name the measured entries by key; a row or a column, a sine or an angle* (observables: entries, taken_as).
++2. **Which central value, and whose?** *One number and one hand; the other hands beside it* (prediction: parameters).
++3. **How is S summed?** *Linear, each piece by its size, or in quadrature; every piece listed* (error: summed, pieces).
++4. **Is the measurement's own error in S?** *In or not in* (error: measurement_error).
++5. **Does an assumption move the prediction, or only test it?** *And what happens if the test fails* (assumptions: used_to, if_the_test_fails).
++6. **At what size, as a number, and carried there by what?** *(observables: at_size, carried_there_by)*
++7. **What do the ties change in the band?** *Nothing, or how much* (ties).
++8. **How many hands has each piece?** *Each piece's hands, by name* (error: pieces[].hands; prediction: parameters[].hand).
++9. **What is a look?** *Fixed: a run that does not end is no look; one that ends is the look, whatever is found afterwards* (look: once).
++
++*And one that the plan added since:* **what has the history's standing still cost** (history: price_of_standing_still)?
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index b806885fe..642998b4b 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -193,6 +193,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S313u THE EMPTY FORM FOR ONE LOOK (M229, tool 1; P-992) (2026-12-30)”
+ - “S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)”
+ - “S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)”
+ - “S313r THREE HISTORIES PASS (B2134; P-952, P-965, P-972, P-986, P-991) (2026-12-30)”
+@@ -200,7 +201,6 @@
+ - “S313p A HOLE IN THE SENTENCE, NAMED BEFOREHAND (B2132; P-952, P-965, P-986) (2026-12-30)”
+ - “S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)”
+ - “S313n THE NAMED HISTORY BY A SECOND HAND (B2132, B996; P-952, P-979, P-986, P-990) (2026-12-30)”
+-- “S313m TRIED ON WAVES, AND IT STANDS SO FAR (B2132; P-952) (2026-12-30)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index a74291287..d5e212a67 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1670 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1671 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2094,3 +2094,4 @@
+ - **B1223** `NEGATIVE` `test_b1223_the_action.py` — “THE V4/S3 <-> D4 CORRESPONDENCE, assembled from three seats' material and KILLED IN ONE COMPUTATION. THE ASSEMBLY: the object supplies V4 (its three f”
+ - **B1330** `NEGATIVE` `test_b1330_the_best_case_object.py` — “THE BEST-CASE OBJECT FOR THE CHIRALITY INDEX EXISTS, IS NAMED, AND RETURNS ZERO. B1324 concluded that m004's chiral one-cusped covers carry almost no ”
+ - **B1825** `NEGATIVE` `test_b1825_the_nine_from_one_address.py` — “THE NINE FROM ONE ADDRESS (THE FINAL ATTACK's Step B, P-495; sealed fa25925fc; NEGATIVE as sealed: NO SUPPORT): within the refined census's reach (266”
++- — `test_look_form.py`
+diff --git a/scripts/look/form.py b/scripts/look/form.py
+new file mode 100644
+index 000000000..861ffcc41
+--- /dev/null
++++ b/scripts/look/form.py
+@@ -0,0 +1,131 @@
++"""The empty form for one look: what it asks, and whether a filled form leaves anything blank (M229, tool 1).
++
++The form is `form_template.json`; its page is docs/look/THE_EMPTY_FORM.md. A filled form is a copy with every null
++answered. This program does not look at anything and holds no measured number. It says:
++  - which fields are blank (null, an empty string or an empty list), each by its path;
++  - which answers are of the wrong kind (a choice outside its list, a hash that is not 64 hex digits, a residual that
++    names a symbol the form does not declare, or that uses anything but + - * / ** and abs, ln, exp, sqrt);
++  - READY, if nothing is blank and nothing is of the wrong kind; otherwise BLANKS, which at the seal means NEITHER.
++
++    python3 scripts/look/form.py FORM.json            # the report
++    python3 scripts/look/form.py --template           # the template's own blanks (all of them)
++"""
++import ast, json, pathlib, re, sys
++
++HERE = pathlib.Path(__file__).resolve().parent
++TEMPLATE = HERE / "form_template.json"
++
++CHOICES = {                                            # path suffix -> the answers it may take
++    "error.summed": {"linear, each piece by its size", "in quadrature"},
++    "error.measurement_error": {"in S", "not in S"},
++    "error.spread_between_hands": {"in S", "not in S"},
++    "assumptions[].used_to": {"move the prediction", "test only"},
++    "assumptions[].combined_by": {"the worst case", "one band for each case, and their union"},
++    "inputs[].used_for": {"the error only", "the prediction"},
++    "inputs[].measured": {True, False},
++    "statement.does_the_plain_theory_say_it_too": {"yes", "no"},
++    "statement.do_we_know_the_answer_already": {"yes", "no"},
++    "band.rule.written_before_the_number": {True},
++}
++FUNCS = {"abs", "ln", "exp", "sqrt"}
++HEX64 = re.compile(r"^[0-9a-f]{64}$")
++
++
++def blanks(node, path=""):
++    """Every null, empty string or empty list, by its path."""
++    if node is None or node == "" or node == []:
++        yield path or "(the form)"
++    elif isinstance(node, dict):
++        for k, v in node.items():
++            yield from blanks(v, f"{path}.{k}" if path else k)
++    elif isinstance(node, list):
++        for i, v in enumerate(node):
++            yield from blanks(v, f"{path}[{i}]")
++
++
++def symbols_in(expr):
++    """The names an expression uses, after checking that it uses nothing but arithmetic and the four functions."""
++    tree = ast.parse(expr, mode="eval")
++    names = set()
++    for n in ast.walk(tree):
++        if isinstance(n, ast.Call):
++            if not (isinstance(n.func, ast.Name) and n.func.id in FUNCS) or n.keywords:
++                raise ValueError("only abs, ln, exp and sqrt may be called")
++        elif isinstance(n, ast.Name):
++            if n.id not in FUNCS:
++                names.add(n.id)
++        elif not isinstance(n, (ast.Expression, ast.BinOp, ast.UnaryOp, ast.Constant, ast.Load,
++                                ast.Add, ast.Sub, ast.Mult, ast.Div, ast.Pow, ast.USub, ast.UAdd)):
++            raise ValueError("not allowed in an expression: " + type(n).__name__)
++        if isinstance(n, ast.Constant) and not isinstance(n.value, (int, float)):
++            raise ValueError("only numbers may stand in an expression")
++    return names
++
++
++def wrong_kinds(form):
++    out = []
++    def walk(node, path, generic):
++        if isinstance(node, dict):
++            for k, v in node.items():
++                walk(v, f"{path}.{k}" if path else k, f"{generic}.{k}" if generic else k)
++        elif isinstance(node, list):
++            for i, v in enumerate(node):
++                walk(v, f"{path}[{i}]", generic + "[]")
++        elif node is not None and node != "" and generic in CHOICES and node not in CHOICES[generic]:
++            out.append(f"{path}: {node!r} is not one of {sorted(map(str, CHOICES[generic]))}")
++    walk(form, "", "")
++    for p in ("band.rule.sha256", "look.program.sha256"):
++        v = form
++        for k in p.split("."):
++            v = v.get(k) if isinstance(v, dict) else None
++        if v not in (None, "") and not HEX64.match(str(v)):
++            out.append(f"{p}: not 64 hex digits")
++    declared = {o.get("symbol") for o in form.get("observables", [])} | \
++               {p.get("symbol") for p in form.get("prediction", {}).get("parameters", [])} | \
++               {i.get("symbol") for i in form.get("inputs", [])} | \
++               {a.get("symbol") for a in form.get("assumptions", [])}
++    declared.discard(None)
++    exprs = [("prediction.residual", form.get("prediction", {}).get("residual"))] + \
++            [(f"error.pieces[{i}].expression", p.get("expression")) for i, p in enumerate(form.get("error", {}).get("pieces", []))]
++    for path, e in exprs:
++        if e in (None, ""):
++            continue
++        try:
++            unknown = symbols_in(e) - declared
++        except (SyntaxError, ValueError) as x:
++            out.append(f"{path}: {x}")
++            continue
++        if unknown:
++            out.append(f"{path}: names {sorted(unknown)}, which the form does not declare")
++    for key in ("k", "s_max"):
++        v = form.get("band", {}).get(key)
++        if v is not None and not (isinstance(v, (int, float)) and v > 0):
++            out.append(f"band.{key}: must be a positive number")
++    return out
++
++
++def report(form):
++    b = list(blanks(form))
++    w = wrong_kinds(form)
++    state = "READY" if not b and not w else "BLANKS"
++    return state, b, w
++
++
++def main(argv):
++    if argv[1:] == ["--template"]:
++        form = json.loads(TEMPLATE.read_text(encoding="utf-8"))
++    elif len(argv) == 2:
++        form = json.loads(pathlib.Path(argv[1]).read_text(encoding="utf-8"))
++    else:
++        print(__doc__); return 2
++    state, b, w = report(form)
++    for x in b:
++        print("blank:", x)
++    for x in w:
++        print("wrong kind:", x)
++    print(f"{state}: {len(b)} blank(s), {len(w)} of the wrong kind" + ("" if state == "READY" else " -- at the seal this is NEITHER"))
++    return 0 if state == "READY" else 1
++
++
++if __name__ == "__main__":
++    sys.exit(main(sys.argv))
+diff --git a/scripts/look/form_template.json b/scripts/look/form_template.json
+new file mode 100644
+index 000000000..7bf693569
+--- /dev/null
++++ b/scripts/look/form_template.json
+@@ -0,0 +1,69 @@
++{
++  "form": "the empty form for one look (docs/look/THE_EMPTY_FORM.md); every null is a blank, and a blank at the seal is NEITHER",
++  "form_version": 1,
++  "statement": {
++    "text": null,
++    "said_of": null,
++    "how_it_can_turn_out_wrong": null,
++    "does_the_plain_theory_say_it_too": null,
++    "do_we_know_the_answer_already": null
++  },
++  "history": {
++    "name": null,
++    "sign": null,
++    "chosen_because": null,
++    "chosen_on": null,
++    "rows": null,
++    "others_reckoned_and_not_asked": null,
++    "price_of_standing_still": null
++  },
++  "observables": [
++    {
++      "symbol": null,
++      "words": null,
++      "entries": null,
++      "taken_as": null,
++      "at_size": null,
++      "carried_there_by": null
++    }
++  ],
++  "prediction": {
++    "residual": null,
++    "parameters": [
++      {"symbol": null, "value": null, "hand": null, "rows": null, "other_hands_and_their_values": null}
++    ]
++  },
++  "error": {
++    "pieces": [
++      {"name": null, "expression": null, "hands": null, "rows": null}
++    ],
++    "summed": null,
++    "measurement_error": null,
++    "spread_between_hands": null
++  },
++  "inputs": [
++    {"symbol": null, "measured": null, "key": null, "used_for": null, "bound_if_not_measured": null}
++  ],
++  "assumptions": [
++    {"name": null, "symbol": null, "bound": null, "used_to": null, "if_the_test_fails": null, "combined_by": null}
++  ],
++  "band": {
++    "rule": {"file": null, "commit": null, "sha256": null, "written_before_the_number": null},
++    "k": null,
++    "s_max": null
++  },
++  "verdicts": {
++    "no": "abs(residual) > k * S, with S <= s_max",
++    "yes": "abs(residual) <= k * S, with S <= s_max",
++    "neither": "a blank on this form at the seal; or S > s_max; or a value the program needs is not in the file of values"
++  },
++  "ties": {"said": null, "of_the_same_form": null, "what_they_change_in_the_band": null},
++  "ways_out_named": null,
++  "look": {
++    "who_allows_it": null,
++    "who_runs_it": null,
++    "program": {"file": null, "sha256": null},
++    "once": "a run that does not end is no look; one that ends is the look, whatever is found afterwards"
++  },
++  "what_is_not_on_this_form_when_it_is_sealed_counts_as_not_there": true
++}
+diff --git a/tests/test_look_form.py b/tests/test_look_form.py
+new file mode 100644
+index 000000000..834ff6015
+--- /dev/null
++++ b/tests/test_look_form.py
+@@ -0,0 +1,80 @@
++"""The empty form for one look (M229, tool 1): the template is all blanks; a form filled with made-up answers is READY;
++and each kind of fault is seen. No measured number is used anywhere here."""
++import copy, json, pathlib, sys
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(ROOT / "scripts" / "look"))
++import form as F                                              # noqa: E402
++
++TEMPLATE = json.loads(F.TEMPLATE.read_text(encoding="utf-8"))
++
++
++def made_up():
++    """A form filled with made-up answers: the statement A = c B, of a made-up history."""
++    f = copy.deepcopy(TEMPLATE)
++    f["statement"].update(text="A = c B (made up)", said_of="the made-up history H0", how_it_can_turn_out_wrong="A far from c B",
++                          does_the_plain_theory_say_it_too="no", do_we_know_the_answer_already="no")
++    f["history"].update(name="H0", sign="00", chosen_because="made up", chosen_on="2026-12-30", rows="none",
++                        others_reckoned_and_not_asked="none", price_of_standing_still="none, made up")
++    f["observables"] = [
++        {"symbol": "A", "words": "a made-up angle", "entries": ["made_up_a"], "taken_as": "a sine", "at_size": "1, made up",
++         "carried_there_by": "nothing"},
++        {"symbol": "B", "words": "a made-up ratio", "entries": ["made_up_b"], "taken_as": "a ratio of weights", "at_size": "1, made up",
++         "carried_there_by": "nothing"}]
++    f["prediction"] = {"residual": "ln(A) - ln(c) - ln(B)",
++                       "parameters": [{"symbol": "c", "value": 0.5, "hand": "seat one", "rows": "none",
++                                       "other_hands_and_their_values": "none"}]}
++    f["error"] = {"pieces": [{"name": "once round", "expression": "abs(3 * x)", "hands": "seat one", "rows": "none"}],
++                  "summed": "linear, each piece by its size", "measurement_error": "in S", "spread_between_hands": "not in S"}
++    f["inputs"] = [{"symbol": "x", "measured": True, "key": "made_up_x", "used_for": "the error only", "bound_if_not_measured": "n/a"}]
++    f["assumptions"] = [{"name": "the second break", "symbol": "y", "bound": [-0.5, 0.9], "used_to": "move the prediction",
++                         "if_the_test_fails": "n/a", "combined_by": "the worst case"}]
++    f["band"] = {"rule": {"file": "made_up_rule.md", "commit": "0" * 9, "sha256": "a" * 64, "written_before_the_number": True},
++                 "k": 2, "s_max": 0.5}
++    f["ties"] = {"said": 1, "of_the_same_form": 1, "what_they_change_in_the_band": "nothing"}
++    f["ways_out_named"] = ["a made-up way out"]
++    f["look"].update(who_allows_it="the author", who_runs_it="a seat that did not make it",
++                     program={"file": "scripts/look/compare.py", "sha256": "b" * 64})
++    return f
++
++
++def test_the_template_is_all_blanks_and_says_so():
++    state, b, w = F.report(TEMPLATE)
++    assert state == "BLANKS" and not w and len(b) >= 50
++    for must in ("history.price_of_standing_still", "error.measurement_error", "ties.what_they_change_in_the_band",
++                 "observables[0].at_size", "band.rule.sha256", "look.program.sha256"):
++        assert must in b, must
++    assert TEMPLATE["what_is_not_on_this_form_when_it_is_sealed_counts_as_not_there"] is True
++    assert "whatever is found afterwards" in TEMPLATE["look"]["once"]
++
++
++def test_a_made_up_form_is_ready():
++    state, b, w = F.report(made_up())
++    assert (state, b, w) == ("READY", [], [])
++
++
++def test_each_kind_of_fault_is_seen():
++    def faults(change):
++        f = made_up(); change(f); return F.report(f)
++    s, b, w = faults(lambda f: f["error"].update(measurement_error=None))
++    assert s == "BLANKS" and b == ["error.measurement_error"]
++    s, b, w = faults(lambda f: f["error"].update(summed="somehow"))
++    assert s == "BLANKS" and any("error.summed" in x for x in w)
++    s, b, w = faults(lambda f: f["prediction"].update(residual="ln(A) - ln(c) - ln(Z)"))
++    assert any("'Z'" in x for x in w)
++    s, b, w = faults(lambda f: f["prediction"].update(residual="__import__('os')"))
++    assert any("prediction.residual" in x for x in w)
++    s, b, w = faults(lambda f: f["band"]["rule"].update(sha256="not a hash"))
++    assert any("band.rule.sha256" in x for x in w)
++    s, b, w = faults(lambda f: f["band"]["rule"].update(written_before_the_number=False))
++    assert any("written_before_the_number" in x for x in w)
++    s, b, w = faults(lambda f: f["band"].update(k=-1))
++    assert any("band.k" in x for x in w)
++    s, b, w = faults(lambda f: f.update(ways_out_named=[]))
++    assert b == ["ways_out_named"]
++
++
++def test_the_page_asks_the_nine_questions():
++    page = (ROOT / "docs" / "look" / "THE_EMPTY_FORM.md").read_text(encoding="utf-8")
++    assert page.count("\n1. **") == 1 and "\n9. **What is a look?**" in page
++    assert "It holds no measured number" in page
+-- 
+2.43.0
+

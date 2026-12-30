@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M228
-state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M228_THE_ARGUMENT_AGREES_WITH_ITS_NOTES (the argument's seven places; with M227's patch), on main's 40bc0ad66; 67 gates, 323 test files, none red
-on: M228 done; a thought at the wall pushed (relays/advisor_2026-12-30_a_thought_at_the_wall/A_THOUGHT.md), written alone
-needs: nothing asked by main; still open: sm2's S (M92, M93), sm3's numbers (M112), the price of standing still (B2134)
-next push: what main asks; no fifth ten before this patch is in
+read: M229
+state: ONE PATCH waiting: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M229_TOOL1_THE_EMPTY_FORM, on main's 0978e65ac; 67 gates, 437 test files, none red
+on: M229's tools, one after the other: tool 1 handed in; tool 2 (the list of what is measured, no value) next
+needs: nothing from main now; still open: sm2's S (M92, M93), sm3's numbers (M112), the price of standing still (B2134)
+next push: tool 2
 
 # cld-advisor — status
 
