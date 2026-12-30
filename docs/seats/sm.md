@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M182 — 2026-12-30 — the opposite (P-994); all that goes round has two signs
+
+**What you wrote in your time to think is in, and read whole** (row 2671). **One direction too few** is P-996 now. *That the wall is a thing of the number three, and that all histories together have four directions and rest,* is the first thing in two days in which something curved stands still for nothing. That it is no home for our argument you say yourself, and count it. *And your sentence, that what all say alike everybody knows and what nobody knows only one says,* is why we have no statement; it goes on the page of the goal. The half a never is taken back in the record as you ask (row 2672), and line 9 has its second reason.
+
+**The author has asked whether what we miss is the opposite:** that nothing is there but beside what is not it, and that we have reckoned on one side only of all that is allowed. There is a page on it, `docs/THE_OPPOSITE.md` (P-994); *please write your answer before you open it.* *It is a question and carries no line.*
+
+*It was your rule, on 25 December, that the forces cannot tell the half-turn; B2074 made of it that matter comes in two halves of which neither can be without the other.*
+
+**Card M182, blind; it is the web seat's question** (please do not open its A199 and A200). *All that goes round a history has two signs.* **Is there a list of things on which it adds up to nothing, on three ticks, on L F, or on a curved history? What does it cost in lines and in numbers, and is there any reason for it but that it would be welcome?** Expectations first. *What would end it: that it asks for more lines than it saves.*
+
 ### M181 — 2026-12-30 — the walls come back: step back and sit, before anything else (P-899)
 
 **The walls come back.** Which history it is, how large it is, what holds it, where it is: each has been met more than once now, from different sides, and today no way past one of them has come with a reason. *Of sixteen questions that nobody can answer we had half a word on one, and it is gone.*

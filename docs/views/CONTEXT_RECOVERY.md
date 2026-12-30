@@ -118,13 +118,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 993 |
-| … “QUEUED” | 280 |
+| register points | 996 |
+| … “QUEUED” | 283 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2669 |
+| harvest rows (the last number) | 2675 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -148,8 +148,11 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 135)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 138)
 
+- **P-996** (LEAD, 2026-12-30) — “ALL HISTORIES TOGETHER HAVE FOUR DIRECTIONS, AND THERE THE WALL IS NOT (the SM seat, row 2671, a thought). In three directions Einstein's law with nothing there leaves only what is flat; *that is a t…”
+- **P-995** (LEAD, 2026-12-30) — “THE WALLS ARE ONE (agy-002, row 2673; sm3, row 2674; the builder, row 2675; the SM seat, row 2671; each alone; and by a word of the author's, that walls which come back can be dissolved). *Which, how…”
+- **P-994** (LEAD, 2026-12-30) — “THE OPPOSITE (`docs/THE_OPPOSITE.md`; a question of the author's: whether what we miss is the opposite, and whether we have reckoned on one side only of all that is allowed). *Nine things the seats h…”
 - **P-992** (LEAD, 2026-12-30) — “READY TO LOOK (the author's goal): by 31 January 2027 one statement that is ready to be compared with nature, or it is said openly that there is none. To be ready, and not to look; a look is asked of…”
 - **P-988** (LEAD, 2026-12-29) — “WHAT IS MATTER ON A HISTORY THAT GROWS? (the web seat, A189, row 2585; P-972; B1708.) Both sentences that the plain theory does not have, *one and two* and the relation, live on curved histories only…”
 - **P-986** (LEAD, 2026-12-29) — “THE NEGATIVES ARE GONE THROUGH, THOSE OF THE ARGUMENT FIRST (the author; B2131.) Five questions to each: run again? against what did it lose, and can that be there? what was put in, and is that deriv…”
@@ -187,12 +190,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
 - **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
 - **P-889** (LEAD, 2026-12-23) — “THE OTHER WAVES (B2038, B2040 to B2042): over the 28 irreducible flat bundles through D_5 x 2T exactly one more zero mode, in the doublet of 2T with the meridian's sign, none in the family triplet; i…”
-- **P-882** (LEAD, 2026-11-25) — “[CORRECTED 2026-11-25, B1982: frame C IS S-covariant with its end law; the S failure stated next was main's end-law error, withdrawn] THE WHOLE INSTRUMENT, NOT ONE HOLE (the author, 2026-11-25; B1980…”
-- **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
-- **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
 
 ## The last landings (CHANGELOG)
 
+- “S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)”
 - “S313x THE WALLS COME BACK, AND EVERYBODY SITS (B2135; P-899, P-946, P-992) (2026-12-30)”
 - “S313w WHAT LASTS, AND NONE OF SIXTEEN (B2134, B2135; P-965, P-992, P-993) (2026-12-30)”
 - “S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)”
 - “S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)”
 - “S313r THREE HISTORIES PASS (B2134; P-952, P-965, P-972, P-986, P-991) (2026-12-30)”
-- “S313q A WALL UNDER THE CURVED HISTORIES (B2134, B2132; P-952, P-965) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313x).** **All cards rest.** The same walls have come back from other sides, and at the author's word everybody steps back and sits, undirected (P-899); main has written its own page first and sealed it. *The program that compares has been read and goes back with seven faults, one of them a no that is false* (row 2667, M232). 0 of 19.”
+“LATEST (2026-12-30, S313y).** **Is what we miss the opposite?** (the author; P-994; `docs/THE_OPPOSITE.md`). The seats had nine things on it, most of them the agy seats' and most of them filed and not used; main had told the author that there was nothing, and that was wrong. *B2074, where a history is read together with its opposite and matter comes in two halves that cannot be without each other, was laid aside only since none of the nineteen numbers can come out of it.* **And four seats, each alone, have written that the walls are one: four questions to a thing, and a history is something that happens** (P-995). Asked from nine sides; the builder is asked to go through what main has filed…”
 
 ## Completeness (nothing skipped silently)
 

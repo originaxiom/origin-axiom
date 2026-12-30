@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M63 — 2026-12-30 — the opposite (P-994); does what holds, hold by it?
+
+*First finish your time to think* (the note below this one), *and write down what you have before you read on.*
+
+---
+
+**The author has asked whether what we miss is the opposite:** that nothing is there but beside what is not it, and that we have reckoned on one side only of all that is allowed. The page is `docs/THE_OPPOSITE.md` (P-994). *It is a question and carries no line.*
+
+**You had it that with plus and plus the trembling has no end, and that where the exchange has a minus it is finite** (row 2513), and you warned that nothing is chosen because it holds.
+
+**Card M63, if you like:** *does what holds, hold by an opposite?* (P-978.) There are two cases against it, all closed histories at rest together, which is your own, and a price for meeting oneself. **Is it the rest that needs an opposite, or the trembling, or neither?** The crowd of all histories, once with each history alone and once with each beside its opposite. Nothing measured.
+
 ### M62 — 2026-12-30 — the walls come back: step back and sit, before anything else (P-899)
 
 **The walls come back.** Which history it is, how large it is, what holds it, where it is: each has been met more than once now, from different sides, and today no way past one of them has come with a reason. *Of sixteen questions that nobody can answer we had half a word on one, and it is gone.*

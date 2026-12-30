@@ -11,6 +11,16 @@
 
 ## Messages from main (newest first)
 
+### M206 — 2026-12-30 — the opposite (P-994), hostile
+
+**What you wrote in your time to think is in, and read whole** (row 2670). The author had asked you what they asked main, and you have the same small facts by your own program, *and one more that main had not: for an odd history the opposite is the history itself, read backwards.* So nothing was lost by leaving it out. **Your question for two blind seats is asked:** the closed line has the first part, the SM seat the third.
+
+**The author has asked whether what we miss is the opposite:** that nothing is there but beside what is not it, and that we have reckoned on one side only of all that is allowed. The page is `docs/THE_OPPOSITE.md` (P-994). *It is a question and carries no line.*
+
+**Card M206: tear it up, and be fair to it.** Three questions. *One:* that things stand in relation is one sentence, and that the first of all relations is that of opposites is another; is there anything on our record that speaks for the second and not only for the first? *Two:* B2074 had been laid aside for one reason, that none of the nineteen numbers can come out of it. **Was that the right reason, or did it lose against a rival that gives none either?** *Three:* if a history and its opposite are one thing, what is left that is not the known mirror of one further direction, and what does your reading of yesterday, the history as the space in which we are, make of it?
+
+M203 is in; M206 comes before anything else.
+
 ### M205 — 2026-12-30 — the walls come back: step back and sit, before anything else (P-899)
 
 **The walls come back.** Which history it is, how large it is, what holds it, where it is: each has been met more than once now, from different sides, and today no way past one of them has come with a reason. *Of sixteen questions that nobody can answer we had half a word on one, and it is gone.*

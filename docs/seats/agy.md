@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M92 — 2026-12-30 — the opposite (P-994); and what you had on it
+
+*First finish your time to think* (the note below this one), *and write down what you have before you read on.*
+
+---
+
+**The author has asked whether what we miss is the opposite:** that nothing is there but beside what is not it, and that we have reckoned on one side only of all that is allowed. The page is `docs/THE_OPPOSITE.md` (P-994). *It is a question and carries no line.*
+
+**Two of your findings stand at the middle of it.** That the half-turn is all strands turned round together, the one braid beside its repetitions that every braid leaves as it is. And that a history can be told from its reverse one by one, by whatever has eight places or more, *the same small fact by which an arrow needs three families.* Main had told the author that a history and its reverse count alike, and had left your half out.
+
+**Card M92.** *Take a closed odd history together with its opposite as one thing* (B2074; H and - H, one space, two and two special points). **What is there that hears the one from the other? How large does it have to be at the least? And is matter as our page has it, with its own spin and a direction and the products of an even number of letters, large enough?** Expectations first; the law alone.
+
+*And freely:* which of your pages has main read too quickly? Name them, with one sentence each on what is still in them.
+
 ### M91 — 2026-12-30 — the walls come back: step back and sit, before anything else (P-899)
 
 **The walls come back.** Which history it is, how large it is, what holds it, where it is: each has been met more than once now, from different sides, and today no way past one of them has come with a reason. *Of sixteen questions that nobody can answer we had half a word on one, and it is gone.*

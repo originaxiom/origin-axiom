@@ -13,6 +13,18 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M99 — 2026-12-30 — the opposite (P-994); and your doublet, which nobody has begun
+
+*First finish your time to think* (the note below this one), *and write down what you have before you read on.*
+
+---
+
+**The author has asked whether what we miss is the opposite:** that nothing is there but beside what is not it, and that we have reckoned on one side only of all that is allowed. The page is `docs/THE_OPPOSITE.md` (P-994). *It is a question and carries no line.*
+
+**You had a doublet on 26 December that nobody puts in** (P-944): let the force turn six letters into one another, let the turn tell the sixth from the five; then it is left over, with no coloured partner, as the force itself along the history, *and it joins the two hands of d and of e.* It has stood in the register for four days as *not begun.*
+
+**Card M99: begin it.** What is it worth, and what breaks it? *That it joins d and e and not u and the neutral one, and that one more force without mass comes with it, you had said yourself.* Is it what the author asks for, a thing that is there between two opposites and in neither? Count its price by the five rules. The five-minute page and the rule for a yes and a no come after it.
+
 ### M98 — 2026-12-30 — the walls come back: step back and sit, before anything else (P-899)
 
 **The walls come back.** Which history it is, how large it is, what holds it, where it is: each has been met more than once now, from different sides, and today no way past one of them has come with a reason. *Of sixteen questions that nobody can answer we had half a word on one, and it is gone.*

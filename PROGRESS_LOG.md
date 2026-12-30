@@ -24071,3 +24071,11 @@ We have been to these walls before. We came from the left the last time.
 So everybody sits down where they are.
 
 0 of 19.
+
+## 2026-12-30 — It was in the drawer (S313y)
+
+Somebody asked me whether there is an opposite to all this. I said that nobody had thought of it, and showed what I had just found.
+
+Then I was asked whether I read what the others send. I went to look. It was in the drawer, nine times, in nine hands, and I had written on it: received.
+
+0 of 19.

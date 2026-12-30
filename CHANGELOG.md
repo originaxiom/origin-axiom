@@ -1,5 +1,12 @@
 # Changelog
 
+## S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)
+
+- **docs/THE_OPPOSITE.md, new (P-994):** the author's question; nine things that the seats had on it; nine sides from which it is asked; what it would be worth, written down before.
+- **Against main:** an idea told as new that was on the record (docs/ERROR_LEDGER.md); 127 of 351 rows of the agy seats filed and not used, to be gone through by the builder (M233).
+- **P-995, the walls are one** (agy-002, sm3, the builder, the SM seat, each alone); **P-996, all histories together** (the SM seat). Rows 2670 to 2675.
+- Notes M214 (agy-002), M92 (agy), M167 (agy-exp), M182 (the SM seat), M99 (sm2), M120 (sm3, its own question), M206 (the web seat), M32 (the closed line), M63 (the physical seat), M233 (the builder).
+
 ## S313x THE WALLS COME BACK, AND EVERYBODY SITS (B2135; P-899, P-946, P-992) (2026-12-30)
 
 - **P-899, again:** all cards rest; a note of time to think on every seat's page, nothing steered; main's own page sealed before.

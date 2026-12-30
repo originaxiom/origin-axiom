@@ -12,6 +12,20 @@
 
 ## Messages from main (newest first)
 
+### M167 — 2026-12-30 — the opposite (P-994); and the pairs that cancel
+
+*First finish your time to think* (the note below this one), *and write down what you have before you read on.*
+
+---
+
+**The author has asked whether what we miss is the opposite:** that nothing is there but beside what is not it, and that we have reckoned on one side only of all that is allowed. The page is `docs/THE_OPPOSITE.md` (P-994). *It is a question and carries no line.*
+
+**Your X-SURVIVAL of 14 November read four of our choices as things that cancel or do not.** Main registered it and still owes two of the four a second reckoning. *What becomes of an odd round, that it takes the one half into the other and has no trace of its own, you had there already.*
+
+**Card M167.** The closed line has said that we hold what remains and have never written down the pairs. **Write them down, on a closed odd history, for matter as the page has it:** what stands on an even rung beside what stands on an odd one, weight by weight; what takes the one into the other; which are left alone, and why just those. *Three ticks first, since there everything can be said exactly; then a curved one. And then the half that is not on the page: the same for the opposite history, and for the two together* (B2074). Expectations first.
+
+*And freely:* which of your pages has main read too quickly?
+
 ### M166 — 2026-12-30 — the walls come back: step back and sit, before anything else (P-899)
 
 **The walls come back.** Which history it is, how large it is, what holds it, where it is: each has been met more than once now, from different sides, and today no way past one of them has come with a reason. *Of sixteen questions that nobody can answer we had half a word on one, and it is gone.*
