@@ -1,0 +1,34 @@
+==============================================================================================================================
+CARD M197: EXACT CLOSED-FORM UNIVERSAL REVERSAL & WAVE AUDIT ACROSS ALL SELF-REVERSE CURVED ODD HISTORIES (n = 5..9)
+==============================================================================================================================
+Found 18 self-reverse curved odd histories (n = 5..9). Using exact Aut(F_2) reversal U=(b, A) and ALL palindromic shifts!
+
+Word       | Palindromic m      | dU | eigs(T)_U  | det(U/UT) | eigs(UT)_U   | #Z2_T | Kept signs: exact (step | bendings) under UT (det=+1)
+------------------------------------------------------------------------------------------------------------------------------
+FFFFF      | [1, 1, 1, 1, 1]    |  2 | [1.0, 1.0] | -1/+1     | [1.0, -1.0]  |     0 | (no Z2 sign)
+LFLFLF     | [2, 2, 2]          |  2 | [1.0, 1.0] | -1/+1     | [1.0, -1.0]  |     1 | v=(1, 1)(k=0): dS=1(T=[-1.0],op=[-1.0]) | dB=2(T=[1.0, 1.0],op=[1.0, -1.0])
+LFFFFF     | [1, 1, 2, 1, 1]    |  2 | [1.0, 1.0] | -1/+1     | [1.0, -1.0]  |     1 | v=(1, 1)(k=0): dS=1(T=[-1.0],op=[-1.0]) | dB=2(T=[1.0, 1.0],op=[1.0, -1.0])
+LLFLFLF    | [2, 3, 2]          |  2 | [1.0, 1.0] | -1/+1     | [1.0, -1.0]  |     0 | (no Z2 sign)
+LLFFFFF    | [1, 1, 3, 1, 1]    |  2 | [1.0, 1.0] | -1/+1     | [1.0, -1.0]  |     0 | (no Z2 sign)
+LFLFFFF    | [2, 1, 1, 1, 2]    | (holonomy solver miss)
+LFFLFFF    | [1, 2, 1, 2, 1]    |  2 | [1.0, 1.0] | -1/+1     | [1.0, -1.0]  |     0 | (no Z2 sign)
+FFFFFFF    | [1, 1, 1, 1, 1, 1, 1] | (holonomy solver miss)
+LLLFLFLF   | [2, 4, 2]          | (holonomy solver miss)
+LLLFFFFF   | [1, 1, 4, 1, 1]    |  2 | [1.0, 1.0] | -1/+1     | [1.0, -1.0]  |     1 | v=(1, 1)(k=0): dS=1(T=[-1.0],op=[-1.0]) | dB=2(T=[1.0, 1.0],op=[1.0, -1.0])
+LLFLLFLF   | [3, 2, 3]          |  2 | [1.0, 1.0] | -1/+1     | [1.0, -1.0]  |     1 | v=(1, 1)(k=0): dS=1(T=[-1.0],op=[-1.0]) | dB=2(T=[1.0, 1.0],op=[1.0, -1.0])
+LFLFLFFF   | [1, 2, 2, 2, 1]    | (holonomy solver miss)
+LFLFFLFF   | [2, 1, 2, 1, 2]    |  2 | [1.0, 1.0] | -1/+1     | [1.0, -1.0]  |     1 | v=(1, 1)(k=0): dS=1(T=[-1.0],op=[-1.0]) | dB=2(T=[1.0, 1.0],op=[1.0, -1.0])
+LFFFFFFF   | [1, 1, 1, 2, 1, 1, 1] | (holonomy solver miss)
+LLFLLFLLF  | [3, 3, 3]          | (holonomy solver miss)
+LLFFLFLFF  | [2, 1, 3, 1, 2]    | (holonomy solver miss)
+LFFLFFFFF  | [1, 1, 2, 1, 2, 1, 1] | (holonomy solver miss)
+FFFFFFFFF  | [1, 1, 1, 1, 1, 1, 1, 1, 1] | (holonomy solver miss)
+
+==============================================================================================================================
+SUMMARY ACROSS ALL 18 SELF-REVERSE CURVED ODD HISTORIES (n = 5..9):
+  * Solved exact closed hyperbolic holonomies : 9/18
+  * Total (history, Z2-sign) KEPT by reversal : 5
+  * Total (history, Z2-sign) SWAPPED by all   : 0
+  * Closed-step parity eps_step(tau_op): {'+1': 0, '-1': 5}
+  * Question 3 anomalies (bending eigs != [+1, -1]): []
+  * Reversal fixes origin (T-fixed point): 0/9 (traces R_U, R_UT sample: [('FFFFF', False, 1.2486060204784157, 2.4972120409568332, -5.495603971894525e-14), ('LFLFLF', False, 1.3228756555322936, 2.645751311064588, -4.0967229608668276e-14), ('LFFFFF', False, 1.3228756555322956, 2.6457513110645894, 2.278177646530821e-13), ('LLFLFLF', False, 1.3736884915568859, 2.747376983113777, -1.270095140171179e-13)])

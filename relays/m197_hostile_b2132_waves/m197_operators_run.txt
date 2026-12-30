@@ -1,0 +1,28 @@
+====================================================================================================================
+CARD M197 PART 2: EXACT 6x6 OPERATOR AUDIT ON S' (x) TM^3 = 2_{1/2} (+) 4_{3/2}
+====================================================================================================================
+  1. Minimal 7D gauge kinetic (I_S' x I_TM)        | ||P12 O P32||=1.178e-16 | ||P12 O P12||=1.414e+00 | ||P32 O P32||=2.000e+00 | KEEPS P-979
+  2. Levi-Civita connection (omega . J_diag)       | ||P12 O P32||=1.319e-16 | ||P12 O P12||=1.282e+00 | ||P32 O P32||=4.053e+00 | KEEPS P-979
+  3. Constant-curvature H^3 Ricci (-2 g_{ab})      | ||P12 O P32||=2.355e-16 | ||P12 O P12||=2.828e+00 | ||P32 O P32||=4.000e+00 | KEEPS P-979
+  4. Gauge field strength on label (F_{ab} J_TM)   | ||P12 O P32||=7.324e-01 | ||P12 O P12||=1.036e+00 | ||P32 O P32||=1.638e+00 | BREAKS P-979
+  5. Gauge field strength on own-spin (F_{ab} J_S') | ||P12 O P32||=7.324e-01 | ||P12 O P12||=2.589e-01 | ||P32 O P32||=8.189e-01 | BREAKS P-979
+  6. 2-deriv traceless D_a D_b on TM (X q^2)       | ||P12 O P32||=2.133e+00 | ||P12 O P12||=5.888e-17 | ||P32 O P32||=2.133e+00 | BREAKS P-979
+  7a. Yukawa eps_{abc} H^c on TM alone             | ||P12 O P32||=1.253e+00 | ||P12 O P12||=1.772e+00 | ||P32 O P32||=2.801e+00 | BREAKS P-979
+  7b. Diagonal Yukawa H . (J_S' + J_TM)            | ||P12 O P32||=1.317e-16 | ||P12 O P12||=1.329e+00 | ||P32 O P32||=4.202e+00 | KEEPS P-979
+  7c. Symmetric Yukawa (sigma_a H_b + sigma_b H_a) | ||P12 O P32||=3.758e+00 | ||P12 O P12||=5.315e+00 | ||P32 O P32||=7.223e-16 | BREAKS P-979
+  7d. Antisym Yukawa (sigma_a H_b - sigma_b H_a)   | ||P12 O P32||=3.758e+00 | ||P12 O P12||=0.000e+00 | ||P32 O P32||=6.541e-16 | BREAKS P-979
+
+KEY STRUCTURAL CHECK — DOES 1-LOOP MINIMAL SU(5) GAUGE EXCHANGE BREAK P-979?
+  * Minimal 7D gauge vertex A_M couples ONLY to the 7D Dirac spinor index S (gamma^M_S A_M)
+    and SU(5) gauge indices — it acts as IDENTITY I_6 on (S' x TM^3)!
+  * On a curved 3-manifold M_w, the internal gauge propagator G_{MN}(x,y) is coupled ONLY to S.
+  * HOWEVER, the 7D fermion propagator S_F(x,y) = (i D_7)^{-1} carries parallel transport
+    along curved geodesics via the Levi-Civita connection (omega . J_diag), which COMMUTES
+    with P_{1/2} and P_{3/2} (Op 2 above: ||P12 O P32|| = 0.000e+00)!
+  * THEREFORE: If the bare action contains ONLY minimal 7D gauge + Levi-Civita + P-979-even
+    Yukawa (7b), then 1-loop (and ALL-loop!) SU(5) gauge exchange preserves P-979 EXACTLY!
+  * CONVERSELY, ANY non-minimal 2-derivative / dipole / curvature-label coupling allowed by
+    7D gauge + SO(3)_diag invariance (Ops 4, 5, 6, 7a, 7c, 7d above) has ||P12 O P32|| = O(1)!
+    And specifically: once a 2-derivative term D_a D_b (Op 6, X q^2) OR a gauge dipole
+    F_{ab} on TM (Op 4) OR ANY non-diagonal Yukawa (7a, 7c, 7d) is present, P-979 is broken
+    immediately at O(1) (or at 1-loop order g^2/(16 pi^2) if induced via a bare 2-deriv/Yukawa)!

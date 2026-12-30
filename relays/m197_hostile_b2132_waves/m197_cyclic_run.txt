@@ -1,0 +1,11 @@
+============================================================================================================
+CARD M197 PART 4: CYCLIC-POWER SELF-REVERSE HISTORIES (LFLFLF & LLFLLFLLF) + FIXED-POINT CHECK
+============================================================================================================
+  [LFLFLF] m=[2, 2, 2]: det(sig)=-1, det(U)=-1, det(UT)=+1
+     R_U[0,0]=1.3229, tr(R_U)=+2.6458 | R_UT[0,0]=1.3229, tr(R_UT)=-0.0000
+     Untwisted dU=2: eigs(sigma)=[(-0.5+0.866j), (-0.5-0.866j)], eigs(UT)=[np.float64(1.0), np.float64(-1.0)]
+     Z2 v=(1, 1): dS=1, dB=2, sigma_keeps=True, #revs_keeping=3 | sig(step)=[-1.0], sig(bend)=[(-0.5+0.866j), (-0.5-0.866j)] | rev_op(step)=[-1.0], rev_op(bend)=[1.0, -1.0]
+  [LLFLLFLLF] holonomy miss
+  [FFFFF] m=[1, 1, 1, 1, 1]: det(sig)=-1, det(U)=-1, det(UT)=+1
+     R_U[0,0]=1.2486, tr(R_U)=+2.4972 | R_UT[0,0]=1.2486, tr(R_UT)=-0.0000
+     Untwisted dU=2: eigs(sigma)=[(-0.809+0.5878j), (-0.809-0.5878j)], eigs(UT)=[np.float64(1.0), np.float64(-1.0)]
