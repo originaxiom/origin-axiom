@@ -1,0 +1,3 @@
+DECISIVE: endpoint contact pairs and inverse tests 576 24
+DECISIVE: reversible full returns over all directed cycles 459
+DECISIVE: complete-contact finite baths 9832
