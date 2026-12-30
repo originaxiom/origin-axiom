@@ -1,0 +1,5 @@
+traces of L^m F, m = 0..4: [1, 2, 3, 4, 5] | of L^m F F F: [4, 6, 8, 10]
+m = 1: order of a up to sign 2: -1 | size of the trace of the commutator of ab and ba: 2.000 (2 = they commute)
+m = 2: order of a up to sign 3: -1 | size of the trace of the commutator of ab and ba: 7108.891 (they do not)
+m = 3: order of a up to sign 4: -1 | size of the trace of the commutator of ab and ba: 4213.491 (they do not)
+m = 4: order of a up to sign 5: -1 | size of the trace of the commutator of ab and ba: 1820.793 (they do not)
