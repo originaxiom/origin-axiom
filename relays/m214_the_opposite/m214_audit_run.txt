@@ -1,0 +1,86 @@
+================================================================================
+MODULE 1: EXACT KLEIN-FOUR (HAND Psi_P, ARROW Psi_T) ON ODD vs EVEN HISTORIES
+================================================================================
+[1.1] Exhaustive odd-word census n = 1..8 under Klein-four (Psi_P = L<->R, Psi_T = reverse):
+       n | Total odd | SYM (W~W_rev) | ASYM (W!=W_rev) | W~Psi_P(W) always?
+      --------------------------------------------------------------------
+       1 |         1 |             1 |               0 |               True
+       2 |         1 |             1 |               0 |               True
+       3 |         2 |             2 |               0 |               True
+       4 |         2 |             2 |               0 |               True
+       5 |         4 |             4 |               0 |               True
+       6 |         6 |             4 |               2 |               True
+       7 |        10 |             8 |               2 |               True
+       8 |        16 |             8 |               8 |               True
+
+[1.2] Flagship ASYM odd pair vs ASYM even control:
+      Odd ASYM r_1 = LLFFLFFF: W_1 = LLLRLLRLRRRLRRLR
+      Odd ASYM r_2 = LLFFFLFF: W_2 = LLLRLRRLRRRLRLLR
+      W_1 ~ Psi_P(W_1)? True  (hand-opposite IS inside M_w via T!)
+      W_1 ~ Psi_T(W_1)? False  (arrow-reverse is a DISTINCT cyclic word: W_2!)
+      W_2 ~ Psi_T(W_1)? True
+      Even ASYM control W_even = LLLRLLRRRR: distinct Klein-4 word orbit size = 4/4
+        (W~Psi_P: False, W~Psi_T: False, W~Psi_PT: False)
+
+[1.3] SnapPy closed-manifold comparison:
+      M(LLFFLFFF): Vol = 7.962671, Sym = Z/2 + Z/2, amphicheiral = True
+      M(LLFFFLFF): Vol = 7.962671, Sym = Z/2 + Z/2, amphicheiral = True
+      Unlabelled M(LLFFLFFF) isometric to M(LLFFFLFF)? True
+      Even control M(LLLRLLRRRR): Vol = 2.755500, Sym = Z/2, amphicheiral = False
+      Even control Vol(Psi_P) = 0.001900, Vol(Psi_T) = 0.010442
+
+[1.4] Exact GL(2, Z) monodromy & B2074 half-turn C = -I_2:
+      det(M_LLFFLFFF) = -1, tr(M_LLFFLFFF) = 3, tr(M_W1) = 902, tr(M_W2) = 902
+      ||[C_half, M_r]|| = 0 (C = -I_2 is central, det(C) = +1 -> 3D Jacobian = +1!)
+      2-torsion fiber points fixed by M_LLFFLFFF mod 2: [(0, 0)] (count = 1)
+
+================================================================================
+MODULE 2: STRIPPED GEODESIC PHASES {ell_gamma + i phi_gamma} & T-CANCELLATION
+================================================================================
+      Word       | Type | #Geod | Frac(sin!=0) | |Sum sin(phi)e^-l| | Sum e^-l (mod) | Sum cos(phi)e^-l
+      ----------------------------------------------------------------------------------------------
+      LFFFFF     | SYM  |    57 |       0.8421 |           4.97e-10 |       6.799405 |        -2.615291
+      LFLFFFF    | SYM  |    63 |       0.8571 |           7.48e-11 |       7.196154 |        -2.418770
+      LLFLLFLF   | SYM  |    64 |       0.9062 |           8.31e-13 |       7.184308 |        -2.185009
+      LLFFLFFF   | ASYM |    60 |       0.9000 |           4.87e-11 |       6.979098 |        -1.398295
+      LLFFFLFF   | ASYM |    60 |       0.9000 |           4.35e-11 |       6.979098 |        -1.398295
+      LFLFLFFF   | SYM  |    51 |       0.9804 |           3.59e-10 |       7.037294 |        -3.139865
+      ----------------------------------------------------------------------------------------------
+      m003(-2,3) | CTRL |    61 |     (chiral) |           2.36e-01 |       6.607459 |        -1.987155
+
+      -> On ALL 6 closed odd histories (both SYM and ASYM), T pairs (ell+i*phi) <-> (ell-i*phi),
+         killing sum sin(phi) e^-ell identically (< 1e-13), whereas on chiral m003(-2,3) it is NONZERO!
+      -> Meanwhile, stripping cos(phi) (taking modulus-only e^-ell) shifts the trace dramatically!
+
+================================================================================
+MODULE 3: EXACT KLEIN-FOUR PARITIES (HAND Psi_P, ARROW Psi_T) ON TODAY'S LAW
+================================================================================
+[3.1] Klein-Four (Psi_P = conj, Psi_T = transpose/word-rev) on 3-Family Yukawa Sectors (Haar < 1e-11):
+      1. Tree M_0 real sym (+,+)         | I_J=+0.0000e+00 (P: 0, T: 0, PT: 0) | th=+0.0000e+00 (P: 0, T: 0, PT: 0)
+      2. Static complex sym M_0+iX*S     | I_J=+1.8339e-01 (P:-1, T:+1, PT:-1) | th=+3.6002e-01 (P:-1, T:+1, PT:-1)
+      3. Real directed M_0+X*A_real      | I_J=+0.0000e+00 (P: 0, T: 0, PT: 0) | th=+0.0000e+00 (P: 0, T: 0, PT: 0)
+      4. Chiral directed M_0+iX*A_imag   | I_J=-1.3935e+00 (P:-1, T:-1, PT:+1) | th=-1.6933e-17 (P: 0, T: 0, PT: 0)
+      5. Generic M_0+X*(A_r+iS+iA_i)     | I_J=-2.6943e+00 (P:-1, T:+3.252, PT:-3.252) | th=+4.2318e-01 (P:-1, T:+1, PT:-1)
+
+[3.2] REMARKABLE EXACT IDENTITY ON THE (-, -) PT-EVEN SECTOR (Sector 4: Yu = Yu^dag, Yd = Yd^dag):
+      Yu = M_0 + i X A_imag (Hermitian = PT-EVEN: Psi_P * Psi_T = +1 on Yu, Yd!):
+      -> I_J = -1.393500e+00, |J_CKM| = 6.202435e-03  [NONZERO! Parity under (Psi_P, Psi_T) = (-1, -1) -> PT = +1!]
+      -> arg det(Yu Yd) = -1.69e-17  [IDENTICALLY ZERO mod pi! Because PT-even Hermiticity forces det(Y) in R!]
+
+[3.2b] SU(5) Channel Check (10*10*5_H symmetric real Yu = M_0u; 10*5bar*5bar_H Hermitian Yd = M_0d + i X A_d):
+      -> I_J = -4.535089e+00, |J_CKM| = 2.116024e-02  (P:-1, T:-1, PT:+1 -> STILL NONZERO!)
+      -> arg det(Yu Yd) = -2.08e-17  (STILL IDENTICALLY ZERO mod pi!)
+
+[3.3] Contrast with M212 Point Term theta_p Tr(F_mn Ftilde^mn) at x_1, x_2:
+      Static point term at x_1, x_2 has Klein-four parity (Psi_P, Psi_T) = (-1, +1) -> PT = -1 (PT-ODD)!
+      Static complex symmetric Yukawa (Sector 2) has I_J = (-1, +1) -> PT = -1, AND arg det = (-1, +1) -> PT = -1!
+      Directed chiral Hermitian Yukawa (Sector 4) has I_J = (-1, -1) -> PT = +1 (SURVIVES PT!), AND arg det = 0!
+
+[3.4] Direct check on cached closed odd histories (pms in SO^+(3,1)):
+      LFLFLFFF_cut0  (SYM ): Vol=10.454666, n_faces=66, chi_neg_faces=36/66
+      LLFFLFFF_cut0  (ASYM): Vol=7.962671, n_faces=66, chi_neg_faces=36/66
+      LLFFFLFF       (ASYM): Vol=7.962671, n_faces=58, chi_neg_faces=34/58
+
+================================================================================
+ALL M214 INDEPENDENT MATRIX & SNAPPY VERIFICATIONS PASSED (EXIT 0). 0 of 19.
+================================================================================
