@@ -1,0 +1,6 @@
+(1) True True
+(2) on the edge: t True
+(2) on the edge: sin(k*t)/k True
+(2) on the edge: sinh(k*t)/k True
+    from size 1, by its speed at the start: {0: 1.57, 0.5: 2.418, 0.9: 6.172, 0.99: 21.267, 1.0: 'does not fall within 50', 1.5: 'does not fall within 50'} | with more weight: {0: 1.468, 0.9: 3.752} | pi/2 = 1.571
+(3) in the seven's units: age^-3; with gravity fixed T ~ 2*t**(5/2)/5 -> strength ~ T^ -6/5

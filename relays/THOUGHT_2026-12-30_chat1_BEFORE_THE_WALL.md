@@ -53,3 +53,6 @@ the history, the first line to go is the one that tells it to stand still.
 time, flat ones, is on record and in the books (B1708, B716, and an older page of this seat's). So nothing in that
 part is new. That the wall can be told by counting the ways round, and that a wave there has a power and no weight, I
 did not find on our pages. Both are known mathematics, from memory.
+
+*Taken back on the same day (A196):* "who asked for the rest? We did" holds only if a history does not lie beside our
+directions. If it does, its size sets the strengths of the forces, and nature has said, nearly, that these stand still.
