@@ -113,8 +113,8 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1831 |
-| … PROVED | 1361 |
+| arcs with a verdict file | 1832 |
+| … PROVED | 1362 |
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
@@ -124,13 +124,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2660 |
+| harvest rows (the last number) | 2666 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2135 | PROVED | “ON THREE TICKS ONE HEAVY THING AT LEAST NEVER DECAYS IF THE TWO POINTS ARE ALIKE, TWO IF NOTHING THERE TELLS A DIRECTION, AND ELSE NONE IS SHOWN (P-992; data-free; the SM seat had it first, sm3 attacked it, the SM seat…” |
 | B2134 | PROVED | “BY EINSTEIN'S LAW IN ALL SEVEN DIRECTIONS NO CLOSED CURVED HISTORY STANDS STILL BESIDE FOUR FLAT ONES, UNLESS SOMETHING THERE WEIGHS LESS THAN NOTHING (P-965; data-free; the SM seat had it first, made again by main by a…” |
 | B2133 | PROVED | “ONE FIELD FOR THE HISTORY'S DIRECTIONS AND THE LETTERS ENDS AT THE TURN, AND NOT AT ITS PRICE (the author's question of 2026-12-29, P-989; data-free): the turn gives matter its hand because it turns an odd number of dir…” |
 | B2132 | PROVED | “WHAT CAN BE A NO (data-free; every seat knows the books and says no more; corrected twice on its first evening by the SM seat, rows 2605 and 2608): by the law in which the light ones are light, on evenly curved closed o…” |
@@ -142,7 +143,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2126 | PROVED | “WHAT IS OURS IN THE LONG RELATION (in letters; tried on random numbers, laid beside nothing; no look is approved): the relation says that r_i over t_i is a straight line in m_i, r_i the product of (l_j - m_i) over the p…” |
 | B2125 | PROVED | “THAT A HISTORY CLOSES IS PUT IN, AND SO IS THAT THE TURN DONE TWICE IS NOTHING (data-free; no history picked): a stretch at which a history nearly closes holds no family, the more exactly the longer it is alike (the clo…” |
 | B2124 | PROVED | “LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-…” |
-| B2123 | PROVED | “WHICH LETTER COMES NEXT: IF THE RECORDS ARE TO SAY BY THEMSELVES HOW LIKELY THEIR HISTORY WAS, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): if how likely a stretch of history was ca…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313w WHAT LASTS, AND NONE OF SIXTEEN (B2134, B2135; P-965, P-992, P-993) (2026-12-30)”
 - “S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)”
 - “S313u WHO SAID IT (B2134; P-964, P-992, P-993) (2026-12-30)”
 - “S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313r THREE HISTORIES PASS (B2134; P-952, P-965, P-972, P-986, P-991) (2026-12-30)”
 - “S313q A WALL UNDER THE CURVED HISTORIES (B2134, B2132; P-952, P-965) (2026-12-30)”
 - “S313p A HOLE IN THE SENTENCE, NAMED BEFOREHAND (B2132; P-952, P-965, P-986) (2026-12-30)”
-- “S313o THE NUMBER HAS ITS ERROR, IN LETTERS (B2132; P-952) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313v).** **The wall does not need the rest** (the web seat, row 2655; made again by main, B2134, section 8): *beside four directions at rest an evenly curved history falls in, or has always grown at least as fast as its age.* Main's page on who said what has seven corrections by one and five more by another, each alone; *that a history stands still is nature's, nearly, once it lies beside.* The three neutral ones are free, by two, each alone (rows 2656, 2657); the open questions are asked for a *never* only (M179). A history that is no space is a thought, to be attacked (row 2658, M203). **The empty form and the list of what is measured are there** (row 2659). 0 of 19.”
+“LATEST (2026-12-30, S313w).** **The sixteen open questions have been asked for a never, and none would do** (the SM seat, row 2661); *that half of the goal rests.* Two of the four things on our side of the wall have been tried: *the history is where we are* gives no gain by the web seat's own mark (row 2662), and *the history is no space* is the space with gravity's law left out (rows 2663, 2664). **On three ticks something heavy never decays if the two points are alike or tell no direction** (B2135, new), and nobody can say what it is. *A page that can be read in five minutes is there as a draft* (`docs/IN_FIVE_MINUTES.md`, M97). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

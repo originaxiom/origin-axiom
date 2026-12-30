@@ -24053,3 +24053,13 @@ And the wall got higher when somebody leaned on it. It does not ask whether a cu
 Two forms are filled with nothing now, and that is what they are for.
 
 0 of 19.
+
+## 2026-12-30 — Whatever sits there (S313w)
+
+I had shortened somebody's sentence, and somebody else broke what I had made of it. So I proved the long one, and wrote: whatever sits there.
+
+While it was on its way to the printer, the one whose sentence it was took it back in part. I looked at my proof. It had put in that what sits there is well behaved, and had not told me.
+
+And we asked sixteen things that nobody knows, one after the other, whether we had a word to say. We had half of one.
+
+0 of 19.

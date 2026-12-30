@@ -1,0 +1,16 @@
+motions: 8 | special points: 2 | shifts by half that keep the history, its turn and its signs: 8
+of these keep each of the two points: 4 [('0', '0', '0'), ('0', '1/2', '1/2'), ('1/2', '0', '1/2'), ('1/2', '1/2', '0')] | the others change them over: True
+sorts of waves: 4 | light ones are all of the plain sort: True
+   sort (0, 0, 0, 0) | kinds of field that have it: 32 of 32 | lowest (square of the number of whole waves, all lengths alike): 0, had by 4 kinds
+   sort (0, 0, 1, 1) | kinds of field that have it: 32 of 32 | lowest (square of the number of whole waves, all lengths alike): 1, had by 8 kinds
+   sort (0, 1, 0, 1) | kinds of field that have it: 32 of 32 | lowest (square of the number of whole waves, all lengths alike): 1, had by 8 kinds
+   sort (0, 1, 1, 0) | kinds of field that have it: 32 of 32 | lowest (square of the number of whole waves, all lengths alike): 1, had by 8 kinds
+a term at one point: pairs of waves joined | of unlike sorts | unlike under the shift by half of all three | the same with the like term at the other point
+   letters alike, directions alike                  64 |    0 |   32 |    0
+   letters alike, directions told apart             96 |   96 |   48 |    0
+   letters told apart, directions alike             96 |   96 |   48 |    0
+   letters told apart, directions told apart       288 |  192 |  144 |    0
+three sorts that are not plain: True | any two make the third: True | the lowest of each is one whole wave along one step: [(0, 0, 1), (0, 1, 0), (1, 0, 0)]
+   the points alike             shifts kept, with none: 2 | things that last, at least: 1
+   no direction told at them    shifts kept, with none: 4 | things that last, at least: 2
+   both                         shifts kept, with none: 8 | things that last, at least: 3

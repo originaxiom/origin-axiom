@@ -1,5 +1,13 @@
 # Changelog
 
+## S313w WHAT LASTS, AND NONE OF SIXTEEN (B2134, B2135; P-965, P-992, P-993) (2026-12-30)
+
+- **B2135, new:** on three ticks something heavy never decays if the two points are alike, or if nothing at them tells a direction; which thing it is is not said (the SM seat, rows 2652, 2666; sm3, row 2665).
+- **docs/READY_TO_LOOK.md:** sixteen open questions asked for a never, none would do (row 2661).
+- **P-993:** the history as the space in which we are, and as no space at all, both walked (rows 2662 to 2664).
+- **docs/IN_FIVE_MINUTES.md, new,** a draft, to be read by somebody who has seen nothing (M97).
+- Notes M180 (the SM seat), M118 (sm3), M204 (the web seat), M212 (agy-002), M97 (sm2).
+
 ## S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)
 
 - **B2134, section 8, new:** an evenly curved history whose size runs, beside four at rest, falls in or has always grown at least as fast as its age (the web seat, row 2655; made again by main, `not_at_rest.py`). Four things stand on our side of the wall.

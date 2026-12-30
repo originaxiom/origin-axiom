@@ -20990,6 +20990,15 @@
    "status": "open",
    "domain": "arithmetic"
   },
+  "B2135": {
+   "slug": "on three ticks one heavy thing at least never decays if the two points are alike two if nothing there tells a direction and else none is shown",
+   "motifs": [],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 2,
+   "status": "dead",
+   "domain": "dynamics"
+  },
   "B213": {
    "slug": "higgs side periods",
    "motifs": [

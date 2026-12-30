@@ -97,3 +97,4 @@ question this arc answers'. That is the distinction B821 warned the raw count co
 | `B49` | GAP | When the quartic t⁴ − A t³ + C t² + A t + 1 of PC12's fixed lines splits into two quadratics with whole coefficients, and the step by which a gap between squares carries on — a real object topic that the lexicon misses; substantial only since its label of 2026-12-27 (P-334) |
 | `B2127` | INSTRUMENT | Review 103 (2026-12-28): what eight cold readers found in the record's own window — an arc about our own reading, which an object atlas is right to miss |
 | `B2130` | GAP | Whether several that are alike can be told apart at a place (2026-12-29): letters, families, directions — a real topic of the argument that the lexicon misses |
+| `B2135` | GAP | What can never decay on three ticks, by shifts of the history that keep its two special points (2026-12-30) — a real topic of the argument that the lexicon misses |

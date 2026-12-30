@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1831** |
-| words of findings prose | **1,832,632** |
+| research arcs with findings | **1832** |
+| words of findings prose | **1,833,721** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1831** (100.0 %) |
+| arcs carrying an authored verdict | **1832** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1361 |
+| PROVED | 1362 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2134`** (3195 words, 0 locks)  
-“BY EINSTEIN'S LAW IN ALL SEVEN DIRECTIONS NO CLOSED CURVED HISTORY STANDS STILL BESIDE FOUR FLAT ONES, UNLESS SOMETHING THERE WEIGHS LESS THAN NOTHING (P-965; data-free; the SM seat had it first, made again by main by a road of its own): a light ray along the history sees the history's own curving and five times the second change of f over f, and where f is largest that is no more than the curving, which is below nothing on an evenly curved history; for any other lengths on the same history it follows from a known theorem on the ways round (Wylie 2017); what goes round once can pay for the curving, but whatever pays by one power of the size alone gives a top and no valley, so that it takes one thing that pays with a low power, one that pushes with a higher one, and a constant that is fitted; the argument has no line on gravity, so nothing on its page is contradicted, but whoever adds the known law gives up the curved histories, and with them one and two and the sentence on the heaviest quark family, or pays two lines and three numbers, or one line that is hardly a reason; read as a consistency condition it leaves three closed odd histories without an axis, one tick, one tick with one add, and three ticks (the web seat; made again by main for all 42 up to eight moves, by hand for one tick with any number of adds and for three ticks with adds at one place, beyond that by a table that is computed); an evenly curved one whose size runs does not get past it, beside four at rest: it falls in or has always grown at least as fast as its age (the web seat; made again by main); three flat ticks pass and do not stand still either, since what goes round makes their lengths run; L F can be held for one line and two numbers, and has a turning left that is a force more and tells the three families apart as 0, plus one and minus one, and a pair of both hands beside them (three seats, each alone); so with nothing more than is on the list the argument has no history on which all of its lines hold at once; laid beside nothing, and 0 of 19.”  
-`B2134_by_einsteins_law_in_all_seven_directions_no_closed_curved_history_stands_still_beside_four_flat_ones_unless_something_there_weighs_less_than_nothing/FINDINGS.md`
+**PROVED — `B2135`** (1028 words, 0 locks)  
+“ON THREE TICKS ONE HEAVY THING AT LEAST NEVER DECAYS IF THE TWO POINTS ARE ALIKE, TWO IF NOTHING THERE TELLS A DIRECTION, AND ELSE NONE IS SHOWN (P-992; data-free; the SM seat had it first, sm3 attacked it, the SM seat narrowed it): the shifts by half a length along the steps take the history, its turn and the signs on its records to themselves, and every light wave is even under them; three of them, by half of two lengths at a time, keep each of the two special points, and do there what a half-turn does, so that they are kept by a term at a point just if it tells no direction and no letter from another; the shift by half of all three changes the points over and is kept if they are alike; so there are at least one, two or three things that have nothing to turn into, if the points are alike, if they tell nothing, or both; that no letter is told apart there is line 12 of the argument, and that no direction is stands on no list; which fields the lightest belong to, and whether they carry a charge, is not reckoned, so it is not said that they are dark; three ticks have to be held at a price (B2134); laid beside nothing, and 0 of 19.”  
+`B2135_on_three_ticks_one_heavy_thing_at_least_never_decays_if_the_two_points_are_alike_two_if_nothing_there_tells_a_direction_and_else_none_is_shown/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

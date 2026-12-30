@@ -1,0 +1,37 @@
+{
+ "id": "B2135",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2091",
+  "B2118"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the SM seat: on three ticks something as heavy as the history is small can never decay (row 2652), and only if the points are alike or tell no direction (row 2666)",
+  "sm3: only if the two special points are alike; and which thing it is is not said (row 2665)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the argument on three flat ticks, done twice and closed, any three lengths",
+  "object": "the waves of every kind of field on it, under shifts by half a length",
+  "reach": "single",
+  "hypotheses": "the law is alike at every ordinary place; at the two special points either the two are alike or no direction of the history and no letter is told from another; what holds the lengths is alike under the shifts too"
+ },
+ "claim_one_line": "ON THREE TICKS ONE HEAVY THING AT LEAST NEVER DECAYS IF THE TWO POINTS ARE ALIKE, TWO IF NOTHING THERE TELLS A DIRECTION, AND ELSE NONE IS SHOWN (P-992; data-free; the SM seat had it first, sm3 attacked it, the SM seat narrowed it): the shifts by half a length along the steps take the history, its turn and the signs on its records to themselves, and every light wave is even under them; three of them, by half of two lengths at a time, keep each of the two special points, and do there what a half-turn does, so that they are kept by a term at a point just if it tells no direction and no letter from another; the shift by half of all three changes the points over and is kept if they are alike; so there are at least one, two or three things that have nothing to turn into, if the points are alike, if they tell nothing, or both; that no letter is told apart there is line 12 of the argument, and that no direction is stands on no list; which fields the lightest belong to, and whether they carry a charge, is not reckoned, so it is not said that they are dark; three ticks have to be held at a price (B2134); laid beside nothing, and 0 of 19.",
+ "weave_or_thread": "thread (three ticks)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that the lightest wave odd under a kept shift cannot decay",
+   "scope": "three flat ticks done twice and closed, any lengths, with one of the two conditions on the special points",
+   "by": "motions of the history that keep its turn, its signs and what stands at its points",
+   "for": "this object"
+  }
+ ]
+}

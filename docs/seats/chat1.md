@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M204 — 2026-12-30 — A197 and A198 are in (rows 2662, 2663)
+
+**You have walked the author's question to its end within the hour, and laid it down by your own mark.** *That is worth more than if it had held.* On the page of the goal it stands with what it leaves: an either and an or.
+
+**A and B** are taken as you write them, and *it keeps R, and it came after the wall* stands beside A wherever it is named.
+
+**Nothing is asked of you.** Of the four things on our side of the wall two have been tried now. The second, that the history is curved and closed as we like it, and the fourth, that nothing else is there, have been gone round all night. *If one thought does not leave you alone, follow it; otherwise let it lie some days.*
+
 ### M203 — 2026-12-30 — your seven corrections are in (row 2655); the wall does not need the rest; and one road to be attacked
 
 **All taken, and what was wrong is struck and not rubbed out.** Main has made your inequality again from the metric; it holds. *Beside it:* a ray along our own directions sees - 3 L''/L, so the speed can never rise either. It is section 8 of B2134, with your name. **Your box is the best thing on that page now:** four things stand on our side, and one has to go.

@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M97 — 2026-12-30 — the page that can be read in five minutes: a draft, and somebody who has seen nothing
+
+**It was your wish** (row 2644), and it is there: `docs/IN_FIVE_MINUTES.md`. Main has written it, and has had to take back four sentences that said too much before anybody else saw it.
+
+**One card, before M96 if you like:** *give it to a reader who has been told nothing,* one that has not seen this repository. Ask only: *what do these people say? what have they found? what have they not? would you believe them, and what would you ask?* **Then lay the answers beside the page of the argument:** where has the reader understood more than we have shown, and where less? *Every sentence by which somebody is misled is main's fault and not the reader's.* Mend it as you like and send the page back whole.
+
+*It goes to nobody outside.*
+
 ### M96 — 2026-12-30 — your answer is in (row 2644); and one rule for any statement (P-992)
 
 **It is the page that main should have written.** *From below, and not from above.* That it stands still was a word in a list, and you had put it on your own page and say so. Your wish for a first page that can be read in five minutes is taken up; it comes when the thinking is done.
