@@ -3882,10 +3882,7 @@ def gate_arrival_phrases(_root=None, _baseline=None):
 
 # --- gate: a negative about one member may not call it "the object" (the owner's rule, 2026-10-04) ------------------
 # Held BY NAME since 2026-12-27, each by its arc's folder.  As a count of eight they let a ninth in when one of the eight was reworded in the same commit (the seat's PV23).
-MEMBER_SCOPE_AS_FOUND = frozenset((      # frozen 2026-10-04 (B1476's landing) -- may only shrink
-    "B429_bosonic_rigidity", "B713_chirality", "B760_qp4_closure", "B959_nontoral_rank4", "B960_l136_adjoint",
-    "B1157_dynamics_null", "B1338_the_instrument_is_blind", "B1407_l209_was_never_a_choice",
-))
+MEMBER_SCOPE_AS_FOUND = frozenset()       # frozen 2026-10-04 (B1476's landing) at eight -- may only shrink; empty since 2026-12-29, every one named its member (P-589)
 _MS_WIDE = re.compile(r"\b(family|commensurability class|every member|112|siblings?|all members|members of|the thirteen|m003|t12835|t12839|s958|v2873)\b", re.I)
 _MS_OBJ = re.compile(r"(the object (cannot|can not|does not|has no|carries no|makes no|supplies no|never|is not|has none)|impossible on the object|not in the (amphichiral )?object|the object'?s own (impossib|cannot|lacks)|nothing in the object|no [a-z\- ]{0,40} (in|on|of) the object)", re.I)
 

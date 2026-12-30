@@ -1,7 +1,7 @@
 {
  "id": "B713",
  "verdict": "NEGATIVE",
- "claim_one_line": "Chirality is not in the amphichiral object: triality is gauge-only, sigma_omega vanishes identically, and 'which chirality' is a non-canonical Galois torsor bit.",
+ "claim_one_line": "Chirality is not in the amphichiral object: triality is gauge-only, sigma_omega vanishes identically, and 'which chirality' is a non-canonical Galois torsor bit. [Member scope, 2026-12-29 (P-589, owed since B1477): every probe is on m004, the amphichiral member; the family's chiral members are not covered by this page (B1330 computed four of them, by another instrument)]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

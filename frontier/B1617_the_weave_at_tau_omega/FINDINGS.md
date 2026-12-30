@@ -45,3 +45,7 @@ not in the invariant line — the cell that decides whether τ = ω can give any
 
 `verification/weave_at_omega.py` (sealed, unchanged), `weave_at_omega.json`, `omega_run.txt`; `adoption/amend.py`
 (GENESIS v1.34), `received/GENESIS_v1_33_main.md`. Test: `tests/test_b1617_the_weave_at_tau_omega.py`. Kill-graph entry B1617.
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, the next ten, M221)
+
+**Its lift is not a group section (P-207).** The pointwise lift used here (`M_of`, through `T_of`) differs from the product of the letters' lifts by −1 on 55 of 200 random pairs. B1678 audited every arc that uses it: this page's results are unaffected, and B1630, B1632, B1634 and B1641 carry dated notes. *Whoever reuses this code should multiply the letters' lifts instead, as B1676 does.*

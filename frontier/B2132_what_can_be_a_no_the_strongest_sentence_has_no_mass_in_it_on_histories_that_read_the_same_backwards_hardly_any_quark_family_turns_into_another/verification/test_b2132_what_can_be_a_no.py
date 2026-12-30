@@ -28,6 +28,15 @@ def test_one_number_of_the_history():
     assert "SHARPER, AND ONE WORD TAKEN BACK" in PAGE
 
 
+def test_which_pairs_may_join():
+    """the law's term joins unlike labels alone; by it T over L does not move with the count, by the rule turned round it goes with the count"""
+    r = subprocess.run([sys.executable, "-B", str(HERE / "which_pairs_may_join.py")], capture_output=True, text=True, timeout=120); assert r.returncode == 0
+    L = r.stdout.splitlines(); law = [float(x) for x in next(l for l in L if "7d" in l).split()[-3:]]; other = [float(x) for x in next(l for l in L if "7b" in l).split()[-3:]]; assert law[0] == law[1] == 0 < law[2] and other[2] == 0 < min(other[:2])
+    for l in [l for l in L if "the other rule" in l]:
+        ours, turned = ([float(x) for x in part.split(":")[1].split()] for part in l.split("|")); assert abs(ours[0] / ours[2] - 1) < 2e-3 and 80 < turned[0] / turned[2] < 120, l
+    assert "WHICH PAIRS MAY JOIN" in PAGE
+
+
 def test_two_keepers_by_hand():
     """rows step, bending, lone bending; columns size, bending, lone. the reversal leaves the lone one with the lone one; the charge leaves step with bending and bending with size: every row and every column has one entry, so that nothing turns"""
     kept = {(0, 1), (1, 0)}; assert len({r for r, _ in kept}) == len({c for _, c in kept}) == 2 and not any(2 in k for k in kept)

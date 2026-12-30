@@ -113,24 +113,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1829 |
-| … PROVED | 1359 |
+| arcs with a verdict file | 1830 |
+| … PROVED | 1360 |
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
 | register points | 989 |
-| … “QUEUED” | 277 |
+| … “QUEUED” | 276 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 666 |
+| … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2615 |
+| harvest rows (the last number) | 2622 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2133 | PROVED | “ONE FIELD FOR THE HISTORY'S DIRECTIONS AND THE LETTERS ENDS AT THE TURN, AND NOT AT ITS PRICE (the author's question of 2026-12-29, P-989; data-free): the turn gives matter its hand because it turns an odd number of dir…” |
 | B2132 | PROVED | “WHAT CAN BE A NO (data-free; every seat knows the books and says no more; corrected twice on its first evening by the SM seat, rows 2605 and 2608): by the law in which the light ones are light, on evenly curved closed o…” |
 | B2131 | PROVED | “THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been…” |
 | B2130 | PROVED | “AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS, TRIED ON EVERY LINE OF THE ARGUMENT, AND BROKEN WITHIN HOURS (data-free; the sentence was the web seat's, the reading main's; attacked by sm3, M103,…” |
@@ -142,15 +143,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2124 | PROVED | “LET EVERY CLOSED HISTORY HAPPEN AND MAKE NOTHING LEAST: WHAT DOES NOT CANCEL ARE THE TONES OF THE SURFACE, AND EACH BELONGS TO ONE SIDE, AS THE ODD HISTORIES COUNT WITH A PLUS OR WITH A MINUS (known, Selberg 1956; data-…” |
 | B2123 | PROVED | “WHICH LETTER COMES NEXT: IF THE RECORDS ARE TO SAY BY THEMSELVES HOW LIKELY THEIR HISTORY WAS, EACH RECORD GROWS WITH THE CHANCE OF ITS OWN SHARE (data-free; no history picked): if how likely a stretch of history was ca…” |
 | B2122 | PROVED | “WITH PHASES FREE ONE LOOP HAS NO FLOOR AMONG HISTORIES, WITH THE ARGUMENT'S SIGN ON TWO LETTERS IT HAS ONE, AND THE CURVING OF SPACE COUNTS BEFORE EITHER (data-free; no history picked): the more often a closed curved hi…” |
-| B2121 | PROVED | “HOW TWO STAND TO EACH OTHER WHO HAVE NOT DONE THE SAME IS HALF THE TRACE OF UNDO THE ONE, THEN DO THE OTHER (textbook, the theorem too; the use is the web seat's; data-free): at the common point its square is the chance…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 134)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 133)
 
-- **P-989** (LEAD, 2026-12-29) — “ONE LAYER BENEATH TWO QUESTIONS? (the author.) *Which history,* and *why does the force part as it does,* have been asked apart. Both are the same kind of thing: **what a way round does.** What it do…”
 - **P-988** (LEAD, 2026-12-29) — “WHAT IS MATTER ON A HISTORY THAT GROWS? (the web seat, A189, row 2585; P-972; B1708.) Both sentences that the plain theory does not have, *one and two* and the relation, live on curved histories only…”
 - **P-986** (LEAD, 2026-12-29) — “THE NEGATIVES ARE GONE THROUGH, THOSE OF THE ARGUMENT FIRST (the author; B2131.) Five questions to each: run again? against what did it lose, and can that be there? what was put in, and is that deriv…”
 - **P-983** (LEAD, 2026-12-29) — “SIX FAMILIES, AND THREE OF THEM GO (the author; B2129, section 2.) With all products of the letters there are six families of one hand. No weight as we know it takes any away; but four states of a fa…”
@@ -190,9 +189,11 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-879** (LEAD, 2026-11-19) — “THE TRADE-OFF CONJECTURE (B1965, OPEN): in frame C under the charge rule, for every Higgs triplet h at every point with non-degenerate channels, an aligned cusp mixing forces the heavy pair together…”
 - **P-874** (LEAD, 2026-11-18) — “THE ORDER OF FOUNDATION WORK THE WEB SEAT RECOMMENDS FOR AFTER THE HARVEST (its status page, section 7.5, at bf3b06b1; harvest row 1929's batch answers it, M59): three data-free tasks, each main's to…”
 - **P-873** (LEAD, 2026-11-18) — “THE HIGGS GROUND SPACE OF FRAME D1'S SIX MODES IS A COMPLEX PLANE, AND ONE DIRECTION IN IT HAS A HIERARCHY AT THE CUSP (found by the physical lane by hand, its package PHYSICAL-C8; computed on main:…”
+- **P-872** (LEAD, 2026-11-18) — “THE AUTHOR ASKED TWICE ABOUT THE MENGER SPONGE: WHERE IT MEETS THE PROGRAMME'S MATHEMATICS, AND WHETHER IT TEACHES ANYTHING (entered in plain words, with main's answer). WHERE IT MEETS IT: at one pla…”
 
 ## The last landings (CHANGELOG)
 
+- “S313l WHICH PAIRS MAY JOIN, AND ONE FIELD ENDS AT THE TURN (B2132, B2133, B2126; P-952, P-979, P-986, P-989, P-589) (2026-12-30)”
 - “S313k ONE NUMBER OF THE HISTORY, SIX ANSWERS, AND WHICH NO ENDS WHAT (B2132, B854; P-952, P-965, P-977, P-986, P-989) (2026-12-29)”
 - “S313j CORRECTED: THE NAME WAS IN IT, AND WHAT STANDS ON EVERY HISTORY (B2132; P-952, P-986, P-989) (2026-12-29)”
 - “S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)”
@@ -200,11 +201,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313g A LAW TO ASK ABOUT, A FRONT THAT ENDED, AND TEN NEGATIVES READ (B2126, B2130; P-952, P-977, P-979, P-982, P-984, P-986, P-987, P-988) (2026-12-29)”
 - “S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)”
 - “S313e THE WORK SET IN ORDER AGAIN: FOUR FRONTS (B2129, B2130; P-943, P-977, P-980, P-981, P-983, P-984, P-987) (2026-12-29)”
-- “S313d, LAST PART: TWO ATTACKS ON ONE EVENING (B2128, B2129, B2130; P-977, P-981, P-984) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-29, S313k).** **The sentence that is to be asked is sharper** (B2132; the SM seat, row 2608): the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history. Six seats have answered the author, each alone (rows 2609 to 2614): *one sentence first, no masses before it, no counting of lines.* **Which no ends what** is written as a draft (docs/THE_PLAN.md, section 5b). The largest gap has a front of its own: what keeps a curved history still (P-965). Ten more negatives read (row 2615). 0 of 19.”
+“LATEST (2026-12-30, S313l).** **What is to be asked is narrower** (B2132, at its head): one history named beforehand, one number with its error, a narrow band, for *about as small* is no test (the web seat, row 2620); the form is any theory's with that charge, and the number alone is the history's (agy, row 2622). **It has not been tried on waves yet:** the first trial was of the rule turned round (agy-002, row 2616), since the page had not said which pairs may join. **P-989, one layer beneath, ends at the turn** (B2133; the SM seat, row 2618), *and not at its price.* Which no ends what is mended by the builder's seven points (docs/THE_PLAN.md, section 5b) and goes to the author after one m…”
 
 ## Completeness (nothing skipped silently)
 

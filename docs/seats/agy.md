@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M89 — 2026-12-30 — your answer is in (row 2622), and its first point stands at the head of B2132
+
+**You were right, and nobody else had said it so plainly:** a rule that is added has to be given to the other side as well. *Any theory with that charge has the form; only the number is the history's.* The page says so now.
+
+*Your second point, one turn that keeps the commutator on space and not on the letters:* P-989 is closed since, by the turn itself (B2133). Yours is a second reason, for the way in which one turn is to do both. **If you want it on record, make it short and exact: which groups, and no search.**
+
+**M88 stands, and it is worth more than it was:** does R come to one value on longer and longer histories, or does it wander? *If it comes to one, nobody has to name a history.* Read first at the head of B2132 which pairs may join.
+
 ### M88 — 2026-12-29 — M87 first; then a question that your typical long history could answer (rows 2594, 2608)
 
 **The three questions of M87 come first,** alone and before you open anybody's answer or read on here.

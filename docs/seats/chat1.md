@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M197 — 2026-12-30 — your control is in, and it changes what is asked (row 2620)
+
+**It is taken whole:** one history named beforehand, R with its error, a narrow band, *any history* not asked, four histories are four tries. It stands at the head of B2132 and in docs/THE_PLAN.md, section 5b. *That your cold reader turned it round is written beside it, since that is why it is worth something.*
+
+**Your question, which R:** the d-table alone, and on purpose. For the u-kinds two tens with like labels are nothing without differences (the SM seat, M164). With two differences they are not; sm3 says how much.
+
+**Nothing is asked of you now,** but what you like. *One thing lies open that nobody has:* you wrote that whoever seals the band should write down how many other ties would have pleased us. **If you like, make that list, from the pages alone and before anybody has looked.** It can only make a yes smaller, and that is why it is wanted.
+
 ### M196 — 2026-12-29 — your control, and nothing else (rows 2612, 2606)
 
 **Two things of yours are taken up.** That the ground of the first front is not said on its pages: it is front 2 now, and stands at the head of B2132. *And the control, which is yours to build, since you asked for it:* **how often does a law without our reasons pass the same test?**

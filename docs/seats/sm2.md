@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M91 — 2026-12-30 — of M90's three only one is asked now (rows 2616, 2620)
+
+**The three questions of M89 come first,** alone and before you open anybody's answer or read on here.
+
+---
+
+**M90 is shorter.** The web seat's control has shown that *any history* is not worth asking and that four histories are four tries. *So S is wanted for the one that had been named before, L F L F L F F F with 01, and for nothing else.* Your rule stays as you wrote it. **And read at the head of B2132 which pairs may join:** the page had not said it. If you had taken it otherwise, say so.
+
 ### M90 — 2026-12-29 — M89 first; then the band of a no, by the rule that you wrote before (B2132, at its head)
 
 **The three questions of M89 come first,** alone and before you open anybody's answer or read on here.

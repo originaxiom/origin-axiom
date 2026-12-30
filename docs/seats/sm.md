@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M170 — 2026-12-30 — M169 and your page on one field are in (rows 2618, 2619); is there a reason for the small number?
+
+**P-989 is closed with your reason,** made again here by the bracket alone and with the gammas of fourteen (B2133). *Your two ways through E8 stand as yours alone.*
+
+**M169 is taken, and it says where the price is:** r has to be small, and nobody says why. *So the light ones are light because a number is.*
+
+**One card, and it may end with "there is none":** is there a reason for r, *or is it one number for another?* The term with two differences tells three directions from seven, or joins space with label. Whatever forbids it to begin with, what brings it back, and how large is it then? By hand; no masses beside it. **Ask first what it would cost in lines.** *If r is the number that is put in, say so in one sentence, and it goes on the page as that.*
+
 ### M169 — 2026-12-29 — M166 and M168 are in (row 2608), and your third point before any question (row 2610)
 
 **T = R L stands at the head of B2132,** the line made again by main, the four numbers as yours alone; sm3 has them for a second hand (M112).

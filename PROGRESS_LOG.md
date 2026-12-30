@@ -23941,3 +23941,13 @@ They said that we know how the world looks, and that a yes will not teach us any
 It is written down now. So is the place where we stop.
 
 0 of 19.
+
+## 2026-12-30 — Are you sure? (S313l)
+
+A seat had gone to break the sentence and came back and said, it stands. It was told on. Then the author asked, are you sure that you see it properly.
+
+The seat had tried another sentence. Ours had not said which two may join, and it had joined the wrong ones, with great care and to twelve places.
+
+And the idea of one field for all fourteen directions is closed. It had been closed an hour before for a reason that was no reason. It ends because what gives matter its hand turns three directions over, and three is odd.
+
+0 of 19.

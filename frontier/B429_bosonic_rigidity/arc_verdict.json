@@ -1,7 +1,7 @@
 {
  "id": "B429",
  "verdict": "NEGATIVE",
- "claim_one_line": "First-order rigidity: no first-order deformation of the object's E₆ structure produces spinorial matter — the one geometric direction stays sl2-factored/bosonic and the five intrinsic directions leave the sl2 locus entirely.",
+ "claim_one_line": "First-order rigidity: no first-order deformation of the object's E₆ structure produces spinorial matter — the one geometric direction stays sl2-factored/bosonic and the five intrinsic directions leave the sl2 locus entirely. [Member scope, 2026-12-29 (P-589, owed since B1477): the E6 structure deformed is the knot member m004's, at the principal point (the subregular is not computed, B1256); the family's other members are not covered]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

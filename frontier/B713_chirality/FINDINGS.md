@@ -63,3 +63,9 @@ triality-matter packet 4d656bd4).
 LAW_MAP: chirality is the observer's (a non-canonical ℤ/2 torsor bit), NOT the
 object's — the object is robustly vector-like θ-symmetric being. Sharpens
 B565/B701/B711. Nothing to CLAIMS.
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, the next ten, M221)
+
+**Member scope (P-589, owed since B1477; the rule of 2026-10-04).** Every probe here is computed on m004: its isometry group D₄, its Tristram–Levine signature, the fibre of its character variety over the parabolic meridian. "The amphichiral object" in the verdict is therefore the member m004, which is amphichiral; the family has chiral members.
+- On four of them that are one-cusped, s958, v2873, t12833 and t12835, B1330 found the chirality index zero as well, by another instrument.
+- So the zero is not m004's alone. But it is not shown for the family by this page, and this page's argument, amphichirality forcing σ_ω = 0, does not reach them.

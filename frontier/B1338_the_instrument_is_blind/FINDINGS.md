@@ -114,3 +114,7 @@ rows, and an anti-rediscovery check that commits the error it names.
 Reproduce: `python3 scripts/checks/already_banked.py --wide <terms>`;
 `bash frontier/B1202_already_banked_check/verification/reproduce.sh` (must still say REPRODUCES);
 `pytest tests/test_b1338_wide_already_banked.py`.
+
+## Dated note (2026-12-29, P-589; the member-scope addenda owed since B1477, M222)
+
+**Member scope.** This arc computes nothing on any member. Its sentence "the object cannot inflate" reports the conclusion of the cloud seat's memo 132, which is not re-run here. Whose member memo 132 computed on is that memo's to say, and the family is not covered by it here.

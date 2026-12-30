@@ -107,3 +107,7 @@ together; and the object's actual images (A₄, D₅, S₅) have elementary abel
 hence are toral, hence give rank 6. **The disclosed prior was correct, and the convenient
 answer did not clear the bar.** One hatch — non-toral rank 2 in the adjoint form — is named
 as L136.
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, the next ten, M221)
+
+**Member scope (P-589, owed since B1477; the rule of 2026-10-04).** "The object's available images" are the images of π₁(m004), the knot member (§ 3). Two parts of the argument are general and stand for any member: the inner involutions fixing the full Cartan, and Steinberg's step in the simply connected form. Which images there are is the member's. Another member of the family has other images, and they are not computed here. The adjoint-form hatch is closed by B960 for the same member.

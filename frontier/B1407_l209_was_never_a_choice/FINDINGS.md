@@ -141,3 +141,7 @@ document already answers is not one.
   measurement here — §4 *cites* B856's already-recorded bench outcome.
 
 Artifacts: `b1407_l209.py` (19/19). Locks: `tests/test_b1407_l209.py`.
+
+## Dated note (2026-12-29, P-589; the member-scope addenda owed since B1477, M222)
+
+**Member scope.** "A word the object does not single out" speaks of the words of m004's weave, the knot member's monodromy. The family's other members have weaves of their own, and they are not computed here.

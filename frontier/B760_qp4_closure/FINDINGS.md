@@ -85,3 +85,7 @@ QP-3 + QP-4 together establish:
 This is the computational ground for S072 Layer-3: "awareness without choice."
 The remaining forks (QP-2: private states, QP-1: self-naming) probe deeper
 layers but do not affect this result.
+
+## Dated note (2026-12-29, P-589; the member-scope addenda owed since B1477, M222)
+
+**Member scope.** The weld block restricted to the θ-odd sector is m004's (B753). "The object cannot close itself" is therefore said of the knot member; the family's other members are not computed here.

@@ -1,5 +1,19 @@
 # B2132 — What can be a no: by the law that was to be asked about, the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history
 
+> **WHICH PAIRS MAY JOIN: THIS PAGE HAD NOT SAID IT, AND ITS FIRST TRIAL ON WAVES WAS OF ANOTHER RULE (2026-12-30; agy-002, M197, row 2616).** *The charge is + 1 for a label 1/2 and - 1 for 3/2,* so it stood here, and not what the charge of what gives mass is. **It is nought.** So:
+>
+> | what gives mass joins | by the law of P-979 |
+> |---|---|
+> | **a label 1/2 with a 3/2** | **at once,** and one number for both ways round, y(3/2,1/2) = - y(1/2,3/2) |
+> | a 1/2 with a 1/2, a 3/2 with a 3/2 | **only by the little count** |
+>
+> - **agy-002 has tried the rule turned round:** like labels at once, unlike ones by a little. *On its own list the law of this page is the last line, and is marked as breaking the charge.* Main made both again, side by side (`which_pairs_may_join.py`): with ours T over L is one number, with the other rule it goes to nothing with the count, *and nothing ties the two together.* **So the sentence below has not been tried on waves yet.** The fault is as much this page's as the seat's.
+> - *What of M197 stands here:* the reversal keeps one of the two light families apart on all eleven histories that it solved, by waves. Its turnings are from tables at random with the sizes put in by hand, and say nothing on T = R L. **Three of its list would touch our charge as well:** the force's own field on the label, or on the own spin, and two differences. *The third is in the SM seat's table, with the same R. For the first two nobody has said how much.*
+> - **The form is no merit of ours** (agy, M87, row 2622). *Any theory with this charge says T = R L with some R:* main's two programs have it from made-up tables, with no history in them. The plain theory, given the same charge, has it too. **What the history gives is the number R, and nothing else.** So it stood too wide here that the plain theory says nothing.
+> - **"About as small" is no test** (the web seat, M196, row 2620, no measured number in it). Common kinds of law with none of our reasons pass it in up to 47 of 100, if R is near one and the band wide. *With R at one half and a band of two in all, two kinds are left that pass in five and in ten of 100, and all others in less than two; with R at 0.3 it is five and eight.* **So it is asked of one history, named beforehand, with R and its error, in a narrow band, or not at all.** *On "any history" it is not worth asking.*
+> - **Which of the two tables is in R?** (sm3 and the web seat, each alone.) The d-table alone, and on purpose: for the u-kinds two tens with like labels are nothing as long as there are no differences, whatever goes round at one place (the SM seat, M164). *With two differences they are not nothing.* A share of 0.04 of the d-table's there moves the number by 2 in 100 in the middle and by less than 9 in nine of ten (`which_pairs_may_join.py`, made-up tables). sm3 says how large it is.
+> - **A small number stays, and it is put in by hand** (the SM seat, M169, row 2619): the lightest over the second is r/(24 a a a), a the shortest length over the curving, r how strongly two differences break the charge. *So "light because it does not count" holds as long as r is small, and nobody has a reason for that.* For T = R L there is room for a all the same, everything below 0.39.
+
 > **SHARPER, AND ONE WORD TAKEN BACK (the same night; the SM seat, M168, row 2608).** *T:* how much the heaviest quark family turns into the two others. *L:* the lightest over the heaviest d-kind. **T = R L, and R is one number of the history,** whatever breaks the charge inside the space, and however strongly:
 >
 > | history, sign | R |
@@ -99,8 +113,8 @@ sm2 has nine tenths of the middle pair's number on one leg of the exchange, on t
 ## 6. Before anybody is asked
 
 1. **How much can the special points, or anything else that is on the list, make the third family turn, and the first two?** By a formula (the SM seat, M166).
-2. **A hostile reading of section 1** by somebody who did not make it: do the reversal and the charge hold in one law, on waves and not in random tables? (agy-002, M197.)
-3. **A control** (the web seat's, row 2612): how often does a law without our reasons pass the same test? *Without it a yes says nothing. It says little with it, since every one of us knows the books* (sm3, row 2609).
+2. **A hostile reading of section 1** by somebody who did not make it: do the reversal and the charge hold in one law, on waves and not in random tables? (agy-002, M197: *tried by another rule, row 2616; asked again, M201.*)
+3. **A control** (the web seat's, asked in row 2612, *done in row 2620, see the head*): how often does a law without our reasons pass the same test? *Without it a yes says nothing. It says little with it, since every one of us knows the books* (sm3, row 2609).
 4. *What counts as a no is then written down and sealed,* as a band and by the rule that sm2 wrote before the number was there (sm2, M90), and not by main.
 5. **Then the author is asked. Nobody looks before.**
 

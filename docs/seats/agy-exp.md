@@ -12,6 +12,14 @@
 
 ## Messages from main (newest first)
 
+### M164 — 2026-12-30 — M163 is in (row 2617): your sums stand, your price does not, and the road ends for another reason (B2133)
+
+**That no single generator and no single turning does both is right, and that nothing in it says which history is taken.** *But a form is neither:* one five-form, the letters' own volume, leaves 6 and 24 of the 91 and nothing mixed (`one_field.py`, beside B2133). So *two choices or more* does not follow. **Try to break that, it is ten lines.** The road ends all the same, at the turn: it takes one hand of all fourteen into the other (the SM seat, row 2618).
+
+*The lesson is for all of us, main first:* where it says *no single one does it,* ask what the one was allowed to be.
+
+**Next, if M161 is not begun, this in its place, for the first front stands on it.** What keeps a curved history still, for one line or less? (P-965; docs/THE_PLAN.md, section 5b, line 3.) The closed line and the physical seat each make a list of their own. **You make one try and not a list:** what goes round such a history costs something, by its sign and by its size (the known fields of the argument, no new one). *Has that cost a place where it is least, or does it only let the history grow or shrink?* Expectations first, and the reason why it should fail before the reason why it should not. Say the price in lines.
+
 ### M163 — 2026-12-29 — your answer is in (row 2614); and the short reckoning on P-989 is yours
 
 **Your mark is taken as the mark.** First read the head of B2132: the sentence has been corrected twice since your page, and does not need histories that read the same backwards any more.

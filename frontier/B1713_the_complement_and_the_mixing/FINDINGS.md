@@ -147,3 +147,7 @@ under Γ⁰(2) (index 3), so S*'s rows depend on which of three sheets τ is tak
   and the nine 3.619 (16.10%).
 - **The verdicts stand:** the mass best used S̃ (12.47% without S*, 14.77% as sealed); K2 fails either way (the mixing is
   generic).
+
+## Dated note (2026-12-29, P-986; the negatives read again by somebody who did not make them, the next ten, M221)
+
+**Scoped at M_Z, tree level, as P-590 scoped B1660, B1748 and B1720.** The sealed comparison is of tree-level outputs at M_Z: the six ratios, and the mixing against PDG's. The record reads this arc beside B1698 and B1720 as a closed route. A frame whose values hold at another scale moves the target by a fixed vector (P-590), so the comparison half closes the route at M_Z and tree level only. It is not re-graded at another scale here.

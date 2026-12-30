@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1829** |
-| words of findings prose | **1,823,806** |
+| research arcs with findings | **1830** |
+| words of findings prose | **1,826,600** |
 | test lock files referenced | **956** |
-| arcs carrying an authored verdict | **1829** (100.0 %) |
+| arcs carrying an authored verdict | **1830** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1359 |
+| PROVED | 1360 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2132`** (2406 words, 0 locks)  
-“WHAT CAN BE A NO (data-free; every seat knows the books and says no more; corrected twice on its first evening by the SM seat, rows 2605 and 2608): by the law in which the light ones are light, on evenly curved closed odd histories, the heaviest quark family turns into the two others by the lightest over the heaviest d-kind times one number R of the history, whatever breaks the charge of the law inside the space and however strongly, as long as the middle one is light beside the heaviest (the line made again by main from the shape of the tables; the numbers, 0.51, 0.44, 0.28 and 0.15 on four histories and open on a fifth, by one hand); matter's own term at the special points that turns the label is outside of it; the plain theory says nothing here; the sentences on the masses come after, since they need five choices, three smallnesses and a name; on one leg of the exchange that makes the middle pair the ways round without the sign bring 12/5 to d and 18/5 to e and those with it 2/5 and minus 12/5; it needs a curved history that stands still, for which nobody has a reason; laid beside nothing, and 0 of 19.”  
-`B2132_what_can_be_a_no_the_strongest_sentence_has_no_mass_in_it_on_histories_that_read_the_same_backwards_hardly_any_quark_family_turns_into_another/FINDINGS.md`
+**PROVED — `B2133`** (1242 words, 0 locks)  
+“ONE FIELD FOR THE HISTORY'S DIRECTIONS AND THE LETTERS ENDS AT THE TURN, AND NOT AT ITS PRICE (the author's question of 2026-12-29, P-989; data-free): the turn gives matter its hand because it turns an odd number of directions over, three of the history's four motions, and whatever keeps the strong, the weak and the electric force as they are turns an even number of the letters' ten, so that it takes the one hand of all fourteen into the other and no whole family of one hand is left (the SM seat's reason, made again by main); where only the way directions are carried is taken and there is a hand, a bending with a letter beside it costs minus one, by hand, and the field does not stand still (the size costs 2, and minus 2 on the round space); that it would cost two choices to be rid of the forty mixed pieces and to come from 45 to 24 is not shown, since one five-form of the letters does both at once, though no single generator and no single turning does (agy-exp's); two ways through E8 are by one hand; none of them says which history; laid beside nothing, and 0 of 19.”  
+`B2133_one_field_for_directions_and_letters_ends_at_the_turn_and_not_at_its_price/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

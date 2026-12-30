@@ -65,3 +65,7 @@ applies without qualification, and B959's no-go is complete within its class:**
 **Verdict: L136 CLOSED.** The hatch closes itself: the adjoint form has no 27, so it cannot
 host the chirality the escape was meant to preserve. **B959's no-go stands unconditionally
 within the centralizer class.**
+
+## Dated note (2026-12-29, P-589; the member-scope addenda owed since B1477, M222)
+
+**Member scope.** The images whose centralizers are closed here are those of π₁(m004), through B959, so the no-go is the knot member's. *The phrase the gate read stands inside a denial* ("this does NOT say the object cannot reach the SM"), and that denial stands as written. The family's other members are not computed here.

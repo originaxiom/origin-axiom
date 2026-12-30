@@ -1,7 +1,7 @@
 {
  "id": "B760",
  "verdict": "NEGATIVE",
- "claim_one_line": "No object-native operation (Galois, MCG powers, C, τ, coupling sign) canonically signs the theta-odd chord sector: the object cannot close itself.",
+ "claim_one_line": "No object-native operation (Galois, MCG powers, C, τ, coupling sign) canonically signs the theta-odd chord sector: the object cannot close itself. [Member scope, 2026-12-29 (P-589, owed since B1477): the weld block is the knot member m004's; the family's other members are not covered]",
  "instrument": false,
  "depends_on": [],
  "supersedes": null,

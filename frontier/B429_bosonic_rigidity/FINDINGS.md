@@ -37,3 +37,7 @@ all-orders statement would need the full moduli, logged open).
 
 **Provenance.** rigidity.py → rigidity.json; lock tests/test_b429_bosonic_rigidity.py.
 Cross-refs: B428 (the registered question), B347 (moduli), B370 (3rd-order unobstructedness), S049.
+
+## Dated note (2026-12-29, P-589; the member-scope addenda owed since B1477, M222)
+
+**Member scope.** Every deformation here is of m004's E₆ structure, the knot member's, and at the principal point, principal∘ρ_geo. *That embedding was put in* (B1256; the record's selectors choose the subregular one, B1257, B1274), so the subregular point is not computed either. The family's other members have their own, and they are not computed here.

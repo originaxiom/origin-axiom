@@ -150,6 +150,8 @@ Matter anticommutes. *So a term that joins two tens has to change its sign in th
 
 **What it costs:** two lines, the rule on the count, and that the law is alike in all seven directions. *The second has a reason only if one says how the label is carried, and that is a line again, or a force more. So it is two, by either way. (Here stood one line until Review 103.)* *(Here stood: or none, if line 3 is read of all that there is. It cannot be.)* It is the first thing here that takes numbers of the law away.
 
+**And one small number beside the two lines** *(the SM seat, M169, row 2619, by hand; one hand).* With the count that the force itself makes, the lightest over the second is r/(24 a a a): a is the shortest length over the curving, r how strongly the term with two differences breaks the charge. At the longest a that is allowed, 0.39, and r of the order one, the lightest is no lighter than 0.7 of the second. *So "light because it does not count" is a reason only as long as the charge is nearly kept, and that is put in by hand.* The sentence that the heaviest two weigh alike has hardly any room for a; that of B2132 has.
+
 **The number, by two hands** *(2026-12-29; rows 2563 and 2564).* For the one history on which the ten points are said, L F L F L F F F with 01, the corner that the force fills, over the row of the heaviest and in units of X:
 
 | | the SM seat, until then | sm2, by a road of its own | the SM seat, mended |

@@ -1,0 +1,16 @@
+which labels each term joins: 1/2-1/2, 3/2-3/2, 1/2-3/2
+  7a eps_abc H_c           1.48  2.34  1.05
+  7b H.J (all together)    1.11  3.51  0.00
+  7c symmetric             4.44  0.00  3.14
+  7d antisymmetric         0.00  0.00  3.14
+
+turning over lightness, for a small number e (three made-up tables; e = 1e-3, 1e-4, 1e-5)
+  ours, u-table empty there :   21.115   21.107   21.107 | the other rule:   0.00103   0.00010   0.00001
+  ours, u-table empty there : 3709.732 3706.875 3706.847 | the other rule:   0.08010   0.00801   0.00080
+  ours, u-table empty there :    0.718    0.718    0.718 | the other rule:   0.68048   0.06804   0.00680
+
+ours, if the u-table has a share rho of the d-table's there: change of the ratio, median of 2000 (nine in ten below)
+  rho 0.003: 0.002 (0.006)
+  rho 0.040: 0.023 (0.085)
+  rho 0.300: 0.165 (0.620)
+  rho 1.000: 0.532 (2.304)

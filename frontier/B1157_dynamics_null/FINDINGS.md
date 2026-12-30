@@ -88,3 +88,7 @@ firewall lens). Codex/cc3 primary toolchain off-branch (provenance debt, not lea
 - **L182 / residue-2:** cc3's B8142b reflection stays conditional; the closed-Fried route is refuted; the
   live framework is cusped Park/Pfaff torsion. The three specialist sub-items above are the sharpened bar.
 - **Relay:** the `exact_check.py` crash + the acyclicity refutation → CC_TO_CC3 (useful to their residue-2).
+
+## Dated note (2026-12-29, P-589; the member-scope addenda owed since B1477, M222)
+
+**Member scope.** The dynamics tested at the archimedean place are m004's: its cohomology with coefficients in Sym²ᵐ, and its cusped torsion. The family's other members are not computed here.

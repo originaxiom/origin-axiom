@@ -8171,6 +8171,8 @@
     "monoid",
     "measurement",
     "coupling",
+    "figure_eight",
+    "trace_map",
     "golden",
     "amphichiral_cp"
    ],
@@ -13273,7 +13275,7 @@
     "S188"
    ],
    "obstacle": "particle_dict",
-   "obstacle_conf": 46,
+   "obstacle_conf": 47,
    "status": "open",
    "domain": "arithmetic"
   },
@@ -20957,8 +20959,20 @@
    "motifs": [],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 11,
+   "obstacle_conf": 13,
    "status": "open",
+   "domain": "dynamics"
+  },
+  "B2133": {
+   "slug": "one field for directions and letters ends at the turn and not at its price",
+   "motifs": [
+    "action",
+    "golden"
+   ],
+   "refs": [],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 1,
+   "status": "banked",
    "domain": "dynamics"
   },
   "B213": {
@@ -26442,8 +26456,8 @@
     "B428",
     "S049"
    ],
-   "obstacle": null,
-   "obstacle_conf": 0,
+   "obstacle": "selector",
+   "obstacle_conf": 1,
    "status": "banked",
    "domain": "topology"
   },
@@ -34091,6 +34105,7 @@
     "closing",
     "choice",
     "coupling",
+    "figure_eight",
     "trace_map",
     "eisenstein",
     "golden",
@@ -38678,6 +38693,7 @@
     "B954",
     "B955",
     "B958",
+    "B960",
     "B964",
     "L133",
     "L136"
@@ -38715,6 +38731,7 @@
    "slug": "l136 adjoint",
    "motifs": [
     "measurement",
+    "figure_eight",
     "eisenstein",
     "z3_generation",
     "amphichiral_cp"
@@ -38729,7 +38746,7 @@
    "obstacle": "spacetime_3p1",
    "obstacle_conf": 9,
    "status": "banked",
-   "domain": "arithmetic"
+   "domain": "topology"
   },
   "B961": {
    "slug": "frame instrument",

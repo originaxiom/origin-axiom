@@ -1,5 +1,15 @@
 # Changelog
 
+## S313l WHICH PAIRS MAY JOIN, AND ONE FIELD ENDS AT THE TURN (B2132, B2133, B2126; P-952, P-979, P-986, P-989, P-589) (2026-12-30)
+
+- **B2133, new:** one field for the history's directions and the letters ends at the turn (the SM seat's reason, made again by main), and not at its price: one five-form is rid of the forty mixed pieces and of the count at once.
+- **B2132:** says which pairs may join (`which_pairs_may_join.py`); the first trial on waves was of the rule turned round. The form T = R L is any theory's with that charge. Only one history named beforehand and a narrow band is a test.
+- **B2126:** one small number stays put in by hand.
+- **docs/THE_PLAN.md:** section 5b mended by the builder's seven points; not in force.
+- **The builder's patch:** notes on B713, B959, B1617, B1713; member scopes for B429, B760, B960, B1157, B1338, B1407, the gate's list of exceptions empty; a lock for B1330.
+- Rows 2616 to 2622. ERROR_LEDGER: a verdict told before its program was read.
+- Notes M201 (agy-002), M164 (agy-exp), M170 (the SM seat), M197 (the web seat), M223 (the builder), M91 (sm2), M89 (agy).
+
 ## S313k ONE NUMBER OF THE HISTORY, SIX ANSWERS, AND WHICH NO ENDS WHAT (B2132, B854; P-952, P-965, P-977, P-986, P-989) (2026-12-29)
 
 - **B2132:** the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history (the SM seat, row 2608; the line made again by main, `one_number_of_the_history.py`; the numbers by one hand). Main's random tables are taken back.

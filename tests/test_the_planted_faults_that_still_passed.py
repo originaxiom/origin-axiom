@@ -49,10 +49,12 @@ def test_a_folder_for_which_git_answers_elsewhere_is_refused(tmp_path, monkeypat
 
 # ---- PV23: the old lines by name and not as a count
 def test_an_old_line_reworded_does_not_make_room_for_a_new_one(monkeypatch):
+    # the table is empty since 2026-12-29 (P-589); the rule it carried is tried on two held names of its own
+    monkeypatch.setattr(g, "MEMBER_SCOPE_AS_FOUND", frozenset({"B9001_held", "B9002_held"}))
     line = lambda claim: json.dumps({"verdict": "NEGATIVE", "claim_one_line": claim}); old = sorted(g.MEMBER_SCOPE_AS_FOUND)
     page = {"frontier/%s/arc_verdict.json" % f: line("the object cannot do it") for f in old}
     monkeypatch.setattr(g.glob, "glob", lambda pat: [os.path.join(g.ROOT, k) for k in page]); ask = lambda: g.gate_member_scope(reader=lambda rel: page[rel.replace(os.sep, "/")])
-    assert len(old) == 8 and ask()[0]
+    assert len(old) == 2 and ask()[0]
     page["frontier/%s/arc_verdict.json" % old[0]] = line("m004 cannot do it"); ok, why = ask(); assert ok and "shorten it" in why
     page["frontier/B9003_new/arc_verdict.json"] = line("the object cannot do it"); ok, why = ask(); assert not ok and "B9003_new" in why
     page["frontier/B9003_new/arc_verdict.json"] = line("m004 cannot do it"); assert ask()[0]
