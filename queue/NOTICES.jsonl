@@ -2729,3 +2729,8 @@
 {"at": "2026-12-30T07:50:46Z", "branch": null, "card": "Q0281", "text": "Q0281 at banking: seals sighted: V1 not yet, V2 at 2026-12-30T07:50:46Z; no verdict may be opened yet (K1)"}
 {"at": "2026-12-30T08:14:37Z", "branch": null, "card": "Q0281", "text": "Q0281 at banking: both seals first sighted by 2026-12-30T08:14:37Z; verdicts may be opened from the next round on, and one first sighted by then is refused (K1)"}
 {"at": "2026-12-30T08:38:46Z", "branch": null, "card": "Q0281", "text": "Q0281 at banking: V2: no verdict opened yet"}
+{"at": "2026-12-30T15:41:24Z", "branch": null, "card": "Q0258", "text": "Q0258 SPLIT (the banking verdicts: ACCEPT and RETURN)"}
+{"at": "2026-12-30T15:41:24Z", "branch": null, "card": "Q0281", "text": "Q0281 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-30T15:41:24Z", "branch": null, "card": "Q0283", "text": "Q0283 VERIFIED (the banking verdicts: ACCEPT and ACCEPT)"}
+{"at": "2026-12-30T15:41:24Z", "branch": null, "card": "Q0258", "text": "Q0258 SPLIT, waits for its settlement: queue/SETTLEMENTS.json on main settles it not yet"}
+{"at": "2026-12-30T15:41:24Z", "branch": null, "card": "Q0258", "text": "Q0258: by the author's rule the round returns it from 2026-12-30T21:41:24Z, 6 hours after its split, unless main settles it first"}
