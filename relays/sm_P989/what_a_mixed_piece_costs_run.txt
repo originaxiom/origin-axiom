@@ -1,0 +1,6 @@
+curvature -1, a bending (Hess f - f, f = z**3; trace 0): cost {-1}
+curvature -1, a bending (Hess f - f, f = z**3/(z**2 + (x - 1)**2 + (y + 2)**2)**3; trace 0): cost {-1}
+curvature -1, the size with a letter: cost {2}
+curvature -1, the closed step with a letter (d of z^2): cost {2}
+curvature +1, the size beside the turnings: cost {-2}  and with a letter: {-2}
+the way directions are carried solves the equation by itself: True

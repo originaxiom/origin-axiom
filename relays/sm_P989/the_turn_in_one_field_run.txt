@@ -1,0 +1,33 @@
+14 directions, the turn with 1 or -1 on three letters and on two: +1 +1 one hand into the other; +1 -1 one hand into the other; -1 +1 one hand into the other; -1 -1 one hand into the other
+13 directions, +1 on a letter: the turn is +1 on the sixteen and -1 on its opposite: a hand
+13 directions, -1 on a letter: the turn is -1 on the sixteen and -1 on its opposite: no hand
+E8, three directions as they are carried: net families q u e d l of every turn that done twice is nothing on the whole field, up to the name of the hand
+     4   4   4   4   4  WHOLE           a letter with a direction stands as a bending: colour, weak
+     5   0   0   0  10  not whole       a letter with a direction stands as a bending: colour
+     4  -4  -4  -4   4  not whole       a letter with a direction stands as a bending: colour
+     3   2  -2   6  -2  not whole       a letter with a direction stands as a bending: colour, weak
+     3   0   0   0   4  not whole       a letter with a direction stands as a bending: colour, weak
+     3   0   0   0   4  not whole       a letter with a direction stands as a bending: colour
+     3   0   0   0  -2  not whole       a letter with a direction stands as a bending: colour
+     3  -2   2  -6  -2  not whole       a letter with a direction stands as a bending: colour
+     2   2   2  -2  -2  not whole       a letter with a direction stands as a bending: colour, weak
+     2   2   2  -6  -6  not whole       a letter with a direction stands as a bending: none
+     2  -2  -2   6  -6  not whole       a letter with a direction stands as a bending: weak
+     2  -2  -2   2  -2  not whole       a letter with a direction stands as a bending: colour
+     2  -2  -2   2  -2  not whole       a letter with a direction stands as a bending: colour, weak
+     1   4  -4  -4  -6  not whole       a letter with a direction stands as a bending: none
+     1   4  -4  -4  -6  not whole       a letter with a direction stands as a bending: weak
+     1   2  -2   2   0  not whole       a letter with a direction stands as a bending: weak
+     1   2  -2   2   0  not whole       a letter with a direction stands as a bending: colour
+     1   0   0   0  -2  not whole       a letter with a direction stands as a bending: colour
+     1  -2   2  -2   0  not whole       a letter with a direction stands as a bending: none
+     1  -2   2  -2   0  not whole       a letter with a direction stands as a bending: colour
+     1  -4   4   4  -6  not whole       a letter with a direction stands as a bending: none
+E8, the four motions, flat: net families q u e d l of every turn that done twice is nothing on the whole field, up to the name of the hand
+     3   0   0   0  -2  not whole       
+     2   2   2  -2  -2  not whole       
+     2  -2  -2   2  -2  not whole       
+     1   2  -2   2   0  not whole       
+     1   0   0   0  -2  not whole       
+     1  -2   2  -2   0  not whole       
+If the turn done twice may be something, so that part of the field is cut away: whole families 1, bendings none
