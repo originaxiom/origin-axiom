@@ -1,0 +1,7 @@
+(1) doubled walls that are whole-number mirrors: {'x = 0': True, 'x = 1': True, '|z - 1/2| = 1/2': True, 'x = 1/2': True}
+(2) F      neighbour times -2.618 | det times growth squared -2.618
+(2) LF     neighbour times -5.828 | det times growth squared -5.828
+(2) LLF    neighbour times -10.908 | det times growth squared -10.908
+(2) LFF    neighbour times 13.928 | det times growth squared 13.928
+(2) LLFLF  neighbour times 61.984 | det times growth squared 61.984
+(2) FF     neighbour times 6.854 | det times growth squared 6.854
