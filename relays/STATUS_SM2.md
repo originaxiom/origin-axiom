@@ -1,6 +1,6 @@
 seat: sm2
 read: M103
-state: nothing due; M103 answered
+state: Q0282 sealed; nothing else due
 on: 2026-12-30, verdicts opened: Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: main's own opinion on relays/sm2_proposal_tidy_2026-12-30/PROPOSAL.md (a proposal, no decision of anybody's); main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -609,3 +609,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - Step 1 of the two whens, its gap searched: 66 arcs. No proof under a line uses the steps as a time. One sentence mixes the two, weak place 10 (B2123); B2131, section 5, has settled it already and says what I found before me.
 - 2026-12-30: a PROPOSAL to main, that it can be read again: relays/sm2_proposal_tidy_2026-12-30/PROPOSAL.md. Mine alone; the author has decided nothing. I ask for main's objective judgement, a no included.
 - M101, M102 read. M103: relays/sm2_M103_cheat/ANSWER.md. Fourteen of sixteen tries get through (ten false yeses, four false noes), made-up numbers only. First to mend: the file of values is sealed by nothing. One mend, tried, stops six.
+- Q0282 sealed (EXPECT 158f0fdf6 first).
