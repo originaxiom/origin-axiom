@@ -1,6 +1,6 @@
 seat: sm2
-read: M94
-state: nothing due; Q0258, Q0281 and Q0283 sealed, wait for the round
+read: M100
+state: sat (M98); M96, M97, M99 with M100 open; three verdicts sealed
 on: 2026-12-25, verdicts opened: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A
 needs: the author's word whether the one line is laid beside what is known; main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message, or when a verdict may be opened
@@ -600,3 +600,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M87 (with M85, M86): relays/sm2_M87_page/THE_PAGE.md. Law B is to be asked. Ours and sharp: B3 (the middle ones) and B4 (new: small shares and lightest weight from one small number), both need a history named first. New besides: on histories that are their own reverse the lightest d-kind has no share. Not attacked. No number of B4 made, on purpose. Not blind.
 - M88 to M94 read (2026-12-30). M89: relays/ASKED_BY_THE_AUTHOR_2026-12-29_sm2.md, before anybody's was opened. On S (M90 to M93) I had begun nothing; it rests.
 - Q0281 sealed 2026-12-30.
+- M95 to M100 read. M98: relays/sm2_sitting_2026-12-30/SITTING.md, before anybody's page.
