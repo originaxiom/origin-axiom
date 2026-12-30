@@ -13,7 +13,7 @@
 | **what is the dark stuff?** | **nothing light** (line 5); *and one heavy thing that cannot decay* (section 2) | yes: a light one is found | **no, it says nothing** |
 | does matter decay? | not by one heavy wave, since a light wave carries no step (B2087) | yes: it is seen, as fast as one force has it | with one force it says that it does; with three, that it does not |
 | which of the neutral ones stands alone, the lightest or the heaviest? | ~~nobody has reckoned it~~ **the law leaves it free** (section 4) | yes, *and it is a yes or no without a number* | it leaves it free |
-| does the lightest neutral one weigh anything? | free (section 4); *nothing, by the least law, but that says too much of the charged ones* | yes | free |
+| does the lightest neutral one weigh anything? | free (section 4); *nothing, by the least law; it says the same of the charged ones, and there everybody knows the answer* | yes | free |
 | has their turning an arrow? | free (section 4) | yes | free |
 | are they their own opposites? | nothing forbids it | hardly | much the same |
 | is there a further light scalar, a further force, a fourth family? | no (line 5; three) | yes | says so too |
