@@ -106,6 +106,7 @@ and the five close together; and there three versions have a hand. Room for thre
 6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval. [2026-12-23: the author brought this step forward; the first comparison *of this line* [2026-12-26: frame C was laid beside data before it, on 2026-11-15, and failed: B1944], of B1949's lepton-down relations, had
    its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
    their own.]
+**A wall, and a road in time (2026-12-30, B2134, B2136, B2140):** a closed curved history cannot rest beside four flat directions by Einstein's law in all seven, unless something there weighs less than nothing; any small curved space meets this, whatever its steps. *So what the argument has is a count on a space that is held still by hand.* Near a beginning gravity writes the two moves by itself, and nothing has to rest there; but no kind of matter of one hand comes of it, no three that was not carried in, no parting of the force, and nothing of the word is kept (`docs/THE_RHYTHM.md`; attacked, and it stands). **Left:** whether a history has to be a room at all, since the counts are there without one (B2090; P-999), and what that would be for. *By 31 January 2027 there is one sentence that is ready to be compared with nature, or it is said openly that there is none (P-992). Today there is none.*
 <!-- PATH:END -->
 
 ## The questions

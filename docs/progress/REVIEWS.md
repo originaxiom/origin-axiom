@@ -10237,8 +10237,8 @@ looks: 0 new, one entered after the fact for an older arc (B1724, P-757), 107 en
 - [x] R103-5: *[2026-12-29, S313d, the builder's patch of M213]* views/spine.py: the birth of a lock that was added twice, or moved (owner: the builder, then cc to land; source: B2127, reader A's second)
 - [x] R103-6: *[2026-12-29, S313d, the builder's patch of M213]* harvest_debt.py: the age of a commit by the machine's own time zone, at four places (owner: the builder, then cc to land; source: B2127, reader A's second)
 - [x] R103-7: *[2026-12-29, S313d: the test near midnight is mended by the builder (M213), the others by main, since the review had them in too few words for anybody to find the lines; the readers' own pages had them]* small ones: nine for ten and five for six in two comments, one of retraction_sweep.py and one of gates.py; relay_debt.py on its day; a name in test_b734; test_gates_are_a_function_of_the_commit.py near midnight (owner: the builder, then cc to land; source: B2127, both readers of the code)
-- [ ] R103-8: a kept run for the last column of B2123's table; sm3's two numbers in B2114; what seven of ten counts in B2113 (owner: cc; source: B2127, readers B and C)
-- [ ] R103-9: the slow tests, whole, in a clone of their own (owner: cc; source: B2127)
+- [>] R103-8: a kept run for the last column of B2123's table; sm3's two numbers in B2114; what seven of ten counts in B2113 (owner: cc; source: B2127, readers B and C)
+- [>] R103-9: the slow tests, whole, in a clone of their own (owner: cc; source: B2127)
 
 **anchor-commit: `78d2ad7fc`**
 
@@ -10258,3 +10258,41 @@ looks: 0 new, one entered after the fact for an older arc (B1724, P-757), 107 en
 **The readers.** Cold readers read the held head in four folders built by the review-opening kit, every planted change checked before any was written: A, the code and the tests changed in the window, read by two who do not know of each other; B, the argument, the plan and the pages of the goal; C, B2128 to B2131; D, B2132 to B2136. *Each in a session of its own that does not begin in the repository.* **One reading is in already:** the builder's audit of what main has filed and not used (row 2681).
 
 The plant ledger is not read.
+
+## Review 104 (entered 2026-12-30; B2140)
+
+- **held head:** `25a97edc8`
+- **plants, SHA-256:** `614b4bcdfd4e0d74c63ef3a57dc395942e26eacc1e8ee1826133e7eb02d0382f`
+
+## In one minute
+- **Opened before the gate asked,** at the 31st landing. The hash of the planted changes was public before any reader started.
+- **The plants:** fifteen changes; five readers caught eleven, all five in the code and six of ten on the pages. *What passed are two counts, the number of a line, and a scope left out: nothing on the page stood against them.*
+- **One was given the argument whole and asked to break it:** no false step in the count. Two sentences said more than their ground, and one thing was assumed and not listed; all three are mended on the page.
+- **The worst found:** the empty form for a look, with nothing on it, was READY. Mended.
+- **Main's own, corrected:** some twenty, in B2128 to B2134 and three pages; no theorem falls.
+- **To the builder:** R104-1 to R104-6 (M237).
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window `78d2ad7fc` to `a9f04f804`: 33 commits on the first-parent line, 30 of them up to the held head;
+- arcs with a verdict: 13 (B2127 to B2139), 10 of them up to the held head; law map 6 rows more, theorem registry none;
+- 67 gates, each named by a test; no seal of the window with a defect; no hit for a claim of outside verification in the added lines.
+
+fresh-clone: PASS @ a9f04f804 (gates all PASS; belt ok) (the landing before this entry)
+sample seed: 78d2ad7fc; drawn: B1099, B1156, B1873, B2129, B2138 (the last two read whole; the others by main in the greater part of each page and not whole; nothing to mend there)
+gate controls: 67 registered failing-path tests; unregistered: none
+slow-lane: OWED, last run whole at `45df94c1e` (2026-12-26)
+looks: 0 new, 107 entries in all (every arc of the window is data-free)
+
+### Action items (Review 104)
+- [ ] R104-1: views/generate.py: a field that is not set is counted as *not computed;* the closed-door map is said to show classified closures only; an arc with a VERDICT.md alone is counted under FINDINGS.md (owner: the builder, then cc to land; source: B2140, both readers of the code)
+- [ ] R104-2: views/spine.py: helpers under tests/ are listed and counted as locks (owner: the builder, then cc to land; source: B2140, both readers of the code)
+- [ ] R104-3: queue/land.py: a view generator that crashes is not heard; a clone that fails and a count that takes too long end in a traceback; *only files outside its writes moved* (owner: the builder, then cc to land; source: B2140, both readers of the code)
+- [ ] R104-4: measured.json: where V_tb is measured (owner: the builder, then cc to land; source: B2140, both readers of the code)
+- [ ] R104-5: tests that do not hold what they name: test_look_measured.py (whole numbers and fractions pass as no value; a key of one letter is found anywhere), test_review_103_tools.py (four of them) (owner: the builder, then cc to land; source: B2140, both readers of the code)
+- [ ] R104-6: the empty form asks three more: a change of basis, a benchmark for whatever carries a value, one size with a unit at the most; and sm2's rule for any statement beside it (owner: the builder, then cc to land; source: row 2693, row 2691)
+- [ ] R104-7: *nothing is asked of the whole* rests on two rows, 2337 and 2339, and on no page of main's: read both at source, and make one of them again or say that it is the seats' (owner: cc; source: B2140, the reader of the whole)
+- [ ] R104-8: tests that read arithmetic written out or a kept output only: B2130, B2131, B2133, B2134 (`stands_still.py` takes 23 seconds) (owner: cc; source: B2140, both readers of the code)
+- [ ] R104-9: a kept run for the last column of B2123's table; sm3's two numbers in B2114; what seven of ten counts in B2113 (owner: cc; source: B2127, readers B and C) (carried from R103-8)
+- [ ] R104-10: the slow tests, whole, in a clone of their own (owner: cc; source: B2127) (carried from R103-9)
+
+**anchor-commit: `25a97edc8`**

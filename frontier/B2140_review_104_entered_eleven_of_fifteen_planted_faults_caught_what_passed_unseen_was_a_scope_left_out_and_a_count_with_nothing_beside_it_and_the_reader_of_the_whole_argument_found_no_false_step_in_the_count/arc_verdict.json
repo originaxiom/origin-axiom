@@ -1,0 +1,32 @@
+{
+ "id": "B2140",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2127"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window 78d2ad7fc..a9f04f804",
+  "object": "the window's code and tests, the living documents, and B2128 to B2136, read by five cold readers with fifteen sealed changes; and the argument with its arcs, read by one with none",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; the rest of the window not read; the hash of the list was public before any reader started"
+ },
+ "claim_one_line": "REVIEW 104 ENTERED: ELEVEN OF THE FIFTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL FIVE OF THE CODE AND SIX OF TEN ON THE PAGES, WHAT PASSED BEING COUNTS AND A SCOPE WITH NOTHING BESIDE THEM; SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED, THE WORST AN EMPTY FORM THAT COUNTED AS READY; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND ASKED TO BREAK IT FOUND NO FALSE STEP IN ITS COUNT AND TWO SENTENCES THAT SAY MORE THAN THEIR GROUND: that the space does not rest by what is on the list was not in its summary, and that the three strengths come from one holds at lowest order. The window 78d2ad7fc..a9f04f804; the hash of the planted list was public before any reader started. 0 of 19.",
+ "weave_or_thread": "weave",
+ "labels": [
+  {
+   "label": "RECORD",
+   "of": "what six cold readers found in the window, and which of the planted faults they caught",
+   "scope": "the window 78d2ad7fc..a9f04f804, each finding named here checked by main on the live tree",
+   "by": "the table of the plants and the lists of findings"
+  }
+ ],
+ "opens_frame": false
+}

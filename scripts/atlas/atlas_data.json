@@ -21023,7 +21023,7 @@
     "lorentzian"
    ],
    "refs": [],
-   "obstacle": "measure",
+   "obstacle": "selector",
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "topology"
@@ -21086,6 +21086,19 @@
    "obstacle_conf": 7,
    "status": "banked",
    "domain": "arithmetic"
+  },
+  "B2140": {
+   "slug": "review 104 entered eleven of fifteen planted faults caught what passed unseen was a scope left out and a count with nothing beside it and the reader of the whole argument found no false step in the count",
+   "motifs": [],
+   "refs": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "obstacle": null,
+   "obstacle_conf": 0,
+   "status": "dead",
+   "domain": "dynamics"
   },
   "B214": {
    "slug": "general word period law",

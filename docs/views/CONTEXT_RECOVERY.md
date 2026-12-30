@@ -108,29 +108,31 @@ and the five close together; and there three versions have a hand. Room for thre
 6. **One sealed comparison,** only if 2 to 5 leave a reading with no fitted number, and only with the author's approval. [2026-12-23: the author brought this step forward; the first comparison *of this line* [2026-12-26: frame C was laid beside data before it, on 2026-11-15, and failed: B1944], of B1949's lepton-down relations, had
    its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
    their own.]
+**A wall, and a road in time (2026-12-30, B2134, B2136, B2140):** a closed curved history cannot rest beside four flat directions by Einstein's law in all seven, unless something there weighs less than nothing; any small curved space meets this, whatever its steps. *So what the argument has is a count on a space that is held still by hand.* Near a beginning gravity writes the two moves by itself, and nothing has to rest there; but no kind of matter of one hand comes of it, no three that was not carried in, no parting of the force, and nothing of the word is kept (`docs/THE_RHYTHM.md`; attacked, and it stands). **Left:** whether a history has to be a room at all, since the counts are there without one (B2090; P-999), and what that would be for. *By 31 January 2027 there is one sentence that is ready to be compared with nature, or it is said openly that there is none (P-992). Today there is none.*
 
 ## The record's counts
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1836 |
-| … PROVED | 1366 |
+| arcs with a verdict file | 1837 |
+| … PROVED | 1367 |
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
 | register points | 999 |
-| … “QUEUED” | 286 |
+| … “QUEUED” | 285 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 667 |
+| … “DONE” | 668 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2698 |
+| harvest rows (the last number) | 2702 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2140 | PROVED | “REVIEW 104 ENTERED: ELEVEN OF THE FIFTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL FIVE OF THE CODE AND SIX OF TEN ON THE PAGES, WHAT PASSED BEING COUNTS AND A SCOPE WITH NOTHING BESIDE THEM; SOME TWENTY FAULTS I…” |
 | B2139 | PROVED | “WHILE LIGHT RULES FLAT FURTHER DIRECTIONS COME TO REST BY THEMSELVES AND NOTHING HAS TO HOLD THEM; DUST SETS THEM GOING AGAIN, AND WHAT GOES ROUND IS WHAT IS LEFT OF THE WALL (P-998; data-free; the first two sections ma…” |
 | B2138 | PROVED | “IF A FORCE CAN POINT ONLY ALONG OURS, THEN FROM THE BEGINNING ALL THREE OF OURS GROW AND AT LEAST ONE FURTHER DIRECTION SHRINKS; AND THE COUNTS OF MATTER DO NOT HEAR IT (P-993, P-998; data-free; attacked by agy-002, M21…” |
 | B2137 | PROVED | “ON A RHYTHM THAT COMES BACK A SPIN HEARS EVERY TURN AND THE TWO HANDS GO OPPOSITE WAYS; A PLAIN SCALAR ENDS THE RHYTHM AND A PART OF A FORCE DOES NOT (P-993, P-998; data-free; main alone, read by nobody of another kind…” |
@@ -142,16 +144,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2131 | PROVED | “THE NEGATIVES UNDER THE ARGUMENT, ASKED AGAIN (data-free): the sums of the four on which it rests are right; one of them had been quoted for the wrong page, and that a closed history never comes about by itself had been…” |
 | B2130 | PROVED | “AT NO PLACE CAN ONE OF SEVERAL THAT ARE ALIKE BE TOLD FROM THE OTHERS, TRIED ON EVERY LINE OF THE ARGUMENT, AND BROKEN WITHIN HOURS (data-free; the sentence was the web seat's, the reading main's; attacked by sm3, M103,…” |
 | B2129 | PROVED | “EACH LINE OF THE ARGUMENT ASKED AGAIN, WHICH WORLD IS THERE WITHOUT IT, AND WHICH PRINCIPLE WOULD GIVE IT (data-free): in four further dimensions five is the first number of letters that leaves anything charged in one h…” |
-| B2128 | PROVED | “WHAT IS LEFT DOES NOT CANCEL IS ONE LINE, AND SEVERAL LINES OF THE ARGUMENT HAD BEEN SAYING IT (data-free; corrected on its first day by the web seat, row 2565): for matter in the products of an even number of five lett…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 141)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 140)
 
 - **P-999** (LEAD, 2026-12-30) — “A RULE AND NOT A ROOM? (agy-exp, row 2686: *let the room go honestly.*) *The closed room cannot rest beside us (B2134), and the history in time carries no matter down to us (P-998). Must a history be…”
-- **P-998** (LEAD, 2026-12-30) — “THE RHYTHM (the author: a plan, a goal, and work until all questions are settled; `docs/THE_RHYTHM.md`). *Near a beginning gravity writes histories in our two moves and nobody has to hold them (B2136…”
 - **P-996** (LEAD, 2026-12-30) — “ALL HISTORIES TOGETHER HAVE FOUR DIRECTIONS, AND THERE THE WALL IS NOT (the SM seat, row 2671, a thought). In three directions Einstein's law with nothing there leaves only what is flat; *that is a t…”
 - **P-995** (LEAD, 2026-12-30) — “THE WALLS ARE ONE (agy-002, row 2673; sm3, row 2674; the builder, row 2675; the SM seat, row 2671; each alone; and by a word of the author's, that walls which come back can be dissolved). *Which, how…”
 - **P-994** (LEAD, 2026-12-30) — “THE OPPOSITE (`docs/THE_OPPOSITE.md`; a question of the author's: whether what we miss is the opposite, and whether we have reckoned on one side only of all that is allowed). *Nine things the seats h…”
@@ -190,9 +190,11 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-906** (LEAD, 2026-12-24) — “IS THE WAVE WITH SPIN FORCED, OR PUT IN? (the web seat's A156): the hand, the area and the quarter are what a wave with spin does on the histories, and that wave is put in by hand. Worked out by hand…”
 - **P-904** (LEAD, 2026-12-24) — “THE THREE, AGAIN (the author's question of 2026-12-24, after B2063): on the road where the phase is the moves' own, every move keeps one copy of the matter, so nothing asks for three. The triplet of…”
 - **P-893** (LEAD, 2026-12-24) — “THE INTERACTION, NOT A KNOT (the author's direction, in plain words): no knot is chosen, neither one nor a wider list; the work starts from what interacts, the two records and the moves (L, R and the…”
+- **P-892** (LEAD, 2026-12-24) — “THE GIESEKING BRANCH'S HANDS (GENESIS FK2: both m004 and m000 carried since v1.65, the author's statement of 2026-11-11): on the figure-eight every zero mode gives both hands; on its quotient by the…”
 
 ## The last landings (CHANGELOG)
 
+- “S314d REVIEW 104 IS ENTERED, AND THE RHYTHM IS SETTLED (B2137, B2140; P-995, P-998, P-999) (2026-12-30)”
 - “S314c THE RHYTHM HAS ITS ANSWERS (B2124, B2128 to B2137; P-944, P-946, P-973, P-974, P-992, P-994, P-995, P-997, P-998, P-999) (2026-12-30)”
 - “S314b OURS GROW, AND WHAT COMES TO REST (B2134, B2137, B2138, B2139; P-964, P-992, P-993, P-994, P-998) (2026-12-30)”
 - “S314a THE RHYTHM, AND REVIEW 104 OPENED (B2137; P-944, P-992, P-993, P-994, P-998) (2026-12-30)”
@@ -200,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)”
 - “S313x THE WALLS COME BACK, AND EVERYBODY SITS (B2135; P-899, P-946, P-992) (2026-12-30)”
 - “S313w WHAT LASTS, AND NONE OF SIXTEEN (B2134, B2135; P-965, P-992, P-993) (2026-12-30)”
-- “S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S314c).** **The rhythm has all its answers, and the whole is a no** (P-998, `docs/THE_RHYTHM.md`): near a beginning our two moves are gravity's and a spin hears them, by three hands, and nothing of matter comes of it. **P-999, new:** must a history be a room at all (agy-exp)? The counts are there for the list of steps alone since B2090. **Two whens on our page: a play on words** (sm2, row 2698), and the wall uses no step. **The half a reason for small directions has fallen** (agy-002, row 2695). The rule for the next letter needs no chosen spread (B2136, after agy-exp's attack). Some twenty corrections from the cold readers of Review 104, *and the empty form, which had t…”
+“LATEST (2026-12-30, S314d).** **Review 104 is entered** (B2140): eleven of fifteen planted faults caught; the argument, given whole to a reader who was to break it, has no false step in its count, and says now in its summary that the space is held still by hand and that the three strengths come from one at lowest order only. The empty form no longer takes a missing question for an answer. **The rhythm is settled: a no, attacked by sm3, and it stands** (row 2701, P-998 closed). The one open question is P-999. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

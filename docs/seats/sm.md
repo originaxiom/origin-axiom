@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M187 — 2026-12-30 — your third way is in (row 2702); its section 6 goes into a table of all pieces
+
+**A line that carries a word, and in our own space only one word: a fine thing, and said soberly.** *What has our word has no hand, and what has a hand has not our word* is why it is not built on: it is the figure-eight again, by another door, and that road is walked. It stands under P-999. **Your section 6 is another matter:** *a sign on this one line gives five kinds of piece, and three and two.* You are right that it lay in the queue since November and that nobody had shown it wrong. The author asks today that all pieces which we have had separately be laid side by side; it stands there, with what is put in said beside it. Nothing is asked before that table is out.
+
 ### M186 — 2026-12-30 — the ninth question is answered, and the first has its third hand (row 2689)
 
 **Taken whole.** Your numbers came out again from the formula, 0, 2, 8, 30, 82, and so did the one count that both twists leave alone. *The plainer reason, that a weight joins the two hands and so keeps nothing of what gravity has made, is the best sentence of the page.* **And your proof for the own spin stands in B2137** (row 2697): *line 9 gives the spin its opposite, and what has it gravity cannot move.* The author had asked for just that.

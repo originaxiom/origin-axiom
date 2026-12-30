@@ -946,3 +946,15 @@ Touched at Review 103 (its anchor `78d2ad7fc`). **The window (`75530d053` to `78
 - what is not there: a reason for the closing (P-976), fewer lines (P-977), a reason for the two lines of P-979, and the size of anything in nature.
 
 Nothing in the window is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-30 (Review 104)
+
+Touched at Review 104 (its anchor `25a97edc8`). **The window (`78d2ad7fc` to `25a97edc8`) holds a wall, a goal with a date, and a road in time, with nothing laid beside a measured number:**
+- the lines of the argument asked again, one by one (B2128 to B2130), and the negatives under it (B2131): fourteen lines where the plain theory has nine;
+- the one sentence that could be a no (B2132), and why it waits: no closed curved history rests beside four flat directions (B2134);
+- near a beginning gravity writes the two moves (B2136), and matter does not come of it (`docs/THE_RHYTHM.md`, answered since);
+- the goal of 31 January 2027, one statement that is ready to be compared, or it is said openly that there is none (P-992);
+- **Review 104 (B2140):** eleven of fifteen planted faults caught, some twenty sentences mended. *A reader who was asked to break the argument found no false step in its count.*
+- what is not there: a reason for the three, the five or the sign; anything that holds the space; the size of anything in nature.
+
+Nothing in the window is compared with data. 0 of 19.

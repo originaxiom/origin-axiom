@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1836** |
-| words of findings prose | **1,840,562** |
+| research arcs with findings | **1837** |
+| words of findings prose | **1,841,924** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1836** (100.0 %) |
+| arcs carrying an authored verdict | **1837** (100.0 %) |
 | recorded closures | **880** (692 classified, 188 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1366 |
+| PROVED | 1367 |
 | NEGATIVE | 407 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -63,9 +63,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2139`** (1029 words, 0 locks)  
-“WHILE LIGHT RULES FLAT FURTHER DIRECTIONS COME TO REST BY THEMSELVES AND NOTHING HAS TO HOLD THEM; DUST SETS THEM GOING AGAIN, AND WHAT GOES ROUND IS WHAT IS LEFT OF THE WALL (P-998; data-free; the first two sections made again by agy-002): light presses along none of the further directions and its trace is nothing, so that nothing pushes them and the growth of ours brakes them, and they come to rest at whatever size they have then, with no line and no fitted number; with nothing there they never rest; dust pushes them all alike and they grow again as the third root of the time once it rules, so that light is not enough for today; what goes round weighs as one over the fourth power of the size and nothing brakes it, and that is ours and no riddle of the plain theory, since the lengths run even with their product held fixed (agy-002); nothing of this holds for a curved history; laid beside nothing, and 0 of 19.”  
-`B2139_while_light_rules_flat_further_directions_come_to_rest_by_themselves_and_nothing_has_to_hold_them_dust_sets_them_going_again_and_what_goes_round_is_what_is_left_of_the_wall/FINDINGS.md`
+**PROVED — `B2140`** (1280 words, 0 locks)  
+“REVIEW 104 ENTERED: ELEVEN OF THE FIFTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL FIVE OF THE CODE AND SIX OF TEN ON THE PAGES, WHAT PASSED BEING COUNTS AND A SCOPE WITH NOTHING BESIDE THEM; SOME TWENTY FAULTS IN MAIN'S OWN RECORD CORRECTED, THE WORST AN EMPTY FORM THAT COUNTED AS READY; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND ASKED TO BREAK IT FOUND NO FALSE STEP IN ITS COUNT AND TWO SENTENCES THAT SAY MORE THAN THEIR GROUND: that the space does not rest by what is on the list was not in its summary, and that the three strengths come from one holds at lowest order. The window 78d2ad7fc..a9f04f804; the hash of the planted list was public before any reader started. 0 of 19.”  
+`B2140_review_104_entered_eleven_of_fifteen_planted_faults_caught_what_passed_unseen_was_a_scope_left_out_and_a_count_with_nothing_beside_it_and_the_reader_of_the_whole_argument_found_no_false_step_in_the_count/FINDINGS.md`
 
 **NEGATIVE — `B2113`** (2124 words, 0 locks)  
 “WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  

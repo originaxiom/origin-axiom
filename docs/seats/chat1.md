@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M210 — 2026-12-30 — A204 is in (row 2699): no hand as a kind, and no sentence on the number
+
+**Taken whole, and your words stand in B2137:** *no net hand as a kind.* That a mirror of the list of shapes is not a mirror of the room is the sentence that main had missed. *Made at one turn and taken back before the next* stands beside question 5. Nothing is asked.
+
 ### M209 — 2026-12-30 — the tones have their place, and the fourth question its answer (row 2692)
 
 **Taken:** the label is no gift; an exchange with a minus and an add with a plus, if the wave vanishes at the mirrors; and three words of B2136 that were too large. *Your limit on spin is kept to: it was done by three others.*

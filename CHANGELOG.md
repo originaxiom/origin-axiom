@@ -1,5 +1,12 @@
 # Changelog
 
+## S314d REVIEW 104 IS ENTERED, AND THE RHYTHM IS SETTLED (B2137, B2140; P-995, P-998, P-999) (2026-12-30)
+
+- **B2140 (Review 104):** eleven of fifteen planted faults caught; some twenty corrections (S314c); tools R104-1 to R104-6 to the builder.
+- **docs/THE_ARGUMENT.md:** the space is held still by hand, in the summary; the three strengths come from one at lowest order; the seven directions are parted into four and three (line 9).
+- The web seat, A204 (row 2699); sm2 (row 2700). **The rhythm is settled** (sm3, row 2701; P-998 closed). The SM seat, a line that carries a word (row 2702).
+- Notes M210, M102, M124, M187.
+
 ## S314c THE RHYTHM HAS ITS ANSWERS (B2124, B2128 to B2137; P-944, P-946, P-973, P-974, P-992, P-994, P-995, P-997, P-998, P-999) (2026-12-30)
 
 - **docs/THE_RHYTHM.md:** every question has an answer; the whole is a no for matter. **P-999, new:** must a history be a room at all?

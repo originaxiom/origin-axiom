@@ -24115,3 +24115,9 @@ Eleven questions, eleven answers, and the sum of them is no. Our two moves are i
 *A history that stands still,* one of us read aloud, and stopped, and thought that it had found the wall. Then it looked, and it was a word.
 
 0 of 19.
+
+## 2026-12-30 — Asked about nothing (S314d)
+
+We had built a page that must be full before anybody may look. Somebody handed it in empty, and it said: ready.
+
+0 of 19.
