@@ -118,13 +118,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 407 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 989 |
-| … “QUEUED” | 276 |
+| register points | 990 |
+| … “QUEUED” | 277 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 667 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2623 |
+| harvest rows (the last number) | 2627 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -193,6 +193,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S313n THE NAMED HISTORY BY A SECOND HAND (B2132, B996; P-952, P-979, P-986, P-990) (2026-12-30)”
 - “S313m TRIED ON WAVES, AND IT STANDS SO FAR (B2132; P-952) (2026-12-30)”
 - “S313l WHICH PAIRS MAY JOIN, AND ONE FIELD ENDS AT THE TURN (B2132, B2133, B2126; P-952, P-979, P-986, P-989, P-589) (2026-12-30)”
 - “S313k ONE NUMBER OF THE HISTORY, SIX ANSWERS, AND WHICH NO ENDS WHAT (B2132, B854; P-952, P-965, P-977, P-986, P-989) (2026-12-29)”
@@ -200,17 +201,16 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S313i WHAT CAN BE A NO (B2118, B2126, B2132; P-952, P-979, P-989) (2026-12-29)”
 - “S313h WHAT BLURS THE SENTENCE HAS A FORMULA, AND A ROAD IS CLOSED (B2126; P-952, P-972, P-986, P-988) (2026-12-29)”
 - “S313g A LAW TO ASK ABOUT, A FRONT THAT ENDED, AND TEN NEGATIVES READ (B2126, B2130; P-952, P-977, P-979, P-982, P-984, P-986, P-987, P-988) (2026-12-29)”
-- “S313f A REASON THAT FELL IN ONE EVENING, AND HOW EXACT THE RELATION IS (B2113, B2122, B2126, B2129, B2131; P-952, P-972, P-980, P-983, P-985) (2026-12-29)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-30, S313m).** **The sentence has been tried on waves by the law's own rule and stands so far** (B2132; agy-002, row 2623). The seat had read it the other way; its programs run again by main show one table that belongs to the history and two that do not. *A second hand's waves give the floor under the four numbers, and agree.* One word is struck, *however strongly.* Awaited: that seat's answer, sm3's own numbers, the corner by a second hand. 0 of 19.”
+“LATEST (2026-12-30, S313n).** **The named history has its number by a second hand, blind: 0.50 beside 0.51** (agy-002, row 2624; B2132, at its head). All that breaks the charge at one place makes one table, by two hands. *R is a number of the first order; what goes round once moves it, and that is its error, which nobody has reckoned yet* (the SM seat, M172; agy-002, M203). The small number of the law is put in, and there is no reason for it (row 2625). **The stopping lines are ready for the author** (docs/THE_PLAN.md, section 5b). P-990 is new and waits. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
 | check | count | first items |
 |---|---|---|
 | arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 41 | B1840_the_principled_ends, B1842_the_closure_instruments, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program, B501_universe_word |
-| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 171 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
+| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 173 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
 | register rows not in the 7-cell form | 0 | — |
 

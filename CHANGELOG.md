@@ -1,5 +1,13 @@
 # Changelog
 
+## S313n THE NAMED HISTORY BY A SECOND HAND (B2132, B996; P-952, P-979, P-986, P-990) (2026-12-30)
+
+- **B2132:** agy-002 has the floor on the named history, blind, 0.504 beside 0.51 (row 2624); R is a number of the first order; why this history and this sign; the line is the charge.
+- **docs/THE_PLAN.md, section 5b:** the builder's second look taken; the rule for the band with file, day and hash. Ready for the author.
+- **B996:** holds for every m; a lock.
+- **P-990, new:** the force of 45 at the shortest length; waits until front 1 has its answer.
+- Rows 2624 to 2627. Notes M203 (agy-002), M172 (the SM seat), M198 (the web seat), M224 (the builder).
+
 ## S313m TRIED ON WAVES, AND IT STANDS SO FAR (B2132; P-952) (2026-12-30)
 
 - **B2132:** agy-002's waves on fourteen histories (row 2623), run again by main from other cut-outs (`one_table_on_waves.py`): one table breaks the charge and no other; the floor under R agrees with the four numbers. *However strongly* is struck (`how_strong_it_may_be.py`); a second way out is named.

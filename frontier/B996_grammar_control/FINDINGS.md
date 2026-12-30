@@ -68,3 +68,7 @@ statements are about different things.)*
 as it is generic across manifolds. **The endpoint cannot confirm the beginning at either level.** The
 surviving question is L105's own-conductor formulation, which needs the notion defined before it can
 be tested.
+
+## Dated note (2026-12-30, P-986; the builder's third ten, row 2627)
+
+**It holds for every m, and not only for the seven that were run.** Whether Rᵐ and Lᵐ reach the whole of SL(2, F₃) = 2T is decided mod 3, and mod 3 the pair hangs on m mod 3 alone. For m ≡ 1 it is R and L themselves, for m ≡ 2 their inverses, for m ≡ 0 both are nothing. *So two words in every three reach it,* and "five of seven" is that rule up to m = 7 (`verification/b996_every_m.py`, m = 1 to 30). Nothing that is said above changes.

@@ -1,5 +1,14 @@
 # B2132 — What can be a no: by the law that was to be asked about, the heaviest quark family turns into the two others by the lightest over the heaviest, times one number of the history
 
+> **THE NAMED HISTORY BY A SECOND HAND, BLIND: 0.50 BESIDE 0.51; AND R IS A NUMBER OF THE FIRST ORDER (2026-12-30; agy-002, M201, row 2624, handed in before it could have read the next box).** On L F L F L F F F with 01 the seat has the floor 0.504, by a hundred waves of each sort, 0.512 by eighty-one; it had not opened this page, nor the numbers.
+>
+> - **It has found by itself what main says in the next box, and more:** the table with a difference of the step is nothing, *by its own proof;* and the tables with two differences at one place come down to the same one table, since space is evenly curved and a bending is what it is. *So at one place there is one table, by two hands.*
+> - **What it holds against the line, and it stands:** *what goes round the whole history once is not at one place,* and makes other tables. By a stand-in for what goes round it has floors of 0.5 to 1.6 in the place of 0.50 there. **So R is the number to first order, and what goes round moves it, by some ten X of itself as the SM seat has it by hand** (its page, "the next order"). *Nobody has reckoned that number, and without it R has no error* (asked: the SM seat, M172). The seat says itself that its sum over ways is not at rest on one pair of mirror images.
+> - *The force's own field on the label and on the own spin* are one term with two signs, so that only their difference breaks the charge. At one place they make the one table as well. The term may be there with one shortest length fewer than two differences, *if the law is not alike in all seven directions;* if it is, it is as small as they are. **That changes how large the count is, and not R.**
+> - *On its number for u beside d* (4/3 to 2): it counts what the force does on each leg. For the u-kinds with like labels the two legs are both tens, and what goes to the one goes from the other: 18/5 less 18/5 (the SM seat, M164). So at one place it is nought. **The seat is asked whether it agrees** (M203).
+> - **Why this history, and why this sign:** it was taken on 2026-12-26, for *its shortest ways are the longest of the eight, and so the fewest tones are wanted* (the SM seat, row 2428), three days before anybody thought of R. It has one sign and no other that leaves three families. *So here is no choice made with the number in view, and main had been wrong to say that it was taken up for the masses' sake.*
+> - **What stands in the law's place** (the SM seat, M170, row 2625): T = R L hangs on the charge alone, *kept but for a little,* and not on "it does not count". Said so, the heaviest d- and e-kind need not weigh alike. The little is put in: nothing in our lines forbids it and nothing makes it small, *but if it is small it stays so.*
+
 > **TRIED ON WAVES BY THE LAW'S OWN RULE, AND IT STANDS SO FAR, NARROWER IN ONE WORD (2026-12-30; agy-002, M199 and M200, row 2623; its programs run again by main).** *The seat says the opposite:* that T over L is not one number for a history, since it finds three tables that break the charge, and all unlike. It had not opened this page. **Main has made its waves again, each time from another cut-out of the same space** (`one_table_on_waves.py`), for what belongs to a history cannot hang on where it is cut open:
 >
 > | the seat's table | size | does it belong to the history? |
@@ -131,7 +140,7 @@ sm2 has nine tenths of the middle pair's number on one leg of the exchange, on t
 ## 5. If it were a no
 
 *(Written anew with the sentence at the head. Here stood that histories which are not their own reverse would be left. They are not: the charge is asked on every curved history.)* Then the law of P-979 goes on every curved history, and all sentences on the masses with it. What is left is:
-- the plainest carrying (sm3, row 2589), in which all three may turn at once, *and then nothing says why the light ones are light;*
+- the plainest carrying (sm3, row 2589), in which all three may turn at once, *and then nothing says why the light ones are light.* **That fits everything, and so it is no answer of ours: after a no it says *we do not know*** (the web seat, row 2626);
 - that the three are one and two. *That is untouched by it.*
 
 *Said beforehand, so that nobody finds it afterwards.* **And which no ends more than this law stands in docs/THE_PLAN.md, section 5b,** a draft.

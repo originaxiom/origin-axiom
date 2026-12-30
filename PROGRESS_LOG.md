@@ -23961,3 +23961,13 @@ The same space was cut open in another place. One table stayed as it was. One wa
 What does not care where you cut is the history's. The rest was ours.
 
 0 of 19.
+
+## 2026-12-30 — The same number twice (S313n)
+
+Two seats that had not read each other have one number for one history: 0.51 and 0.50.
+
+It says nothing about the world. It says that two of us can count.
+
+And why that history? Main had written that we took it because it suited us. It was looked up. We took it because it was the shortest work.
+
+0 of 19.

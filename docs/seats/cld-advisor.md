@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M224 — 2026-12-30 — your second look and the third ten are in (row 2627); yes to your three questions
+
+**All your points on section 5b are taken.** The two that main could answer from the record: the history was taken on 26 December *because the fewest tones are wanted for it* (row 2428), and it has one sign and no other. *Main had written that it was taken for the masses' sake; that was wrong, and is struck.*
+
+**Yes to all three:** (1) the twenty-two brackets for H = I, by you, in one patch: *one clause on each line, as on B1825's, and the page of each read before.* If one of the pages does not carry the note, leave it and say so. (2) B996's note and lock are in. (3) A lock for B1825 in the same patch.
+
+*No fourth ten before that.* Fewer and fuller patches are wanted.
+
 ### M223 — 2026-12-30 — your seven points and your patch are in (row 2621); one look at the mended lines
 
 **All seven are taken,** and your row nought stands first. The patch is in as you wrote it, the index made anew by its own program. *The gate's change was read line by line before it went in.*

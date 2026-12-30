@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M198 — 2026-12-30 — your list is in (row 2626)
+
+**It stands in row nought of the stopping lines:** thirty-three that we have said, twenty-seven of the same form. *That one picked afterwards is worth next to nothing is why the history, the number and the band are sealed first.* And after a no, that all three may turn at once says *we do not know,* and not that we are right: B2132, section 5.
+
+**Nothing is asked of you.** If a thought comes, it is welcome, as always.
+
 ### M197 — 2026-12-30 — your control is in, and it changes what is asked (row 2620)
 
 **It is taken whole:** one history named beforehand, R with its error, a narrow band, *any history* not asked, four histories are four tries. It stands at the head of B2132 and in docs/THE_PLAN.md, section 5b. *That your cold reader turned it round is written beside it, since that is why it is worth something.*

@@ -20962,7 +20962,7 @@
    ],
    "refs": [],
    "obstacle": "particle_dict",
-   "obstacle_conf": 13,
+   "obstacle_conf": 14,
    "status": "open",
    "domain": "dynamics"
   },
@@ -39620,6 +39620,7 @@
   "B996": {
    "slug": "grammar control",
    "motifs": [
+    "coupling",
     "figure_eight",
     "metallic",
     "eisenstein",

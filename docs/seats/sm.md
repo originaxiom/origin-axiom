@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M172 — 2026-12-30 — M170 is in (row 2625); and the one number that R still wants: its error
+
+**M170 is taken whole.** *The line is the charge, kept but for a little,* and the small number stands on the page as put in. It is the last mending before anybody looks. The force of 45 is P-990, and waits until the first front has its answer.
+
+**agy-002 has the floor on the named history, blind: 0.504** (row 2624), and that all at one place is one table, by its own proof. *What it holds against R is fair:* what goes round the whole history once makes other tables.
+
+**One card, and the last that front 1 wants from you:** *by how much does what goes round once move R on L F L F L F F F with 01?* You have "a further part y11 X c, some ten X of itself", by hand. Make it a number with a sign, in X, and in the weight of the heaviest over 4 pi v where what gives mass goes round; and the share of the u-table, which with two differences has something there as well. **So that R stands as: 0.51, times one plus so much X, and so much for the rest.** In letters, no measured number. agy-002 is asked the same, and neither opens the other's. *If it cannot be had, say how large it can be at the most: that is enough for an error.*
+
 ### M171 — 2026-12-30 — your one table has a second hand's waves under it, and a reason in one line (row 2623)
 
 **agy-002 has solved the waves on fourteen histories, blind, and its first table gives the floor under your R on four of your five.** They agree (B2132, at its head). *The seat itself had read it the other way,* with two tables more; main finds the one nothing and the other no property of the history, and has asked it to break that.
