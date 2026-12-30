@@ -2,7 +2,7 @@
 
 *The author asks whether everything might come from light, and whether that can be asked at all. It can. "Looked up" means by extract; the rest is from memory and marked so. No measured number. 0 of 19.*
 
-**In three lines.** *From light alone: no. From things that are like light, two at a time: the books nearly say so.* And in our own language it is exact: a pair of numbers is a ray of light, and what stands between two of them is a weight. **It is exact for every pair of numbers there is, and so it says nothing for our world as against another.**
+**In three lines.** *From light alone: no. From things that are like light, two at a time: the books nearly say so.* And in our own language it is exact: a pair of numbers is like a ray of light *(but for one minus, which is matter's: see the end of section 2)*, and what stands between two of them is a weight. **It is exact for every pair of numbers there is, and so it says nothing for our world as against another.**
 
 ## 1. What the books have
 
@@ -22,6 +22,8 @@ So the better question may be: *is everything like light as long as it is alone?
 3. **Add is a move of the kind of light.** The web seat had this on 29 October: in the moves' own geometry the add and the other add are like light, the one less the other is like time, and both together are like space. The exchange turns space over.
 
 So in our language there is nothing at the beginning but two rays and a mirror, and weight, time and space are what two of them make with each other.
+
+**[Put right, 2026-12-30, 23:55 UTC.] A pair of numbers is not just a ray of light. It is a ray and one thing more, and that one thing is not light's.** Turn the space once all the way round: the ray is as before, and the pair has come back with a minus; only after two rounds is it itself again. *Light does not notice a full round. Matter does.* So sentence 1 should read: a pair of numbers *has* a ray, as everything has that weighs nothing and runs as fast as light; and by the minus it is a half of matter and not light. Then sentence 2 is nearer to home than I had seen: **in the plain theory the weight of an electron is written as a number times just this expression,** how the one weightless half stands to the other ([looked up](https://arxiv.org/pdf/hep-ph/0410370), that two halves joined in this way are what a weight is made of; the minus is from memory, and tried with numbers). *The expression we have. The number before it we have not, and there nobody has a reason for it either.* This too holds for every pair, and is no result of ours.
 
 ## 3. Older voices, laid beside it
 

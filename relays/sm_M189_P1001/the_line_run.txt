@@ -1,0 +1,4 @@
+LLFLLFLLF  closed to 3e-14; done twice nothing to 1e-14 | the turn takes the remainder back to 5e-14 | the half-way point is the turn's second, to 4e-14 | both on one line, to 0e+00 | yes
+LFLFLF     closed to 4e-15; done twice nothing to 2e-15 | the turn takes the remainder back to 4e-15 | the half-way point is the turn's second, to 1e-14 | both on one line, to 2e-16 | yes
+LLFLLFLF   closed to 3e-14; done twice nothing to 3e-15 | the turn takes the remainder back to 3e-14 | the half-way point is the turn's second, to 2e-14 | both on one line, to 4e-16 | yes
+so the remainder's line is folded at the two special points: yes, on all three
