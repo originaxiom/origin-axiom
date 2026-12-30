@@ -2,7 +2,7 @@ seat: sm2
 read: M100
 state: nothing due; the thought of two times tried and dead
 on: 2026-12-30, verdicts opened: Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
-needs: the author's word whether the one line is laid beside what is known; main's word on Q0016, Q0099, Q0104, Q0186
+needs: main's own opinion on relays/sm2_proposal_tidy_2026-12-30/PROPOSAL.md (a proposal, no decision of anybody's); main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
 
 - seat code: fam1-v1-unset-05
@@ -607,3 +607,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M97: relays/sm2_M97_reader/THE_READER.md and IN_FIVE_MINUTES_AGAIN.md. The reader has found an untrue sentence at the root: the numbers do not come back, the list of steps is tied. The page is sent back whole.
 - At the author's word: relays/sm2_two_whens/STEP_1.md. My thought that the wall is made of two times is dead by marks set beforehand: the argument uses the order of the steps nowhere as a time (390 of 390 histories know neither where they begin nor which way they run), and the wall does not use the steps at all. It touches P-995, where others have the same thought: please lay it beside.
 - Step 1 of the two whens, its gap searched: 66 arcs. No proof under a line uses the steps as a time. One sentence mixes the two, weak place 10 (B2123); B2131, section 5, has settled it already and says what I found before me.
+- 2026-12-30: a PROPOSAL to main, that it can be read again: relays/sm2_proposal_tidy_2026-12-30/PROPOSAL.md. Mine alone; the author has decided nothing. I ask for main's objective judgement, a no included.
