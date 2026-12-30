@@ -5,7 +5,7 @@
  "commit": "5a3af2b3d514774c84cdaafc2ad5afc9cabd7ca9",
  "card_path": "relays/claims/CLAIM_2026-12-23_p589c_every_line_own_code.md",
  "title": "P-589 (c): the exact horoball norms change none of four rows of the law map. Row 324 (B1729's coarser line) stays negative, read on every line: with 3 | N the ratio R2 is not concentrated at 3; its median is 1.14, and its distribution is cl",
- "status": "SPLIT",
+ "status": "RETURNED",
  "deciding": true,
  "heavy": false,
  "refiles": [
@@ -47,6 +47,12 @@
    "status": "SPLIT",
    "by": "runner",
    "note": "the banking verdicts: ACCEPT and RETURN"
+  },
+  {
+   "at": "2026-12-30T21:49:00Z",
+   "status": "RETURNED",
+   "by": "runner",
+   "note": "settled by the author's rule (main wrote no VERIFIED after a recomputation): 6 hours after the split of 2026-12-30T15:41:24Z, queue/SETTLEMENTS.json names no settlement; V1's RETURN: RETURN, for the effect line alone (K9); every number and every identity of the card holds. With code of my own from the card's written definitions, none of the producer's files opened: the accessory parameter by the three real traces, both horoballs (each inside the Dirichlet cell), the four norms by Gauss-Legendre in angle and radius (checked against a finer grid and a plain sum over the parallelogram). Row 324: 3672 lines, 9600 and 19680 values, medians of log R2 0.1291 and 0.0257, 5.02 and 4.01 % within 0.1 of log 3, 21.49 and 19.66 % above it, largest gap 0.0656; order 5 gives 1 to 1e-8. Row 313: 36 lines of order 9 at 3.5i, the electron at least 1.052e-7. Row 316: 48 lines of order 12 at 3.1i, at most 1.4e-16. Row 315: 27 tied points, 15 lines, 0 : 1 : 1 to 7e-16. The three identities gone through by hand, and right with norms, tau and a Higgs by chance (1e-13 at worst). What is larger than the evidence: the effect says that the data-free statements of rows 315 and 324 and the electron statements of rows 313 and 316 hold at the exact norms, and names as not read only other rows and row 316's quark clause. Three clauses of these rows are in neither the card's scope nor its thresholds: (1) row 316, that on every line of order 8 to 11 the electron is lifted: the card has order 9 alone; (2) row 315, that the untied units never degenerate; (3) row 324, that the ratio does not move at all in R1, and the spread by order: the card reports R1 on order 5 alone. All three are true where I tried them, so nothing is wrong and little is missing: the least m1/m3 of the leptons on orders 8, 9, 10, 11 is 2.9e-7, 1.1e-6, 4.6e-8, 1.1e-8 at 3.1i and 2.6e-8, 1.1e-7, 3.3e-9, 4.2e-10 at 3.5i (so a bar of 1e-8 would fail at orders 10 and 11 at 3.5i, and has to be set lower with an error to go with it); th"
   }
  ],
  "claim_sha256": "0fab29976d57674a010495f9a39a77b669ff9582059e5ee836a13d1bf3d0ce38"
