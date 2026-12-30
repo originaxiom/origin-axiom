@@ -21,6 +21,8 @@
 
 **On the arrow.** At first go there is none in the turning, exactly, since one keeps to itself. *But that one of the three turns hardly at all is a thing to which everybody knows the answer.* So "hardly any arrow" cannot be had alone; it stands or falls with that. *(Two further phases show only where a neutral one is its own opposite. Those are free.)*
 
+*[Added at M117: the SM seat has four numbers for what gives mass, where I have five (row 2656). Both hold: four if the doublet sits on matter's own spin and the label, two if on the spin that all directions have, five if on either. Five fill the table. Either way it is free.]*
+
 ## What undoes the nevers
 
 - **A term at the special points.** No sign is heard there, and it joins unlike labels of the neutral ones, whichever reading (part 4; it is also the control). Nothing brings it in, and nothing forbids it (the SM seat has said so of all matter, row 2456).

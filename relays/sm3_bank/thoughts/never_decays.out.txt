@@ -1,0 +1,26 @@
+the sign on the records is one for each motion: True
+eight motions, the third half-turn among them: True; 8
+the shift takes the history to itself and keeps every sign: True
+two special points: True
+the shift changes the two over: True
+the known forces: odd waves 1, even 1, light ones even: True
+   a term at one point joins odd to even, the same at both does not: True; 11.31 and 9e-16
+   it joins them to the light one itself: True
+the twelve heavy ones: odd waves 2, even 2, light ones even: True
+   a term at one point joins odd to even, the same at both does not: True; 11.31 and 2e-15
+   it joins them to the light one itself: True; no light one of this size
+matter, a step along 1 with its own label: odd waves 1, even 1, light ones even: True
+   a term at one point joins odd to even, the same at both does not: True; 11.31 and 9e-16
+   it joins them to the light one itself: True
+matter, a step along 2 with its own label: odd waves 1, even 1, light ones even: True
+   a term at one point joins odd to even, the same at both does not: True; 11.31 and 9e-16
+   it joins them to the light one itself: True
+matter, a step along 3 with its own label: odd waves 1, even 1, light ones even: True
+   a term at one point joins odd to even, the same at both does not: True; 11.31 and 9e-16
+   it joins them to the light one itself: True
+the lightest odd wave, square of its number (one: a whole wave along one step)
+   force, letters with no sign: as a force in four directions 3, along the three steps [np.int64(1), np.int64(1), np.int64(1)]; matter: from 1
+   the known forces' own odd wave as a force in four directions is not among the lightest: True
+   force, letters with the sign: as a force in four directions 1, along the three steps [np.int64(1), np.int64(3), np.int64(1)]; matter: from 1
+   the twelve that carry colour and charge are among the lightest: True
+ALL AS SAID
