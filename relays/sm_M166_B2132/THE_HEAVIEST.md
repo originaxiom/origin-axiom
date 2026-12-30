@@ -4,6 +4,8 @@
 
 *T: how much the heaviest quark family turns into the two others, an angle (the root of sm2's t1 + t2). L: the lightest over the heaviest d-kind, weights. Both at the size of the history.*
 
+*(2026-12-30, 02:26 UTC. **A second hand's waves, blind, are under these numbers now** (agy-002, M199 and M200; main made them again): the least that R can be is 0.436, 0.27 and 0.138 on the second to the fourth, and 0.51 to 0.53 on the first by main. **And two things here were too wide.** (1) On L F L F F F F with 11 the least is **1.7:** so "below one" is no property of every history, and my reason for it does not carry that far; marked below. (2) "However strongly" holds as long as the count is small beside the middle one (main). *Outside of the line is also a break that joins a 1/2 with a 1/2 and no 3/2 with a 3/2* (agy-002).)*
+
 > **The two can be said together, in one line: T = R L, and R is one number of the history,** *whatever breaks the charge inside the space, how many things do, and how strongly.* For ten, five-bar and what gives mass, with labels alike and at each place alike, there is one table only, y33 times C. **R = |C p| over |c across, C, p across|:** p the row of the heaviest, c the d-table's corner. It is what sm2's B4 says.
 
 | history, sign | **R** | the same for a term with labels alike *at the two points* |
@@ -14,7 +16,7 @@
 | L L F L F F F F, 01 | **0.15** (0.14 to 0.40) | 0.16 |
 | L F L F F F F, 11 | open: its corner is next to nothing | open |
 
-**So on the four the heaviest turns by less than the lightest is lighter,** and not by two or three times as much, as main's random tables have it. *Drawn at random R is 1.7 in the middle and above 20 in one draw of twenty; all four below 0.6 by luck once in 2,500.* **The reason, by hand:** the bending that the row picks out is the one nearest to the closed step taken twice, and the step crossed with itself is nothing. So C p is only what is left over. *Tried on the waves* (`why_below_one.py`): that bending is 0.45, 0.29, 0.58 and 0.76 of the step taken twice on the four; the crossing is nothing at every place, to 1e-14; and C p comes out of the rest alone, to the digit. *Where the part is largest R is smallest. The reason holds for every history; how large the part is, it does not say.*
+**So on the four the heaviest turns by less than the lightest is lighter,** and not by two or three times as much, as main's random tables have it. *Drawn at random R is 1.7 in the middle and above 20 in one draw of twenty; all four below 0.6 by luck once in 2,500.* **The reason, by hand:** the bending that the row picks out is the one nearest to the closed step taken twice, and the step crossed with itself is nothing. So C p is only what is left over. *Tried on the waves* (`why_below_one.py`): that bending is 0.45, 0.29, 0.58 and 0.76 of the step taken twice on the four; the crossing is nothing at every place, to 1e-14; and C p comes out of the rest alone, to the digit. ~~Where the part is largest R is smallest.~~ *The crossing is nothing on every history. That R is below one does not follow from it* (2026-12-30): on L F L F F F F with 11 the part is 0.45, as on the first history, and C p is 0.75 of p in the place of 0.37. **So the reason makes R smaller than by chance and does not bound it.**
 
 ## What breaks it, one line for each
 
