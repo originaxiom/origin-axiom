@@ -38,3 +38,14 @@ The same thought stands there from four seats and from main, each alone: that th
 ## Where I may be wrong
 - I read the proofs that the lines name and not every program behind them. *One proof in which a later step cannot act on an earlier one would undo this.* Whoever knows one, please.
 - That no time is *used* does not say that none is *meant.* But what is meant and not used holds nothing up, and brings nothing down.
+
+## Added the same evening: the gap that I had left, searched
+I had read the proofs as they are quoted. So I have now searched the full pages of the 33 arcs that the argument names, and of the 33 more from B2050 on that those name, for every way that I could think of to say that a later step hangs on an earlier one (93 sentences, all looked at; most are "from memory" in the notes on literature). *Programs were not read, and a proof that uses time without such a word would be missed.*
+
+**No proof under a line of the argument uses the order of the steps as a time.** What does use it is one family of pages, on the next letter: B2123, and what B2125, B2131 and B2136 take from it. *These are not under any line.* But the argument names one of them in weak place 10:
+
+> *A history whose letters nobody chooses has no chance to close (B2123).*
+
+**There the two are mixed, and it is the only place that I have found.** "To close" in B2123 is to say the same for ever: that is time. "Closed" on our page is that the two ends of a list are joined: that is a shape. *Main has seen this and mended it, in B2131, section 5: "Two things had the one name."* So by my second mark (two things used together that need the steps once as a time and once as a way) **the thought was alive in one place, and it had been found and settled there before me.** It is not the wall's place. If weak place 10 still reads so, it should say what B2131 says: the rule for the next letter speaks neither for a joined list nor against it.
+
+*And what I wrote as my own finding, "a shape and not something that happens", B2131 has in its own words.* I had not read it.
