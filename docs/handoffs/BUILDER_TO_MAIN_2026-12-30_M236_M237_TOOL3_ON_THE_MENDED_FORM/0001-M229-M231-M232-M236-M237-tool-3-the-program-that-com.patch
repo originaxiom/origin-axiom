@@ -1,39 +1,37 @@
-From 4506ccd6ef313022c63c535d9828509ac85cacc6 Mon Sep 17 00:00:00 2001
+From ecee703500491345847de3627e14e40880bde062 Mon Sep 17 00:00:00 2001
 From: originaxiom <originaxiom@users.noreply.github.com>
-Date: Wed, 30 Dec 2026 14:03:32 +0000
-Subject: [PATCH] M229, M231, M232, tool 3: the program that compares, its
- seven faults mended (roots between steps, real numbers only, a look begun
- before the values are opened, binding labels, its own hashes, the form's
- folder of records, one symbol one thing); the ways of combining named by
- whose risk they carry
+Date: Wed, 30 Dec 2026 16:46:51 +0000
+Subject: [PATCH] M229, M231, M232, M236, M237, tool 3: the program that
+ compares, its ten faults mended, on main's mended form (a missing question is
+ a blank); the ways of combining named by whose risk
 
 ---
- CHANGELOG.md                           |  19 ++
+ CHANGELOG.md                           |  24 ++
  PROGRESS_LOG.md                        |   4 +
  docs/look/THE_EMPTY_FORM.md            |  11 +-
- docs/look/THE_PROGRAM_THAT_COMPARES.md |  67 ++++++
+ docs/look/THE_PROGRAM_THAT_COMPARES.md |  74 +++++
  docs/look/WHAT_IS_MEASURED.md          |   4 +-
  docs/views/CONTEXT_RECOVERY.md         |   2 +-
  docs/views/THE_SPINE.md                |   3 +-
- scripts/look/compare_one_look.py       | 305 +++++++++++++++++++++++++
- scripts/look/form.py                   |  93 +++++++-
- scripts/look/form_template.json        |  61 ++++-
+ scripts/look/compare_one_look.py       | 360 +++++++++++++++++++++++++
+ scripts/look/form.py                   | 115 +++++++-
+ scripts/look/form_template.json        |  63 ++++-
  scripts/look/measured.json             |   4 +-
- tests/test_look_compare.py             | 188 +++++++++++++++
- tests/test_look_form.py                |  47 +++-
- 13 files changed, 771 insertions(+), 37 deletions(-)
+ tests/test_look_compare.py             | 228 ++++++++++++++++
+ tests/test_look_form.py                |  55 +++-
+ 13 files changed, 910 insertions(+), 37 deletions(-)
  create mode 100644 docs/look/THE_PROGRAM_THAT_COMPARES.md
  create mode 100644 scripts/look/compare_one_look.py
  create mode 100644 tests/test_look_compare.py
 
 diff --git a/CHANGELOG.md b/CHANGELOG.md
-index b418e6ed8..4cea85505 100644
+index 23473a4b1..28041e02f 100644
 --- a/CHANGELOG.md
 +++ b/CHANGELOG.md
-@@ -1,5 +1,24 @@
+@@ -1,5 +1,29 @@
  # Changelog
  
-+## S313z THE PROGRAM THAT COMPARES, ITS SEVEN FAULTS MENDED (M229, M231, M232; tool 3; P-992) (2026-12-30)
++## S314d THE PROGRAM THAT COMPARES, ITS TEN FAULTS MENDED (M229, M231, M232, M236, M237; tool 3; P-992) (2026-12-30)
 +
 +- **scripts/look/compare_one_look.py and docs/look/THE_PROGRAM_THAT_COMPARES.md** (the builder): the program that reads a sealed form and a file of values, and says YES, NO or NEITHER by the rule on the form. *It is not named `compare.py`:* many arcs ship a module of that name.
 +- **M232's seven faults, each mended with its test:**
@@ -44,31 +42,36 @@ index b418e6ed8..4cea85505 100644
 +  5. **The form names the program's SHA-256 and form.py's,** and both are checked.
 +  6. **The folder of records is the form's,** in the repository, and no longer chosen when the program is run.
 +  7. **One symbol is one thing.**
++- **M236's three more, two of them again a false no:**
++  1. **A measured input that stands in the prediction has its own error in S** when the form says the measurement's error is in S. *Main's case, off by 0.3 and known to 0.5, is not NO now:* at the form's s_max it is not asked at all, and with room it is YES.
++  2. **A NO over a walked bound must be sure.** The form gives each walked symbol a rate bound, how fast |residual| − k·S can change along it, and a NO is said only where nothing between two steps could turn it. *Without a rate bound it is NEITHER.* The same holds for a YES that needs every case.
++  3. **A rehearsal takes no name of the list of what is measured,** so a look cannot be dressed as one and run as often as one likes.
++- **It reads main's mended form (M237, item 1):** a question missing from the form is a blank. Two of tool 3's fields may hold a list (the other hands' values, an unmeasured input's bound), and an empty list of assumptions or inputs is written *none*. *Main's tests of the form pass beside tool 3's.*
 +- **Whose risk:** the three ways of combining are named by the risk they carry (M232, M233), and the old words "the worst case" are refused.
 +  - the largest S, which favours a yes;
 +  - a yes if one case passes, which favours a yes;
 +  - every case, which favours neither, and a mixed bound is NEITHER.
 +- **M231's two faults of the form** stay mended: neither `true` nor a number without end is a number.
 +- **The form has its fields for this:** how an observable is made of its entries; the factor that carries it; the edition of the values; form.py's hash; the folder of records. *A list with nothing in it is written* none. **Two keys renamed to be names:** m_u_over_m_d, m_s_over_m_d.
-+- **Tested on made-up values alone,** 13 tests for the program and 6 for the form (tests/test_look_compare.py, tests/test_look_form.py). *No file of values is made* (M231).
++- **Tested on made-up values alone,** 16 tests for the program and 6 for the form (tests/test_look_compare.py, tests/test_look_form.py). *No file of values is made* (M231).
 +
- ## S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)
+ ## S314c THE RHYTHM HAS ITS ANSWERS (B2124, B2128 to B2137; P-944, P-946, P-973, P-974, P-992, P-994, P-995, P-997, P-998, P-999) (2026-12-30)
  
- - **docs/THE_OPPOSITE.md, new (P-994):** the author's question; nine things that the seats had on it; nine sides from which it is asked; what it would be worth, written down before.
+ - **docs/THE_RHYTHM.md:** every question has an answer; the whole is a no for matter. **P-999, new:** must a history be a room at all?
 diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
-index 147871c88..c808b1124 100644
+index ff6016667..a77e84f54 100644
 --- a/PROGRESS_LOG.md
 +++ b/PROGRESS_LOG.md
-@@ -24079,3 +24079,7 @@
- Then I was asked whether I read what the others send. I went to look. It was in the drawer, nine times, in nine hands, and I had written on it: received.
+@@ -24115,3 +24115,7 @@
+ *A history that stands still,* one of us read aloud, and stopped, and thought that it had found the wall. Then it looked, and it was a word.
  
  0 of 19.
 +
-+## 2026-12-30 — S313z: the program that compares, mended (the builder)
++## 2026-12-30 — S314d: the program that compares, mended twice (the builder)
 +
-+Main tried to cheat the third tool and found seven ways. The worst was a false no: a walk over a bound that stepped over its own answer. Each way is shut now, with a test that would have caught it. The words for how cases combine now say whose risk each carries.
++Main tried to cheat the third tool and found seven ways. The worst was a false no: a walk over a bound that stepped over its own answer. Each way is shut now, with a test that would have caught it. The words for how cases combine now say whose risk each carries. Main tried again and found three more, two of them false noes as well. They are shut, and a no over a range it has not seen whole is now a neither.
 diff --git a/docs/look/THE_EMPTY_FORM.md b/docs/look/THE_EMPTY_FORM.md
-index ce5765036..65d2538f7 100644
+index ce5765036..ab9683c0c 100644
 --- a/docs/look/THE_EMPTY_FORM.md
 +++ b/docs/look/THE_EMPTY_FORM.md
 @@ -10,16 +10,21 @@
@@ -81,7 +84,7 @@ index ce5765036..65d2538f7 100644
  | **the error** | each piece as an expression, with its hands and rows; **how the pieces are summed;** whether the measurement's own error is in S; whether the spread between the hands is in S |
  | **the inputs** | each symbol the error needs: measured or not; its key in the list; that it is used for the error only; for one that is not measured, its bound |
 -| **the assumptions** | each with its bound; **whether it moves the prediction or only tests it,** and what happens if the test fails; how its cases combine |
-+| **the assumptions** | each with its bound; **whether it moves the prediction or only tests it** (and one that only tests may not stand in the prediction), and what happens if the test fails; **how its cases combine, in words that say whose risk each way carries** (docs/look/THE_PROGRAM_THAT_COMPARES.md) |
++| **the assumptions** | each with its bound; **whether it moves the prediction or only tests it** (and one that only tests may not stand in the prediction), and what happens if the test fails; **how its cases combine, in words that say whose risk each way carries** (docs/look/THE_PROGRAM_THAT_COMPARES.md); **its rate bound,** how fast |residual| − k·S can change along it, or *none*, and then no NO can be said over it |
  | **the band** | the rule's file, commit and SHA-256, and that it was written before the number; k and s_max |
  | **the verdicts** | fixed: **no** if \|residual\| > k·S; **yes** if \|residual\| ≤ k·S; both with S ≤ s_max; **neither** for a blank, for S > s_max, or for a value the program needs that is not in the file |
  | **the ties** | how many were said; how many of the same form; **what they change in the band** |
@@ -98,10 +101,10 @@ index ce5765036..65d2538f7 100644
  
 diff --git a/docs/look/THE_PROGRAM_THAT_COMPARES.md b/docs/look/THE_PROGRAM_THAT_COMPARES.md
 new file mode 100644
-index 000000000..866cc3905
+index 000000000..76f010aa4
 --- /dev/null
 +++ b/docs/look/THE_PROGRAM_THAT_COMPARES.md
-@@ -0,0 +1,67 @@
+@@ -0,0 +1,74 @@
 +# The program that compares
 +
 +*The builder, 2026-12-30, for docs/READY_TO_LOOK.md section 2 (M229, tool 3).* `scripts/look/compare_one_look.py` **reads a sealed form and a file of values, and says YES, NO or NEITHER by the rule written on the form.** *It has been tried on made-up values alone* (tests/test_look_compare.py).
@@ -133,6 +136,13 @@ index 000000000..866cc3905
 +   - a grid of 21 points on each bound;
 +   - **every step of the grid at which the residual changes its sign is bisected to its root,** so that no zero lies unseen between two points;
 +   - the best and the worst points are refined in their cells.
++
++8. **A NO must be sure** (M236). A YES found at one point of a bound is a witness, and stands. *A NO over a walked bound, or a YES that needs every case, is said only if nothing between two steps of the walk could turn it:*
++   - the form gives, for each walked symbol, a **rate bound:** how fast |residual| − k·S can change per unit of it;
++   - the program asks that the walk's least miss is larger than the room the rate bound leaves between two steps;
++   - **without a rate bound, such an answer is NEITHER.** *Whoever cannot be sure that there is no pass between the steps does not say no.*
++9. **A measured input's own error** goes into S beside the entries', when the form says that the measurement's error is in S (M236).
++10. **A rehearsal takes no name of the list of what is measured,** so that a look cannot be dressed as one and run as often as one likes (M236). *A rehearsal's form is READY by its own made-up names.*
 +
 +## How the cases combine, and whose risk each way carries
 +
@@ -190,22 +200,22 @@ index a2d7b1e10..078996275 100644
 +
  **What a form must still say beside a key:** which of the possible entries is meant. *The heavy u-kind's row* is V_td and V_ts; *the heavy d-kind's column* is V_ub and V_cb (the first misreading of the sheet).
 diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
-index 87f947c06..347ed49da 100644
+index 532256372..8376fa3d9 100644
 --- a/docs/views/CONTEXT_RECOVERY.md
 +++ b/docs/views/CONTEXT_RECOVERY.md
 @@ -193,6 +193,7 @@
  
  ## The last landings (CHANGELOG)
  
-+- “S313z THE PROGRAM THAT COMPARES, ITS SEVEN FAULTS MENDED (M229, M231, M232; tool 3; P-992) (2026-12-30)”
++- “S314d THE PROGRAM THAT COMPARES, ITS TEN FAULTS MENDED (M229, M231, M232, M236, M237; tool 3; P-992) (2026-12-30)”
+ - “S314c THE RHYTHM HAS ITS ANSWERS (B2124, B2128 to B2137; P-944, P-946, P-973, P-974, P-992, P-994, P-995, P-997, P-998, P-999) (2026-12-30)”
+ - “S314b OURS GROW, AND WHAT COMES TO REST (B2134, B2137, B2138, B2139; P-964, P-992, P-993, P-994, P-998) (2026-12-30)”
+ - “S314a THE RHYTHM, AND REVIEW 104 OPENED (B2137; P-944, P-992, P-993, P-994, P-998) (2026-12-30)”
+@@ -200,7 +201,6 @@
  - “S313y THE OPPOSITE, AND THE WALLS ARE ONE (B2074, B2134; P-899, P-928, P-944, P-946, P-978, P-994, P-995, P-996) (2026-12-30)”
  - “S313x THE WALLS COME BACK, AND EVERYBODY SITS (B2135; P-899, P-946, P-992) (2026-12-30)”
  - “S313w WHAT LASTS, AND NONE OF SIXTEEN (B2134, B2135; P-965, P-992, P-993) (2026-12-30)”
-@@ -200,7 +201,6 @@
- - “S313u WHO SAID IT (B2134; P-964, P-992, P-993) (2026-12-30)”
- - “S313t READY TO LOOK (P-899, P-952, P-986, P-992) (2026-12-30)”
- - “S313s NONE OF THE THREE KEEPS ALL LINES (B2134; P-899, P-972, P-986, P-991) (2026-12-30)”
--- “S313r THREE HISTORIES PASS (B2134; P-952, P-965, P-972, P-986, P-991) (2026-12-30)”
+-- “S313v THE WALL DOES NOT NEED THE REST (B2134; P-965, P-988, P-992, P-993) (2026-12-30)”
  
  ## The latest campaign line
  
@@ -231,10 +241,10 @@ index ec97d8866..b47618058 100644
  - — `test_look_measured.py`
 diff --git a/scripts/look/compare_one_look.py b/scripts/look/compare_one_look.py
 new file mode 100644
-index 000000000..4ecdf362f
+index 000000000..ff2676a03
 --- /dev/null
 +++ b/scripts/look/compare_one_look.py
-@@ -0,0 +1,305 @@
+@@ -0,0 +1,360 @@
 +"""The program that compares (M229, tool 3; mended by M232's seven faults): it reads a sealed form and a file of
 +values, and says YES, NO or NEITHER by the rule written on the form, and by nothing else.
 +
@@ -259,7 +269,12 @@ index 000000000..4ecdf362f
 +  7. the assumptions, and the inputs that are not measured, are searched over their bounds: a grid of 21 points on
 +     each, every step at which the residual changes its sign is bisected to its root, and the best and the worst
 +     points are refined in their cells. How the cases combine is the form's choice, and each choice says whose risk
-+     it carries (form.py: COMBINE_LARGEST, COMBINE_ANY, COMBINE_EVERY).
++     it carries (form.py: COMBINE_LARGEST, COMBINE_ANY, COMBINE_EVERY);
++  8. a YES found at a point is a witness. A NO over a walked bound (and a YES that needs every case) is said only if
++     the form's rate bound, how fast |residual| - k S can change per unit of each walked symbol, shows that nothing
++     between two steps of the walk could turn it; without a rate bound it is NEITHER (M236, 2). A measured input's own
++     error goes into S with the entries' when the form says the measurement's error is in S (M236, 1). A rehearsal
++     takes no name of the list of what is measured, so that a look cannot be dressed as one (M236, 3).
 +"""
 +import argparse, ast, hashlib, itertools, json, math, pathlib, sys
 +
@@ -326,12 +341,17 @@ index 000000000..4ecdf362f
 +                    raise Neither(f"the file of values has no finite value and error for {k}")
 +                self.entries[k], self.errors[k] = float(v["value"]), float(v["error"])
 +        self.env = {p["symbol"]: float(p["value"]) for p in form["prediction"]["parameters"]}
++        self.input_errors = {}                       # M236, 1: a measured input's own error, for S
 +        for i in FORM.listed(form, "inputs"):
 +            if i["measured"] is True:
 +                v = vals.get(i["key"])
 +                if not isinstance(v, dict) or not FORM.is_number(v.get("value")):
 +                    raise Neither(f"the file of values has no finite value for {i['key']}")
 +                self.env[i["symbol"]] = float(v["value"])
++                if form["error"]["measurement_error"] == "in S":
++                    if not FORM.is_number(v.get("error")):
++                        raise Neither(f"the measurement's error is in S, and {i['key']} has no finite error")
++                    self.input_errors[i["symbol"]] = float(v["error"])
 +
 +    def residual(self, entries, env):
 +        e = dict(env)
@@ -350,6 +370,10 @@ index 000000000..4ecdf362f
 +                h = 1e-6 * (abs(v) or 1.0)
 +                r2, _ = self.residual({**self.entries, k: v + h}, env)
 +                dev.append((r2 - r) / h * self.errors[k])
++            for s, e in self.input_errors.items():          # the measured inputs too, and not the entries alone
++                v = env[s]; h = 1e-6 * (abs(v) or 1.0)
++                r2, _ = self.residual(self.entries, {**env, s: v + h})
++                dev.append((r2 - r) / h * e)
 +            pieces.append(math.sqrt(sum(d * d for d in dev)))
 +        if form["error"]["spread_between_hands"] == "in S":
 +            spread = 0.0
@@ -362,6 +386,23 @@ index 000000000..4ecdf362f
 +                    spread = max(spread, abs(r2 - r))
 +            pieces.append(spread)
 +        return r, combine(pieces, form["error"]["summed"])
++
++
++def rates_of(form):
++    """the form's bound on how fast |residual| - k S can change per unit of each walked symbol; None where it says none"""
++    items = list(FORM.listed(form, "assumptions")) + [i for i in FORM.listed(form, "inputs") if i["measured"] is False]
++    return [None if x.get("rate_bound") in (None, "none") else float(x["rate_bound"]) for x in items]
++
++
++def margin(form, axes):
++    """how far |residual| - k S can fall between the points of the walk: the sum over the bounds of rate times half a
++    step; None if one bound has no rate (then a NO, or a yes for every case, cannot be made sure)"""
++    rates = rates_of(form)
++    if not axes:
++        return 0.0
++    if any(r is None for r in rates):
++        return None
++    return sum(r * (hi - lo) / (GRID - 1) / 2 for r, (_, (lo, hi)) in zip(rates, axes))
 +
 +
 +def axes_of(form):
@@ -448,7 +489,14 @@ index 000000000..4ecdf362f
 +        cand = sorted(pts, key=lambda p: abs(cache[p][0]))[:3]
 +        best = min([abs(cache[p][0]) for p in pts] + [abs(at(r)[0]) for r in roots(rk, axes, pts, cache)] +
 +                   ([abs(at(refine(lambda q: abs(at(tuple(q))[0]), c, axes, +1))[0]) for c in cand] if axes else []))
-+        return ("YES" if best <= k * S else "NO"), {"rule": how, "S": S, "least_abs_residual": best}
++        if best <= k * S:
++            return "YES", {"rule": how, "S": S, "least_abs_residual": best}
++        m = margin(form, axes)                       # M236, 2: a NO only where nothing can pass between the steps
++        if m is None:
++            raise Neither("no case passes on the walk, but the form gives no rate bound, so a pass between two steps cannot be ruled out")
++        if best - k * S <= 2 * m:                    # twice: the residual and the largest S can each move between the steps
++            raise Neither("no case passes on the walk, but one could between two steps by the form's rate bound")
++        return "NO", {"rule": how, "S": S, "least_abs_residual": best, "margin": m}
 +
 +    usable = [p for p in pts if cache[p][1] <= s_max]
 +    if how == FORM.COMBINE_ANY:
@@ -459,7 +507,14 @@ index 000000000..4ecdf362f
 +        refined = [refine(h, c, axes, +1) for c in cand] if axes else []
 +        tries = [h(p) for p in usable] + [h(r) for r in rs] + [h(r) for r in refined if at(r)[1] <= s_max]
 +        best = min(tries)
-+        return ("YES" if best <= 0 else "NO"), {"rule": how, "cases": len(pts), "usable": len(usable), "least": best}
++        if best <= 0:
++            return "YES", {"rule": how, "cases": len(pts), "usable": len(usable), "least": best}
++        m = margin(form, axes)
++        if m is None:
++            raise Neither("no case passes on the walk, but the form gives no rate bound, so a pass between two steps cannot be ruled out")
++        if best <= m or len(usable) < len(pts):
++            raise Neither("no case passes on the walk, but one could between two steps by the form's rate bound, or where S was too large to judge")
++        return "NO", {"rule": how, "cases": len(pts), "usable": len(usable), "least": best, "margin": m}
 +
 +    # COMBINE_EVERY: every case must pass for a yes, every case must fail for a no
 +    if len(usable) < len(pts):
@@ -468,13 +523,17 @@ index 000000000..4ecdf362f
 +    hi = max(pts, key=lambda p: hs[p]); lo = min(pts, key=lambda p: hs[p])
 +    worst = max(hs[hi], h(refine(h, hi, axes, -1)) if axes else hs[hi])
 +    best = min([hs[lo]] + [h(r) for r in roots(rk, axes, pts, cache)] + ([h(refine(h, lo, axes, +1))] if axes else []))
-+    if worst <= 0:
++    m = margin(form, axes)
++    if m is None and axes and (worst <= 0 or best > 0):
++        raise Neither("the walk's cases agree, but the form gives no rate bound, so a case between two steps could differ")
++    m = m or 0.0
++    if worst <= -m:
 +        answer = "YES"
-+    elif best > 0:
++    elif best > m:
 +        answer = "NO"
 +    else:
-+        raise Neither("some cases pass and some fail")
-+    return answer, {"rule": how, "least": best, "most": worst}
++        raise Neither("some cases pass and some fail, or could between two steps")
++    return answer, {"rule": how, "least": best, "most": worst, "margin": m}
 +
 +
 +def sha(path):
@@ -498,7 +557,13 @@ index 000000000..4ecdf362f
 +        if hashlib.sha256(raw).hexdigest() != seal:
 +            raise Neither("the form is not the sealed one: its SHA-256 is not the seal")
 +        form = json.loads(raw)
-+        state, b, w = FORM.report(form)
++        if rehearsal:                                # M236, 3: a look may not be dressed as a rehearsal
++            real = FORM.names_on(form) & FORM.the_lists_names()
++            if real:
++                raise Neither("a rehearsal takes no name of the list of what is measured, and this form takes " + ", ".join(sorted(real)[:4]))
++            state, b, w = FORM.report(form, keys=FORM.names_on(form))
++        else:
++            state, b, w = FORM.report(form)
 +        if state != "READY":
 +            raise Neither(f"the form is not READY: {len(b)} blank(s), {len(w)} of the wrong kind")
 +        prog = form["look"]["program"]
@@ -541,27 +606,19 @@ index 000000000..4ecdf362f
 +if __name__ == "__main__":
 +    sys.exit(main(sys.argv))
 diff --git a/scripts/look/form.py b/scripts/look/form.py
-index de8b67dcf..540c590d1 100644
+index 260c60cb8..64946b86a 100644
 --- a/scripts/look/form.py
 +++ b/scripts/look/form.py
-@@ -2,7 +2,8 @@
- 
- The form is `form_template.json`; its page is docs/look/THE_EMPTY_FORM.md. A filled form is a copy with every null
- answered. This program does not look at anything and holds no measured number. It says:
--  - which fields are blank (null, an empty string or an empty list), each by its path;
-+  - which fields are blank (null, an empty string or an empty list), each by its path; a list with nothing in it is
-+    written as the word "none" (assumptions, inputs), so that nothing is left out by leaving it empty;
+@@ -5,6 +5,8 @@
+   - which fields are blank (null, an empty string or an empty list), each by its path;
+   - which questions of the template are not on the form at all: they are blanks too, for what is not on the form
+     counts as not there (Review 104: until then a form with nothing on it was READY);
++  - a list with nothing in it is written as the word "none" (assumptions, inputs), so that nothing is left out by
++    leaving it empty;
    - which answers are of the wrong kind (a choice outside its list, a hash that is not 64 hex digits, a residual that
      names a symbol the form does not declare, or that uses anything but + - * / ** and abs, ln, exp, sqrt);
    - that every measured entry the form names is a key of the list of what is measured (`measured.json`, tool 2);
-@@ -11,18 +12,23 @@
-     python3 scripts/look/form.py FORM.json            # the report
-     python3 scripts/look/form.py --template           # the template's own blanks (all of them)
- """
--import ast, json, pathlib, re, sys
-+import ast, json, math, pathlib, re, sys
- 
- HERE = pathlib.Path(__file__).resolve().parent
+@@ -19,23 +21,41 @@
  TEMPLATE = HERE / "form_template.json"
  MEASURED = HERE / "measured.json"          # tool 2: the list of what is measured, with no value
  
@@ -580,7 +637,14 @@ index de8b67dcf..540c590d1 100644
      "inputs[].used_for": {"the error only", "the prediction"},
      "inputs[].measured": {True, False},
      "statement.does_the_plain_theory_say_it_too": {"yes", "no"},
-@@ -33,6 +39,17 @@
+     "statement.do_we_know_the_answer_already": {"yes", "no"},
+     "band.rule.written_before_the_number": {True},
+ }
+-A_LIST = {"observables[].entries", "assumptions[].bound", "ways_out_named"}      # nulls of the template that a list may answer
++A_LIST = {"observables[].entries", "assumptions[].bound", "ways_out_named",     # nulls of the template that a list may answer
++          "prediction.parameters[].other_hands_and_their_values", "inputs[].bound_if_not_measured"}   # tool 3's two
++NONE_FOR_A_LIST = {"assumptions", "inputs"}       # lists that may be answered by the word none, so as not to be left empty
+ FUNCS = {"abs", "ln", "exp", "sqrt"}
  HEX64 = re.compile(r"^[0-9a-f]{64}$")
  
  
@@ -598,8 +662,17 @@ index de8b67dcf..540c590d1 100644
  def blanks(node, path=""):
      """Every null, empty string or empty list, by its path."""
      if node is None or node == "" or node == []:
-@@ -76,33 +93,87 @@
-         elif node is not None and node != "" and generic in CHOICES and node not in CHOICES[generic]:
+@@ -64,6 +84,8 @@
+         if isinstance(form, list):
+             for i, v in enumerate(form):
+                 yield from missing(v, asked[0], f"{path}[{i}]")
++        elif form == "none" and path in NONE_FOR_A_LIST:
++            return
+         elif form not in (None, ""):
+             yield path
+ 
+@@ -115,33 +137,90 @@
+                 not any(type(node) is type(c) and node == c for c in CHOICES[generic]):
              out.append(f"{path}: {node!r} is not one of {sorted(map(str, CHOICES[generic]))}")
      walk(form, "", "")
 -    for p in ("band.rule.sha256", "look.program.sha256"):
@@ -607,7 +680,7 @@ index de8b67dcf..540c590d1 100644
          v = form
          for k in p.split("."):
              v = v.get(k) if isinstance(v, dict) else None
-         if v not in (None, "") and not HEX64.match(str(v)):
+         if v not in (None, "") and not HEX64.fullmatch(str(v)):
              out.append(f"{p}: not 64 hex digits")
 +    roles = [("observables", o.get("symbol")) for o in form.get("observables", [])] + \
 +            [("prediction.parameters", p.get("symbol")) for p in form.get("prediction", {}).get("parameters", [])] + \
@@ -671,7 +744,7 @@ index de8b67dcf..540c590d1 100644
 +            out.append(f"assumptions[{i}]: {a.get('symbol')!r} is to test only, and moves the prediction")
      for key in ("k", "s_max"):
          v = form.get("band", {}).get(key)
--        if v is not None and not (isinstance(v, (int, float)) and v > 0):
+-        if v is not None and (isinstance(v, bool) or not (isinstance(v, (int, float)) and math.isfinite(v) and v > 0)):
 -            out.append(f"band.{key}: must be a positive number")
 +        if v is not None and not (is_number(v) and v > 0):
 +            out.append(f"band.{key}: must be a positive finite number")
@@ -690,10 +763,35 @@ index de8b67dcf..540c590d1 100644
 +            b = a.get(field)
 +            if b is not None and not (isinstance(b, list) and len(b) == 2 and all(is_number(x) for x in b) and b[0] <= b[1]):
 +                out.append(f"{where}[{i}].{field}: must be two finite numbers in order")
++            rb = a.get("rate_bound")                     # M236: how fast |residual| - k S can change along this bound
++            if rb is not None and rb != "none" and not (is_number(rb) and rb > 0):
++                out.append(f"{where}[{i}].rate_bound: a positive finite number, or the word none")
      return out
  
  
-@@ -116,7 +187,7 @@
+@@ -149,13 +228,29 @@
+     return {e["key"] for e in json.loads(MEASURED.read_text(encoding="utf-8"))["entries"]}
+ 
+ 
++def the_lists_names():
++    """the names of the list of what is measured, read from the file itself (a rehearsal may take none of them)"""
++    return {e["key"] for e in json.loads(MEASURED.read_text(encoding="utf-8"))["entries"]}
++
++
++def names_on(form):
++    """every measured name the form takes: its observables' entries and its measured inputs' keys"""
++    out = set()
++    for o in form.get("observables", []):
++        out.update(o.get("entries") or [])
++    for x in listed(form, "inputs"):
++        if x.get("measured") is True and x.get("key"):
++            out.add(x["key"])
++    return out
++
++
+ def unknown_entries(form, keys):
+     out = []
+     for i, o in enumerate(form.get("observables", [])):
          for k in (o.get("entries") or []):
              if k not in keys:
                  out.append(f"observables[{i}].entries: {k!r} is not on the list of what is measured")
@@ -703,10 +801,10 @@ index de8b67dcf..540c590d1 100644
              out.append(f"inputs[{i}].key: {x['key']!r} is not on the list of what is measured")
      return out
 diff --git a/scripts/look/form_template.json b/scripts/look/form_template.json
-index 7bf693569..47cf2796d 100644
+index 7bf693569..86a6961b5 100644
 --- a/scripts/look/form_template.json
 +++ b/scripts/look/form_template.json
-@@ -22,33 +22,64 @@
+@@ -22,33 +22,66 @@
        "symbol": null,
        "words": null,
        "entries": null,
@@ -752,7 +850,8 @@ index 7bf693569..47cf2796d 100644
 +      "measured": null,
 +      "key": null,
 +      "used_for": null,
-+      "bound_if_not_measured": null
++      "bound_if_not_measured": null,
++      "rate_bound": null
 +    }
    ],
    "assumptions": [
@@ -763,7 +862,8 @@ index 7bf693569..47cf2796d 100644
 +      "bound": null,
 +      "used_to": null,
 +      "if_the_test_fails": null,
-+      "combined_by": null
++      "combined_by": null,
++      "rate_bound": null
 +    }
    ],
    "band": {
@@ -777,7 +877,7 @@ index 7bf693569..47cf2796d 100644
      "k": null,
      "s_max": null
    },
-@@ -57,13 +88,23 @@
+@@ -57,13 +90,23 @@
      "yes": "abs(residual) <= k * S, with S <= s_max",
      "neither": "a blank on this form at the seal; or S > s_max; or a value the program needs is not in the file of values"
    },
@@ -829,10 +929,10 @@ index 9a00a6223..37c067bd5 100644
     "source": "Particle Data Group, Review of Particle Physics",
 diff --git a/tests/test_look_compare.py b/tests/test_look_compare.py
 new file mode 100644
-index 000000000..4a4c4bb69
+index 000000000..1bf5375ad
 --- /dev/null
 +++ b/tests/test_look_compare.py
-@@ -0,0 +1,188 @@
+@@ -0,0 +1,228 @@
 +"""The program that compares (M229, tool 3, mended by M232's seven faults), tried on made-up values alone.
 +Each of M232's faults has its test here, and so do M231's three cases. No measured number is used anywhere here,
 +and no file of values is made but made-up ones in a scratch folder (M231)."""
@@ -859,19 +959,20 @@ index 000000000..4a4c4bb69
 +    return f
 +
 +
-+def with_y(lo, hi, how, residual="ln(A) - ln(c) - ln(B) - y", piece="abs(3 * x)", used_to="move the prediction"):
++def with_y(lo, hi, how, residual="ln(A) - ln(c) - ln(B) - y", piece="abs(3 * x)", used_to="move the prediction", rate=1):
 +    f = form()
 +    f["prediction"]["residual"] = residual
 +    f["error"]["pieces"] = [{"name": "made up", "expression": piece, "hands": "seat one", "rows": "none"}]
 +    f["assumptions"] = [{"name": "made up", "symbol": "y", "bound": [lo, hi], "used_to": used_to,
-+                         "if_the_test_fails": "n/a", "combined_by": how}]
++                         "if_the_test_fails": "n/a", "combined_by": how, "rate_bound": rate}]
 +    return f
 +
 +
-+def values(tmp_path, a, b, x=0.01, ea=1e-9, eb=1e-9, made_up=True, edition="a made-up edition", name="values.json"):
++def values(tmp_path, a, b, x=0.01, ea=1e-9, eb=1e-9, made_up=True, edition="a made-up edition", name="values.json", more=None):
 +    p = tmp_path / name
-+    p.write_text(json.dumps({"made_up": made_up, "edition": edition, "values": {
-+        "made_up_a": {"value": a, "error": ea}, "made_up_b": {"value": b, "error": eb}, "made_up_x": {"value": x, "error": 0}}}))
++    v = {"made_up_a": {"value": a, "error": ea}, "made_up_b": {"value": b, "error": eb}, "made_up_x": {"value": x, "error": 0}}
++    v.update(more or {})
++    p.write_text(json.dumps({"made_up": made_up, "edition": edition, "values": v}))
 +    return p
 +
 +
@@ -972,14 +1073,14 @@ index 000000000..4a4c4bb69
 +    Every case: y = 0 fails and y = 0.2 passes, so NEITHER. A residual of 0.5 fails every case: NO under all three."""
 +    monkeypatch.setattr(F, "measured_keys", lambda: KEYS)
 +    v = values(tmp_path, 0.1 * math.exp(0.3), 0.2)
-+    mk = lambda how: with_y(0, 0.2, how, residual="ln(A) - ln(c) - ln(B)", piece="abs(3 * x) + y", used_to="test only")
++    mk = lambda how: with_y(0, 0.2, how, residual="ln(A) - ln(c) - ln(B)", piece="abs(3 * x) + y", used_to="test only", rate=2)
 +    assert answer(tmp_path, mk(F.COMBINE_LARGEST), v)["answer"] == "YES"
 +    assert answer(tmp_path, mk(F.COMBINE_ANY), v)["answer"] == "YES"
 +    out = answer(tmp_path, mk(F.COMBINE_EVERY), v); assert out["answer"] == "NEITHER" and "some cases pass" in out["reason"]
 +    far = values(tmp_path, 0.1 * math.exp(0.5), 0.2, name="far.json")
 +    for how in (F.COMBINE_LARGEST, F.COMBINE_ANY, F.COMBINE_EVERY):
 +        assert answer(tmp_path, mk(how), far)["answer"] == "NO", how
-+    near = values(tmp_path, 0.1 * math.exp(0.05), 0.2, name="near.json")
++    near = values(tmp_path, 0.1 * math.exp(0.03), 0.2, name="near.json")
 +    assert answer(tmp_path, mk(F.COMBINE_EVERY), near)["answer"] == "YES"
 +    for how in (F.COMBINE_LARGEST, F.COMBINE_ANY, F.COMBINE_EVERY):
 +        assert "favours" in how
@@ -1021,11 +1122,50 @@ index 000000000..4a4c4bb69
 +    src = (ROOT / "scripts" / "look" / "compare_one_look.py").read_text(encoding="utf-8")
 +    assert "eval(" not in src.replace("ev(", "") and "exec(" not in src and "import os" not in src
 +    assert "measured.json" not in src
++
++
++def test_m236_1_a_measured_inputs_own_error_is_in_s(tmp_path, monkeypatch):
++    """Main's case: the residual is off by 0.3 through an input z that is measured and stands in the prediction, known
++    to 0.5. With the measurement's error in S it is a YES; the old program left z's error out and said NO."""
++    f = form()
++    f["prediction"]["residual"] = "ln(A) - ln(c) - ln(B) - z"
++    f["inputs"].append({"symbol": "z", "measured": True, "key": "made_up_z", "used_for": "the prediction",
++                        "bound_if_not_measured": "n/a", "rate_bound": "none"})
++    v = values(tmp_path, 0.1 * math.exp(0.3), 0.2, more={"made_up_z": {"value": 0.0, "error": 0.5}})
++    assert "above s_max" in answer(tmp_path, f, v)["reason"]             # S = 0.03 + 0.5 is above 0.5: not asked at all
++    f["band"]["s_max"] = 1.0
++    assert answer(tmp_path, f, v)["answer"] == "YES"
++    g = copy.deepcopy(f); g["error"]["measurement_error"] = "not in S"
++    assert answer(tmp_path, g, v)["answer"] == "NO"                      # what the old program said with the error in S
++    missing = values(tmp_path, 0.1, 0.2, name="noerr.json", more={"made_up_z": {"value": 0.0}})
++    assert "no finite error" in answer(tmp_path, f, missing)["reason"]
++
++
++def test_m236_2_a_no_over_a_bound_needs_a_rate_bound(tmp_path, monkeypatch):
++    """A NO over a walked bound is said only if nothing between two steps could turn it: without a rate bound it is
++    NEITHER; with a rate bound that leaves room, NEITHER; with one that does not, NO."""
++    v = values(tmp_path, 0.1 * math.exp(1.3), 0.2, x=0.01 / 3, ea=0, eb=0)   # the residual runs from 1.3 to 0.3 over y
++    for how in (F.COMBINE_LARGEST, F.COMBINE_ANY, F.COMBINE_EVERY):
++        f = with_y(0, 1, how, rate="none"); f["error"]["measurement_error"] = "not in S"
++        out = answer(tmp_path, f, v); assert out["answer"] == "NEITHER" and "rate bound" in out["reason"], how
++        f = with_y(0, 1, how, rate=1); f["error"]["measurement_error"] = "not in S"
++        assert answer(tmp_path, f, v)["answer"] == "NO", how                 # margin 0.025, the least miss 0.28
++        f = with_y(0, 1, how, rate=20); f["error"]["measurement_error"] = "not in S"
++        assert answer(tmp_path, f, v)["answer"] == "NEITHER", how            # margin 0.5: a pass between steps is possible
++
++
++def test_m236_3_a_rehearsal_takes_no_name_of_the_list(tmp_path):
++    """A look cannot be dressed as a rehearsal: real names on the form, made-up values, no record."""
++    f = form()
++    f["observables"][0]["entries"] = ["V_td", "V_ts"]; f["observables"][0]["from_entries"] = "sqrt(V_td**2 + V_ts**2)"
++    out = answer(tmp_path, f, values(tmp_path, 0.1, 0.2))
++    assert out["answer"] == "NEITHER" and "takes no name of the list" in out["reason"] and "V_td" in out["reason"]
++    assert not (tmp_path / "records").exists()
 diff --git a/tests/test_look_form.py b/tests/test_look_form.py
-index c8290c264..8ba68024a 100644
+index a16a5f6cc..62273a167 100644
 --- a/tests/test_look_form.py
 +++ b/tests/test_look_form.py
-@@ -18,24 +18,26 @@
+@@ -18,24 +18,27 @@
      f["history"].update(name="H0", sign="00", chosen_because="made up", chosen_on="2026-12-30", rows="none",
                          others_reckoned_and_not_asked="none", price_of_standing_still="none, made up")
      f["observables"] = [
@@ -1044,10 +1184,12 @@ index c8290c264..8ba68024a 100644
 +                                       "other_hands_and_their_values": [{"hand": "seat two", "value": 0.5}]}]}
      f["error"] = {"pieces": [{"name": "once round", "expression": "abs(3 * x)", "hands": "seat one", "rows": "none"}],
                    "summed": "linear, each piece by its size", "measurement_error": "in S", "spread_between_hands": "not in S"}
-     f["inputs"] = [{"symbol": "x", "measured": True, "key": "made_up_x", "used_for": "the error only", "bound_if_not_measured": "n/a"}]
+-    f["inputs"] = [{"symbol": "x", "measured": True, "key": "made_up_x", "used_for": "the error only", "bound_if_not_measured": "n/a"}]
++    f["inputs"] = [{"symbol": "x", "measured": True, "key": "made_up_x", "used_for": "the error only", "bound_if_not_measured": "n/a",
++                    "rate_bound": "none"}]
      f["assumptions"] = [{"name": "the second break", "symbol": "y", "bound": [-0.5, 0.9], "used_to": "move the prediction",
 -                         "if_the_test_fails": "n/a", "combined_by": "the worst case"}]
-+                         "if_the_test_fails": "n/a", "combined_by": F.COMBINE_LARGEST}]
++                         "if_the_test_fails": "n/a", "combined_by": F.COMBINE_LARGEST, "rate_bound": 1}]
      f["band"] = {"rule": {"file": "made_up_rule.md", "commit": "0" * 9, "sha256": "a" * 64, "written_before_the_number": True},
                   "k": 2, "s_max": 0.5}
      f["ties"] = {"said": 1, "of_the_same_form": 1, "what_they_change_in_the_band": "nothing"}
@@ -1059,7 +1201,7 @@ index c8290c264..8ba68024a 100644
      return f
  
  
-@@ -71,17 +73,46 @@
+@@ -71,12 +74,45 @@
      assert any("written_before_the_number" in x for x in w)
      s, b, w = faults(lambda f: f["band"].update(k=-1))
      assert any("band.k" in x for x in w)
@@ -1097,7 +1239,15 @@ index c8290c264..8ba68024a 100644
 +    assert any("combined_by" in x for x in w)                            # the old word, which said nobody's risk
 +    s, b, w = faults(lambda f: f["look"]["program"].update(checker_sha256=None))
 +    assert b == ["look.program.checker_sha256"]
++    for bad in (-1, 0, True, float("inf"), "fast"):                     # M236: a rate bound is positive, finite, or none
++        s, b, w = faults(lambda f: f["assumptions"][0].update(rate_bound=bad))
++        assert any("rate_bound" in x for x in w), bad
++    s, b, w = faults(lambda f: f["assumptions"][0].update(rate_bound="none"))
++    assert (s, b, w) == ("READY", [], [])
  
+ 
+ def test_what_is_not_on_the_form_counts_as_not_there():
+@@ -104,7 +140,8 @@
  
  def test_the_real_list_is_read_by_default():
      f = made_up()

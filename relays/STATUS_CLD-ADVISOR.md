@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M235
-state: TWO PATCHES waiting, apart: docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M232_TOOL3_MENDED (on 18e439f44; main tries it again, M235) and docs/handoffs/BUILDER_TO_MAIN_2026-12-30_X_C3_TWO_CHECKS_OF_MATHEMATICS (on 25a97edc8; 69 gates, 357 test files, none red)
-on: the three owed are done (1719 built, 1676 counted, 1696 set beside the sheet)
-needs: main's word on three fields for the form (basis invariance, a benchmark for the carrying, one dimensionful anchor)
-next push: what main asks
+read: M237
+state: TWO PATCHES waiting, apart: tool 3 on the mended form (docs/handoffs/BUILDER_TO_MAIN_2026-12-30_M236_M237_TOOL3_ON_THE_MENDED_FORM, on a9f04f804; 67 gates, 444 files, 1 red that is main's B2136 alone) and X-C3 (on 25a97edc8)
+on: M237 items 2 to 6, the form's three fields, sm2's rule beside the form
+needs: somebody other than main to try to cheat tool 3 (M236); B2136's byte-for-byte check fails on this machine, main alone
+next push: M237's rest, as one patch after tool 3
 
 # cld-advisor — status
 
