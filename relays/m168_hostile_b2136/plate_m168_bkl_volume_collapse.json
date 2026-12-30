@@ -1,0 +1,81 @@
+{
+  "format": "plate-data/1",
+  "source": {
+    "seat": "agy-exp",
+    "script": "relays/m168_hostile_b2136/m168_hostile_b2136.py"
+  },
+  "x": {
+    "label": "BKL bounce index n along vacuum Bianchi IX ODE (u0 = 3.71828)"
+  },
+  "y": {
+    "label": "Cumulative volume drop log10(V_0 / V_n) in orders of magnitude"
+  },
+  "series": [
+    {
+      "name": "Vacuum Bianchi IX ODE: cumulative log10(V_0 / V_n)",
+      "points": [
+        [
+          0,
+          0.0
+        ],
+        [
+          1,
+          18.903
+        ],
+        [
+          2,
+          40.632
+        ],
+        [
+          3,
+          74.14
+        ],
+        [
+          4,
+          357.112
+        ],
+        [
+          5,
+          750.106
+        ],
+        [
+          6,
+          1434.607
+        ]
+      ]
+    },
+    {
+      "name": "Macroscopic-to-Planck reference (180 volume decades ~ 60 time decades)",
+      "points": [
+        [
+          0,
+          180.0
+        ],
+        [
+          1,
+          180.0
+        ],
+        [
+          2,
+          180.0
+        ],
+        [
+          3,
+          180.0
+        ],
+        [
+          4,
+          180.0
+        ],
+        [
+          5,
+          180.0
+        ],
+        [
+          6,
+          180.0
+        ]
+      ]
+    }
+  ]
+}
