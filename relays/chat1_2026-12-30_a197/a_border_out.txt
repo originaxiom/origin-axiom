@@ -1,0 +1,5 @@
+(1) kept values in the three: [{v1: 0, v2: 0, v3: 0}] | signs alone: [{v1: 0, v2: 0, v3: 0}]
+    one that hears the ring alone, by a third of a turn: [{s: 0, re(s): -I*im(s)}]
+    kept tables: Matrix([[a8, 0, 0], [0, a8, 0], [0, 0, a8]])
+(2) unlike values reached from (1,0,0), (1,1,0), (1,1,1), (1,2,3): [6, 12, 4, 12]
+(3) {'one and two': 42, 'one thing': 31, 'three things': 20} in all 93
