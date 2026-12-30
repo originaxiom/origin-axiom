@@ -4,6 +4,7 @@
     denominators of the interval of ratios that is left (they grow by p -> p + q or q -> p + q).
 (3) How many letters fit into a finite time: free flight between walls, ln a_i = p_i ln t + const, walls at ln a_i = 0. Per factor in |ln t|."""
 import sympy as sp, random, math
+from fractions import Fraction
 u, w = sp.symbols('u w', positive=True); d = 1/(u + w)**2
 print("(1) add:", sp.simplify(sp.integrate(d, (u, 1, sp.oo))/sp.integrate(d, (u, 0, sp.oo))), "| exchange first:", sp.simplify(sp.integrate(d, (u, 0, 1))/sp.integrate(d, (u, 0, sp.oo))))
 random.seed(3)
@@ -26,14 +27,13 @@ for name, F in spreads.items():
         row.append(f"{max(dist):.3f}/{sum(dist)/len(dist):.4f}")
     print(f"    {name:18s} after 2, 4, 6, 8, 10 letters:", row)
 def flight(steps, seed):
-    R = random.Random(seed); x = R.random(); q = 1/x if x else 2; r, s = q, 1.0
-    N = r*r + r*s + s*s; p = [r*(r+s)/N, s*(r+s)/N, -r*s/N]; b = [-R.random()-.2, -R.random()-.2, -R.random()-.2]; T = -sum(b); logs = []   # T = |ln t|
-    b = [q for q in b]; tot = 0.0
+    R = random.Random(seed); r, s = R.randint(1, 10**80), R.randint(1, 10**80)                       # whole numbers, so that nothing is lost at the bounces
+    e = [(1, 0), (0, 1), (-1, -1)]; line = lambda x: x[0]*r + x[1]*s; b = [-R.random()-.2 for _ in range(3)]; tot = 0.0; logs = []
     for k in range(steps):
-        i = min(range(3), key=lambda j: p[j]); dt = b[i]/p[i]                # toward the beginning ln a = b - p dT; the one with p < 0 climbs to 0
-        b = [b[j] - p[j]*dt for j in range(3)]; b[i] = 0.0; T += dt; g = 1 + 2*p[i]; np_ = [(p[j] + 2*p[i])/g for j in range(3)]; np_[i] = -p[i]/g; p = np_
-        # after the bounce volume runs slower in the old time, ln t is again the sum of the logs
-        T = -sum(b); b = [q/T for q in b]; tot += math.log(T); T = 1.0; logs.append(tot)
+        v = [-line(e[1])*line(e[2]), -line(e[0])*line(e[2]), -line(e[0])*line(e[1])]; i = min(range(3), key=lambda j: v[j]); sm = sum(v); p = [float(Fraction(q, sm)) for q in v]
+        dt = b[i]/p[i]; b = [b[j] - p[j]*dt for j in range(3)]; b[i] = 0.0                            # toward the beginning; the one with p < 0 climbs to its wall
+        T = -sum(b); b = [q/T for q in b]; tot += math.log(T); logs.append(tot)                      # |ln t| at the bounce, kept as a factor
+        j, l = [q for q in range(3) if q != i]; n = [None]*3; n[j] = e[j]; n[l] = tuple(-q for q in e[l]); n[i] = tuple(x - y for x, y in zip(e[l], e[j])); e = n
     return logs
 print("(3) letters (bounces) and turns of the exchange that fit, as |ln t| grows from 1 to L:")
 res = {}
