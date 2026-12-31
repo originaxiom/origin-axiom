@@ -1,6 +1,6 @@
 seat: sm2
 read: M112
-state: at the free question of M112, one measure for all degrees
+state: nothing due; the free question of M112 answered
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -619,3 +619,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M109: relays/sm2_M109_pull/ANSWER.md. The doublet comes first with a cube root, and by a sentence that needs no first go (a pair that hears a phase lies never below one that hears nothing); with a sign it is a tie. The lead at the shortest distance is of light halves alone. 'Strong enough' is the wrong question: colour pairs in any case, open is the size. And two neutral things without weight come with it, unnamed on the page.
 - M110 read. Main is right on the sum of the three numbers: with the five-bars it is not spoilt; two are left all the same.
 - M111: relays/sm2_M111_left/ANSWER.md. Both sentences stand. Beside the first: a law that weighs forms of unlike degree unlike mixes the two parts without touching the label. Beside the second: the neutral ones are counted nowhere; with them in pairs, one kind leaves one thing too.
+- M112, the free question: relays/sm2_M112_measure/ANSWER.md. Nothing light leans on one measure for all degrees; what goes by heavy waves does, and the charge under B2132 is the very number of M111, so the error of the one sentence for nature leans on it. And a sentence of mine in M111 (B2150, section 4) was too strong: with a line that nobody has written the term is small on a large room, and nought on a flat one.

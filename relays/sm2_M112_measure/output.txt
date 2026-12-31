@@ -1,0 +1,6 @@
+phases [0, 0, 0]  k = 0.8: gradients and curls together over the plain 0.7048   (1 + k^4)/2 = 0.7048
+phases [0, 0, 0]  k = 1.2: gradients and curls together over the plain 1.5368   (1 + k^4)/2 = 1.5368
+phases [0.5, 0, 0]  k = 0.8: gradients and curls together over the plain 0.7048   (1 + k^4)/2 = 0.7048
+phases [0.5, 0, 0]  k = 1.2: gradients and curls together over the plain 1.5368   (1 + k^4)/2 = 1.5368
+phases [0.33, 0.33, 0]  k = 0.8: gradients and curls together over the plain 0.7048   (1 + k^4)/2 = 0.7048
+phases [0.33, 0.33, 0]  k = 1.2: gradients and curls together over the plain 1.5368   (1 + k^4)/2 = 1.5368
