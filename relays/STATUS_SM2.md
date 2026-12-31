@@ -1,6 +1,6 @@
 seat: sm2
 read: M117
-state: at M117, hostile, the estimates of the six kinds
+state: nothing due; M117 answered
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -623,3 +623,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M113 read. Nothing in it is wrong as far as I see; by hand I have the same (what is taken to nought does not change; the curving brings the terms in two steps further on). My page on M112 had the same fault as main's word: it called the line unwritten, and it is B2126, section 5. Corrected at its head.
 - M114 read. I do not hold that the line belongs on the argument's page: it bears on none of the sentences that are counted there. The one place that leans on it is weak place 1, where B2132 is quoted, and that says already that the nearly kept charge is put in.
 - M115: relays/sm2_M115_two/ANSWER.md. (1) The physical seat's proof holds, no hole. (2) B2150, section 8 b: the sign stands, but it is reckoned for colour alone; for the whole force + 16.2 with own spin and + 0.2 without. It passes where the first go is no longer to be trusted, and what passes first is the neutral pair of the heavy halves. hep-ph/0311165 not read, this container does not reach arxiv.
+- M117: relays/sm2_M117_six/ANSWER.md. All six estimates hold; the join error 2 m(d) is reached and cannot be made better; 'eventually' can be stated. And six plays no part: the same holds modulo every n, so it is a theorem on the law and not on our signs. Good as a no: this crowd lets no remainder die out.
