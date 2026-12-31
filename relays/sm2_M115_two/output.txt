@@ -1,0 +1,22 @@
+needed (main's two): 0.104, 0.182
+
+how the strength goes by itself (below nothing: it finds a place of rest; above: it runs away)
+   one family, no own spin              colour alone  -4.17 (most 0.192)   all 24 -10.50 (ten-ten: most 0.137; ten-tenbar: most 0.206)
+   three, no own spin                   colour alone  +6.50 (no most)   all 24  +0.17 (ten-ten: no most; ten-tenbar: no most)
+   one, own spin beside                 colour alone  +1.17 (no most)   all 24  -5.17 (ten-ten: most 0.279; ten-tenbar: most 0.418)
+   two, own spin beside                 colour alone +11.83 (no most)   all 24  +5.50 (ten-ten: no most; ten-tenbar: no most)
+   three, own spin beside (the page)    colour alone +22.50 (no most)   all 24 +16.17 (ten-ten: no most; ten-tenbar: no most)
+
+three families with own spin, all 24: where does the pull pass, and how far is that from where the reckoning ends by itself?
+   ten with ten-bar (neutral)         needed 0.104: at 0.76 of that height; the running has made the force 1.8 times what it would be without
+   ten with ten-bar (neutral)         needed 0.182: at 0.83 of that height; the running has made the force 2.4 times what it would be without
+   ten with ten (what gives weight)   needed 0.104: at 0.81 of that height; the running has made the force 2.2 times what it would be without
+   ten with ten (what gives weight)   needed 0.182: at 0.88 of that height; the running has made the force 3.0 times what it would be without
+
+waves of one kind below the passing, by the strength at the beginning
+   a0 = 0.0010: neutral 53.5,  ten with ten 62.3;  height in the first wave's measure goes as the third root
+   a0 = 0.0033: neutral 16.1,  ten with ten 18.7;  height in the first wave's measure goes as the third root
+   a0 = 0.0100: neutral 5.4,  ten with ten 6.2;  height in the first wave's measure goes as the third root
+
+a plain pair of one field with itself in seven directions:
+   the one that all seven turnings leave alone is even under change of places; own spin's is odd

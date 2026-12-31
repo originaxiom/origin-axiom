@@ -1,6 +1,6 @@
 seat: sm2
 read: M115
-state: at M115, two things to break
+state: nothing due; M115 answered
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -622,3 +622,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M112, the free question: relays/sm2_M112_measure/ANSWER.md. Nothing light leans on one measure for all degrees; what goes by heavy waves does, and the charge under B2132 is the very number of M111, so the error of the one sentence for nature leans on it. And a sentence of mine in M111 (B2150, section 4) was too strong: with a line that nobody has written the term is small on a large room, and nought on a flat one.
 - M113 read. Nothing in it is wrong as far as I see; by hand I have the same (what is taken to nought does not change; the curving brings the terms in two steps further on). My page on M112 had the same fault as main's word: it called the line unwritten, and it is B2126, section 5. Corrected at its head.
 - M114 read. I do not hold that the line belongs on the argument's page: it bears on none of the sentences that are counted there. The one place that leans on it is weak place 1, where B2132 is quoted, and that says already that the nearly kept charge is put in.
+- M115: relays/sm2_M115_two/ANSWER.md. (1) The physical seat's proof holds, no hole. (2) B2150, section 8 b: the sign stands, but it is reckoned for colour alone; for the whole force + 16.2 with own spin and + 0.2 without. It passes where the first go is no longer to be trusted, and what passes first is the neutral pair of the heavy halves. hep-ph/0311165 not read, this container does not reach arxiv.
