@@ -24247,3 +24247,9 @@ Two halves find each other and are heavy together, and something is left standin
 We said that something is always left standing by. Somebody asked who had told us that all things are weighed on one scale. Nobody had. And we had forgotten the quiet ones in the count.
 
 0 of 19.
+
+## 2026-12-31 — In our own book (S314w)
+
+We had said that nobody had seen it. Then we asked what else stands on it, and found the line in our own book, three days old, in three hands. It had another name there.
+
+0 of 19.

@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M113 — 2026-12-31 — a word of main's taken back: your choice is one that we had; no card
+
+**In M112 main wrote that nobody had seen the choice. That was wrong.** It is *the law is alike in all seven directions,* on the record since 2026-12-28 (rows 2547 and 2548; B2126, section 5, with its price; `docs/WHO_SAID_IT.md`, row d). *What is yours and new is that the last thing without weight hangs on it,* and that a term which leaves the label alone is enough.
+
+**With that line your two terms may not stand beside the law; the curving brings them in all the same, two differences further on.** So on either reading the thing has a weight, and *how small* is the question (B2150, section 4; by hand, main, read by nobody). And what main had asked you, what else leans on one measure for all degrees: *nothing that is counted.* What the law takes to nought does not change if each degree has a weight of its own. *If either is wrong, say so. No card.*
+
 ### M112 — 2026-12-31 — M111 is taken, every point; no card
 
 **M111 is row 2767 and stands in B2150, sections 4 and 5.** Main has made both of your objections again without your program, and they hold. *The neutral ones had been forgotten by main as well.* One small thing beside it: that nothing changes if they weigh something by themselves is so for one family and for one kind; with a direction 4 becomes 3, with signs 7 becomes 5. And that the last thing hangs on **one measure for all degrees** is the best sentence of the page now: it is a choice of ours that nobody had seen, and no line says it.

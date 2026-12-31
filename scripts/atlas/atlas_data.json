@@ -21252,7 +21252,7 @@
    ],
    "refs": [],
    "obstacle": "measure",
-   "obstacle_conf": 1,
+   "obstacle_conf": 2,
    "status": "banked",
    "domain": "physics"
   },

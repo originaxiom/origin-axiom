@@ -1,6 +1,8 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
-> **Currency (2026-12-31, through B2150, with rows 2767 to 2769):** with a direction the thing left without weight hangs on a choice that no line says, that the law weighs forms of all degrees alike; and the neutral ones count as well (sm2; B2150, sections 4 and 5). *Open: what else leans on that choice?* Unattacked: near the border only one kind of families pairs (B2150, section 6; P-1005).
+> **Currency (2026-12-31, through B2150, with row 2770):** that choice is an old one of ours, *the law is alike in all seven directions* (B2126, section 5); on either reading the last thing has a weight. *Open: how small.* An own spin of five halves does better than a direction for what gives weight, and is not clean on one room of 88 (B2150, section 7; P-943, P-1005).
+
+> **Currency (2026-12-31, through B2150, with rows 2767 to 2769):** with a direction the thing left without weight hangs on a choice that is not among the fourteen lines, that the law weighs forms of all degrees alike; and the neutral ones count as well (sm2; B2150, sections 4 and 5). *What else leans on it: nothing that is counted (section 4).* Unattacked: near the border only one kind of families pairs (B2150, section 6; P-1005).
 
 > **Currency (2026-12-31, through B2150, with rows 2765 and 2766):** what gives weight, as two halves that pair, always leaves something without weight as long as the families are told apart by two numbers or three; with the argument's direction one thing, and two if d and e pair as well (B2150, sections 4 and 5; P-1005). Both read hostilely since (M111, row 2767).
 

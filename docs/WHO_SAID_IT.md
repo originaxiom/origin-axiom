@@ -40,7 +40,7 @@
 | a | the four are flat, have no end, and are at rest | nature, nearly, of the four; *at rest:* ~~we~~ **nature is against it: they grow** (the SM seat). *Slowly, so that it does not help at the wall (B2134, section 8)* | today |
 | b | the further directions are *small* | nobody has seen them; so if they are there they are small. *Why they are: nobody has said* | not asked on our pages, as far as a sweep finds |
 | c | the history lies *inside,* beside our directions, and is not where we are | **we** | today, by the SM seat |
-| d | the law is alike in all seven directions, *gravity's too* | **we;** nature has said gravity of four | 2026-12-28 |
+| d | the law is alike in all seven directions, *gravity's too* | **we;** nature has said gravity of four. *Used where the label has to turn by itself (B2126), and for how light the last thing without weight is (B2150, section 4)* | 2026-12-28 |
 | e | everything that is allowed does happen | books | 2026-12-29 |
 | f | one history, and not the sum of them all | **we.** *And the argument's page says the opposite in its weak place 11, that everything allowed happens for terms* and for histories. *The two are not settled* | 2026-12-29 |
 | g | there is one time | that nobody has seen a second: nature. *That there is none:* **books** | the same |

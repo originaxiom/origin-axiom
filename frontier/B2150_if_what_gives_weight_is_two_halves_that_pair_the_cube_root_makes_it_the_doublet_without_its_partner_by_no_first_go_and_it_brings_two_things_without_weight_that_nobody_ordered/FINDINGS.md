@@ -57,9 +57,18 @@ On the page of the argument what gives weight is not on the list; it would have 
 
 *The line that it asks to have attacked:* that the bending of the room turns own spin and direction only together. *By hand, main finds the same:* all that comes of the room's own carrying acts on the two by one and the same turning, so that the parts a half and three halves go through every term built of it, at rest or bent, to every order. *A force of the label's own would not be such a term* (B2118, section 7).
 
-**sm2 has attacked it (M111, row 2767): for the plain law it stands, to every order and at the special points too; and it hangs on a choice that nobody had seen.** Two terms with just as many steps as the law itself mix the parts a half and three halves: *true spin with direction,* and *true spin with own spin.* The common turning allows both (sm2; made again by main, `verification/the_neutral_ones.py`). **The second does not touch the label at all:** it says that forms of unlike degree are weighed unlike. *Against it stands only that the law is written with one measure for all degrees, and no line of the argument says so.* With such a term the law keeps one number and not two, and the last thing gets a weight, by a loop, that nobody can reckon.
+**sm2 has attacked it (M111, row 2767): for the plain law it stands, to every order and at the special points too; and it hangs on a choice.** Two terms with just as many steps as the law itself mix the parts a half and three halves: *true spin with direction,* and *true spin with own spin.* The common turning allows both (sm2; made again by main, `verification/the_neutral_ones.py`). **The second does not touch the label at all:** it says that forms of unlike degree are weighed unlike. *Against it stands only that the law is written with one measure for all degrees, and no line of the argument says so.* With such a term the law keeps one number and not two, and the last thing gets a weight, by a loop, that nobody can reckon.
 
-> **So with a direction the thing without weight is no wall. It is there if the law weighs all degrees alike, and is not if it does not; and our list does not say which.** *With three signs the price stands as before.*
+**The choice is an old one of ours.** *[For an hour this page said that nobody had seen it. That was wrong, and main had not looked.]* It is on the record since 2026-12-28 as **the law is alike in all seven directions** (sm3 and the SM seat, each alone, rows 2547 and 2548; its price in B2126, section 5; `docs/WHO_SAID_IT.md`, row d; agy-002 asks for it by name, row 2624). It is not among the argument's fourteen lines. *By hand, main; read by nobody:*
+
+| the law | the two terms | the last thing without weight |
+|---|---|---|
+| alike in all seven directions | space turns by itself and the label by itself, so neither may stand beside the law. *The curving joins them all the same, two differences further on* (B2126), and nothing ties how it takes hold of own spin to how it takes hold of direction | has a weight, by as much less as the shortest length is less than the size, squared |
+| not so | as large as the law itself (sm2) | has a weight, by a loop |
+
+> **So with a direction the last thing without weight is no wall on either reading; what differs is how light it is, and nobody has reckoned that.** *With three signs the price stands as before.*
+
+**And nothing that this argument counts leans on one measure for all degrees.** *By hand:* the law takes a form f of the lowest degree and one w of the next even one to a d f + b d\* w and c d w. What it takes to nought it takes to nought for any a, b and c that are not nought, if only a f and b w are written for f and w; for the other hand the same. So the light things, their hands, and *clean* do not change, and the heavy steps do (`verification/unlike_degrees.py`, with a plant).
 
 ## 5. If d and e get their weight in the same way, the price goes up *(main, 2026-12-31)*
 
@@ -89,6 +98,20 @@ That the pair is light against the room asks for a strength that lies just at a 
 | the families of the other kind | | no weight, to every order of the plain law |
 
 *Which kind it is hangs on the rule for what binds;* by the plainest one it is the two, by five parts in the fourth power of the length at which the law is stopped. **It does not take the fitted number away, it draws from it.** Section 5 asks that every family have a weight, and so does not speak of this case.
+
+## 7. The word under which the three are one kind *(the SM seat, M201, row 2770)*
+
+Main had asked for an own spin of five halves with nothing beside. *Who leads there, and is it clean?*
+
+| the word | numbers kept | near the border | left over, by tens alone | light doublets | the coloured partner costs, on the ring run |
+|---|---|---|---|---|---|
+| three signs | 3 | all three, alike | 2 | 3 | 2 |
+| a direction | 2 | the two, or the one (section 6) | 0 | 1 | 2 |
+| **five halves** | **1** | **all three, alike** | **0** | **1** | **3** |
+
+**But it is not clean everywhere.** On 87 of 88 rooms it gives three and none for each phase that the run keeps; **on rows 2, 2, 2 with no phase four and one,** where a direction gives three and none. *Main has counted four rooms by its own way, which shares no step with the seat's* (`verification/five_halves_again.py`): five light things there, and three at every other phase that is kept or turned over. The seat has a reason: a flat sheet in the room gives a light thing of this sort, and the thirteen sheets of 2, 2, 2 give four.
+
+*It has no reason of its own, no more than a direction has.* What we have of the weights was made with a direction and would have to be made anew. **And d and e have nothing from this thought under any word:** near the border only what is pulled most pairs, and they are pulled less.
 
 ## What speaks against it
 

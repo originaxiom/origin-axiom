@@ -20,7 +20,7 @@ def test_the_tie_by_hand():
 
 
 def test_the_page():
-    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "the price is halved there and not paid", "cannot be finished by more of itself", "that only if the neutral ones are in no pair", "is no wall", "0 of 19"): assert s in PAGE, s
+    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "the price is halved there and not paid", "cannot be finished by more of itself", "that only if the neutral ones are in no pair", "is no wall", "an old one of ours", "four and one", "0 of 19"): assert s in PAGE, s
 
 
 def test_what_is_left_if_all_weights_come_of_pairs():
@@ -37,3 +37,18 @@ def test_the_neutral_ones_and_the_terms():
     assert subprocess.run([sys.executable, "-B", "the_neutral_ones.py", "plant"], cwd=HERE, capture_output=True, text=True, timeout=300).returncode == 1
     import the_neutral_ones as N
     assert N.left((1,), True) == 3 - 1 - 1 and N.left((1,), False) == 2 - 1 - 1 and N.left((1, 2), True, True) == 5 - 1 - 1 and N.terms()["true spin with own spin"] == (True, False)
+
+
+def test_unlike_degrees_change_no_count():
+    o = subprocess.run([sys.executable, "-B", "unlike_degrees.py"], cwd=HERE, capture_output=True, text=True, timeout=120); assert o.returncode == 0
+    import unlike_degrees as U
+    x, y, p = U.ask((1, 1, 1)), U.ask((.2, 5, 1)), U.ask((1, 1, 1), True); assert x[:2] == y[:2] == (2, 1) and x[2] != y[2] and p[:2] == (1, 0)
+
+
+def test_five_halves_on_two_rooms():
+    """the exception and one that is clean; the counts only, since the shape is drawn anew each time"""
+    kept = {l.split(" ")[0]: l.split(" | ")[0] for l in (HERE / "five_halves_again_out.txt").read_text(encoding="utf-8").strip().split("\n")}; assert len(kept) == 4
+    for run in ("2.2.2", "1.1.1.1.1"):
+        o = subprocess.run([sys.executable, "-B", "five_halves_again.py", run], cwd=HERE, capture_output=True, text=True, timeout=300); assert o.returncode == 0, o.stderr[-300:]
+        head = lambda s: s.split("; more than three")[0]; assert head(o.stdout) == head(kept[run.replace(".", ",")])
+    assert "5: 1}" in kept["2,2,2"] and not any("5:" in v for k, v in kept.items() if k != "2,2,2")

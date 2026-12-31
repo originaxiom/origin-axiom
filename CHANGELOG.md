@@ -1,5 +1,12 @@
 # Changelog
 
+## S314w IT WAS IN OUR OWN BOOK (B2150, P-1005) (2026-12-31)
+
+- **Correction:** S314v said that the choice on which the last thing without weight hangs had been seen by nobody. It is *the law is alike in all seven directions*, on the record since 2026-12-28 (rows 2547, 2548, 2624; B2126, section 5). In ERROR_LEDGER.
+- **B2150, section 4:** on either reading that thing gets a weight; how small is not reckoned. *And nothing that is counted leans on one measure for all degrees,* by hand and with a program and a plant.
+- **B2150, section 7, new (the SM seat, M201, row 2770):** an own spin of five halves. One pair serves all three families, nothing is left over if the neutral ones stay out; rows 2, 2, 2 with no phase is not clean, four and one. The exception counted again by main by its own way.
+- Row 2770. Notes M113, M203.
+
 ## S314v TWO SENTENCES THAT WERE TOO WIDE (B2150, P-1005) (2026-12-31)
 
 - **B2150, sections 4 and 5, read hostilely by sm2 (M111, row 2767):** the numbers stand. *Too wide:* that with a direction one thing without weight is always left (it asks that the law weigh forms of all degrees alike, which no line says), and that one kind of families leaves nothing (it asks that the neutral ones be in no pair). Mended; both made again by main, with a plant and a test.

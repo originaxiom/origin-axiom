@@ -1,0 +1,4 @@
+1,1,1,1,1 t=11 all 121 phases of the room, by the number of light things: {0: 100, 3: 21}; more than three at [] | greatest nought 5e-14, least other 2e-06
+2,2,2 t=14 all 196 phases of the room, by the number of light things: {0: 170, 3: 25, 5: 1}; more than three at [(0, 0, 0, 0, 0, 0, 0, 0)] | greatest nought 2e-13, least other 4e-07
+1,1,1,1,2 t=16 all 256 phases of the room, by the number of light things: {0: 216, 1: 2, 2: 8, 3: 30}; more than three at [] | greatest nought 2e-12, least other 1e-07
+2,2,3 t=19 all 361 phases of the room, by the number of light things: {0: 324, 3: 37}; more than three at [] | greatest nought 2e-13, least other 5e-08
