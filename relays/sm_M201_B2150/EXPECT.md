@@ -11,3 +11,9 @@
 **What nobody has counted, as far as I see: is that word clean?** The three light things are tensors of three places, and what is wanted is three of the one hand and none of the other, for every phase that the run keeps. For a direction it is so on all 88 rooms (B2149). *I count it for five halves.* The net is three by B2076. **I lay two to one that all 88 rooms are clean.** If some are not, then I expect it on rows 1, 1, 1, 2, k and 1, 1, 2, 2, k, for a flat sheet gives light things of this sort as well.
 
 **Control:** the same program must give two and none for the bendings (B2149), and at phases that the run does not keep it need not give three.
+
+## Added at 11:51 UTC, after the count and before the next program
+
+*The count says: 87 rooms clean, and one not. On rows 2, 2, 2 with no phase there are five light things of this sort, four and one (two ways of reckoning).* I had laid two to one against that, and had looked for it on other runs.
+
+**A guess at the reason, by hand.** A closed flat sheet with two sides gives a light thing of this sort: at each crossing of a copy of the sheet the square of its direction, with the sign of the side. The turn takes the direction to its opposite, so on a sheet that it leaves where it is this belongs to the light hand. *But if the turn takes the sheet to another one, the two together give one thing of each hand,* unless both say the same. (For the four directions both do say the same; that is B2149.) **So I expect on 2, 2, 2 a closed flat sheet that does not go through the special points and that the turn takes to another, and on the clean rooms none, or none that tells.** *Two to one.*
