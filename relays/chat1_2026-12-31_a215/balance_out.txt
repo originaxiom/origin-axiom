@@ -1,0 +1,17 @@
+E1 constant -f/7 + 30*x/7 - 15/7 ; goes round -6*f/7 - 9*x/7 - 6/7 ; bend -6*(f + 15*x + 5) ; valley for x < [-f/15 - 1/3]
+   by Einstein in seven: constant -f/7 + 30*x/7 - 15/7 ; goes round -6*f/7 - 9*x/7 - 6/7
+E2 what goes round not below nothing: x <= -2/3
+E3 constant nothing, no flux: x = [1/2] , bend there -75
+E5 points 9*x - 4 ; flux 1 - 6*x ; bend 12 - 162*x ; valley for x < [2/27]
+E6 rests at u = [(2*q - sqrt(-15*A*B + 4*q**2))/(5*B), (2*q + sqrt(-15*A*B + 4*q**2))/(5*B)]
+    2*sqrt(w)*sqrt(16*w - 15)/25 - 8*w/25 + 2/5
+    -2*sqrt(w)*sqrt(16*w - 15)/25 - 8*w/25 + 2/5
+   b b over 4 A B = 0.93 : no rest
+   b b over 4 A B = 0.9375 [('valley', 'left over / curving 0.1000'), ('valley', 'left over / curving 0.1000')]
+   b b over 4 A B = 0.94 [('valley', 'left over / curving 0.0837'), ('top', 'left over / curving 0.1147')]
+   b b over 4 A B = 0.97 [('valley', 'left over / curving 0.0328'), ('top', 'left over / curving 0.1464')]
+   b b over 4 A B = 1.0 [('valley', 'left over / curving 0.0000'), ('top', 'left over / curving 0.1600')]
+   b b over 4 A B = 1.03 [('valley', 'left over / curving -0.0284'), ('top', 'left over / curving 0.1692')]
+E7 left over over curving near w = 1: 1 - w + O((w - 1)**2, (w, 1))
+E4 n = 3: ours speed up for a growth of 2.25 times; the further size grows meanwhile 1.22 times after the turn; least H over the curving's own: 1.0 ; H L at the turn 1.0
+E4 n = 7: ours speed up for a growth of 3.04 times; the further size grows meanwhile 1.17 times after the turn; least H over the curving's own: 1.0 ; H L at the turn 2.6458
