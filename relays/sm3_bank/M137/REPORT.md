@@ -71,3 +71,8 @@ The open door is then not an order that three divides on the tick, but three tim
 
 I had written that the state closes with odd multiples of the least axis only. It closes with even ones too, at other phases; it is *the quarter* that asks for odd ones. The program found it.
 Nothing hangs on it. My example by hand was (1/6, 1/6, 1/6, 0, 1/2); it stands too, and the one with thirds is simpler.
+
+## Added the same day, after M138
+
+*A limit of my own count.* "Along the whole torus" is right where the two points are alike, and there main has it by hand for every angle of the state. Where they are not, a and b do not commute in the force, and the
+whole torus is not left; so for such points the count shows nothing about a real history. What I found there instead: `relays/sm3_bank/thoughts/NO_CIRCLE_LEFT.md`.

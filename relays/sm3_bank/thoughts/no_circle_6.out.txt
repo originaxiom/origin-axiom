@@ -1,0 +1,12 @@
+check, two dimensions, T = +-1/8: the common point (l = -1) found 23 times of 38
+axis 6: 195 spectra of T up to the mirror, 1000 starts each
+solutions met 79393 | irreducible 303 | pairs of spectra 5
+  T (1, 2, 4, 7, 10) Tl (1, 2, 4, 7, 10) in 1/12 tens 1.0 fivebars 0.0 | found 106 times, 2 shapes
+  T (1, 3, 4, 5, 11) Tl (4, 5, 7, 9, 11) in 1/12 tens 1.0 fivebars 2.0 | found 1 times, 1 shapes
+  T (1, 3, 4, 7, 9) Tl (1, 3, 4, 7, 9) in 1/12 tens 1.0 fivebars -1.0 | found 164 times, 2 shapes
+  T (1, 3, 5, 7, 8) Tl (1, 7, 8, 9, 11) in 1/12 tens -1.0 fivebars -2.0 | found 6 times, 1 shapes
+  T (0, 1, 5, 7, 11) Tl (0, 1, 5, 7, 11) in 1/12 tens 0.0 fivebars 0.0 | found 26 times, 1 shapes
+
+real	3m49.271s
+user	13m21.891s
+sys	1m39.749s

@@ -1,0 +1,4 @@
+check, two dimensions, T = +-1/8: the common point (l = -1) found 23 times of 38
+k = 3, axis 6: 17 spectra of T up to the mirror, 1500 starts each
+solutions met 15194 | irreducible 1146 | pairs of spectra 1
+  T (0, 4, 8) Tl (0, 4, 8) in 1/12 27s 0.0 | found 1146 times, 1 shapes
