@@ -1,0 +1,8 @@
+1. rule against the first-order span: 40000 draws, differing: 8535
+   share that tells when two are least and equal, by c: {1: 1.0, 2: 0.747, 3: 0.434, 4: 0.226, 5: 0.127, 6: 0.062}
+   share of all near pairs (x, y, z drawn evenly): 0.3274
+2. rule read off the three traces, against the full reckoning, modulo 2^24
+   (reckoned, rule): {"('TELLS', True)": 94, "('inside', False)": 48, "('inside', True)": 10, "('nothing', False)": 1, "('TELLS', False)": 4} ; differing: [([3, 3, 7], [3, 7, 3], 'inside', True), ([3, 3, 6], [3, 6, 3], 'inside', True), ([3, 3, 8], [3, 3, 8], 'inside', True), ([3, 3, 6], [6, 3, 3], 'inside', True), ([4, 4, 7], [4, 4, 7], 'TELLS', False), ([4, 4, 7], [7, 4, 4], 'TELLS', False)] 330 s
+3. elsewhere, general pairs
+   near a pair that commutes, not both near one {'inside': 234, 'nothing': 19}
+   both near one {'inside': 26}
