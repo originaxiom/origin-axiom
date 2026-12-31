@@ -1,0 +1,17 @@
+ok   A1 the count: 31 kinds up to 6 adds: symmetric, linear in going round again, between 2K - mm and 2K; single digits 2 min(a,b) - [a=b] up to 20
+ok   A2 the mirror: a run and the same run read backwards are counted alike by all (up to 7 adds)
+ok   B1 section 3: 144 kinds up to 9 adds, 15 hidden, k = 0.7: hidden activities changed at will, the visible move by up to 0.228 in the logarithm, and the first differences give S_i + S_(i+1), worst 2.0e-15
+ok   B2 not held: hidden totals changed by factors [1.51, 1.22, 1.81, 0.63, 1.28], no visible size moved at all, both at steady rest (least stiffness 0.88 and 0.87); needed: activities of the visible moved by factors 1.48 to 4.97
+ok   B3 held and unseen: (1) once more by 0.0097, (1) gone round twice less by 0.0048: visible sizes and visible activities all the same
+ok   B4 the mirror unseen: if (1,2,3) and (1,3,2) are both hidden, a change of one against the other is seen by nobody
+ok   C1 three readers: a odd up to 25 against every odd digit up to 41: the combination is 2 for d = a and 0 for every other. []
+ok   C2 read at rest: in the crowd at rest X_1 and X_3 read by two and by three visible kinds: [0.391658161, 0.049410701], counted [0.391658161, 0.049410701]
+ok   C3 the mean of two neighbours: on odd single digits a-1 and a+1 together count as a twice
+ok   D1 near-copies: 936 triples: I(c^n w, d) - n I(c, d) stays put from n = 4 on (n and n+2 compared), never more than 15
+ok   D2 what the hidden feels: cost of (1), 1.2441; a n-th of the cost of (1^n, 2), n = 1..7: [3.1783, 2.3622, 1.8953, 1.8016, 1.6351, 1.6156, 1.5234]
+ok   D3 nothing else passes: 70 runs up to 8 adds that go round once, 61 up to the mirror: rank 61
+ok   E1 the common factor: (1) is met just twice by every even digit; counted for each digit of the visible run: {(2,): '2', (2, 3): '2', (1, 2): '1', (1, 3): '1', (1, 1, 2): '4/3', (1, 2, 2): '4/3'}
+ok   F1 tables by lot: 50 of 50 tables of 8 by 8 drawn by lot have an inverse too
+ok   F2 the blind example: readers 3, 6, 9, ... are blind to it, as the note says; the run (1, 3) sees it: -1.0005
+ok   G1 one copy: the mark of one copy more of (1), squared, against the crowd's own trembling: ['4.95e-02', '4.95e-03', '4.95e-04', '4.95e-05'] for V = 10, 100, 1000, 10000
+DECISIVE: all as said
