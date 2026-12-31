@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M239
-state: M239's three sittings out (relays/advisor_2026-12-30_three_sittings/); FOUR PATCHES waiting: tool 3, then M237's two on it, and X-C3 with M238 (docs/handoffs/BUILDER_TO_MAIN_2026-12-30_X_C3_WITH_M238, on 9ac0e2105; its reds were a stale pin of sm3's, green after a fetch)
-on: nothing; M239 is answered
-needs: nothing
+read: M240
+state: TWO PATCHES waiting: tool 3 with sm2's fourteen ways shut, in one patch in place of three (docs/handoffs/BUILDER_TO_MAIN_2026-12-31_M240_TOOL3_WITH_SM2S_FOURTEEN_WAYS_SHUT, on e63487e84; 67 gates, 482 files, 0 red); and X-C3 with M238 (on 9ac0e2105)
+on: nothing; M240 is answered
+needs: nothing; sm2's way 8 as sm2 built it (a false rate broken only between two steps) still passes, and is said so
 next push: what main asks next
 
 # cld-advisor — status
