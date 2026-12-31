@@ -1,0 +1,7 @@
+# Before the controls · an assembly test for P-963 and P-1012
+
+Physical, M70 read. An exploration for independent attack. No measured input. No selection of a history, size, vacuum or strength. Question on THE_PATH rows 3, 7, 10 and B2087, B2093, B2111, B2142. Main bc2f25f18. Full topic sweep for crossing or crowd near congruence, modulus six, frequencies and bounded prefix terminology returned B1082, B1634, B1657, B2061 and P-227. I found no direct answer in those matches. No novelty claim.
+
+Expect to reach every determinant +1 residue modulo six in four positive digits, and miss at least one with three, even after correcting for parity. Odd products should have 144 attainable matrices in six classes of sizes 12,12,36,36,24,24 by action on the three signs and presence of a fixed nonzero order-three character. Every class should persist under the weighted crossing law at fixed sufficiently large odd run count. This is not uniform counting over phases.
+
+Before running check.py expect exact agreement by direct finite word enumeration and shifts, including positivity and both contact bounds, the cyclic lift normalization, the seam bound with factor 2, and the cost and contact inequalities for changes of up to four digits by at most five. Negative controls --short, --drop-twist and --zero-seam must reject respectively a shorter block, incorrectly granting every word a fixed cube character, and zero join error. Preserve any first failures. A failure reopens the relevant step. These cases do not certify a limit, geometry, stationarity, or the rest law.
