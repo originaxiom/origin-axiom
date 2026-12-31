@@ -22,7 +22,7 @@ The shapes come from letting the closing angle grow (shapes65.py). On the way th
 
 ## 3. With no phase: clean, always
 
-**Theorem.** *Every evenly curved closed run has with no phase just two bendings, and so three light things of the one hand and none of the other.* *Proof.* N = - 2 + a sum of t - 1 numbers above 2, so it is above 2 t - 4, and that is not nought. QED *(Known by number on fourteen runs, B2080.)*
+**Theorem.** *Every closed run that is evenly curved **like a saddle** has with no phase just two bendings, and so three light things of the one hand and none of the other.* **[The three words are sm3's, M133: as it stood here it took in the run of one tick, which closes to the round room, and there it is wrong: four and one. The proof was never about that room. sm3 has gone through every step and it holds.]** *Proof.* N = - 2 + a sum of t - 1 numbers above 2, so it is above 2 t - 4, and that is not nought. QED *(Known by number on fourteen runs, B2080.)*
 
 ## 4. At a sign: N alone decides, and it takes both signs
 
@@ -40,7 +40,7 @@ The shapes come from letting the closing angle grow (shapes65.py). On the way th
 
 ## 5. At the other phases N = 0 is not enough
 
-On 12 of the 88 rooms N is just nought at phases of order four and eight, to fifty digits (for one, 1, 1, 1, 2, 2 at a: 1, b: i), and there is no pair there either. The displacement across the rim's line stands in the way: two numbers more, and there the half-turn says nothing about them, for it takes such a phase to another. *Why N is nought there I do not know. It is so for the whole round only and for no smaller closing angle.*
+On 12 of the 88 rooms N is just nought at phases of order four and eight, to fifty digits (for one, 1, 1, 1, 2, 2 at a: 1, b: i), and there is no pair there either. The displacement across the rim's line stands in the way: two numbers more, and there the half-turn says nothing about them, for it takes such a phase to another. *Why N is nought there I do not know. It is so for the whole round only and for no smaller closing angle.* **[Known since: a fold along a closed flat sheet that the rim does not feel, relays/sm_M198_P1011/REPORT.md. sm3 has said what stands in the way more clearly than I: a pair asks for N = 0 and for a second thing, the hook across the rim's line, to be nought.]**
 
 ## 6. What main asked: is there a reason, or have small rooms no surface in them?
 
@@ -54,6 +54,6 @@ With no phase there is a reason. With a phase there is none that I can see: *a n
 
 ## What stands against this
 
-- The theorem of section 3 rests on Theorem 3 of B2080 and on this page, and nobody else has read it. *It is short, and I should like it attacked.*
+- ~~The theorem of section 3 rests on Theorem 3 of B2080 and on this page, and nobody else has read it. It is short, and I should like it attacked.~~ *[10:54 UTC: attacked by sm3, M133 (sm3/banking, 2378cc152f). It stands, for rooms curved like a saddle.]*
 - Which runs are evenly curved is by B2080's rule; the shapes are by number. Beyond a trace of 60 it is sixteen digits and one program.
 - *Known mathematics may have this:* two or four, and N, are what books call a twisted polynomial of the run; I have not looked.

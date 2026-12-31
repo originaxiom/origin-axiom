@@ -55,3 +55,20 @@ On rows 1, 1, 1, 2, k there is a closed sheet of size 2 (in parts of 2 pi) **wit
 - **Why have these runs a flat sheet?** On 1, 1, 1, 2, k one way is straight for every k: a b b on the third page has a trace that is i times a real number. I have no reason for it.
 - Whether both bendings are folds at every kept phase too. On 1, 1, 2, 2, k each kept phase is deaf on two sheets, so it looks so; not reckoned.
 - All of it is by number but section 2, by one program, and read by nobody.
+
+## 7. Tried where it was not made (10:54 UTC)
+
+*sm3, asked to attack B2149 (M133), has found more noughts, on runs beyond our table, and looks for a likeness that the closed room has and the open one has not. A closed flat sheet along the rim is one. What I said before the programs: EXPECT_FURTHER.md, 7521363eae; sheets.py and why_nought.py are as they were (further_runs.py, further_run.txt).*
+
+| rows | t | noughts among all kept phases | the unfelt folds |
+|---|---|---|---|
+| 1, 1, 1, 2, 7, and backwards | 64 | 2, 6 | the same |
+| 1, 1, 1, 2, 8, and backwards | 72 | none, 4 | none, the same 4 |
+| 1, 1, 2, 2, 5, and backwards | 72 | 4, none | the same 4, none |
+| 1, 1, 2, 2, 6 | 84 | 2 | the same |
+
+**Seven of seven, and also where there is none.** *And the other thing that I had said beforehand: 32 and 36 single bendings for k = 7 and 8.* On all 4,096 and all 5,184 phases of the two rooms, with sixty digits, they are 32 and 36, and at just the phases of the folds along the one-sided sheet. **So on 1, 1, 1, 2, k there are 4 (k + 1) from k = 3 to 8.**
+
+*For an honest reading:* where the noughts of order four and eight lie I knew from sm3; the program did not. And on 1, 1, 2, 2, 5 the first go said *no fold*: two of its four sheets close up only a little further out, as on its smaller sisters. I looked further before I judged.
+
+**So it is no likeness of small rooms. It is two rows of runs that have a flat sheet for every k that was tried.** *Why they have one is still open.*

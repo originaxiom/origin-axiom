@@ -1,0 +1,48 @@
+# shapes: shapes_further.json. noughts: reach 6.0 on 1,1,1,2,k, 5.6 backwards, 6.5 on 1,1,2,2,k (at 5.6 two of the four sheets of 1,1,2,2,5 are not seen yet, and its noughts then seem to have no fold)
+1,1,1,2,7  t=64 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 2; 4.00 deaf for 2; 4.00 deaf for 2; 4.00 deaf for 64; 4.00 deaf for 64
+      folds that the rim does not feel at [(16, 32), (48, 32)]
+      N just nought at                    [(16, 32), (48, 32)]   THE SAME   (most felt there 1e-08, least elsewhere 0.024; the folds fit the room to 6e-06)
+GOOD
+7,2,1,1,1  t=64 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 32; 4.00 deaf for 64; 4.00 deaf for 64
+      folds that the rim does not feel at [(0, 16), (0, 48), (32, 8), (32, 24), (32, 40), (32, 56)]
+      N just nought at                    [(0, 16), (0, 48), (32, 8), (32, 24), (32, 40), (32, 56)]   THE SAME   (most felt there 2e-09, least elsewhere 0.009; the folds fit the room to 6e-06)
+GOOD
+1,1,1,2,8  t=72 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 2; 4.00 deaf for 4; 4.00 deaf for 4; 4.00 deaf for 72; 4.00 deaf for 72
+      folds that the rim does not feel at []
+      N just nought at                    []   THE SAME   (most felt there 0e+00, least elsewhere 0.017; the folds fit the room to 2e-05)
+GOOD
+8,2,1,1,1  t=72 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 36; 4.00 deaf for 72; 4.00 deaf for 72
+      folds that the rim does not feel at [(0, 18), (0, 54), (36, 18), (36, 54)]
+      N just nought at                    [(0, 18), (0, 54), (36, 18), (36, 54)]   THE SAME   (most felt there 9e-09, least elsewhere 0.003; the folds fit the room to 9e-06)
+GOOD
+1,1,2,2,5  t=72 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 4.00 deaf for 72; 4.00 deaf for 72; 4.00 deaf for 4; 4.00 deaf for 4
+      folds that the rim does not feel at [(18, 0), (18, 36), (54, 0), (54, 36)]
+      N just nought at                    [(18, 0), (18, 36), (54, 0), (54, 36)]   THE SAME   (most felt there 6e-09, least elsewhere 0.646; the folds fit the room to 5e-06)
+GOOD
+5,2,2,1,1  t=72 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 4.00 deaf for 4; 4.00 deaf for 4; 4.00 deaf for 72; 4.00 deaf for 72
+      folds that the rim does not feel at []
+      N just nought at                    []   THE SAME   (most felt there 0e+00, least elsewhere 0.108; the folds fit the room to 2e-06)
+GOOD
+1,1,2,2,6  t=84 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 4.00 deaf for 84; 4.00 deaf for 84; 4.00 deaf for 2; 4.00 deaf for 2
+      folds that the rim does not feel at [(21, 0), (63, 0)]
+      N just nought at                    [(21, 0), (63, 0)]   THE SAME   (most felt there 8e-08, least elsewhere 0.286; the folds fit the room to 4e-05)
+GOOD
+# one-sided sheets, and the count of every phase of the room, in four parts
+1,1,1,2,7 t=64 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 32 (least true part of these folds 0.018); moves 25875, by the size of the room 25867
+1,1,1,2,7 t=64 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 32 (least true part of these folds 0.018); moves 25875, by the size of the room 25867
+1,1,1,2,7 part 0 of 4: 497 phases that are neither kept nor turned over, single bendings at 10 of the room's phases, not as the folds say: 0
+1,1,1,2,7 t=64 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 32 (least true part of these folds 0.018); moves 25875, by the size of the room 25867
+1,1,1,2,7 part 1 of 4: 497 phases that are neither kept nor turned over, single bendings at 0 of the room's phases, not as the folds say: 0
+1,1,1,2,7 t=64 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 32 (least true part of these folds 0.018); moves 25875, by the size of the room 25867
+1,1,1,2,7 part 2 of 4: 496 phases that are neither kept nor turned over, single bendings at 10 of the room's phases, not as the folds say: 0
+1,1,1,2,7 t=64 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 32 (least true part of these folds 0.018); moves 25875, by the size of the room 25867
+1,1,1,2,7 part 3 of 4: 496 phases that are neither kept nor turned over, single bendings at 12 of the room's phases, not as the folds say: 0
+1,1,1,2,8 t=72 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 36 (least true part of these folds 0.012); moves 25702, by the size of the room 25720
+1,1,1,2,8 t=72 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 36 (least true part of these folds 0.012); moves 25702, by the size of the room 25720
+1,1,1,2,8 part 0 of 4: 631 phases that are neither kept nor turned over, single bendings at 0 of the room's phases, not as the folds say: 0
+1,1,1,2,8 t=72 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 36 (least true part of these folds 0.012); moves 25702, by the size of the room 25720
+1,1,1,2,8 part 1 of 4: 631 phases that are neither kept nor turned over, single bendings at 0 of the room's phases, not as the folds say: 0
+1,1,1,2,8 t=72 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 36 (least true part of these folds 0.012); moves 25702, by the size of the room 25720
+1,1,1,2,8 part 2 of 4: 630 phases that are neither kept nor turned over, single bendings at 0 of the room's phases, not as the folds say: 0
+1,1,1,2,8 t=72 closed sheets 2.00 4.00 4.00 4.00 4.00; with one side only 1, of size 2.00; deaf there and neither kept nor turned over: 36 (least true part of these folds 0.012); moves 25702, by the size of the room 25720
+1,1,1,2,8 part 3 of 4: 630 phases that are neither kept nor turned over, single bendings at 36 of the room's phases, not as the folds say: 0
