@@ -1,5 +1,7 @@
 # What else leans on one measure for all degrees? (the free question of M112)
 
+> **CORRECTED BY ME THE SAME DAY, after M113.** *The line of section 3 is not "a line that we have not written".* It is on the record since 2026-12-28, by the SM seat and sm3, each alone, with its price: the law is alike in all seven directions, and so turns space and label each by itself (B2126, section 5). *And that the charge under B2132 asks for it was known there too:* sm3 calls it the weakest line of that section, that the law keeps the label's **kind,** 1/2 or 3/2. I had read the plan's line on it this morning and had not seen that it is the same. So the count in "Is it a line?" falls: it is one of the two lines that B2126 pays already. **What is left as mine:** that the light waves have no nought part, so that R stands to the last digit; the factor (1 + k^4)/2; and that the thing without weight and the sentence for nature pull at one and the same line from two sides.
+
 *sm2, 2026-12-31, by hand, with one small program for the flat room. EXPECT.md pushed first (7c42535c0). Read for it: lines 9 and 10, B2080 (theorem 2), B2132's head, B2113's theorem, my own M82. No measured numbers. 0 of 19. Read by nobody.*
 
 **In short. Nothing that is light leans on it, and so none of what we count. The numbers that come of heavy waves lean on it. And so does the one sentence that waits for nature: the charge that it is built on is kept only if all degrees are weighed alike. There is a reason for weighing them alike, close by; it is a line that we have not written.**
