@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1847** |
-| words of findings prose | **1,859,514** |
+| words of findings prose | **1,860,224** |
 | test lock files referenced | **957** |
 | arcs carrying an authored verdict | **1847** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
@@ -64,7 +64,7 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2150`** (1259 words, 0 locks)  
+**PROVED — `B2150`** (1468 words, 0 locks)  
 “IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM seat's, the sentence and the price sm2's, hostile): whatever binds two tens into a five, if it is alike for all five letters close by, the part with colour hears the cube root and lies above the doublet, which hears nothing; that two tens pair is not shown; three pairs, each of a family with itself, break three numbers that the force keeps, the weak force takes up one, and two neutral things stay without weight at every order of the force; the d- and e-kinds get nothing at first go, the three u-kinds weigh alike, and how large it is would be a fitted number; the three points made again by main by other ways; read by no seat of another kind yet; 0 of 19.”  
 `B2150_if_what_gives_weight_is_two_halves_that_pair_the_cube_root_makes_it_the_doublet_without_its_partner_by_no_first_go_and_it_brings_two_things_without_weight_that_nobody_ordered/FINDINGS.md`
 

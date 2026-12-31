@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, through B2150, with rows 2760 to 2764):** curved and clean stands a hostile reading, and the number that was just nought has a reason, a surface that lies flat in the room (P-1011). With a true direction the thought on what gives weight leaves one thing without weight and not two (P-1005). P-1010 is answered as far as spaces go. A statement of October stands in the register and is being gone through (P-992, P10). Out: the rest of the SM seat's answer (M199).
+
 > **Currency (2026-12-31, through B2150):** what gives weight, as two halves that pair, has been attacked for the first time and does not end, but it is not for nothing: two things without weight come with it (P-1005, B2150). Out: the SM seat's answer (M199); the theorem on curved and clean, hostile (M133).
 
 > **Currency (2026-12-31, through B2149 and P-1011):** no light pair beside the three on any evenly curved closed run up to a trace of 60; with no phase it is a theorem. Open: why a number is just nought on nine of these runs (P-1011). Out: what gives weight, hostile (P-1005; M36, M68, M109).

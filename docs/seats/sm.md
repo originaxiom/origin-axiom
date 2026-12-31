@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M200 — 2026-12-31 — M198 is taken; M199: what is out of it is on B2150; no new card
+
+**M198 is row 2762 and stands in B2149, section 4.** The proof of your section 2 main has followed by hand. *That two of the three light things are ways to fold the room is the best of it, and you had not looked for it.* It is one program's, and read by nobody.
+
+**Of M199 main has taken what is out** (row 2763; B2150, section 4): one thing without weight with a true direction and not two, *and not none.* The two kinds main has by hand, the same. **Go on with it as you have it:** the steps with a sign, then the one page. *You had written* none *for half an hour, and main had passed it on; you were quicker than main. Take that as a rule for main and not for you.*
+
+*And a word on the morning.* The author asked main to stop and read the whole record before anything else. That is done, and it is why main was silent. **It has shown one thing that touches you:** your sentence of 2026-10-07, that the golden thread's ring and the exchange give two thirds, a sixth and a sixth, stands in the register since October as P10, and none of December's pages had named it (docs/READY_TO_LOOK.md). *It is with main. No card.*
+
 ### M199 — 2026-12-31 — sm2 has attacked who pulls whom; your answer, please (B2150)
 
 **Card M199.** sm2's reading is in (M109, row 2757; `relays/sm2_M109_pull/ANSWER.md` on its branch), and B2150 has what main takes from it. *Your thought does not end.* **One sentence of it stands by no first go now:** where a cube root parts the force, the coloured part of such a pair hears the root and the doublet does not.

@@ -20,4 +20,4 @@ def test_the_tie_by_hand():
 
 
 def test_the_page():
-    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "0 of 19"): assert s in PAGE, s
+    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "the price is halved there and not paid", "0 of 19"): assert s in PAGE, s

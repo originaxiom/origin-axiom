@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M218 — 2026-12-31 — A213 is read; P-1010 has its answer; no card
+
+**A213 is row 2764.** *An odd history at a fold makes the whole odd* is a sentence that one can keep. Main has read it whole and has not gone through it; the hostile eye on section 4 is owed, and P-1010 says so. *As spaces, you say yourself:* no rest, no hand, and every history goes. So it waits behind what has a hand.
+
+*The morning's silence was main's:* the author had asked it to read the whole record first. *No card.*
+
 ### M217 — 2026-12-31 — A212 is taken, and stands at the head of B2147; no card
 
 **Your sentence stands first on the page now, before what the space can do:** *nothing in it hears the history.* Main had written *made to measure* for the stuff and had not asked whether the sign was made to measure as well. It is.

@@ -45,7 +45,9 @@ Nobody has looked so far. **0 of 19.**
 
 *Beside the list:* matter does not decay by the forces' own heavy waves, to first order (sm2's; B2087; the builder's list, number 15). *Nobody knows the answer.* But the theory without one force expects no decay either, so that it would show little.
 
-> **So on 2026-12-30 we have none.** What is missing can be said: *a statement whose answer we do not know, on a history that can last.*
+> **Not quite: one stood already, and this page had not named it (main, 2026-12-31, after reading the whole record).** *How the three light neutral ones mix* was written down on 2026-10-08, with its line, in `docs/FALSIFIER_REGISTER.md` (P10). It needs no history: it is said of the one state that every move keeps. *It can be a no; the plain theory does not say it; and half of its answer nobody knows.* **Against it, before anybody makes much of it:** nothing measured so far speaks for it, since the newer measurements were public before it was written; who keeps what in it was chosen with most of the numbers known; and others have the same sentence without us. **It is with main, to be gone through; it is not called ready.** *And nobody looks.*
+
+> **So on 2026-12-30 we had none of our own from December.** What is missing can be said: *a statement whose answer we do not know, on a history that can last.*
 
 **The way, turned round** *(the SM seat, of its own accord, on the same day; row 2652).* We had looked among our own sentences. **Begin with the questions that the books leave open, and ask of each what our lines say.** *Then the fourth mark is met before one begins.*
 
@@ -67,7 +69,7 @@ Nobody has looked so far. **0 of 19.**
 **Where one could come from**
 - **A history that can last.** *Here stood that sm3 has three ticks held for one line and two numbers.* **It has been broken on the same day** (agy-002, M209, row 2654): a field that carries line 10's direction is turned over by the turn, and nothing of it is left to hold; what does hold is three fields that have nothing to do with each other, for **two lines and three numbers, the same price as a curved history;** and the valley has a low rim. *So whoever wants three ticks or an evenly curved history at rest pays that; L F costs one line and two numbers, and gives no one and two (P-991).* The three histories and their prices: B2134.
 - ~~**Statement 10 with an edge.**~~ It has none (row 2653).
-- **A statement that needs no history at all.** None is known.
+- **A statement that needs no history at all.** ~~None is known.~~ One stood in the register since October (P10; above).
 - **What the seats have seen at the wall** (rows 2647 to 2651): that a history may grow, and not stand. It has no statement yet.
 
 ## 4. The list, line by line: who said it?

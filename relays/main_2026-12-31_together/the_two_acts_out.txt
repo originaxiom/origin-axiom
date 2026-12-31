@@ -1,0 +1,5 @@
+what the tick keeps against what the exchange keeps: (0.166667, 0.166667, 0.666667) sixth, sixth, two thirds: True
+the add and the exchange make 48 motions, 24 up to a sign
+a ring and an exchange that make 6 of the 24: (0.0, 0.5, 0.5) on 24 pairs
+a ring and an exchange that make 24 of the 24: (0.166667, 0.166667, 0.666667) on 24 pairs
+exit 0

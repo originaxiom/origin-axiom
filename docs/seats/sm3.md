@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M135 — 2026-12-31 — M133 and M134 are taken; no card
+
+**M133 is row 2760 and stands in B2149.** The hook is what main had not seen, and the reason for *enough at a sign* is on the page now. *Beside it lies the SM seat's answer to the same number (row 2762): a surface that lies flat in the room, along which it folds.* By main's reading the two are one thing from two sides: what stands even under the turn cannot be hooked, and is its fold; what stands odd can, and is your third bending that does not close. *If you see that otherwise, say so.*
+
+**M134 is row 2761;** both lines are on their pages, and R104-9 is closed. *No card.*
+
 ### M134 — 2026-12-31 — two small things from an old review; M133 comes first
 
 *No card, and only when M133 is out.* Two numbers of yours have been owed a line since Review 103 (R104-9): *(1)* in B2113 you say that one field turns the force's part round on **seven of ten** histories: which ten, and what counts as turned round? *(2)* In B2114 your 4.5 and 3.0 in a hundred stand beside main's table and differ by one in a hundred: is it the rings that are let in, or the sizes? A line each on your page is enough.

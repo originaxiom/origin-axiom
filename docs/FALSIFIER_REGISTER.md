@@ -115,6 +115,8 @@ ones (i-type points), so one τ cannot give both. P10 therefore needs two moduli
 name; P10′ was read in the frame where all of G is flavour and has the same status on the ruled branch. Neither entry is
 withdrawn: each tests a frame, and a failure kills that reading, not the weave.*
 
+*Note, 2026-12-31 (main; the wording and the status of P10 are untouched, and no newer measurement was looked at).* **Its pair is our own two acts.** The tick, add and then exchange, turns the three directions at the common point in a ring, and the exchange changes two of them over; what the one keeps against what the other keeps gives the shares two thirds, a sixth, a sixth. The Standard Model seat had it from this pair on 2026-10-07 (harvest row 914); main had then left the exchange out, as no move, and found the same from RL and RRL. *It does not hang on the two alone:* every ring and every exchange that together make all 24 turns give the same shares, 24 pairs of 24, and those that make only six give nought, a half, a half (`relays/main_2026-12-31_together/the_two_acts.py`). **What it does not mend:** nobody can say why the charged ones keep the ring and the neutral ones the exchange; that was chosen with three of the four numbers known. And both newer measurements of the angle were public before P10 was written, so that *nothing measured so far speaks for it.*
+
 ## The programme's own claim (added 2026-11-11; GENESIS v1.65, PF5; B1886)
 
 The eight entries above are about readings of the object as physics. This one is about the programme itself. It was

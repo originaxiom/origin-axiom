@@ -1,5 +1,14 @@
 # Changelog
 
+## S314t WHAT HAD STOOD SINCE OCTOBER (P-992, P10; P-1005, P-1010, P-1011) (2026-12-31)
+
+- **`docs/READY_TO_LOOK.md` corrected:** it said that we have no statement, and that none is known which needs no history. One stands in `docs/FALSIFIER_REGISTER.md` since 2026-10-08 (P10). It is named with what speaks against it, and is not called ready. A note in the register tells its pair in our own two acts, with a small program and its test; its wording and its status are untouched.
+- **B2149 stands a hostile reading** (sm3, M133), and the number that was just nought has a reason: a closed surface that lies flat in the room, along which it folds (the SM seat, M198; one program).
+- **B2150:** with a true direction in the place of signs one thing without weight is left, and not two (the SM seat, toward M199).
+- **P-1010, second half:** answered as far as spaces go (the web seat, A213). *Main owes a hostile eye on its section 4.*
+- **R104-9 done:** two old numbers of B2113 and B2114 are explained (sm3, M134).
+- Rows 2760 to 2764. Notes M135, M200, M218.
+
 ## S314s A PAIR, AND ITS PRICE (B2150; P-1005) (2026-12-31)
 
 - **B2150, new:** what gives weight, as two halves that pair (the SM seat's thought), attacked by sm2 (M109, row 2757). *Kept, by no first go:* where a cube root parts the force, such a pair is the doublet without its coloured partner. *Its price:* two neutral things without weight, no weight for d and e, a number to be fitted. The SM seat is asked for its answer (M199).

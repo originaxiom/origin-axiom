@@ -51,7 +51,7 @@ On the page of the argument what gives weight is not on the list; it would have 
 - *"Each family has a neutral pair of its own"* does not follow: a ten of one family and a ten-bar of another pull each other as hard, and nobody has asked for the lowest wave of such a crosswise pair. If it lies lower, families do turn into one another there.
 - *The border* below which the neutral pairs do not come is a sketch, and no number should be quoted from it.
 
-The SM seat is asked for its answer (M199).
+**The SM seat's answer is on its way (M199), and three things of it are out** *(2026-12-31, row 2763).* *(1)* It strikes the lead at the shortest distance itself, and the border's number. *(2)* It has asked for the lowest crosswise neutral pair, against its own odds: on the ring run it costs a little more than the one within a family, five in a hundred, **as long as such a pair is a plain wave; it may take hold of the own spin as well, and that is not reckoned yet.** *(3)* **The two things without weight hang on what tells the families apart.** With three signs there are two. *With a true direction, as line 10 of the argument has it, there is one:* own spin and direction together part into two kinds that no turning of a curved room mixes, so that the force keeps two numbers and not three (main by hand, the same: a half and one make a half and three halves). The seat had first written *none,* and took that back within the hour. **So the price is halved there and not paid.** *And with a true direction too the doublet is pulled more than its coloured partner where the wave without weight leads* (by hand, the seat's; read by nobody).
 
 ## What speaks against it
 

@@ -2,7 +2,7 @@
 
 > **Curved like a saddle** (sm3, M133, row 2759, before any program). *Evenly curved* means on this page, everywhere, evenly curved below nothing. The word was missing, and without it the sentence is false on the plainest room: one tick closes to the round sphere, which is as even as a room can be, and there stand four of the one hand and one of the other (B2080).
 
-**Verdict: PROVED** for the count with no phase (section 1, for every such history without end) and for what a phase can do at all (section 2); **by number, by two hands and two ways that share nothing,** for the 65 with every phase that they keep (section 3). **The SM seat's** (M197, row 2756), on a question that came out of its own list (P-1008). *Main has gone through the theorem step by step and tried its bones by lot (`verification/what_the_run_does.py`), and has counted all 65 by a way of its own before it saw the seat's count (`verification/two_or_four.py`).* Main had laid two to one on it under seal (SHA-256 `00d5370c3bdce86b6c5903a5d182297730d73383e0f3d1189da01ef0f8eb964f`), the seat four to one. sm3 is on it, hostile (M133; its expectations are in, row 2759, its answer is not). Data-free. **0 of 19.**
+**Verdict: PROVED** for the count with no phase (section 1, for every such history without end) and for what a phase can do at all (section 2); **by number, by two hands and two ways that share nothing,** for the 65 with every phase that they keep (section 3). **The SM seat's** (M197, row 2756), on a question that came out of its own list (P-1008). *Main has gone through the theorem step by step and tried its bones by lot (`verification/what_the_run_does.py`), and has counted all 65 by a way of its own before it saw the seat's count (`verification/two_or_four.py`).* Main had laid two to one on it under seal (SHA-256 `00d5370c3bdce86b6c5903a5d182297730d73383e0f3d1189da01ef0f8eb964f`), the seat four to one. **Read hostilely by sm3 (M133, row 2760): right for every room that is curved like a saddle.** Two steps of section 1 have their reason now: the t places lie one in each of t classes, and both special points are in the class nought; and T and T l are turns about two points of one line, so that the loop round the opening is a bare shift. Data-free. **0 of 19.**
 
 ## The question
 
@@ -51,6 +51,16 @@ The seat has gone on alone to a trace of 150, 622 rooms and 70,274 phases more, 
 ## 4. What nobody has a reason for
 
 *By main's way* six of the 65 are odd: rows 1, 1, 1, 2, k for k = 1 to 6, with traces 16, 24, 32, 40, 48, 56. There one single bending stands at some phases that the run neither keeps nor turns over, 16 to 28 of them, all of an order that eight divides; on none of the other 59. *By the seat's way* N(c) is just nought at some phases that the run keeps, of order four and eight, to fifty digits, on twelve of the 88 rooms, and all the same there is no pair. **Those twelve are made of nine runs: the same six, and rows 1, 1, 2, 2, k for k = 2, 3, 4.** *So the two lists overlap and are not one.* A number that is just nought has a reason, and nobody has it. It is P-1011.
+
+**There is a reason now, and it is in the closed room and not in the run** *(2026-12-31; sm3, row 2760, and the SM seat, row 2762; each alone, none of it made again by main but the few lines by hand).*
+
+- **What these runs have is a closed surface that lies flat in the room,** along the line of the opening and through both special points. *Along it the room can be folded* (the SM seat). Its number N(c) is just nought if, and only if, there is a bending with that phase that the opening does not feel (by hand; followed by main), and on all twelve rooms the folds that it does not feel stand at just those phases.
+- *Main's single bendings are folds as well,* along such a sheet that has one side only. Of the 65 just these six have one, as far as the seat has looked.
+- **On 46 of the 65 both bendings with no phase are folds,** never one alone. So there two of the three light things have a picture: the size of the room, and two ways to fold it. On rows 3, 3, 3 no such sheet has been seen.
+- **A pair would ask for two things and not for one** (sm3): that N(c) is nought, and that the second bending closes across the line of the opening as well, which it does at a sign by itself and at no other phase that was tried. *So it is the signs where one would have to look.*
+- *The list does not end at nine* (sm3): rows 1, 1, 1, 2, k and 1, 1, 2, 2, k go on beyond the table, as far as anybody went.
+
+*Why these runs have a flat sheet nobody can say.*
 
 ## What speaks against it
 

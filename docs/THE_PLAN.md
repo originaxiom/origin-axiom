@@ -14,7 +14,7 @@ The full theory: what there is, how it changes, how large things are, gravity an
 | gravity and time | borrowed |
 | **who sees it** | **nothing yet** |
 
-> **The goal until 31 January 2027** *(the author, 2026-12-30)*: **one statement that is ready to be compared with nature, or we say openly that we have none.** *To be ready, and not to look:* that is asked of the author each time. What it takes, what we have, and what is missing stand on one page, `docs/READY_TO_LOOK.md`. *On 2026-12-30 we have none.*
+> **The goal until 31 January 2027** *(the author, 2026-12-30)*: **one statement that is ready to be compared with nature, or we say openly that we have none.** *To be ready, and not to look:* that is asked of the author each time. What it takes, what we have, and what is missing stand on one page, `docs/READY_TO_LOOK.md`. *On 2026-12-30 we said that we have none; one stood in the register since October and is being gone through (2026-12-31).*
 
 ## 2. What stepping back has taught
 

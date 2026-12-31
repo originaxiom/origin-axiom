@@ -24229,3 +24229,9 @@ And then the one who had proved half of it said that the other half is luck.
 Two halves that find each other could do what we had thought must be put in. The one who read it against itself found a better reason for it than it had, and then the bill: three pairs, and two of them leave something behind that weighs nothing and cannot be sent away.
 
 0 of 19.
+
+## 2026-12-31 — Reading it all (S314t)
+
+One day was given to reading, from the first page to the last. What came of it first was no new thing. It was a sentence that we had written down in October and forgotten by December, while we wrote that we had none.
+
+0 of 19.
