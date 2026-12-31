@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M241
-state: M240 landed (row 2737); ONE PATCH waiting: X-C3 with M238 (docs/handoffs/BUILDER_TO_MAIN_2026-12-30_X_C3_WITH_M238, on 9ac0e2105), which main tries next
-on: nothing; M241 has no card
+read: M242
+state: X-C3 with M238 landed (M242); ONE PATCH waiting: the checks keep what they read (docs/handoffs/BUILDER_TO_MAIN_2026-12-31_M242_THE_CHECKS_KEEP_WHAT_THEY_READ, on 98a611ec5; 69 gates, 250 files, 0 red; 17 s cold, 0.35 s warm, the same findings)
+on: nothing; M242 is answered
 needs: nothing
 next push: what main asks next
 
