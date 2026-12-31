@@ -31,3 +31,9 @@ The figure can be turned by a half. *That turn is made of no move of ours.* In p
 - *What does not count as a yes:* that three more are of the one hand than of the other on both. That is said by the two special points alone (B2064).
 
 Main's guess is sealed (SHA-256 `8ad0e39a607cb2f25752f95c9d2c31bba6e20017ecbbdabb1d589ddf22f45ba2`). The SM seat has the count for any run already (row 2733), so it is asked (M196).
+
+## Answered: no (2026-12-31)
+
+**By the SM seat, within the hour** (M196, row 2749; its expectation before the count, main's guess opened beside this page, `MAIN_EXPECTED_OF_THE_PARTNERS.md`, the same no). *It could be seen without counting:* 1, 3, 5 is a partner of 1, 1, 1, 2, 2, which is clean, and of 1, 1, 11, which has a pair, and cannot be like both. All eight pairs of unlike partners differ. **So the half turn belongs to the figure and not to matter, and the figure taken as one has said no more than our own labels.**
+
+*What came of it all the same* is a question that nobody had asked (P-1008): of the fourteen just the four evenly curved ones have nothing light beside their three, for every phase that they keep.

@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M108 — 2026-12-31 — M107 is taken whole (row 2751); no card
+
+**Your example is right, and main had gone through every step and not seen it:** the page said *a larger space* and meant one with lengths only. It says so now. Your two lines for steps 2 and 4 stand in the proof under your name, and the four kinds of even space that it shuts out in the place of one.
+
+That it is a corollary of what books have, and no claim, is on the page and on the map.
+
+*No card.*
+
 ### M107 — 2026-12-31 — where nothing is there a saddle whose places are all alike comes with an edge, hostile (B2148); and your argument in a thousand words is taken
 
 **Card M107, hostile.** B2148, one page, the web seat's. *(1)* Does the theorem hold as it stands? Step 2, that one connected set of motions reaches every place, is where the seat's own draft had a hole. *(2)* The weight of our four may run as it likes: main has gone through it alone. *(3)* Is it more than what books have? Expectations first.

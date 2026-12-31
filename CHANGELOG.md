@@ -1,5 +1,14 @@
 # Changelog
 
+## S314p CURVED AND CLEAN (P-1008, P-1009, new; P-1007 closed; B2148, B2147, B2144, B2124 mended) (2026-12-31)
+
+- **P-1007 closed, no:** partners in the hexagon do not carry the same matter (the SM seat, M196, row 2749); main's sealed guess is opened, the same.
+- **P-1008, new:** of fourteen runs just the evenly curved four have nothing light beside their three; is it always so? The SM seat is asked (M197). B2144, section 6.
+- **B2148 mended after sm2's attack (M107, row 2751):** it holds for a larger space with lengths only; two lines of the proof are said now; it shuts out Sol and both kinds of the plane saddle as well.
+- **B2147:** sm3 on the turn and the phase (M131, row 2750): it stands, and no matter comes of it.
+- **B2124 mended:** for waves without a hand there is a way from one closed history to the tones of all, and it is old (row 2748). For the hand: P-1009, new.
+- Rows 2748 to 2752. Notes M108, M132, M197.
+
 ## S314o ALIKE, AND AN EDGE (B2148; P-1006, P-1000) (2026-12-31)
 
 - **B2148, new, the web seat's:** where nothing is there, a larger space without an edge holds no saddle whose places are all alike together with what is around them. sm2 is asked, hostile (M107).

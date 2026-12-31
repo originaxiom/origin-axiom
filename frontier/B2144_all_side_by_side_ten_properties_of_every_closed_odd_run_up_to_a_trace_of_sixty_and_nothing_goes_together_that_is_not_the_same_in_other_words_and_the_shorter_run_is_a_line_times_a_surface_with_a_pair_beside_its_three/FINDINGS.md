@@ -101,3 +101,17 @@ A run does not become ours by what it has. All that we have asked of runs so far
 - *Which runs are evenly curved when closed* had two ways already, the number and the rule of B2080.
 
 **Not counted again:** section 3, the way along which a run is closed and the size of the end. *And the same hand has done both counts.*
+
+## 6. An eleventh property, and it does part them (2026-12-31)
+
+*The SM seat had missed one thing in the list of ten: is a run clean, that is, has it nothing light beside its three, with a true direction for the label?* It has now counted it for the fourteen runs that keep each sign and a cube root, over all phases that each keeps (M196, row 2749).
+
+| the room | of the fourteen | nothing beside the three |
+|---|---|---|
+| **evenly curved** (3, 3, 3; 1, 1, 1, 2, 2; 1, 1, 2, 2, 3; 1, 1, 1, 1, 2, 1, 2) | 4 | **for every phase,** 24, 36, 48 and 60 of them |
+| a line times a surface (1, 1, m - 1) | 5 | for 6 phases of each; for the others a pair |
+| two pieces along a torus | 5 | for some; *counted for one shape, the pieces far apart* |
+
+**The pair is a change of shape of a surface in the room, and a room without one has none.** *So here two properties do go together.* It is by number for the curved ones, and for fourteen runs. The other way round it is not so: 1, 1, 2 is a line times a surface and clean (section 4). Whether every evenly curved run is clean is asked now (P-1008).
+
+*And a thing to mind for every count that asks for matter:* **a run and the same run read backwards have one room and two turns,** and on four of the rooms of two pieces their lists differ. The table above has each run once, up to reading backwards; what it lists does not change with that, and matter can.

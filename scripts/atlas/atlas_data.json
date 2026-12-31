@@ -21146,6 +21146,7 @@
    "slug": "all side by side ten properties of every closed odd run up to a trace of sixty and nothing goes together that is not the same in other words and the shorter run is a line times a surface with a pair beside its three",
    "motifs": [
     "closing",
+    "coupling",
     "figure_eight",
     "eisenstein",
     "amphichiral_cp"
@@ -21183,7 +21184,8 @@
    "slug": "a closed space in which a curved history lies at rest as a straight sheet its loops can be drawn together and nothing weighs less than nothing the stuff that holds it is made to measure",
    "motifs": [
     "naming",
-    "metallic"
+    "metallic",
+    "eisenstein"
    ],
    "refs": [
     "B605"
@@ -21196,6 +21198,7 @@
   "B2148": {
    "slug": "where nothing is there a larger space without an edge holds no saddle whose places are all alike together with what is around them and near the history three further directions are enough",
    "motifs": [
+    "closing",
     "action",
     "amphichiral_cp"
    ],
@@ -21203,7 +21206,7 @@
    "obstacle": "measure",
    "obstacle_conf": 2,
    "status": "banked",
-   "domain": "dynamics"
+   "domain": "topology"
   },
   "B214": {
    "slug": "general word period law",

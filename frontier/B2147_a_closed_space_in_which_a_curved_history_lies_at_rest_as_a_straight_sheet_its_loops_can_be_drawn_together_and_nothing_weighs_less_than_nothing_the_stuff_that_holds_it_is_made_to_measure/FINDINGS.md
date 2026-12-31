@@ -41,7 +41,16 @@ B2146 shuts out all three together, a curved history at rest, gravity of finite 
 
 ## With the turn, and with a phase
 
-In a second page (row 2744, `..._M66_TURN.md`) the seat carries an even turn of K and a given phase along: the whole of S can be turned with it, and the phase stands in the ways out of the sheet. **Main has read it and has not gone through all of it;** sm3 is asked (M131). *The seat's own limits:* the turn of S leaves more in its place than the two special points, a large sphere beside them; and the wave law on the ways out has a shift in it, **so that no count of light things is carried over with the phase.** The same transport goes with several such laws.
+In a second page (row 2744, `..._M66_TURN.md`) the seat carries an even turn of K and a given phase along: the whole of S can be turned with it, and the phase stands in the ways out of the sheet. **Attacked by sm3 (M131, row 2750): it stands;** main has gone through it as well. *The seat's own limits:* the turn of S leaves more in its place than the two special points, a large sphere beside them; and the wave law on the ways out has a shift in it, **so that no count of light things is carried over with the phase.** The same transport goes with several such laws.
+
+**What sm3 adds, and it is the greater part:**
+
+- *The cube root is silent at both special points, and cannot be otherwise:* a cube root whose square is one is one. A sign could be heard at one of them in general; on the run of B2142 none is, for all 36 phases.
+- **That the sheet is firm against every bending says at the same time that no bending is light.** So no matter comes of the bendings, for any phase and any choice of the shift; and a bending has no spin, so it would have no hand.
+- The large sphere is no slip. *By this road at least a sphere of two directions stays where it is under the turn, and never just the two points.*
+- For matter as on the page, lines 8 to 14 would have to be put in once more, on the sheet alone; and half spins that live in the whole space and feel nothing of the strong twist come in even numbers, never one.
+
+> **"What B2147 gives the argument is that the history may rest, and nothing else."** (sm3)
 
 ## What it does not say
 

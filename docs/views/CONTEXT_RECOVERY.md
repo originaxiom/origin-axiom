@@ -119,20 +119,20 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1007 |
-| … “QUEUED” | 293 |
+| register points | 1009 |
+| … “QUEUED” | 294 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 668 |
+| … “DONE” | 669 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2747 |
+| harvest rows (the last number) | 2752 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
-| B2148 | PROVED | “WHERE NOTHING IS THERE, A LARGER SPACE WITHOUT AN EDGE HOLDS NO SADDLE WHOSE PLACES ARE ALL ALIKE TOGETHER WITH WHAT IS AROUND THEM (P-1006; data-free; no run chosen; the web seat's, at a question of the author's): clos…” |
+| B2148 | PROVED | “WHERE NOTHING IS THERE, A LARGER SPACE WITHOUT AN EDGE HOLDS NO SADDLE WHOSE PLACES ARE ALL ALIKE TOGETHER WITH WHAT IS AROUND THEM (P-1006; data-free; no run chosen; the web seat's, at a question of the author's): said…” |
 | B2147 | PROVED | “PROVISIONAL, until another seat has attacked it: A CLOSED SPACE WITH ALL THREE (P-1006; data-free; no run chosen; the physical seat's): in enough directions there is a closed ball-shaped space in which any given closed…” |
 | B2146 | PROVED | “A CURVED HISTORY AT REST, GRAVITY OF FINITE STRENGTH, AND NOTHING THAT WEIGHS LESS THAN NOTHING: NOT ALL THREE (P-1006; data-free; no run chosen; the web seat's): in any complete larger space, closed or endless, of any…” |
 | B2145 | PROVED | “WITH FOUR MORE DIRECTIONS OVER EACH OF ITS PLACES AN EVENLY CURVED HISTORY IS AT REST UP TO AN EDGE, AND THE WALL STANDS (P-1004, P-1006; data-free; no run chosen): beside four flat directions, by Einstein's law with no…” |
@@ -151,7 +151,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 148)
 
-- **P-1007** (LEAD, 2026-12-31) — “ALL THE RUNS THAT CAN CARRY OUR PIECES, TOGETHER (the author's question of the same night: is it looked at alone, or together with the rest? the SM seat, row 2738). *All runs that keep each sign and…”
+- **P-1008** (LEAD, 2026-12-31) — “DOES AN EVENLY CURVED HISTORY EVER HAVE A LIGHT PAIR BESIDE ITS THREE? (the SM seat, row 2749; B2144, section 6.) Of fourteen runs that keep each sign and a cube root the four evenly curved ones are…”
 - **P-1006** (LEAD, 2026-12-31) — “TWO OF THREE (the web seat, A209, row 2734; B2134, B2145). *A curved history at rest; gravity of finite strength in our four; nothing that weighs less than nothing.* Each two of them have been had: w…”
 - **P-1005** (LEAD, 2026-12-31) — “WHAT GIVES WEIGHT, AS TWO HALVES THAT PAIR (the SM seat, of a question of the author's on light; rows 2729, 2730). *On the page what gives weight is not on the list, and would be put in.* The force t…”
 - **P-1004** (LEAD, 2026-12-31) — “ONE HISTORY AMONG ELEVEN DIRECTIONS (B2145; the author's question of 28 October, P-415, and of 31 December: do the pieces give each other what they lack when alone?) With four more directions over ea…”
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S314p CURVED AND CLEAN (P-1008, P-1009, new; P-1007 closed; B2148, B2147, B2144, B2124 mended) (2026-12-31)”
 - “S314o ALIKE, AND AN EDGE (B2148; P-1006, P-1000) (2026-12-31)”
 - “S314n A CLOSED SPACE WITH ALL THREE (B2147; B2146, B2144; P-1006, P-1007, P-1002, P-963, P-978) (2026-12-31)”
 - “S314m NOT ALL THREE (B2146; P-1006, P-1007, P-1005) (2026-12-31)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314k FOUR ATTACKS (B2145, B2144; P-1006, P-1004, P-1001, P-978, P-963) (2026-12-31)”
 - “S314j TWO HALVES THAT PAIR (P-1005, P-1004; B2145) (2026-12-31)”
 - “S314i ALL SIDE BY SIDE (B2144, B2145; P-1001 to P-1004, P-978) (2026-12-31)”
-- “S314h TWO PAGES THAT SAID TOO MUCH (B2142, B2143; P-1000, P-1001) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314o).** **With nothing there, a larger space without an edge holds no saddle whose places are all alike together with what is around them** (B2148, new; the web seat, row 2746). The argument in a thousand words is on main (`docs/THE_ARGUMENT_SHORT.md`; sm2). Two checks of the mathematics in our programs, and not of the form of our pages, are gates now (X-C3, specified by agy-exp in November, built by the builder). 0 of 19.”
+“LATEST (2026-12-31, S314p).** **Four answers within the hour.** Partners in the hexagon do not carry the same matter, and P-1007 is closed, as main had guessed under seal (the SM seat, row 2749). The turn and a phase can be carried into the larger closed space, and no matter comes of it (sm3, row 2750). The theorem on a saddle and its edge holds for a larger space with lengths only, and was false as it stood for one with a time (sm2, row 2751; B2148 mended). The big proof does not help us by what it says; reading it brought an old way from one closed history to the tones of all (row 2748; B2124 mended). **Asked now:** does an evenly curved history ever have a light pair beside its three (P-…”
 
 ## Completeness (nothing skipped silently)
 

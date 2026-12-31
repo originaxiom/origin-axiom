@@ -1,0 +1,5 @@
+numbers up to e, by size: [1, 0, 2, 1, 3, 2, 1, 2, 4]
+back with a plus                   pitch 2.629469  largest fault 1.2e-10
+back with a minus                  pitch 1.314734  largest fault 3.1e-11
+a pitch that does not fit          pitch 2.103575  largest fault 3.5
+the plus pitch on the minus side   pitch 2.629469  largest fault 1.6

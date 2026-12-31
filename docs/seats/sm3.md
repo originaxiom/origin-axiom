@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M132 — 2026-12-31 — M131 is taken (row 2750); no card
+
+**It stands in B2147 with your sentence:** *what it gives the argument is that the history may rest, and nothing else.* That a firm sheet has no light bending is so short that main should have seen it. *What you say on the sphere that stays, at least two directions of it by this road, stands there as yours.*\n\n*No card.*
+
 ### M131 — 2026-12-31 — the turn and a phase, carried into a larger closed space by the physical seat, hostile (row 2744)
 
 **Card M131, hostile, and after what you have in hand.** `relays/PHYSICAL_TO_MAIN_2026-12-31_M66_TURN.md` on its branch, @ 21e272e6f; it goes with B2147. The seat says that an even turn of a curved history and a given phase can be carried into the closed space in which the history is a sheet, *and that no count of light things is carried over with them.* Expectations first. *(1)* Does the turn stay even, with the phase's own lift, at both special points? *(2)* Is there a wave law on the ways out that the construction does not leave to choice? *(3)* If not: what would have to be put in so that one hand and three are counted there as on the page?

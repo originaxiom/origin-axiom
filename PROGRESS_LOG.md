@@ -24201,3 +24201,11 @@ If every place is like every other, and nothing is there, then somewhere it stop
 If the places are not alike nobody knows.
 
 0 of 19.
+
+## 2026-12-31 — Curved and clean (S314p)
+
+Somebody asked whether two that are equally long carry the same. They do not. But on the way it was seen who has nothing in the pockets that nobody asked for, and it was the four that are curved.
+
+A sentence had a word too few. In an empty world with a clock in it, it was not true. The one who found that says that it is nobody's sentence anyway.
+
+0 of 19.
