@@ -1,0 +1,19 @@
+SU(5), three whole families: 18 ways
+   points alike | left over: SU(2) x 3 circles | SU(2) doublets 17 | circles that may stay light 1 | fields that take up a circle 2 | further matter: yes | 8 ways, e.g. T (0, 1, 3, 4, 4) signs (-1, 1, -1, 1, 1)
+   points alike | left over: SU(2) x 3 circles | SU(2) doublets 27 | circles that may stay light 1 | fields that take up a circle 2 | further matter: yes | 2 ways, e.g. T (0, 2, 2, 2, 6) signs (-1, 1, 1, -1, 1)
+   points alike | left over: SU(3) x 2 circles | SU(3) cubed 5 | circles that may stay light 1 | fields that take up a circle 1 | further matter: yes | 2 ways, e.g. T (0, 2, 2, 2, 6) signs (-1, 1, 1, 1, -1)
+   points alike | left over: 4 circles | no bigger force | circles that may stay light 2 | fields that take up a circle 2 | further matter: no | 4 ways, e.g. T (0, 1, 3, 4, 4) signs (-1, 1, 1, 1, -1)
+   with the two | left over: SU(2) x 2 circles | SU(2) doublets 15 | circles that may stay light 0 | fields that take up a circle 2 | further matter: yes | 1 ways, e.g. T (2, 2, 2, 0, 6) signs (1, 1, -1)
+   with the two | left over: SU(3) x 1 circles | SU(3) cubed 5 | circles that may stay light 0 | fields that take up a circle 1 | further matter: yes | 1 ways, e.g. T (2, 2, 2, 0, 6) signs (-1, -1, -1)
+Spin(10), three whole families: 18 ways
+   points alike | left over: SU(2) x 2 circles | SU(2) doublets 17 | circles that may stay light 0 | fields that take up a circle 2 | further matter: yes | 8 ways, e.g. T (1, 3, 4, 4) signs (1, 1, 1, 1)
+   points alike | left over: SU(2) x 2 circles | SU(2) doublets 27 | circles that may stay light 0 | fields that take up a circle 2 | further matter: yes | 1 ways, e.g. T (2, 2, 2, 6) signs (1, -1, -1, 1)
+   points alike | left over: SU(2) x 2 circles | SU(2) doublets 27 | circles that may stay light 1 | fields that take up a circle 1 | further matter: yes | 1 ways, e.g. T (0, 4, 4, 4) signs (-1, 1, 1, -1)
+   points alike | left over: SU(2) x 2 circles | SU(2) doublets 37 | circles that may stay light 0 | fields that take up a circle 2 | further matter: yes | 1 ways, e.g. T (2, 2, 2, 6) signs (1, 1, -1, -1)
+   points alike | left over: SU(3) x 1 circles | SU(3) cubed 27 | circles that may stay light 1 | fields that take up a circle 0 | further matter: yes | 1 ways, e.g. T (0, 4, 4, 4) signs (-1, -1, -1, -1)
+   points alike | left over: SU(3) x 1 circles | SU(3) cubed 5 | circles that may stay light 0 | fields that take up a circle 1 | further matter: yes | 2 ways, e.g. T (2, 2, 2, 6) signs (1, 1, 1, 1)
+   points alike | left over: 3 circles | no bigger force | circles that may stay light 1 | fields that take up a circle 2 | further matter: no | 4 ways, e.g. T (1, 3, 4, 4) signs (1, -1, 1, -1)
+E6, three whole families: 2 ways
+   points alike | left over: SU(2) x 1 circles | SU(2) doublets 27 | circles that may stay light 0 | fields that take up a circle 1 | further matter: yes | 1 ways, e.g. T (4, 4, 4) signs (1, -1, -1)
+   points alike | left over: SU(3) x 0 circles | SU(3) cubed 27 | circles that may stay light 0 | fields that take up a circle 0 | further matter: yes | 1 ways, e.g. T (4, 4, 4) signs (1, 1, 1)
+DECISIVE: the known force balances in every way: True | ways 38 | no further matter in 8 of them, with at the least 2 fields that take up a circle: [('SU(5)', (0, 1, 3, 4, 4), (-1, 1, 1, 1, -1), 4), ('Spin(10)', (1, 3, 4, 4), (1, -1, 1, -1), 4)]

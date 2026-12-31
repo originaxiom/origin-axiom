@@ -1,0 +1,27 @@
+T (0, 6) det b -1 | solutions 200 | in one piece 200 {(-1, True, (0, 6), (), np.float64(-0.589)): 1, (-1, True, (0, 6), (), np.float64(1.645)): 2, (-1, True, (0, 6), (), np.float64(1.803)): 1}
+T (0, 2, 6) det b 1 | solutions 8799 | in one piece 0 {}
+T (0, 4, 8) det b 1 | solutions 157 | in one piece 156 {(1, True, (0, 4, 8), (0, 4, 8), np.float64(3.0)): 156}
+T (1, 2, 5) det b 1 | solutions 7239 | in one piece 0 {}
+T (2, 2, 4) det b 1 | solutions 8970 | in one piece 0 {}
+T (2, 3, 3) det b 1 | solutions 9824 | in one piece 0 {}
+T (2, 7, 11) det b 1 | solutions 860 | in one piece 0 {}
+T (2, 8, 10) det b 1 | solutions 8806 | in one piece 0 {}
+T (2, 9, 9) det b 1 | solutions 2861 | in one piece 0 {}
+T (0, 2, 2, 6) det b 1 | solutions 6290 | in one piece 0 {}
+T (0, 2, 2, 6) det b -1 | solutions 6190 | in one piece 0 {}
+T (1, 2, 2, 5) det b 1 | solutions 10860 | in one piece 0 {}
+T (1, 2, 2, 5) det b -1 | solutions 10996 | in one piece 0 {}
+T (2, 2, 2, 4) det b 1 | solutions 1733 | in one piece 0 {}
+T (2, 2, 2, 4) det b -1 | solutions 2861 | in one piece 0 {}
+T (2, 2, 3, 3) det b 1 | solutions 4698 | in one piece 0 {}
+T (2, 2, 3, 3) det b -1 | solutions 5484 | in one piece 0 {}
+T (2, 2, 7, 11) det b 1 | solutions 4686 | in one piece 0 {}
+T (2, 2, 7, 11) det b -1 | solutions 521 | in one piece 0 {}
+T (2, 2, 8, 10) det b 1 | solutions 5865 | in one piece 0 {}
+T (2, 2, 8, 10) det b -1 | solutions 9791 | in one piece 0 {}
+T (2, 2, 9, 9) det b 1 | solutions 1990 | in one piece 0 {}
+T (2, 2, 9, 9) det b -1 | solutions 850 | in one piece 0 {}
+
+real	2m2.333s
+user	7m19.555s
+sys	0m40.536s
