@@ -1,0 +1,7 @@
+1,1,1,2,1 (1/8, 3/8): closing: even 2, odd 0; of these the opening does not feel: even 1, odd 0; the hook: 1
+   the word b a a a takes the hook to its opposite, to 1.0e-65, and has the phase (0.0 - 1.0j)
+1,1,1,2,1 (1/4, 3/4): closing: even 2, odd 0; of these the opening does not feel: even 1, odd 0; the hook: 1
+1,1,1,2,2 (1/4, 0): closing: even 2, odd 0; of these the opening does not feel: even 1, odd 0; the hook: 1
+1,1,1,2,3 (1/4, 3/4): closing: even 2, odd 0; of these the opening does not feel: even 1, odd 0; the hook: 1
+1,1,2,2,2 (1/4, 1/4): closing: even 2, odd 0; of these the opening does not feel: even 1, odd 0; the hook: 1
+AT A NOUGHT ONE EVEN BENDING CLOSES THAT THE OPENING DOES NOT FEEL, AND THE ODD ONE IS HOOKED: True
