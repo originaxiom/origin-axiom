@@ -1,0 +1,10 @@
+1  DEGREES 0 1 2 3: how many closed waves of weight nought (degree 0: forces; 1: fields without direction in our four)
+   the plain room (1, 0, 0, 0) | what changes sign with the hand of space (0, 0, 0, 1)
+   phi 17: tens b (0, 0, 0, 0) | (1, ab), (5bar, ab): records + (0, 0, 0, 0) - (0, 0, 0, 0) | b b with the plain one (1, 1, 0, 0)
+   phi 40: tens b (0, 0, 0, 0) | (1, ab), (5bar, ab): records + (0, 0, 0, 0) - (0, 0, 0, 0) | b b with the plain one (1, 1, 0, 0)
+   phi 63: tens b (0, 0, 0, 0) | (1, ab), (5bar, ab): records + (0, 0, 0, 0) - (0, 0, 0, 0) | b b with the plain one (1, 1, 0, 0)
+   tens a (0, 0, 0, 0) (0, 0, 0, 0) | (5bar, a a) (0, 0, 0, 0) (0, 0, 0, 0) | (5bar, b b) (0, 1, 0, 0) | a a beside, unlike records (0, 0, 1, 0)
+2  ONE FIELD, ALIKE FOR ALL FORCES
+   axis 6: 38 ways, mended by one such field: 0
+   axis 10: 262 ways, mended by one such field: 0
+DECISIVE: forms of degree 1 on the room 0 | ways mended by one field alike for all 0 of 38 and 0 of 262
