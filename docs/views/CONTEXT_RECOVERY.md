@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315b REVIEW 105 IS OPEN (2026-12-31)”
 - “S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)”
 - “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
 - “S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)”
@@ -201,7 +202,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314w IT WAS IN OUR OWN BOOK (B2150, P-1005) (2026-12-31)”
 - “S314v TWO SENTENCES THAT WERE TOO WIDE (B2150, P-1005) (2026-12-31)”
 - “S314u WHAT IS LEFT WITHOUT WEIGHT (B2150, P-1005) (2026-12-31)”
-- “S314t WHAT HAD STOOD SINCE OCTOBER (P-992, P10; P-1005, P-1010, P-1011) (2026-12-31)”
 
 ## The latest campaign line
 

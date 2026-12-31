@@ -10296,3 +10296,23 @@ looks: 0 new, 107 entries in all (every arc of the window is data-free)
 - [x] R104-10: the slow tests, whole, in a clone of their own (owner: cc; source: B2127) (carried from R103-9) **[2026-12-31, S315a: run whole at `c1f48eb06`, 11,273 passed, 2 failed, 21 skipped, in 3 hours 49 minutes. One true fault, mended here: a program of a seat in B2144 had functions named like tests, which the suite does not collect and which nothing ran; they are run now. The other failure is of the clone and not of the record: a clone made from a folder shows that folder's own branches as lanes, and the same test passes in the folder. Five kept outputs were written again by their tests, with other running times and another order and no other value.]**
 
 **anchor-commit: `25a97edc8`**
+
+## Review 105 (opened 2026-12-31)
+
+- **held head:** `def9459fb`
+- **plants, SHA-256:** `61afd32576c4b1e923de9a5730b87f6144c5174542bcb31651181e3e31825bcd`
+
+**Opened at the 28th landing since Review 104's anchor `25a97edc8`.** *The hash of the plants is public here before any reader starts.*
+
+**The window holds:**
+- near a beginning (B2137 to B2139), and the rhythm's ten answers (docs/THE_RHYTHM.md);
+- what we had separately, side by side (B2141 to B2144);
+- the wall with more directions, and what a history may lie in at rest (B2145 to B2148);
+- curved and clean (B2149), a pair that gives weight (B2150), and matter as a part of the force (B2059, the last sections);
+- the program that compares one statement with one number (scripts/look), and the two checks that read the syntax of our programs for a claim that is typed and not computed, and for a test that only runs what it should check (scripts/checks/math_checks.py).
+
+**The readers.** Cold readers read the held head in four folders built by the review-opening kit, every planted change checked before any was written: A, the code and the tests changed in the window, read by two who do not know of each other; B, the argument, the plan and the pages of the goal; C, B2137 to B2139 and B2141 to B2144; D, B2145 to B2150 and B2059. One more gets the argument whole, with no plant, and is asked to break it. *Each in a session of its own that does not begin in the repository.*
+
+**The slow tests were run whole before it was opened** (R104-10): 11,273 passed and 2 failed at `c1f48eb06`.
+
+The plant ledger is not read.

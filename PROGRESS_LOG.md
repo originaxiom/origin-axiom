@@ -24283,3 +24283,9 @@ We had said that the last door does not hear the knock. The one we asked put a h
 The one who had broken our sentence looked at its own count, and took that back as well. Then it asked where all our proofs are silent, and went there. Two of us looked, each alone. There are things there. None of them is a family.
 
 0 of 19.
+
+## 2026-12-31 — The book is handed to strangers again (S315b)
+
+Twenty-eight landings, most of them in two days, and three sentences of ours that fell in one of them. That is a good time to let others read. They know nothing of us and are told that some of the faults are there on purpose.
+
+0 of 19.

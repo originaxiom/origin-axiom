@@ -1,5 +1,9 @@
 # Changelog
 
+## S315b REVIEW 105 IS OPEN (2026-12-31)
+
+- **Review 105 opened** at the 28th landing; held head and the hash of its list in docs/progress/REVIEWS.md.
+
 ## S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)
 
 - **Correction, B2059:** the count of 254,816 pairs says nothing where the two special points are not alike; sm3 has taken it back.
