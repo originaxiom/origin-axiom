@@ -24147,3 +24147,11 @@ We had said that the ring must break before the three can weigh unlike. It need 
 And where we had written *in no other way,* there were other ways. Somebody only had to leave out a wish that we had not noticed.
 
 0 of 19.
+
+## 2026-12-31 — One list for everybody (S314i)
+
+We asked a hundred and ninety-nine of them the same ten questions. Ours is not special in any of them. One of them we greeted as new last night, and it had been sitting on our shelf since Christmas.
+
+Then we put two old things on top of each other that had lain in different drawers since October. The one that could not rest alone rests, with four more round it. It has a torn edge, and it does not like the way we turn it over.
+
+0 of 19.

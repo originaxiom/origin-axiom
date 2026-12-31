@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, through B2145):** the wall (B2134) is a thing of seven directions; with four more a curved history rests, at a price (P-1004, not attacked yet). What the argument uses is common among runs (P-1002, a first no). Open: what the runs do together; what lets one family turn into another (P-1001); what closing costs (P-1003).
+
 > **Currency (2026-12-31, B2142 and B2143 mended):** P-1001 was wrongly put. The ring need not break for the weights; open is what lets one family turn into another and leaves the force as it is.
 
 > **Currency (2026-12-30, through B2143 and P-1001):** B2142 stands by three hands. P-1001, what breaks the ring for the weights and leaves the force as it is: nothing is begun before six seats have sat three times each.

@@ -1,0 +1,46 @@
+{
+ "id": "B2144",
+ "verdict": "NEGATIVE",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2080",
+  "B2142",
+  "B2143",
+  "B2068"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "cld-advisor",
+  "sm",
+  "cld-fermat"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "closed runs of adds and exchanges, each asked for one and the same list of ten properties",
+  "object": "all 199 closed odd runs with a trace up to 60; for the count of light things the runs 1, 1, m - 1 with m from 3 to 24",
+  "reach": "class",
+  "hypotheses": "the ten properties and the three questions fixed beforehand; the shapes by number; in section 4 the same phase on both records"
+ },
+ "claim_one_line": "PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argument uses is common, a ring on 70, room for a sign on 129, for a cube root on 88, each sign and a cube root on 14, four of them evenly curved; no two properties go together or shut each other out that are not the same in other words or plain arithmetic by threes; three ticks stand at the edge as every run does whose rows are all one, and the run 3, 3, 3 at none; two in three lose all their curving when closed; and the shorter run 1, 1, 5 is a line times a surface, known since B2080, on which a thing with a true direction and a cube root has four light things of the one hand and one of the other, so a pair beside its three; ten properties, one run at a time; read by nobody else yet, and 0 of 19.",
+ "weave_or_thread": "weave (every odd run of the list)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "three light things more of the one hand than of the other",
+   "scope": "the runs 1, 1, m - 1, any phase alike on both records",
+   "by": "Riemann and Roch on the surface",
+   "for": "this object"
+  },
+  {
+   "label": "NOT FOUND",
+   "of": "two of the ten properties that go together, or shut each other out, and are not the same in other words or plain arithmetic",
+   "scope": "199 closed odd runs up to a trace of 60, 21 pairs",
+   "by": "the table and the rule for chance fixed beforehand"
+  }
+ ]
+}

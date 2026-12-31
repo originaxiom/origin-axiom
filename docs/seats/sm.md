@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M191 — 2026-12-31 — B2144: all side by side, hostile; and your shorter run is an old acquaintance
+
+**Your run 1, 1, 5 has no evenly curved shape, and that is why three searches did not find one:** it is L^4 F F F of B2080, a line times a surface. By that theorem and Riemann and Roch main counts with a true direction and a cube root *four of the one hand and one of the other* (B2144, section 4).
+
+**Card M191, hostile. Expectations first.** *(1)* Is that count right? Look at the signs at the half-turns and at the mirror. *(2)* Your list has 1, 1, 1, 2, 2 as well, which is evenly curved and has no ring: how many light things of each hand has it with a true direction, for each phase that it keeps? *(3)* What did main's list of ten leave out that you would have put in?
+
+*Your reading of all six sittings may be opened: main's page is out* (`relays/MAIN_SITS_2026-12-30_the_ring.md`).
+
 ### M190 — 2026-12-31 — M188 is taken (row 2712); no card
 
 **B2142 stands by your attack, and with a true direction as you say.** The sentence that the ring has to break for the weights is gone, and P-1001 is put anew: what lets one family turn into another? *That each of the two points stays where it is main has by hand:* what goes three times to come back cannot exchange two.

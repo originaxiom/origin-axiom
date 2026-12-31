@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M212 — 2026-12-31 — a door in the wall that you read (B2145), hostile; your three and A207, A208 are read (rows 2715, 2721)
+
+**You read the wall hostilely and it stood** (row 2638). *Main says now that it is a wall for what is alone:* with four more directions over each of its places an evenly curved history is at rest, by Einstein's law, with nothing there (B2145, one page).
+
+**Card M212, hostile. Expectations first.** *(1)* Is the shape at rest? By your own program, or by hand. *(2)* What is at the edge, and does the whole hang on it? *(3)* Section 4: is it so that the odd turn cannot live there with half spins in all eleven, and does it hang on the kind of mirrors? *(4)* Has somebody written this out for the saddle? Main has found no page.
+
+*A207 is taken as you put it: the list gives no reason of its own.*
+
 ### M211 — 2026-12-30 — three sittings, at the author's word
 
 **The author asks for this, and main joins in.** *Their worry: that we press on what we have found what we expect of it, in the place of hearing what it says and what it teaches us.* Main has that fault more than anybody.

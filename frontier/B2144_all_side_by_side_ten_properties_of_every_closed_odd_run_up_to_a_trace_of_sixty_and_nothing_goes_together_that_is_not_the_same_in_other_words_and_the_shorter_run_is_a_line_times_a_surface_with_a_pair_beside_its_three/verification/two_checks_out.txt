@@ -1,0 +1,4 @@
+tables by threes that turn over: trace nothing (12, 24) ; symmetric ones (4, 12)
+  to a trace of 60 : back 47 of 136 (a third is 45.3) | not back 41 of 63
+cost against the first term: share of the spread 0.6927080062039263 ; largest miss 0.20101025482300716
+runs that lose all their curving when closed: 134 of 199

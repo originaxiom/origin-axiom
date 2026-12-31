@@ -5,8 +5,8 @@
 
 # The closed-door map (generated)
 
-**880 recorded closures — of which 692 are CLASSIFIED by mechanism and
-188 are merely ROUTED**, carrying an authored NEGATIVE verdict but no read of the
+**881 recorded closures — of which 692 are CLASSIFIED by mechanism and
+189 are merely ROUTED**, carrying an authored NEGATIVE verdict but no read of the
 arc yet: their `kill_form`, `fact_computed` and revival fields are deliberately UNSET
 rather than guessed (B836). Indexed by the mechanism that shut them rather than by arc
 number. A programme whose firewall works is mostly negatives; this is the shape of them.
@@ -14,7 +14,7 @@ number. A programme whose firewall works is mostly negatives; this is the shape 
 | mechanism | doors | facts not computed |
 |---|---|---|
 | `“other”` | 359 | 343 |
-| `“unrouted-unclassified”` | 188 | 188 |
+| `“unrouted-unclassified”` | 189 | 189 |
 | `“kind-mismatch”` | 51 | 4 |
 | `“genericity”` | 38 | 1 |
 | `“no-landing-site”` | 30 | 1 |
@@ -143,10 +143,10 @@ number. A programme whose firewall works is mostly negatives; this is the shape 
 | `“Sealed (fa25925fc) and run once (64a2a3d4e): least chi2_ten 291.4 against 23.21 (fresh 291.5; an independent scan of every stored node agrees); the six alone reach 1.36 and the four alone 0.35, never together (the CKM clause fails rigorously); K's C_ten -197 (bits_CKM -194). NOT FOUND within the census's reach; nothing excluded beyond it.”` | 1 |  |
 | `“Sealed (c70b356f0) and run once (output committed unread at 1d218f158): P1 holds (least chi2_six 4.61 at delta 0.15, apex 162, (2/5, 4/5)), but 2.43% of 10^6 random hierarchies are as low once apex, line, reading, c and the level are re-made per target (r97.5 2.46% > 1%); D FAILS -- the 23 levels' look-elsewhere costs the screen. NEGATIVE as sealed; the small-cut ansatz end retired.”` | 1 |  |
 
-## Closures whose discriminating fact was not computed (550)
+## Closures whose discriminating fact was not computed (551)
 
 The standing rule is that a negative is only as sound as the in-sandbox computation of
-its discriminating fact. **`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them. Of the 550 counted above, 538 have no record either way of whether the fact was computed, and nothing here says that they were resolved.
+its discriminating fact. **`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them. Of the 551 counted above, 539 have no record either way of whether the fact was computed, and nothing here says that they were resolved.
 
 | arc | claim killed | mechanism |
 |---|---|---|
@@ -700,3 +700,4 @@ its discriminating fact. **`frontier/B799_uncomputed_doors/` resolved 12** of th
 | `B1074` | “That the lane of the mass ratios opens again by a residue that no choice of frame changes: B1076 made the com…” | `“unrouted-unclassified”` |
 | `B1130` | “That the figure-eight's Kashaev tower has a second end, with the root of 5: the coefficients up to the fourth…” | `“unrouted-unclassified”` |
 | `B1198` | “That the choice of a tangential base point in Lee's construction is a choice that the outside makes for this…” | `“unrouted-unclassified”` |
+| `B2144` | “That among closed odd runs of adds and exchanges some of the properties that the argument uses go together, o…” | `“unrouted-unclassified”` |

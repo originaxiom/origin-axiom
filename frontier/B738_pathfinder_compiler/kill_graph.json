@@ -12791,5 +12791,24 @@
   "revival_score": null,
   "note": "ROUTED by the builder at P-334 (2026-12-27), when its verdict went from OPEN to NEGATIVE, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
   "routed_from": "builder-2026-12-27"
+ },
+ {
+  "id": "B2144",
+  "claim_killed": "That among closed odd runs of adds and exchanges some of the properties that the argument uses go together, or shut each other out, beyond what is the same in other words or plain arithmetic, so that a run could be told by them.",
+  "kill_form": "unrouted-unclassified",
+  "faces_consulted": [],
+  "fact_computed": null,
+  "hatch": null,
+  "priority": "UNTRIAGED",
+  "revival_score": null,
+  "note": "ROUTED by main at S314i (2026-12-31) with its landing, in B836's form. The judgement fields are DELIBERATELY UNSET, not guessed.",
+  "routed_from": "main-2026-12-31",
+  "scope": {
+   "frame": "closed runs of adds and exchanges, each asked for one and the same list of ten properties",
+   "object": "all 199 closed odd runs with a trace up to 60; for the count of light things the runs 1, 1, m - 1 with m from 3 to 24",
+   "reach": "class",
+   "hypotheses": "the ten properties and the three questions fixed beforehand; the shapes by number; in section 4 the same phase on both records"
+  },
+  "weave_or_thread": "weave (every odd run of the list)"
  }
 ]

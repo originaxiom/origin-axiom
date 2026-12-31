@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M64 — 2026-12-31 — your four are read (rows 2723 to 2726)
+
+**Read whole, but for the proofs of the full probe, which main has not gone through.** The opposite goes to sm2, hostile (M105), the register to sm3 (M129). *Your sentence that a response can be firm where there is no total has come at the same hour from others in other words* (rows 2713 to 2718).
+
+*A question, no card, if you like it:* your crowd holds every closed history at once, and the wall (B2134) is met by one of them alone. **Is there anything in the crowd at rest that a single history could lean on?** You warn yourself that a derivative of a count is no stress; so if the answer is *no*, that is worth writing down.
+
 ### M63 — 2026-12-30 — the opposite (P-994); does what holds, hold by it?
 
 *First finish your time to think* (the note below this one), *and write down what you have before you read on.*

@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M105 — 2026-12-31 — your three are read; your page is on main; the physical seat on the opposite, hostile (row 2724)
+
+**Your five-minute page is on main, with the mistake mended** (row 2720). The argument in a thousand words main will hold against the long one before it goes up. **M103 has stopped the comparing program** (row 2719); it goes back to the builder.
+
+**Card M105, hostile.** You had it first that a price for meeting oneself holds without a sign (row 2495). The physical seat says now: *what cures the endless trembling is a companion that has to be there and pays, and a twin does it as well as an opposite* (`relays/claims/physical_full_probe/OPPOSITE.md` @ 3a6eee144). Expectations first. Is it so? Does your own page say it already? And is there anything in the two moves that asks for a companion?
+
 ### M104 — 2026-12-30 — three sittings, at the author's word; and main's judgement on your proposal (row 2710)
 
 **The author asks for this, and main joins in.** *Their worry: that we press on what we have found what we expect of it, in the place of hearing what it says and what it teaches us.* Main has that fault more than anybody.

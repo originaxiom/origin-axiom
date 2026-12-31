@@ -1,0 +1,87 @@
+# B2144 — All side by side: ten properties of every closed odd run up to a trace of sixty, and nothing goes together that is not the same in other words or plain arithmetic; and the shorter run with every piece is a line times a surface, with a pair beside its three
+
+**Verdict: NEGATIVE, PROVISIONAL until a second hand has counted it,** for the question as it was put (sections 1 to 3: an exact table, with the shapes by number), **and one count that is PROVED** (section 4, by hand from B2080 and Riemann and Roch, exact). *Expected beforehand:* `verification/EXPECT_FIRST.md` (SHA-256 `d114b542a9f80aaf66e35259a43a5f1425d11507ecd82d05825b310daf2f6bba`, in P-1002 before any count) *and `verification/EXPECT.md`* (`66d6f5c8cdef72af91c7064b109caf7ebcde5e02443d6e981d45c8ebfeaa8b5c`, with the whole list and the three questions, before the table was made). **Read by nobody yet;** the SM seat is asked, hostile (M191). Data-free. **0 of 19.**
+
+## The question
+
+The builder's (row 2717): *is it there too, on the neighbours?* And the author's, on the same night: **is it looked at alone, or together with the rest of our mathematics, which might have what is missing?** One property at a time, nearly everything is common. So every run gets one and the same list, old things and new, and it is asked what goes together, and what shuts what out.
+
+## What is put in
+
+- The runs: all 199 closed runs of adds and exchanges with an odd number of exchanges and a trace up to 60, each once, up to turning round and reading backwards. Rows are the adds between exchanges: three ticks are 1, 1, 1; the run of B2142 is 3, 3, 3.
+- The list of ten, fixed before: the three signs in a ring, or each kept; room for a sign; for a cube root; reads the same backwards; one step repeated; evenly curved when closed with the turn done twice nothing; what is left of the open shape after closing, and the way along which it is closed; the shortest ring; plain numbers (the runs that books call arithmetic); how often it meets itself and a fixed company.
+- *One thing of the ten was let go for time and is said here:* the shortest ring in the closed shape was found up to a trace of 15 only, and is used nowhere below.
+
+## Seen first
+
+- **Swept** (2026-12-31): `VERDICT topic-sweep /(neighbour|other (knots|runs)).{0,60}(have|has|too)/: 0 of 1884 arcs on main match (none); 2 register rows match (DONE 1, QUEUED 1)`; `VERDICT topic-sweep /line times a surface/: 1 of 1884 arcs on main match (PROVED 1); 0 register rows match (none)`; `VERDICT topic-sweep /(reads? the same backwards|palindrom).{0,80}(three|cube|third)/: 0 of 1884 arcs on main match (none); 0 register rows match (none)`.
+- *On record:* which closed odd runs are evenly curved can be read off the letters (B2080): one exchange never; three only if every row has two adds or more; five and more always. *All 199 obey it.* That exactly two are flat (B2068). What a run keeps (B2141 to B2143). How two runs meet (B2106; the physical seat's REGISTER, whose count is written again here).
+- **Literature,** from memory: that a closed shape is smaller than the open one by pi^2 A / 2 l^2 and further terms, l the closing way and A the size of the end, is Neumann and Zagier (1985); which such bundles are arithmetic is Bowditch, Maclachlan and Reid (1995).
+
+## 1. How common is what we use?
+
+| | of the 199 |
+|---|---|
+| one hand | all (it is why they are odd) |
+| the three signs in one ring | 70 |
+| room for a sign | 129 *(the rest: it is the same as no ring)* |
+| each of the three signs kept | 32 |
+| room for a cube root | 88 |
+| each sign and a cube root | 14 |
+| the same, and evenly curved when closed | **4:** rows 1, 1, 1, 2, 2; 1, 1, 2, 2, 3; 1, 1, 1, 1, 2, 1, 2; and 3, 3, 3 |
+
+*So 3, 3, 3 is not the shortest of its kind: 1, 1, 1, 2, 2 has seven adds and no ring.* The SM seat had both on its list (row 2712).
+
+## 2. What goes together? Nothing that is news
+
+Of 21 pairs of two-valued properties three are rarer than chance allows by the rule fixed before, and each has a plain reason:
+
+1. *A ring and each sign kept* never go together: the one says that the signs are moved, the other that they are not.
+2. *One step repeated and plain numbers* go together: both mean that all rows are alike.
+3. *Room for a cube root is rarer on runs that read the same backwards:* 47 of 136, and 41 of 63 of the others. **It is arithmetic by threes:** of the 24 tables that turn over 12 have trace nothing, and of the 12 symmetric ones 4 (`two_checks.py`). A run that reads the same backwards is a symmetric one. *One in three is 45, and 47 are there.*
+
+**Three ticks** are at the edge in four of five amounts (size for each add, size and way for each exchange, how often it meets the company for its length). *So is every run with all rows one, for each of them is the tick over again;* it is the edge of the simplest. That it is flat when closed was known. **3, 3, 3 is at the edge of nothing.**
+
+## 3. What does closing cost?
+
+*The closed line's question (P-1003), a first look, by number.*
+
+- **134 of the 199 have no evenly curved shape at all when closed;** in that reading they pay all. *Three ticks are one of these and not an exception.*
+- For the 65 others the first term of the books makes up some 69 parts in 100 of the spread between runs, and is never wrong by more than a fifth.
+- The rest is not said by the length of the way alone. *Books have further terms, with numbers of the open shape; whether these are all of it has not been tried.* **So nothing here says yet that the closing knows more than the open shape and the way.**
+
+## 4. Yesterday's shorter run is an acquaintance from Christmas
+
+The SM seat found that whoever does not ask for a ring has every other piece on a shorter run, rows 1, 1, 5 (row 2712); *with a true direction it was not counted, since three searches had not found its shape.* **There is none to be found.** The run is three ticks with four further adds at one place, L^4 F F F, and B2080 has its space since 25 December: **a line times a surface.** So the old theorem can be asked.
+
+**Theorem.** *On rows 1, 1, m - 1, let a thing with a true direction hear a phase k/m, the same on both records. Then it has three light things of the one hand more than of the other, for every m and k. With no phase there are three and none. With a cube root, for m = 6, 12, 18, there are four and one.*
+
+*Proof.* On the round picture the surface has two half-turns, which turn the line round, and two m-th turns, one the other's opposite, and a mirror that changes the two halves. Light is what stands still under the law on the product: still functions; bendings of the surface, sections of K K; and steps of the surface, sections of K, once as a direction of the surface and once with the line's direction. Each is counted by Riemann and Roch with its phase at the m-th turns and with or without a sign at the half-turns; the mirror takes one half; and the half-turn keeps it alone or with a step along the line, which settles the hand. The program goes through m = 3 to 24 and all phases. QED (`a_line_times_a_surface.py`, exact.)
+
+| rows 1, 1, 5 | of the one hand | of the other |
+|---|---|---|
+| no phase (L, e) | 3: the line, the surface's size, a bending | 0 |
+| a cube root (Q; u, d) | 4 | **1** |
+
+*That the difference is three for every phase is a test of the count and not news: it is said by the two special points alone (B2064).*
+
+> **So with a true direction the shorter run has a light pair beside the three for every kind that hears the root, and 3, 3, 3 has none** (rows 2711, 2712). *With a sign in the place of the direction the shorter run is as clean as the SM seat has it.*
+
+And its space has three free lengths (B2080), so three light things more that nobody asked for.
+
+## What it comes to
+
+*What the argument uses is common,* and in this list the pieces do not call for each other. **It is a no for ten properties of the runs, taken one run at a time.** Not in it: what a run does in the company of the others beyond a bare count (the physical seat's road); laws; anything that has a price.
+
+*And one thing for how we work:* a question of last night had its answer on our own shelf, under another name.
+
+## What the wall teaches
+
+A run does not become ours by what it has. All that we have asked of runs so far are answers that countless runs share, and laying ten such answers side by side does not make them rarer than they are. *So either the choice of a run is no question that a list of properties can answer, or what counts is what runs do together.* And before a run is called new its name is looked up under every way in which we have written runs.
+
+## What speaks against it
+
+1. The list was main's. A property that nobody thought of is not in it.
+2. Up to a trace of 60 there are few long runs. The shapes are by number and not proved.
+3. In section 4 the phase is the same on both records; the phases with a sign more are not counted.
+4. *Main had said that it expected no news, at three to one, and none came.* That is agreeable too, and no reason to believe it more.

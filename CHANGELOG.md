@@ -1,5 +1,13 @@
 # Changelog
 
+## S314i ALL SIDE BY SIDE (B2144, B2145; P-1001 to P-1004, P-978) (2026-12-31)
+
+- **B2144, new, a no:** ten properties of each of 199 closed odd runs; what the argument uses is common, and nothing goes together that is not the same in other words or plain arithmetic. The run 1, 1, 5 is a line times a surface (B2080), with a pair beside its three where a cube root is heard.
+- **The physical seat** (rows 2723 to 2726): all histories together rest without an opposite; no change in a hidden family passes unseen by the others.
+- **B2145, new:** the wall (B2134) is a thing of seven directions; with four more over each place an evenly curved history is at rest with nothing there. The price: an edge, a free size, and the odd turn does not go with half spins in all eleven. Attacked by nobody yet. **P-1004, new.**
+- **B2142:** the parting by a cube root was on record since 28 October (B1801), and is credited there.
+- Rows 2727, 2728. Notes M64, M105, M129, M191, M212, M240.
+
 ## S314h TWO PAGES THAT SAID TOO MUCH (B2142, B2143; P-1000, P-1001) (2026-12-31)
 
 - **B2142, mended:** a ring does not make the three weigh the same; it keeps each family from turning into another. The two special points can make them unlike with the ring whole. New check: `a_ring_and_the_weights.py`. Attacked by the SM seat, and stands; with a true direction three of each kind and no pair, by two hands (rows 2711, 2712).

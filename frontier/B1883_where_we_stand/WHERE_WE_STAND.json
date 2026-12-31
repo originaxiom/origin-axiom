@@ -217,13 +217,13 @@
  "register": {
   "by_kind": {
    "DEBT": 13,
-   "LEAD": 194,
+   "LEAD": 195,
    "PROCESS": 85,
    "UNTYPED": 1
   },
-  "open": 293,
+  "open": 294,
   "owner_calls_open": [],
-  "points": 1003
+  "points": 1004
  },
  "rows_the_scoreboard_lists": 23,
  "the_count_as_an_output": {

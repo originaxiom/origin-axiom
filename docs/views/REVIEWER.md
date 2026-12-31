@@ -19,11 +19,11 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1840** |
-| words of findings prose | **1,846,401** |
+| research arcs with findings | **1842** |
+| words of findings prose | **1,849,621** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1840** (100.0 %) |
-| recorded closures | **880** (692 classified, 188 routed-only) |
+| arcs carrying an authored verdict | **1842** (100.0 %) |
+| recorded closures | **881** (692 classified, 189 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
 projects only the authored fraction; the closed-door map projects only classified closures,
@@ -33,8 +33,8 @@ and those are a lower bound on the corpus's negatives, not a census.
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1370 |
-| NEGATIVE | 407 |
+| PROVED | 1371 |
+| NEGATIVE | 408 |
 | OPEN | 50 |
 | RETRACTED | 13 |
 
@@ -45,7 +45,7 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 | mechanism | doors |
 |---|---|
 | `“other”` | 359 |
-| `“unrouted-unclassified”` | 188 |
+| `“unrouted-unclassified”` | 189 |
 | `“kind-mismatch”` | 51 |
 | `“genericity”` | 38 |
 | `“no-landing-site”` | 30 |
@@ -56,20 +56,20 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 ### The quality signal a reviewer should check first
 
-**550 closures** were classified as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
-**`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them. Of the 550 counted above, 538 have no record either way of whether the fact was computed, and nothing here says that they were resolved.
+**551 closures** were classified as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
+**`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them. Of the 551 counted above, 539 have no record either way of whether the fact was computed, and nothing here says that they were resolved.
 
 ## Worked exemplars
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2143`** (1239 words, 0 locks)  
-“WHERE THE THREE ARE ONE RING ONLY PHASES OF ODD ORDER CAN PART THE FORCE, AND IF FIVE LETTERS THEN FALL INTO TWO GROUPS, ONE OF WHICH HEARS NOTHING, THEY ARE THREE AND TWO (P-1000; data-free; no run chosen; the author's wish that all that is allowed be tried on this scale): an odd run of even trace keeps a sign and is no ring, so a ring keeps an odd number of phases and none of even order; if k letters carry one such phase and the others none, its order is odd and divides k, which for five letters leaves k three with a cube root; that there are just two groups is a wish of its own, named by sm3, without which there are other ways for every ring but the tick, and what stands for any ring is that four letters that hear nothing and one that carries a phase cannot be had; what does not stand apart is the run, since every ring whose trace three divides will do, and the five, since other numbers of letters part as well; the arithmetic is easy, the wishes are ours, and in nature the three are not alike; 0 of 19.”  
-`B2143_where_the_three_are_one_ring_only_odd_roots_of_one_can_part_the_force_and_then_five_letters_part_as_three_and_two_and_in_no_other_way_if_what_gives_weight_stands_alone/FINDINGS.md`
+**PROVED — `B2145`** (1343 words, 0 locks)  
+“THE WALL IS A THING OF SEVEN DIRECTIONS (P-1004, P-995, P-996; data-free; no run chosen): with four more directions over each of its places an evenly curved history is at rest beside four flat ones by Einstein's law with nothing there and nothing that weighs less than nothing, by Bryant and Salamon's shape with its curving turned round, so that of the premises of B2134 the one that falls is that seven directions are all; the price: the four are put in, at 1.29 of the history's own lengths of curving there is an edge where the shape is torn, the size stays free, and five letters are no better than any other number; and on half spins in all eleven the odd turn, which takes three directions to their opposite, done twice is a minus and not nothing, so that in the one larger theory that is known what holds the history would take the hand; attacked by nobody yet, and 0 of 19.”  
+`B2145_the_wall_is_a_thing_of_seven_directions_with_four_more_over_each_place_an_evenly_curved_history_is_at_rest_with_nothing_there_but_it_has_an_edge_its_size_is_free_and_the_odd_turn_does_not_go_with_half_spins_in_all_eleven/FINDINGS.md`
 
-**NEGATIVE — `B2113`** (2124 words, 0 locks)  
-“WHAT GOES ROUND A CURVED HISTORY NEVER SPEAKS FOR THREE AND TWO (data-free; no history picked): of the ways in which five letters can carry a sign on the two records, four and one is cheaper than three and two wherever the force's own sum over the ways with a minus is above nought, since both silence the same matter and three and two gives up more of the force; that sum is above nought on all eight histories on file, and any single way shorter than 1.709 adds to it whatever it turns; the whole force is the cheapest on five of the eight and four letters and one on three, three and two on none; found blind by sm3, on five histories more as well (M70); two more fields of matter that go as the force does would turn it round.”  
-`B2113_what_goes_round_a_curved_history_never_speaks_for_three_and_two_it_is_the_whole_force_where_the_short_ways_turn_far_and_four_letters_and_one_where_they_turn_little/FINDINGS.md`
+**NEGATIVE — `B2144`** (1759 words, 0 locks)  
+“PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argument uses is common, a ring on 70, room for a sign on 129, for a cube root on 88, each sign and a cube root on 14, four of them evenly curved; no two properties go together or shut each other out that are not the same in other words or plain arithmetic by threes; three ticks stand at the edge as every run does whose rows are all one, and the run 3, 3, 3 at none; two in three lose all their curving when closed; and the shorter run 1, 1, 5 is a line times a surface, known since B2080, on which a thing with a true direction and a cube root has four light things of the one hand and one of the other, so a pair beside its three; ten properties, one run at a time; read by nobody else yet, and 0 of 19.”  
+`B2144_all_side_by_side_ten_properties_of_every_closed_odd_run_up_to_a_trace_of_sixty_and_nothing_goes_together_that_is_not_the_same_in_other_words_and_the_shorter_run_is_a_line_times_a_surface_with_a_pair_beside_its_three/FINDINGS.md`
 
 **RETRACTED — `B1918`** (1030 words, 0 locks)  
 “[RETRACTED 2026-11-13, the same day, by main: the channel norm IS a Kronecker limit, of the shifted lattice at the kernel's shift (B1919); the conclusion below went beyond its fits and is withdrawn; the numbers stand] B1656'S CHANNEL NORM IS NOT THE L-FUNCTION'S KRONECKER COEFFICIENT (SM-C7 step 3, run by main): at three points of the golden geodesic the norm is not alpha log|theta[c](0)| + beta a^2 Im tau + gamma(tau) over 30 characteristics (residual 22-25 on a spread of about 100, while a planted exact relation is recovered to 5e-15), nor log|g| of the Siegel function at c, c+1/2, Jc or Jc+1/2; its geodesic average is not affine in the averaged log|g| (residual 29 on 177). Outcome D: B1917 stands; B1737 section 4's reading fails for the frame's norm; P-384 is not paid by this route. Lead: the analytic torsion of the twisted torus is the Kronecker function, so a determinant-defined channel weight would be supplied by the arithmetic. 0 of 19.”  

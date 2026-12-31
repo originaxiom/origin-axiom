@@ -46,6 +46,7 @@ What goes round once can weigh less than nothing, and on the named history it do
 | the four are curved below nothing instead | none | *then as strongly as the history, or nearly so (sm3)* |
 | it does not stand still | none | *then no family stands (row 2598).* **And it does not help: section 8** |
 | **only the four have a law of lengths,** and those of the history are given | 1, for a half of line 7 | none |
+| **four more directions over each place of the history** *(entered 2026-12-31, main; B2145; not on the SM seat's list)* | 1, and what stands at an edge | the size. *An evenly curved history is at rest there with nothing that weighs less than nothing; and in the one larger theory that is known the odd turn is not allowed* |
 
 *The last is the seat's one try, and it thinks little of it:* it says that nothing moves the history, and not why; what acts and is not acted upon is what Einstein did away with; and flat three ticks stand still as well, so that nothing speaks for the curved one any more.
 

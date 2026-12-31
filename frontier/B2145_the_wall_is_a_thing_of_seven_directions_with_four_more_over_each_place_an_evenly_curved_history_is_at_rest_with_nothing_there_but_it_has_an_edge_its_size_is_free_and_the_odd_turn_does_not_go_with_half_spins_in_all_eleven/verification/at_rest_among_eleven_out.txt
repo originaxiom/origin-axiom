@@ -1,0 +1,5 @@
+control, the saddle space alone: Ricci over the measure -2.0 -2.0 (minus two: not at rest)
+at r = 0.290: the largest part of Ricci among seven 5.8997e-24
+at r = 0.231: the largest part of Ricci among seven 1.2831e-23
+at r = 0.143: the largest part of Ricci among seven 1.6289e-24
+DECISIVE: at rest with nothing there

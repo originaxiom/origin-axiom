@@ -1,0 +1,4 @@
+1. way from the history to the edge, in the history's own unit (curving -1 at rods of length one, so sqrt 3 here): 1.2935548 ; the history's rods there: 0.0
+3. turning the four from the other side by a N-th part of a round keeps the shape, N = 2, 3, 5, 7: True (so five is no better than any other)
+4. mirrors that done twice are nothing (as the books want it for eleven) : three mirrors done twice give {1: 1, 2: -1, 3: -1, 4: 1, 5: 1, 6: -1, 7: -1} (by how many directions are turned over)
+4. mirrors that done twice are a minus : three mirrors done twice give {1: -1, 2: -1, 3: 1, 4: 1, 5: -1, 6: -1, 7: 1} (by how many directions are turned over)

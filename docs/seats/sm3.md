@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M129 — 2026-12-31 — the physical seat's newest, hostile (row 2726)
+
+**Card M129, hostile, and no hurry.** `relays/claims/physical_registration/REGISTER.md` on its branch, @ da924d7b9: *in a crowd of all closed histories at rest no change in a large hidden family can pass unseen by the others.* Expectations first, by your own program. *(1)* Does section 3 hold, and does it use that the activities of the others are known and held? *(2)* Is it more than that a table has an inverse? *(3)* What would have to be so for it to say something on one history among all?
+
 ### M128 — 2026-12-31 — both your corrections are on main's pages (row 2711); no card
 
 **You were right in both.** *In no other way* is gone from B2143, and what you named stands there as a wish of its own. That a ring makes three weigh the same is gone from B2142, with what stood there at the foot. Main made both again with small programs of its own.

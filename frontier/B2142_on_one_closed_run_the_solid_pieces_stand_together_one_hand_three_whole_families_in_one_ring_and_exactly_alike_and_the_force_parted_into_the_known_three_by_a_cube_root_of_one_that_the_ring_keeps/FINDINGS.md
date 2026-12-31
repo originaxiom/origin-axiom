@@ -15,6 +15,7 @@ The author's (P-1000): *is there one place where all that we had separately stan
 ## Seen first
 
 - **Swept** (2026-12-30): `VERDICT topic-sweep /cube root.{0,120}(ring|alike|three families)/: 0 of 1882 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /(add add add|L L L P|LLLP).{0,120}(three times|cubed)/: 0 of 1882 arcs on main match (none); 0 register rows match (none)`; `VERDICT topic-sweep /(phase|third).{0,60}(kept|keeps).{0,80}(ring|third part)/: 0 of 1882 arcs on main match (none); 0 register rows match (none)`.
+- *Missed here until 2026-12-31, and it was the nearest of all:* B1801 (28 October) has the same parting of the force, a cube root on three of five letters and nothing on two, as a flat field on closings of the figure-eight. *So the parting is not new here; that the ring keeps it is.*
 - *On record:* a cube root carried alike by some letters is carried by three, and can sit on the records where three divides the trace (B2093); no place feels it (B2087); what letters with phases cost (the SM seat, M135, row 2440); B2141.
 - **Literature,** from memory: that a flat field of finite order round a closed space parts one force into several is Hosotani's and Witten's (1983, 1985). *That the families are then alike because a symmetry moves them round is common in such models.*
 

@@ -114,24 +114,26 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1840 |
-| … PROVED | 1370 |
-| … NEGATIVE | 407 |
+| arcs with a verdict file | 1842 |
+| … PROVED | 1371 |
+| … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1003 |
-| … “QUEUED” | 289 |
+| register points | 1004 |
+| … “QUEUED” | 290 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 668 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2722 |
+| harvest rows (the last number) | 2729 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2145 | PROVED | “THE WALL IS A THING OF SEVEN DIRECTIONS (P-1004, P-995, P-996; data-free; no run chosen): with four more directions over each of its places an evenly curved history is at rest beside four flat ones by Einstein's law wit…” |
+| B2144 | NEGATIVE | “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argu…” |
 | B2143 | PROVED | “WHERE THE THREE ARE ONE RING ONLY PHASES OF ODD ORDER CAN PART THE FORCE, AND IF FIVE LETTERS THEN FALL INTO TWO GROUPS, ONE OF WHICH HEARS NOTHING, THEY ARE THREE AND TWO (P-1000; data-free; no run chosen; the author's…” |
 | B2142 | PROVED | “ON ONE CLOSED RUN THE SOLID PIECES STAND TOGETHER (P-1000; data-free; sm3's, found against B2141; the light things counted again by main by another road): on add add add exchange done three times one hand, three whole f…” |
 | B2141 | PROVED | “THE PIECES THAT WE HAD SEPARATELY, LAID SIDE BY SIDE (the author's question, P-1000; data-free; no run chosen; nearly every piece on record before, most of them the SM seat's and the builder's): what stands on a step do…” |
@@ -142,15 +144,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2136 | PROVED | “NEAR A BEGINNING GRAVITY ITSELF WRITES HISTORIES IN OUR TWO MOVES, AND THE RULE FOR THE NEXT LETTER NEED NOT BE CHOSEN THERE; AND WHAT OF MATTER LIVES THERE HAS NOT BEEN ASKED (P-973, P-995; data-free; the web seat had…” |
 | B2135 | PROVED | “ON THREE TICKS ONE HEAVY THING AT LEAST NEVER DECAYS IF THE TWO POINTS ARE ALIKE, TWO IF NOTHING THERE TELLS A DIRECTION, AND ELSE NONE IS SHOWN (P-992; data-free; the SM seat had it first, sm3 attacked it, the SM seat…” |
 | B2134 | PROVED | “BY EINSTEIN'S LAW IN ALL SEVEN DIRECTIONS NO CLOSED CURVED HISTORY STANDS STILL BESIDE FOUR FLAT ONES, UNLESS SOMETHING THERE WEIGHS LESS THAN NOTHING (P-965; data-free; the SM seat had it first, made again by main by a…” |
-| B2133 | PROVED | “ONE FIELD FOR THE HISTORY'S DIRECTIONS AND THE LETTERS ENDS AT THE TURN, AND NOT AT ITS PRICE (the author's question of 2026-12-29, P-989; data-free): the turn gives matter its hand because it turns an odd number of dir…” |
-| B2132 | PROVED | “WHAT CAN BE A NO (data-free; every seat knows the books and says no more; corrected twice on its first evening by the SM seat, rows 2605 and 2608): by the law in which the light ones are light, on evenly curved closed o…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 144)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 145)
 
+- **P-1004** (LEAD, 2026-12-31) — “ONE HISTORY AMONG ELEVEN DIRECTIONS (B2145; the author's question of 28 October, P-415, and of 31 December: do the pieces give each other what they lack when alone?) With four more directions over ea…”
 - **P-1003** (LEAD, 2026-12-31) — “WHAT DOES A HISTORY PAY FOR BEING CLOSED? (the closed line's second and third sittings, row 2718.) Whoever closes a circle that does not quite close puts the misfit into one place or a little into al…”
 - **P-1002** (LEAD, 2026-12-31) — “WHAT DO THE NEIGHBOURS HAVE TOO? (the builder's third sitting, row 2717; sm2's first, row 2714.) For each thing that we have found and use: is it there on every run of its kind, on some, or on ours a…”
 - **P-1001** (LEAD, 2026-12-30) — “WHAT BREAKS THE RING FOR THE WEIGHTS, AND LEAVES THE FORCE AS IT IS? (B2142: on one closed run the three are one ring and exactly alike, so that they weigh the same; *these are two questions now,* sm…”
@@ -190,10 +191,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-925** (LEAD, 2026-12-25) — “WHAT GIVES MASS, IF IT IS A CHANGE OF THE HISTORY TOO? (the web seat's A168 of 13:40 UTC, row 2279; the closed line's plan K10 of 16:36 UTC, which did not know of it; and main): on three ticks and th…”
 - **P-921** (LEAD, 2026-12-25) — “SIX FURTHER DIMENSIONS? (agy-002's M142, and main): with one field of forms beside and a history closed without an axis the two things that have no reason in four dimensions have one in six: exactly…”
 - **P-912** (LEAD, 2026-12-25) — “WHY WOULD MATTER STAND IN EVERY VERSION ITS HISTORY KEEPS? (B2067, section 6; agy-exp's critique): in the usual view a space with loops offers several such versions and a world uses one. Is there a r…”
-- **P-907** (LEAD, 2026-12-24) — “DOES BARE COMPARISON GROW INTO THE MOVES? (the web seat's A157, on the agy lane's listening campaigns QHC-1 to QHC-8): with every law allowed and only consistency with itself sorting them, the first…”
 
 ## The last landings (CHANGELOG)
 
+- “S314i ALL SIDE BY SIDE (B2144, B2145; P-1001 to P-1004, P-978) (2026-12-31)”
 - “S314h TWO PAGES THAT SAID TOO MUCH (B2142, B2143; P-1000, P-1001) (2026-12-31)”
 - “S314g THREE SITTINGS (B2142, B2143; P-899, P-1000, P-1001) (2026-12-30)”
 - “S314f ONE PLACE FOR ALL THE SOLID PIECES (B2141, B2142; P-1000) (2026-12-30)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314d REVIEW 104 IS ENTERED, AND THE RHYTHM IS SETTLED (B2137, B2140; P-995, P-998, P-999) (2026-12-30)”
 - “S314c THE RHYTHM HAS ITS ANSWERS (B2124, B2128 to B2137; P-944, P-946, P-973, P-974, P-992, P-994, P-995, P-997, P-998, P-999) (2026-12-30)”
 - “S314b OURS GROW, AND WHAT COMES TO REST (B2134, B2137, B2138, B2139; P-964, P-992, P-993, P-994, P-998) (2026-12-30)”
-- “S314a THE RHYTHM, AND REVIEW 104 OPENED (B2137; P-944, P-992, P-993, P-994, P-998) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314h).** **Two pages of main's said more than is so, and are mended.** B2142: the ring does not make the three weigh the same; it keeps each family from turning into another (sm3, row 2711; the SM seat, row 2712). It was attacked and stands, also with a true direction. B2143: five letters part as three and two *if they fall into just two groups* (sm3, row 2711). P-1001 is put anew. **All six seats have sat** (rows 2713 to 2718); from it P-1002, what do the neighbours have too, and P-1003, what does a history pay for being closed. 0 of 19.”
+“LATEST (2026-12-31, S314i).** **All side by side** (B2144, new; a no): 199 closed odd runs, ten properties each, and nothing goes together that is not the same in other words or plain arithmetic. The SM seat's shorter run is a line times a surface, known since Christmas, with a pair beside its three. **The wall is a thing of seven directions** (B2145, new, attacked by nobody yet): with four more over each place a curved history is at rest, with an edge, a free size, and trouble for the odd turn. The physical seat's crowd: rest needs no opposite, and no change passes unseen by the others (rows 2723 to 2726, not attacked yet). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
