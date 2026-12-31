@@ -34,16 +34,16 @@ Even weights give - 35 [1], which is the - 10 a of B2134. **For a valley e^(-2A)
 
 Reckoned for a field without spin; the weights by Einstein's law, with the lengths still even (how_uneven.py):
 
-| rows | shortest way round | what goes round: spread over mean | bend at most (even: - 60) |
-|---|---|---|---|
-| seven ticks | 1.08 | 0.59 | - 58 |
-| five ticks | 1.01 | 0.45 | - 59 |
-| 2, 2, 2 | 0.74 | 1.2 | - 55 |
-| 1, 1, 2, 2, 2 | 0.71 | 2.0 | - 24 |
-| 1, 1, 1, 2, 2 | 0.65 | 2.2 | - 19 |
-| **3, 3, 3** | 0.53 | **2.7** | **- 21** |
-| 1, 2, 2, 2, 2 | 0.65 | 2.4 | + 48: *it says nothing* |
-| seven more, shortest way 0.35 to 0.58 | | 3.5 to 7.4 | + 27 to + 63: *it says nothing* |
+| rows | shortest way round | what goes round: spread over mean | bend at most (even: - 60) | *with pieces half as large* (20:03 UTC) |
+|---|---|---|---|---|
+| seven ticks | 1.08 | 0.59 | - 58 | - 58 |
+| five ticks | 1.01 | 0.45 | - 59 | - 59 |
+| 2, 2, 2 | 0.74 | 1.2 | - 55 | - 55 |
+| 1, 1, 2, 2, 2 | 0.71 | 2.0 | - 24 | - 25 |
+| 1, 1, 1, 2, 2 | 0.65 | 2.2 | - 19 | - 25 |
+| **3, 3, 3** | 0.53 | **2.7** | **- 21** | **- 23** |
+| 1, 2, 2, 2, 2 | 0.65 | 2.4 | + 48: *it says nothing* | + 12: *not settled yet* |
+| seven more, shortest way 0.35 to 0.58 | | 3.5 to 7.4 | + 27 to + 63: *it says nothing* | two of them: + 31, + 44 |
 
 *A number above nought is no valley. It says only that this yardstick does not reach.* On 56 of the 65 runs the shortest way is under 0.5, and it gets shorter as a row gets longer (0.08 on 1, 1, 1, 1, 6). What goes round grows as one over its seventh power, *and it pulls the short way shorter still.* I expect no valley there but something that falls in; **I have not shown it.**
 
