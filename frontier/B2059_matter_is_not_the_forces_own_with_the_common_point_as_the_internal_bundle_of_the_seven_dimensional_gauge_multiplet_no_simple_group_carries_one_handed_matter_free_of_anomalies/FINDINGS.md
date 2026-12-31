@@ -81,10 +81,28 @@ The fibre backgrounds not covered, those whose own group leaves no circle free f
 
 *Main has the hand and both counts again, for SU(5) whole, by a formula of its own* (`verification/state_and_axis.py`). **agy-002's rule of M175, by which a third and a sixth stand, is right there.** *The axis of six is put in; B2065 takes the least.*
 
-**And it does not help.** *For what the turn does alike at both points the three lines above hold for every b, and not only on runs that leave the cube unturned* (main, by hand, read by nobody). Put t into the alcove, so that every positive root has a value from 0 to 1 on it. What stands is a root with a value y between b and 1/2 - b, or the opposite of one with a value between 1/2 + b and 1 - b. So y is above nothing and y y below 1/4, or y is below nothing and y y above 1/4: **y (y y - 1/4) is below nothing on every field that stands,** and the two sums along t cannot both vanish. QED *Where the two points are not alike it is a count and no proof:* for the axes 2, 6 and 10, none of all pairs that leave the known forces and go with one another is free of anomalies, 254,816 of them with matter for the axis six (sm3, one program).
+**And it does not help.** *For what the turn does alike at both points the three lines above hold for every b, and not only on runs that leave the cube unturned* (main, by hand, read by nobody). Put t into the alcove, so that every positive root has a value from 0 to 1 on it. What stands is a root with a value y between b and 1/2 - b, or the opposite of one with a value between 1/2 + b and 1 - b. So y is above nothing and y y below 1/4, or y is below nothing and y y above 1/4: **y (y y - 1/4) is below nothing on every field that stands,** and the two sums along t cannot both vanish. QED *Where the two points are not alike nothing is shown by this.* **[Here stood a count of sm3's, 254,816 pairs and none of them free. It says nothing about a real history, and sm3 has taken it back (row 2776): if the points differ, the two records act in the force and do not commute there, and the whole torus along which the sums were taken is not left.]** What is known there stands in the next section.
 
-> **What is left of the sentence.** *Where matter is a part of the force, a closed odd history gives one whole family, two or four with the least axis, and three only with an axis that is put in; and with none of the orders that were tried do the sums vanish.*
+> **What is left of the sentence.** *Where matter is a part of the force, a closed odd history gives one whole family, two or four with the least axis, and three only with an axis that is put in; and where the two points are alike the sums never vanish.*
 
 *With the room's own spin in the place of the common point, never three, whatever the axis:* there main's proof holds, a quarter and three quarters alone, one square at both points (`verification/never_three_with_an_axis.py`; sm3 the same, orders 1 to 24). That is the case of `docs/THE_ARGUMENT.md`, weak place 6, and of row 2337, *for the even orders alone,* since with an odd one nothing of the force's own goes over (sm3).
 
 **What it does not say.** A direction beside, as line 10 of the argument has it, is not the force's own, and hears the axis (B2094). An open end is another matter (B2069). States put at the points by hand are what they are put.
+
+## When no circle is left *(a lead of sm3's own, row 2776; searched by main as well, each alone; 2026-12-31)*
+
+Every proof on this page goes along the circle on which the turn lies. *Let the two records and the turn act on the phases irreducibly, by a V of determinant one:* then that circle is no force, and the proofs are silent. A V of three dimensions leaves E6, one of four Spin(10), one of five SU(5), and nothing beside. **For the first two any number of families would be free of anomalies; for five, if tens and fivebars are as many.** *So this is where a three could stand that nobody could refuse.*
+
+*Asked of the least run that turns the cube by a quarter, L L P,* by starts at random; both searches find the common point again in two dimensions, which is the control.
+
+| V | axis 2 | axis 6 | axis 10 |
+|---|---|---|---|
+| three | none | one sort, **0** (both) | none (sm3) |
+| four | none | eight sorts, **all 0** (both, the same eight) | sixteen, all 0 (sm3) |
+| five | none (both) | tens and fivebars (1, 0), (1, - 1), (1, 2), (0, 0), (0, 0) *(both, the same five)* | not looked at |
+
+> **None that was found leaves whole families, not one and not three.** *It is no proof: a search can show that something is there and never that nothing else is.*
+
+*How hard it was looked:* three and three is possible at all for ten sorts of T only, and on each main has made 6,000 starts; where one, two or four alike are possible, 1,500 on each, and sm3 3,000 on each of its 136. *Two of the five sorts were met once or a few times in hundreds of thousands,* so that one more may be hidden. The last of them is no single V but a small family, whose trace moves.
+
+**Left open.** Why the hand of three and of four dimensions is always nought, *which would be a sentence and not a search* (sm3). Backgrounds that leave some circles and not that of the turn. Every other run that turns the cube by a quarter. *The run, the axis of six and V would all be put in.*

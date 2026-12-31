@@ -1,5 +1,13 @@
 # Changelog
 
+## S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)
+
+- **Correction, B2059:** the count of 254,816 pairs says nothing where the two special points are not alike; sm3 has taken it back.
+- **B2059, last section, new (sm3's lead, row 2776; searched by main as well):** where the records and the turn act irreducibly no circle is left beside the force, the proofs of the page are silent, and any number of sixteens or 27s would be free. On the least run with a quarter turn nothing was found that leaves whole families. A search, no proof.
+- **B2150, section 6 (the SM seat, row 2777):** the pair that might give weight does not hold the room at the size where the pairing begins; a top and no valley. The bend again by main.
+- **The slow tests, whole (R104-10):** 11,273 passed, 2 failed at `c1f48eb06`. One true fault, mended: a program of the physical seat in B2144 had functions named like tests, which nothing ran; its own controls and its planted fault are run now. The other failure came from the clone.
+- Rows 2776 and 2777. Notes M139, M206.
+
 ## S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)
 
 - **Correction, B2059, last section:** S314y said that the force's own matter never leaves three families, whatever the axis. False (sm3, M137, row 2774): on a quarter turn of the cube closed with an axis of order six three stand. The hand and the count again by main. In ERROR_LEDGER.

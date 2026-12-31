@@ -45,7 +45,7 @@ def contact(c,d):
                  for u in lifts(c) for v in lifts(d)),4)
 
 
-def test_seams(wrong):
+def check_seams(wrong):
     lists=[s for n in range(1,4) for s in product((1,2,3),repeat=n)]
     count=0
     for a,b,d in product(lists[:12],lists[:12],lists):
@@ -55,7 +55,7 @@ def test_seams(wrong):
     print("DECISIVE: seam comparisons",count)
 
 
-def test_signal():
+def check_signal():
     # The two test baths put a single opposing track at (1,) and (12,).
     # Use log base 2 for exact weights. No claim of stationarity for them.
     P,Q=(1,),(12,)
@@ -94,5 +94,5 @@ def test_signal():
 
 if __name__=="__main__":
     need(sys.argv[1:] in ([],['--zero-seam']),"usage")
-    test_seams(bool(sys.argv[1:]))
-    test_signal()
+    check_seams(bool(sys.argv[1:]))
+    check_signal()

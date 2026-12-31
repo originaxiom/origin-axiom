@@ -125,7 +125,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2775 |
+| harvest rows (the last number) | 2777 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)”
 - “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
 - “S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)”
 - “S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)”
@@ -201,7 +202,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314v TWO SENTENCES THAT WERE TOO WIDE (B2150, P-1005) (2026-12-31)”
 - “S314u WHAT IS LEFT WITHOUT WEIGHT (B2150, P-1005) (2026-12-31)”
 - “S314t WHAT HAD STOOD SINCE OCTOBER (P-992, P10; P-1005, P-1010, P-1011) (2026-12-31)”
-- “S314s A PAIR, AND ITS PRICE (B2150; P-1005) (2026-12-31)”
 
 ## The latest campaign line
 

@@ -105,6 +105,8 @@ That the pair is light against the room asks for a strength that lies just at a 
 
 **Where what binds goes over a distance** *(the SM seat, row 2775; read by main, not made again):* let it be any mixture of bell curves, as each wave of a force is. Then, at first go and for a pair that is small against the room, the kind with the greater twist is pulled more, always, *so the two before the one,* if the force holds the spin parts of a pair by more than a third of what holds the plain one; for a force like ours that is 3/7. The edge is another number: for the force's own wave, stopped at L, at least 5.7/L in the place of 1.73/L. *Still small if L is large.*
 
+**Does the room come to rest at the border by itself?** *(The SM seat, of its own accord, row 2777; the bend made again by main.)* The strength goes with the size of the room, so that the pair might hold the room just where the pairing begins, *and then nothing would be fitted.* **It does not.** Whatever begins at a border and lowers the energy is bent downwards there. With the energy of B2134 (the curving a, a constant fitted so that our four are flat, what goes round, and the pair) the bend at a place of rest is - 10 a - 6 k y (13 y - 10), y being the strength in parts of the border's: below nought everywhere beyond it. *A top and no valley.* With one more thing that pushes the room can rest near the border, and then it is chance. **So the two questions that are open, what gives weight and what holds the room, do not answer each other here.** *Said of the size alone, at first go.*
+
 ## 7. The word under which the three are one kind *(the SM seat, M201, row 2770)*
 
 Main had asked for an own spin of five halves with nothing beside. *Who leads there, and is it clean?*

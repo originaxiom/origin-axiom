@@ -1,4 +1,4 @@
-"""B2144: how often runs meet, a second time, with the physical seat's own counter (its density.py, untouched)."""
+"""B2144: how often runs meet, a second time, with the physical seat's own counter (its density.py; only the names of two functions are changed, test_ to check_, so that they are not taken for tests of ours)."""
 import json, sys
 from neighbours import runs
 from contact_by_the_physical_seat import contact

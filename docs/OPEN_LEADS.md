@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, with row 2776):** the force's own matter when no circle is left beside the force (B2059, last section; P-954): any number of families would be free there, and two searches on the least run find none. *Open: why V of three and four dimensions has no hand.*
+
 > **Currency (2026-12-31, with rows 2773 to 2775):** where matter is a part of the force three families can stand, with an axis of order six on a quarter turn, and the sums do not vanish there (B2059, P-954). *Open: the same by proof where the two points are not alike.* No try at holding a curved history still counts yet as a real one (P-965).
 
 > **Currency (2026-12-31, B2150, section 6):** that near the border only one kind of families pairs holds for a pair lighter than 1.73/L, and not for every pair that is light against the room (P-1005). *Open: the same where what binds goes over a distance.*

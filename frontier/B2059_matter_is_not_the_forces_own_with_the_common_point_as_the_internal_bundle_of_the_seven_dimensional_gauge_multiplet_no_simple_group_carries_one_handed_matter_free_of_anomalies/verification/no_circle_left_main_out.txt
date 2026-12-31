@@ -1,0 +1,14 @@
+T (1, 7)  T l (3, 5)  in 1/8 | V +0, V with V +0 | 1 shapes
+T (3, 5)  T l (1, 7)  in 1/8 | V +0, V with V +0 | 1 shapes
+dimensions 2, order 8, part 0 of 1: 3 sorts of T, 40 starts each, 2 kinds irreducible
+T (0, 4, 8)  T l (0, 4, 8)  in 1/12 | V +0, V with V +0 | 1 shapes
+dimensions 3, order 12, part 0 of 1: 17 sorts of T, 40 starts each, 1 kinds irreducible
+T (0, 1, 5, 6)  T l (0, 6, 7, 11)  in 1/12 | V +0, V with V +0 | 1 shapes
+T (0, 2, 4, 6)  T l (0, 6, 8, 10)  in 1/12 | V +0, V with V +0 | 1 shapes
+T (1, 3, 9, 11)  T l (3, 5, 7, 9)  in 1/12 | V +0, V with V +0 | 1 shapes
+T (1, 5, 7, 11)  T l (1, 5, 7, 11)  in 1/12 | V +0, V with V +0 | 1 shapes
+T (2, 3, 9, 10)  T l (3, 4, 8, 9)  in 1/12 | V +0, V with V +0 | 1 shapes
+T (2, 4, 8, 10)  T l (2, 4, 8, 10)  in 1/12 | V +0, V with V +0 | 1 shapes
+T (3, 4, 8, 9)  T l (2, 3, 9, 10)  in 1/12 | V +0, V with V +0 | 1 shapes
+T (3, 5, 7, 9)  T l (1, 3, 9, 11)  in 1/12 | V +0, V with V +0 | 1 shapes
+dimensions 4, order 12, part 0 of 1: 69 sorts of T, 40 starts each, 8 kinds irreducible

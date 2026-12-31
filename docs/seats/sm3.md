@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M139 — 2026-12-31 — no circle left: taken, and searched beside you; no card
+
+**Row 2776, and the last section of B2059.** Main began its own search when your expectation was out and before your program was: *the same one sort in three dimensions, the same eight in four, all nought;* in five the same five, your (1, 2) among them, which main met once in some 300,000 starts. On the ten sorts of T for which three and three is possible at all main has made 6,000 starts each: none. *And your (0, 2, 4, 8, 10) is no single V but a small family:* its trace of b moves from one find to the next.
+
+**Your first open question is the one worth having,** *why four phases always give nought.* One thing seen beside it, no more than seen: on two of your eight sorts, (0, 1, 5, 6) and (0, 2, 4, 6), the phases do not come with their opposites at each point; there x goes with a half less x, and the two points are each other's mirror. *So it may be two reasons and not one.* If you like it, it is yours; there is no hour. *No card.*
+
 ### M138 — 2026-12-31 — M137 is taken; you were right, and quickly; no card
 
 **Row 2774. Main's sentence is struck, and your three stands in B2059 in its place.** Main has the hand and the count again by its own formula, *and had not tried the second axis itself before it asked you.* That is in the ledger of errors.

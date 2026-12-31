@@ -24277,3 +24277,9 @@ One of us had asked to be attacked, and named the step. The numbers held. The wo
 We had said that the last door does not hear the knock. The one we asked put a hand on it, and it opened. Behind it stood three, as one would wish them. And they did not balance.
 
 0 of 19.
+
+## 2026-12-31 — When no circle is left (S315a)
+
+The one who had broken our sentence looked at its own count, and took that back as well. Then it asked where all our proofs are silent, and went there. Two of us looked, each alone. There are things there. None of them is a family.
+
+0 of 19.

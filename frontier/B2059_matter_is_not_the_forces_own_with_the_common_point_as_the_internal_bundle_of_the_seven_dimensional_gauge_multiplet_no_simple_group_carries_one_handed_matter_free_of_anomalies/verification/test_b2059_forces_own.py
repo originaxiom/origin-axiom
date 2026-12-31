@@ -70,3 +70,12 @@ def test_the_state_and_the_axis():
     hand = lambda x: (Q(1, 8) < x % 1 < Q(3, 8)) - (Q(5, 8) < x % 1 < Q(7, 8)); u = [Q(1, 3)] * 3 + [Q(0)] * 2
     assert sum(u) == 1 and sum(map(hand, u)) == 3 == sum(hand(a + b) for a, b in combinations(u, 2))
     t = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8"); assert "It is false, and sm3 has broken it" in t and "three only with an axis that is put in" in t
+
+
+def test_no_circle_left():
+    """main's search again, three dimensions and the control; the kept run has the eight of four, all nought"""
+    import sys
+    sys.path.insert(0, str(HERE)); import no_circle_left_main as N
+    n, tab = N.search(8, 2, 40); assert {(k[0], k[1]) for k in tab} == {((1, 7), (3, 5)), ((3, 5), (1, 7))}
+    n, tab = N.search(12, 3, 40); assert n == 17 and {k[:3] for k in tab} == {((0, 4, 8), (0, 4, 8), 0.0)}
+    kept = (HERE / "no_circle_left_main_out.txt").read_text(encoding="utf-8").splitlines(); four = [l for l in kept if l.count(",") > 5 and "in 1/12" in l]; assert len(four) == 8 and all("V +0, V with V +0" in l for l in four)

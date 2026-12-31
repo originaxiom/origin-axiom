@@ -25,3 +25,8 @@ def test_some_shapes():
 def test_the_kept_output_is_whole():
     n = [int(x) for x in re.findall(r"^part \d (\d+) runs", KEPT, re.M)]; assert len(n) == 18 and sum(n) == 3*199
     assert KEPT.count("not the same: []") == 6 and KEPT.count("not as in the table: []") == 6 and all(float(x) < 1e-6 for x in re.findall(r"from the table ([0-9.e+-]+)", KEPT))
+
+
+def test_the_seats_own_controls_and_its_plant():
+    o = run("contact_by_the_physical_seat.py"); assert "seam comparisons 5616" in o and "disjoint extension pairs 254" in o and "weighted primitive controls 10" in o
+    p = subprocess.run([sys.executable, "-B", "contact_by_the_physical_seat.py", "--zero-seam"], cwd=HERE, capture_output=True, text=True, timeout=600); assert p.returncode == 1 and "FAILED: missed seam" in p.stdout
