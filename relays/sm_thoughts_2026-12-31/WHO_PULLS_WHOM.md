@@ -190,6 +190,8 @@ It takes no exchange, no table and no strength. **How much more it costs on the 
 
 *Of my own accord. Said before the program: EXPECT_NEAR_THE_BORDER.md, b0afa67270; the program: near_the_border.py. Read by nobody.*
 
+**[21:14 UTC. What this section leaves out, and should have said. sm2 (M115, on section 8 of B2150) finds that the *neutral* pair of the heavy halves comes before the one that gives weight: it is pulled half as much again, 18/5 against 12/5. That is my own section 9: if the law goes further up than about twice the first heavy wave, the neutral pairs come first. The table below is at L = 8, and there they are long there. So its numbers, 5 parts in L^4, 1.7 / L and 5.7 / L, hold only if the neutral pairs are kept out by hand. What does not hang on it: two kinds that nothing ties have not the same border. Which of them comes first once the heavy halves have a weight of their own, and how far ahead, nobody has reckoned.]**
+
 The pair is light against the room only if the strength lies just at the border (sm2; B2150, section 3). *That was put down as a price, a number to be fitted. Nobody had asked what follows from it for the families.*
 
 > ~~If the pair is light against the room~~ **If the pair is lighter than about 1.7 / L** (L the length at which the law is stopped, in units of the room's curving)**, then of two kinds of families that nothing ties to each other only one pairs.**
