@@ -1,0 +1,46 @@
+A. N(V) from the two points against c(T on V^l)
+  k 3 axis 6: 1987 solutions, 0 where the two differ | f met {1: 972, 3: 1015}
+     one part: T (0, 4, 8) Tl (0, 4, 8) | T on V^l (0, 4, 8) | N 0 | 155 times
+  k 3 axis 10: 1248 solutions, 0 where the two differ | f met {1: 472, 3: 776}
+  k 4 axis 6: 6809 solutions, 0 where the two differ | f met {0: 1754, 2: 4192, 4: 863}
+     one part: T (0, 1, 5, 6) Tl (0, 6, 7, 11) | T on V^l () | N 0 | 140 times
+     one part: T (0, 2, 4, 6) Tl (0, 6, 8, 10) | T on V^l () | N 0 | 138 times
+     one part: T (1, 3, 9, 11) Tl (3, 5, 7, 9) | T on V^l () | N 0 | 144 times
+     one part: T (1, 5, 7, 11) Tl (1, 5, 7, 11) | T on V^l () | N 0 | 55 times
+     one part: T (2, 3, 9, 10) Tl (3, 4, 8, 9) | T on V^l () | N 0 | 147 times
+     one part: T (2, 4, 8, 10) Tl (2, 4, 8, 10) | T on V^l () | N 0 | 60 times
+     one part: T (3, 4, 8, 9) Tl (2, 3, 9, 10) | T on V^l () | N 0 | 140 times
+     one part: T (3, 5, 7, 9) Tl (1, 3, 9, 11) | T on V^l () | N 0 | 138 times
+  k 4 axis 10: 5200 solutions, 0 where the two differ | f met {0: 933, 2: 3419, 4: 848}
+     one part: T (0, 1, 9, 10) Tl (0, 10, 11, 19) | T on V^l () | N 0 | 38 times
+     one part: T (0, 2, 8, 10) Tl (0, 10, 12, 18) | T on V^l () | N 0 | 43 times
+     one part: T (0, 3, 7, 10) Tl (0, 10, 13, 17) | T on V^l () | N 0 | 44 times
+     one part: T (0, 4, 6, 10) Tl (0, 10, 14, 16) | T on V^l () | N 0 | 25 times
+     one part: T (1, 5, 15, 19) Tl (5, 9, 11, 15) | T on V^l () | N 0 | 30 times
+     one part: T (1, 9, 11, 19) Tl (1, 9, 11, 19) | T on V^l () | N 0 | 24 times
+     one part: T (2, 5, 15, 18) Tl (5, 8, 12, 15) | T on V^l () | N 0 | 47 times
+     one part: T (2, 8, 12, 18) Tl (2, 8, 12, 18) | T on V^l () | N 0 | 12 times
+     one part: T (3, 5, 15, 17) Tl (5, 7, 13, 15) | T on V^l () | N 0 | 41 times
+     one part: T (3, 7, 13, 17) Tl (3, 7, 13, 17) | T on V^l () | N 0 | 12 times
+     one part: T (4, 5, 15, 16) Tl (5, 6, 14, 15) | T on V^l () | N 0 | 45 times
+     one part: T (4, 6, 14, 16) Tl (4, 6, 14, 16) | T on V^l () | N 0 | 23 times
+     one part: T (5, 6, 14, 15) Tl (4, 5, 15, 16) | T on V^l () | N 0 | 38 times
+     one part: T (5, 7, 13, 15) Tl (3, 5, 15, 17) | T on V^l () | N 0 | 43 times
+     one part: T (5, 8, 12, 15) Tl (2, 5, 15, 18) | T on V^l () | N 0 | 44 times
+     one part: T (5, 9, 11, 15) Tl (1, 5, 15, 19) | T on V^l () | N 0 | 25 times
+  k 5 axis 6: 18302 solutions, 0 where the two differ | f met {1: 9305, 3: 7964, 5: 1033}
+     one part: T (0, 1, 5, 7, 11) Tl (0, 1, 5, 7, 11) | T on V^l (0,) | N 0 | 5 times
+     one part: T (1, 2, 4, 7, 10) Tl (1, 2, 4, 7, 10) | T on V^l (2,) | N 1 | 324 times
+     one part: T (1, 3, 4, 7, 9) Tl (1, 3, 4, 7, 9) | T on V^l (4,) | N 1 | 484 times
+     one part: T (1, 3, 5, 7, 8) Tl (1, 7, 8, 9, 11) | T on V^l (8,) | N -1 | 13 times
+DECISIVE: N(V) = c(T on V^l) on 33546 of 33546
+B. counting, axes 2 to 30
+  axis 2: f = 3 and three and three: [] | as said by hand: True | f = 5: equal numbers not nought 2 in 4 ways to fall into rings, free of all sums: []
+  axis 6: f = 3 and three and three: [(2, 2, 2)] | as said by hand: True | f = 5: equal numbers not nought 44 in 78 ways to fall into rings, free of all sums: []
+  axis 10: f = 3 and three and three: [(3, 3, 3), (3, 3, 4)] | as said by hand: True | f = 5: equal numbers not nought 246 in 360 ways to fall into rings, free of all sums: []
+  axis 14: f = 3 and three and three: [(4, 4, 4), (4, 4, 5), (4, 4, 6), (4, 5, 5), (5, 5, 5)] | as said by hand: True | f = 5: equal numbers not nought 759 in 1029 ways to fall into rings, free of all sums: []
+  axis 18: f = 3 and three and three: [(5, 5, 5), (5, 5, 6), (5, 5, 7), (5, 5, 8), (5, 6, 6), (5, 6, 7), (6, 6, 6), (6, 6, 7)] | as said by hand: True | f = 5: equal numbers not nought 1885 in 2454 ways to fall into rings, free of all sums: []
+  axis 22: f = 3 and three and three: 14 triples | as said by hand: True | f = 5: equal numbers not nought 3919 in 4871 ways to fall into rings, free of all sums: []
+  axis 26: f = 3 and three and three: 20 triples | as said by hand: True | f = 5: equal numbers not nought 7348 in 8903 ways to fall into rings, free of all sums: []
+  axis 30: f = 3 and three and three: 30 triples | as said by hand: True | f = 5: equal numbers not nought 12571 in 14932 ways to fall into rings, free of all sums: []
+DECISIVE: the list by hand for f = 3 is right on all axes: True | f = 5, free of all sums: 0
