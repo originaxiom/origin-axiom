@@ -1,0 +1,17 @@
+1. A HISTORY WITH ITS PLACE AT REST AT A HALF POINT (reader: 2+2+1, traces 6,6,6,6,34 after two rounds)
+   counts of letters: [(1, 2), (2, 5)]
+   as a braid of four: (3, 1, -2, -2) ; the four points end as [1, 0, 3, 2]
+   after two rounds, seen from the five sides: [(True, 6), (True, 6), (True, 6), (True, 6), (True, 34)]
+   beside the seam, all words in s1, s2 up to seven letters: the three others see plain winding only
+     views 22012 ; not plain winding: 0
+2. PLUS AND MINUS PARTS (reader: 1,4 ; with four exchanged 1,1 ; with five exchanged 1,0)
+   none exchanged (1, 4) ; four exchanged (1, 1) (turnings left: 12 of 20 ) ; five exchanged (1, 0)
+3. ARE THE SHORTEST HIDDEN RUNS BALANCED (reader: 8 of 84 have no balanced spelling of twelve steps)
+   net counts met: {((-1, -1, -1, -1), (0, 0, 0, 0)): 9, ((0, 0, 0, 0), (1, 1, 1, 1)): 7, ((-2, -2, -2, -2), (-1, -1, -1, -1)): 6, ((-1, -1, -1, -1), (0, 0, 0, 0), (1, 1, 1, 1)): 20, ((-2, -2, -2, -2), (-1, -1, -1, -1), (0, 0, 0, 0)): 24, ((0, 0, 0, 0), (1, 1, 1, 1), (2, 2, 2, 2)): 16, ((1, 1, 1, 1), (2, 2, 2, 2)): 2}
+   without a balanced spelling: 8
+4. THE SEAM WALKS (reader: inner, and no net number of times round for any of the 84)
+   four loops of the seam whose product is nothing: (1, (1, 2, 3, 4))
+   one loop alone, inner: False
+   by kind and number of times round: {('odd', (0, 0)): 56, ('even', (0, 0)): 28}
+5. A STATE OF THE SPHERE WITH FIVE HOLES (reader: moved by all 84). Modulo a prime
+   moved: 84 of 84 ; control, no walk: True
