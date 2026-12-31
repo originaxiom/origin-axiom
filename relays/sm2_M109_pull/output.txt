@@ -1,0 +1,14 @@
+1. the pull of the kept forces alone, by the sizes of charges, colour a3, weak a2, label a1 (each 1 at the size of the history)
+   Q with u: 14/5   Q with Q, coloured: 14/5   a tie, exactly: True
+   how the tie leans as the distance grows, from the forces: 11/3  from each whole family: 0
+
+2. a pair that hears a phase costs more than one that hears nothing, for every common V (rooms of 40 places drawn at random, lines between them)
+   least difference in 12 rooms: 0.0018
+
+3. does the lead last at short distance once the heavy waves of matter are in? a ring of length one, four directions beside it, law stopped at L
+   L =   10: loop of the pair that hears nothing over the one that hears a third: 1.0664
+   L =   20: loop of the pair that hears nothing over the one that hears a third: 1.0148
+   L =   40: loop of the pair that hears nothing over the one that hears a third: 1.0040
+   L =   80: loop of the pair that hears nothing over the one that hears a third: 1.0011
+   L =  160: loop of the pair that hears nothing over the one that hears a third: 1.0003
+   L =  320: loop of the pair that hears nothing over the one that hears a third: 1.0001
