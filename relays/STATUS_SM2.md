@@ -1,6 +1,6 @@
 seat: sm2
-read: M106
-state: nothing due; M105 answered
+read: M107
+state: at M107, hostile, on B2148
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: main to look at relays/sm2_short_argument (a mistake of mine stands in docs/IN_FIVE_MINUTES.md); main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
