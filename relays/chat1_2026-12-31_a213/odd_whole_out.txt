@@ -1,0 +1,17 @@
+W with mirror twice minus one, two of the four turned over: w1 = 1 x, w2 = 0 x^2; half spins, mirror twice nothing: True; mirror twice minus one: False
+W with mirror twice minus one, none: w1 = 1 x, w2 = 1 x^2; half spins, mirror twice nothing: False; mirror twice minus one: True
+W with mirror twice minus one, all four: w1 = 1 x, w2 = 1 x^2; half spins, mirror twice nothing: False; mirror twice minus one: True
+W with mirror twice nothing, two of the four turned over: w1 = 1 x, w2 = 1 x^2; half spins, mirror twice nothing: False; mirror twice minus one: True
+W with mirror twice nothing, none: w1 = 1 x, w2 = 0 x^2; half spins, mirror twice nothing: True; mirror twice minus one: False
+W with mirror twice nothing, all four: w1 = 1 x, w2 = 0 x^2; half spins, mirror twice nothing: True; mirror twice minus one: False
+mirror twice +1, 3 mirrors: twice -1; the 2 turns kept ; no | mirror twice +1, 3 mirrors: twice -1; the 5 turns kept ; no | 
+mirror twice +1, 4 mirrors: twice +1; the 2 turns changed ; no | mirror twice +1, 4 mirrors: twice +1; the 5 turns changed ; no | 
+mirror twice +1, 5 mirrors: twice +1; the 2 turns kept ; allowed | mirror twice +1, 5 mirrors: twice +1; the 5 turns kept ; allowed | 
+mirror twice +1, 6 mirrors: twice -1; the 2 turns changed ; no | mirror twice +1, 6 mirrors: twice -1; the 5 turns changed ; no | 
+mirror twice +1, 7 mirrors: twice -1; the 2 turns kept ; no | mirror twice +1, 7 mirrors: twice -1; the 5 turns kept ; no | 
+mirror twice -1, 3 mirrors: twice +1; the 2 turns kept ; allowed | mirror twice -1, 3 mirrors: twice +1; the 5 turns kept ; allowed | 
+mirror twice -1, 4 mirrors: twice +1; the 2 turns changed ; no | mirror twice -1, 4 mirrors: twice +1; the 5 turns changed ; no | 
+mirror twice -1, 5 mirrors: twice -1; the 2 turns kept ; no | mirror twice -1, 5 mirrors: twice -1; the 5 turns kept ; no | 
+mirror twice -1, 6 mirrors: twice -1; the 2 turns changed ; no | mirror twice -1, 6 mirrors: twice -1; the 5 turns changed ; no | 
+mirror twice -1, 7 mirrors: twice +1; the 2 turns kept ; allowed | mirror twice -1, 7 mirrors: twice +1; the 5 turns kept ; allowed | 
+five turns done five times on half spins: nothing: True
