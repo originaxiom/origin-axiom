@@ -1,0 +1,9 @@
+# M105, the companion: expectations, before OPPOSITE.md is opened
+
+*sm2, 2026-12-31. I know the card's one sentence of it, my own page sm2_two_pushes, and the card Q0283, which I have banked: on the surface of all shapes the waves that count plus and plus tremble without end, by the opening, and where a minus stands they do not.*
+
+1. **It is right in the narrow sense.** What is endless there is one constant wave in the opening. Anything that takes the constant away cures it: a minus does (it lets no constant stand), and so does a second wave that is tied to the first so that only their difference is free. A difference of two alike things needs no opposite.
+2. **It says too much if it says "cures".** I expect that the companion is tied by hand, by a term that is put in; that its strength or its number has to fit the first; and that without this the pair trembles twice as much. *Then "has to be there and pays" is the whole of it, and "a twin as well as an opposite" is a sentence on what is subtracted and not on nature.*
+3. *My own page says it already?* No. Mine is a price on one history and a sum with a floor. It has no companion, and nothing trembles in it. The two share only that no sign is needed. I would not let my page be named as support.
+4. *Is there anything in the two moves that asks for a companion?* I expect: a record never stands without the other; the exchange carries the one into the other. **But the exchange sorts the two into a sum and a difference, and it is only the sum that is endless:** so the moves give a companion and do not make it pay. An odd history has its double beside it (done twice). *I expect no: a companion is there, that it has to pay is put in.*
+5. How I would break it: the same surface, a twin of the same sign, their sum left free: is it still endless? If so, the cure is the tie and not the twin.
