@@ -1,0 +1,6 @@
+sign 1 : no C
+sign -1 phase 0 : done twice +1
+sign -1 phase 1 : done twice +1
+sign -1 phase 2 : done twice +1
+sign -1 phase 3.14 : done twice +1
+   as a map of the directions it is the fold: True ; at phase pi it is minus itself: True
