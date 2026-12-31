@@ -1,0 +1,10 @@
+  0.01   tightest of all: carries 3 of the three and 1 of the two, families (1, 1) | over the best pair of another kind 1.0004 (it carries 2, 2; families (1, 1)) | over its coloured partner 1.0004 | the doublet
+  0.1    tightest of all: carries 3 of the three and 1 of the two, families (2, 2) | over the best pair of another kind 1.0039 (it carries 2, 2; families (1, 1)) | over its coloured partner 1.0039 | the doublet
+  0.5    tightest of all: carries 3 of the three and 1 of the two, families (2, 2) | over the best pair of another kind 1.0178 (it carries 2, 2; families (1, 1)) | over its coloured partner 1.0178 | the doublet
+  2      tightest of all: carries 3 of the three and 1 of the two, families (2, 2) | over the best pair of another kind 1.0546 (it carries 2, 2; families (1, 1)) | over its coloured partner 1.0546 | the doublet
+  8      tightest of all: carries 3 of the three and 1 of the two, families (2, 2) | over the best pair of another kind 1.1139 (it carries 2, 2; families (1, 1)) | over its coloured partner 1.1139 | the doublet
+  30     tightest of all: carries 3 of the three and 1 of the two, families (1, 1) | over the best pair of another kind 1.1582 (it carries 2, 2; families (1, 1)) | over its coloured partner 1.1582 | the doublet
+  120    tightest of all: carries 3 of the three and 1 of the two, families (1, 1) | over the best pair of another kind 1.1789 (it carries 2, 2; families (2, 2)) | over its coloured partner 1.1789 | the doublet
+  500    tightest of all: carries 3 of the three and 1 of the two, families (1, 1) | over the best pair of another kind 1.1855 (it carries 2, 2; families (3, 3)) | over its coloured partner 1.1855 | the doublet
+  inf    tightest of all: carries 3 of the three and 1 of the two, families (1, 1) | over the best pair of another kind 1.1877 (it carries 2, 2; families (3, 3)) | over its coloured partner 1.1877 | the doublet
+of all pairs of all families the doublet is the tightest, each Q with its own u: yes

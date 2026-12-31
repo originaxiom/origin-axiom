@@ -1,0 +1,15 @@
+the light steps fit the walls to 4e-06, the next would to 2e-02 (2 s)
+rays 6700, cell's volume 9.1036, e's step is real to 9e-14; how round Q's step is: the sum of |f| over the cell is 0.513 of the sum of rho, for each family [0.513 0.513 0.513] (6 s)
+
+square of the motion | with a cube root: doublet / partner, doublet / (Q with d), the doublet is of each Q with its own u | with a sign: doublet / partner, crosswise | checks
+  largest  | 1.1877, 1.3048, 1.00 | 1.0245, 1.00 | only places where both are | 10 s
+  0.01     | 1.0004, 1.0773, 1.00 | 1.0000, 1.00 | sum rule 2e-05, both ways 2e-05, walls 2e-04 | 8 s
+  0.1      | 1.0039, 1.0811, 1.00 | 1.0004, 1.00 | sum rule 2e-05, both ways 2e-05, walls 2e-04 | 9 s
+  0.5      | 1.0178, 1.0963, 1.00 | 1.0020, 1.00 | sum rule 2e-05, both ways 2e-05, walls 2e-04 | 13 s
+  2        | 1.0546, 1.1378, 1.00 | 1.0064, 1.00 | sum rule 2e-05, both ways 1e-05, walls 2e-04 | 10 s
+  8        | 1.1139, 1.2094, 1.00 | 1.0144, 1.00 | sum rule 1e-05, both ways 1e-05, walls 2e-04 | 10 s
+  30       | 1.1582, 1.2662, 1.00 | 1.0206, 1.00 | sum rule 9e-06, both ways 1e-05, walls 3e-04 | 11 s
+  120      | 1.1789, 1.2933, 1.00 | 1.0234, 1.00 | sum rule 1e-05, both ways 2e-05, walls 9e-04 | 15 s
+  500      | 1.1855, 1.3019, 1.00 | 1.0242, 1.00 | sum rule 6e-06, both ways 8e-06, walls 2e-03 | 17 s
+with a cube root the doublet, of each Q with its own u, is ahead of both at every distance: yes
+      3 exit 0

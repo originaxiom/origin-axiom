@@ -2,7 +2,7 @@
 
 *It comes from the author's question whether everything might come from light. A weight is what stands between two weightless halves (COULD_IT_BE_LIGHT.md). Has it to be put in at all? The expectation was out before any program and any search (who_pulls_whom/EXPECT.md, c5cdeb52a3). Nobody else has gone through this. No measured number. 0 of 19.*
 
-**In three lines.** On our page what gives weight is not on the list, and would have to be put in. *Perhaps not:* the force that is on the list pulls the light halves together, and **the pair that it pulls most has just the charges of what gives weight, and stands without its coloured partner.** The reason is that two is less than three. *Whether it pulls hard enough I do not know, and our page cannot say it.*
+**In three lines.** On our page what gives weight is not on the list, and would have to be put in. *Perhaps not:* the force that is on the list pulls the light halves together, and **the pair that it pulls most has just the charges of what gives weight, and stands without its coloured partner.** The reason is that two is less than three. *Whether it pulls hard enough I do not know, and our page cannot say it.* **[Asked since on the ring run's own waves, where it could have ended: it holds there at every distance, section 7.]**
 
 ## 1. What the books have
 
@@ -49,7 +49,7 @@ A pair of two tens carries four letters and lacks one. Four letters can be taken
 ## 5. What stands against it
 
 1. **Strong enough? Nobody here knows.** In seven directions a force does grow strong, but where the law stops is not on our page.
-2. **At short distance, where it is strong, the theorem does not hold.** With a sign the coloured partner wins there in most made-up rooms. With a cube root the doublet won at every distance tried, with one family.
+2. **At short distance, where it is strong, the theorem does not hold.** With a sign the coloured partner wins there in most made-up rooms. With a cube root the doublet won at every distance tried, with one family. *(In our own room it wins at every distance, with either: section 7.)*
 3. **The heavy halves of the other hand are there as well.** A ten with a ten-bar is pulled more than any pair in the table (36/5 against 24/5). Such a pair carries nothing and holds no two light halves, but what it does to the room I have not asked. Uekusa's result says that it matters.
 4. Made-up rooms are not ours. One exchange is a first go, and the strong case is just where a first go is not to be trusted.
 5. That three alike ones weigh the same is again not the world, and one need not know a number for that. This leaves P-1001's question where it is.
@@ -57,3 +57,27 @@ A pair of two tens carries four letters and lacks one. Four letters can be taken
 ## 6. How the expectation did
 
 Right: the two formulas, the order, and that no other pair is tighter. Wrong: at b = 0 a third pair is as tight, the same doublet as a difference of two families. *Not seen:* section 3, that the pull is no single number. **What to ask next:** the same on the ring run's own waves, at every distance. If the coloured partner wins there where the pull is strong, this is over.
+
+## 7. On the ring run's own waves, at every distance (01:04 UTC)
+
+*What would end it was written down before (EXPECT_ON_THE_RING_RUN.md, d14b67dd38). The room is LLFLLFLLF, closed evenly, with its 48 walls; the waves are its own light steps, for three families told apart by the three signs; the pull is one exchange, solved on the whole room. Two programs: on_the_ring_run.py with the table of section 2, and all_pairs.py, which takes all pairs of all three families at once from the matrices, with no formula by hand.*
+
+| square of the motion | the doublet over its coloured partner, cube root | over Q with d | over its coloured partner, sign |
+|---|---|---|---|
+| 0.01 | 1.0004 | 1.077 | 1.0000 |
+| 0.5 | 1.018 | 1.096 | 1.002 |
+| 2 | 1.055 | 1.138 | 1.006 |
+| 8 | 1.114 | 1.209 | 1.014 |
+| 30 | 1.158 | 1.266 | 1.021 |
+| 500 | 1.186 | 1.302 | 1.024 |
+| the shortest distance | **1.188** | **1.305** | **1.024** |
+
+**The doublet is the tightest of all pairs at every distance, and its lead is greatest where the force is strongest.** With a cube root each Q goes with its own u, all three alike; with a sign two families go crosswise. The two programs agree to every digit shown. *Checks:* the light steps fit the walls to 4e-06, the pull obeys its sum rule to 2e-05 and is the same both ways to 2e-05, and with more terms (23 and 28 for 21 and 24) nothing changes in the four digits; the control, with the parted exchange taken the wrong way round, fails.
+
+*How round Q's step is,* on which it hung: half way between a line and a circle (0.51).
+
+**My guesses:** ahead everywhere, right. Q with d behind, right. Each with its own, right. *That the lead is smallest at short distance: wrong, it is just the other way about.*
+
+*Not counted:* two other runs with a cube root were tried. They do not keep the three signs each by itself, and the program says so by its own checks.
+
+**What is still open,** and could end it: whether the pull is strong enough; more than one exchange; and the heavy halves of the other hand (5.3). *A thought on the last, not worked out:* a ten with a ten-bar is pulled most of all, but only halves that have an opposite can do that. What they leave is what has none, and that is the light halves; among these the doublet comes first. So the first pairing may take the heavy ones out of the way and not spoil the second. It would change where the light ones lie, and that has to be reckoned.
