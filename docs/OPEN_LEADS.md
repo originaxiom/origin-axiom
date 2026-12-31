@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, through B2150):** what gives weight, as two halves that pair, has been attacked for the first time and does not end, but it is not for nothing: two things without weight come with it (P-1005, B2150). Out: the SM seat's answer (M199); the theorem on curved and clean, hostile (M133).
+
 > **Currency (2026-12-31, through B2149 and P-1011):** no light pair beside the three on any evenly curved closed run up to a trace of 60; with no phase it is a theorem. Open: why a number is just nought on nine of these runs (P-1011). Out: what gives weight, hostile (P-1005; M36, M68, M109).
 
 > **Currency (2026-12-31, with P-1008 and P-1009):** partners in the hexagon do not carry the same matter, and P-1007 is closed. Answered: an evenly curved history has no light pair beside its three on any of the 65 runs, with no phase never, and with a phase by no law (P-1008, B2149). Open: does the hand go along the way from one history to the tones of all (P-1009)?

@@ -1,0 +1,5 @@
+1 the turn keeps the mass of the arrow: True ; nothing is light where the arrow is not nothing: True
+2 waves held where the arrow vanishes: 1 (two components each); of one hand: True ; the two spins joined to nothing: True
+3 matter of SU(5) with up to nine boxes: 45 kinds; knot and cubes odd together on all: True
+  why, for all: both counts of a product are (states of the one) x (count of the other) and the other way round: True ; and on the four that make all others they are {1: (1, 1), 2: (3, 1), 3: (3, -1), 4: (1, -1)}
+4 a family, ten and five-bar: cubes 0, waves in the smallest knot 4, even: True

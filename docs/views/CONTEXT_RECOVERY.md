@@ -114,8 +114,8 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1846 |
-| … PROVED | 1375 |
+| arcs with a verdict file | 1847 |
+| … PROVED | 1376 |
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
@@ -125,14 +125,15 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2756 |
+| harvest rows (the last number) | 2759 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
-| B2149 | PROVED | “ON AN EVENLY CURVED CLOSED HISTORY NOTHING LIGHT STANDS BESIDE THE THREE, WITH NO PHASE ALWAYS, AND WITH A PHASE ON ALL SIXTY-FIVE UP TO A TRACE OF SIXTY, BUT BY NO LAW (P-1008; data-free; no run chosen; the SM seat's):…” |
+| B2150 | PROVED | “IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM sea…” |
+| B2149 | PROVED | “ON A CLOSED HISTORY THAT IS EVENLY CURVED LIKE A SADDLE NOTHING LIGHT STANDS BESIDE THE THREE, WITH NO PHASE ALWAYS, AND WITH A PHASE ON ALL SIXTY-FIVE UP TO A TRACE OF SIXTY, BUT BY NO LAW (P-1008; data-free; no run ch…” |
 | B2148 | PROVED | “WHERE NOTHING IS THERE, A LARGER SPACE WITHOUT AN EDGE HOLDS NO SADDLE WHOSE PLACES ARE ALL ALIKE TOGETHER WITH WHAT IS AROUND THEM (P-1006; data-free; no run chosen; the web seat's, at a question of the author's): said…” |
 | B2147 | PROVED | “A CLOSED SPACE WITH ALL THREE, AND IT HEARS NOTHING OF A HISTORY (P-1006; data-free; no run chosen; the physical seat's): in enough directions there is a closed ball-shaped space in which any given closed evenly curved…” |
 | B2146 | PROVED | “A CURVED HISTORY AT REST, GRAVITY OF FINITE STRENGTH, AND NOTHING THAT WEIGHS LESS THAN NOTHING: NOT ALL THREE (P-1006; data-free; no run chosen; the web seat's): in any complete larger space, closed or endless, of any…” |
@@ -143,7 +144,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2141 | PROVED | “THE PIECES THAT WE HAD SEPARATELY, LAID SIDE BY SIDE (the author's question, P-1000; data-free; no run chosen; nearly every piece on record before, most of them the SM seat's and the builder's): what stands on a step do…” |
 | B2140 | PROVED | “REVIEW 104 ENTERED: ELEVEN OF THE FIFTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL FIVE OF THE CODE AND SIX OF TEN ON THE PAGES, WHAT PASSED BEING COUNTS AND A SCOPE WITH NOTHING BESIDE THEM; SOME TWENTY FAULTS I…” |
 | B2139 | PROVED | “WHILE LIGHT RULES FLAT FURTHER DIRECTIONS COME TO REST BY THEMSELVES AND NOTHING HAS TO HOLD THEM; DUST SETS THEM GOING AGAIN, AND WHAT GOES ROUND IS WHAT IS LEFT OF THE WALL (P-998; data-free; the first two sections ma…” |
-| B2138 | PROVED | “IF A FORCE CAN POINT ONLY ALONG OURS, THEN FROM THE BEGINNING ALL THREE OF OURS GROW AND AT LEAST ONE FURTHER DIRECTION SHRINKS; AND THE COUNTS OF MATTER DO NOT HEAR IT (P-993, P-998; data-free; attacked by agy-002, M21…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S314s A PAIR, AND ITS PRICE (B2150; P-1005) (2026-12-31)”
 - “S314r CURVED AND CLEAN, COUNTED TWICE (B2149; P-1008 closed, P-1011 new) (2026-12-31)”
 - “S314q A DOOR FOR EVERYBODY (B2147; P-1006 closed) (2026-12-31)”
 - “S314p CURVED AND CLEAN (P-1008, P-1009, new; P-1007 closed; B2148, B2147, B2144, B2124 mended) (2026-12-31)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314n A CLOSED SPACE WITH ALL THREE (B2147; B2146, B2144; P-1006, P-1007, P-1002, P-963, P-978) (2026-12-31)”
 - “S314m NOT ALL THREE (B2146; P-1006, P-1007, P-1005) (2026-12-31)”
 - “S314l THE PROGRAM THAT COMPARES (P-992, P-1005; R104-1 to R104-6) (2026-12-31)”
-- “S314k FOUR ATTACKS (B2145, B2144; P-1006, P-1004, P-1001, P-978, P-963) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314r).** **On an evenly curved closed history nothing light stands beside the three** (B2149, new; the SM seat, row 2756, and main by a way that shares nothing with it): with no phase it is a theorem; with a phase it is so on all 65 runs up to a trace of 60, and by no law. *It chooses nothing among the evenly curved runs.* P-1008 is closed. Why a number is just nought on nine of these runs nobody knows (P-1011, new). Out: what gives weight, hostile (P-1005; M36, M68, M109). 0 of 19.”
+“LATEST (2026-12-31, S314s).** **What gives weight, as two halves that pair, has been attacked for the first time** (sm2, row 2757; B2150, new): one sentence of it stands by no first go, *and it brings two neutral things without weight that nobody ordered,* a number to be fitted, and no weight for d and e. The line *nothing is asked of the whole* of the argument is made again by main (R104-7). Three owed items of Review 104 are done or on their way. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

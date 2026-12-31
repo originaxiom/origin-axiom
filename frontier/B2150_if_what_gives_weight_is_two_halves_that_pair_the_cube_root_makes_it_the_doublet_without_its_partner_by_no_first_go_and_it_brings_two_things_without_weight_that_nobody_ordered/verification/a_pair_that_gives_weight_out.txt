@@ -1,0 +1,7 @@
+1 two tens into a five, all 24: pull 24/5
+  Q with u, the doublet            {'colour': '8/3', 'weak': '0', 'label': '2/15'} together 14/5
+  Q with Q, its coloured partner   {'colour': '4/3', 'weak': '3/2', 'label': '-1/30'} together 14/5
+  as the distance grows the tie leans to the doublet by 11/3 from the forces, by 0 from a whole family
+2 forty rooms by lot, any V: what hears a cube root lies above what hears nothing, by at least 0.0026
+3 three pairs, each of a family with itself: phases that can be moved at no cost 3, taken up by the weak force 1, left without weight 2
+  the control, one pair shared by the three: 0 left

@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1846** |
-| words of findings prose | **1,858,153** |
+| research arcs with findings | **1847** |
+| words of findings prose | **1,859,514** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1846** (100.0 %) |
+| arcs carrying an authored verdict | **1847** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and routed alike, and those are a lower bound on the corpus's negatives, not a c
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1375 |
+| PROVED | 1376 |
 | NEGATIVE | 408 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -64,9 +64,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2149`** (1478 words, 0 locks)  
-“ON AN EVENLY CURVED CLOSED HISTORY NOTHING LIGHT STANDS BESIDE THE THREE, WITH NO PHASE ALWAYS, AND WITH A PHASE ON ALL SIXTY-FIVE UP TO A TRACE OF SIXTY, BUT BY NO LAW (P-1008; data-free; no run chosen; the SM seat's): with no phase it is a theorem, since one number, minus two and a sum of t minus one numbers above two, would have to be nought; with a phase that the run keeps there are two bendings or four and nothing else, four only if that number weighed with the phase is nought, and it takes both signs and steps over nought along a family of runs; counted by two hands and two ways that share nothing, 3,883 phases by the seat and all 129,586 phases of the 65 rooms by main, no pair on any; so clean chooses nothing among the evenly curved runs; why the number is just nought at some phases of nine runs nobody knows; 0 of 19.”  
-`B2149_on_an_evenly_curved_closed_history_nothing_light_stands_beside_the_three_with_no_phase_always_and_with_a_phase_on_all_sixty_five_up_to_a_trace_of_sixty_but_by_no_law/FINDINGS.md`
+**PROVED — `B2150`** (1259 words, 0 locks)  
+“IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM seat's, the sentence and the price sm2's, hostile): whatever binds two tens into a five, if it is alike for all five letters close by, the part with colour hears the cube root and lies above the doublet, which hears nothing; that two tens pair is not shown; three pairs, each of a family with itself, break three numbers that the force keeps, the weak force takes up one, and two neutral things stay without weight at every order of the force; the d- and e-kinds get nothing at first go, the three u-kinds weigh alike, and how large it is would be a fitted number; the three points made again by main by other ways; read by no seat of another kind yet; 0 of 19.”  
+`B2150_if_what_gives_weight_is_two_halves_that_pair_the_cube_root_makes_it_the_doublet_without_its_partner_by_no_first_go_and_it_brings_two_things_without_weight_that_nobody_ordered/FINDINGS.md`
 
 **NEGATIVE — `B2144`** (2628 words, 0 locks)  
 “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argument uses is common, a ring on 70, room for a sign on 129, for a cube root on 88, each sign and a cube root on 14, four of them evenly curved; no two properties go together or shut each other out that are not the same in other words or plain arithmetic by threes; three ticks stand at the edge as every run does whose rows are all one, and the run 3, 3, 3 at none; two in three lose all their curving when closed; and the shorter run 1, 1, 5 is a line times a surface, known since B2080, on which a thing with a true direction and a cube root has four light things of the one hand and one of the other, so a pair beside its three, while on 1, 1, 2, with a trace of six, every phase has three and none (both counts by the SM seat as well, by another way); ten properties, one run at a time; the table counted by nobody else yet, and 0 of 19.”  

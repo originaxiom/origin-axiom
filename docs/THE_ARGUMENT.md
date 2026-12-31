@@ -59,7 +59,7 @@ So how many there are of each can be counted, *the three being in the word* dire
 | **three families, net** | each whole: Q, u, d, L, e and a neutral state, of one hand. Two points, half a count at each, times the three values that a direction has. *Where a history leaves a pair of both hands beside them nothing keeps it light;* on three ticks there is none | B2064, B2083, B2091 |
 | **the three known forces, and no place at which they differ** | an even number of such points hears any sign; there are two, and some sign is heard at neither if the trace is even | B2087, B2098 |
 | **no scalar comes with the force,** and every heavy wave of matter has both hands | the second reader; sm2 | |
-| **nothing is asked of the whole** that its two points do not ask | for any number of families (the SM seat, M119, row 2337; sm2 by a road of its own, M54, row 2339) | |
+| **nothing is asked of the whole** that its two points do not ask | for any number of families (the SM seat, M119, row 2337; sm2 by a road of its own, M54, row 2339; made again by main, 2026-12-31, `relays/main_2026-12-31_together/`) | |
 
 ## Other ways
 

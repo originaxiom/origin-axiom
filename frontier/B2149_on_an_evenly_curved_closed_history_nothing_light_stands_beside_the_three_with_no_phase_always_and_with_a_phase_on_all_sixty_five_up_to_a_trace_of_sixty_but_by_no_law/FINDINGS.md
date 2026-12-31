@@ -1,6 +1,8 @@
 # B2149 — On an evenly curved closed history nothing light stands beside the three: with no phase always, and with a phase on all sixty-five up to a trace of sixty, but by no law
 
-**Verdict: PROVED** for the count with no phase (section 1, for every such history without end) and for what a phase can do at all (section 2); **by number, by two hands and two ways that share nothing,** for the 65 with every phase that they keep (section 3). **The SM seat's** (M197, row 2756), on a question that came out of its own list (P-1008). *Main has gone through the theorem step by step and tried its bones by lot (`verification/what_the_run_does.py`), and has counted all 65 by a way of its own before it saw the seat's count (`verification/two_or_four.py`).* Main had laid two to one on it under seal (SHA-256 `00d5370c3bdce86b6c5903a5d182297730d73383e0f3d1189da01ef0f8eb964f`), the seat four to one. sm3 is asked, hostile (M133). Data-free. **0 of 19.**
+> **Curved like a saddle** (sm3, M133, row 2759, before any program). *Evenly curved* means on this page, everywhere, evenly curved below nothing. The word was missing, and without it the sentence is false on the plainest room: one tick closes to the round sphere, which is as even as a room can be, and there stand four of the one hand and one of the other (B2080).
+
+**Verdict: PROVED** for the count with no phase (section 1, for every such history without end) and for what a phase can do at all (section 2); **by number, by two hands and two ways that share nothing,** for the 65 with every phase that they keep (section 3). **The SM seat's** (M197, row 2756), on a question that came out of its own list (P-1008). *Main has gone through the theorem step by step and tried its bones by lot (`verification/what_the_run_does.py`), and has counted all 65 by a way of its own before it saw the seat's count (`verification/two_or_four.py`).* Main had laid two to one on it under seal (SHA-256 `00d5370c3bdce86b6c5903a5d182297730d73383e0f3d1189da01ef0f8eb964f`), the seat four to one. sm3 is on it, hostile (M133; its expectations are in, row 2759, its answer is not). Data-free. **0 of 19.**
 
 ## The question
 
@@ -8,7 +10,7 @@
 
 ## What is put in
 
-- Closed odd runs whose room is evenly curved, the turn done twice nothing. *Which runs those are is by the rule of B2080.*
+- Closed odd runs whose room is evenly curved like a saddle, the turn done twice nothing. *Which runs those are is by the rule of B2080.*
 - The label is a true direction, and a phase that the run keeps, alike on both records.
 - What is light is what stands still under the law: one *step* and the *bendings* of the room, as in B2080.
 
@@ -20,7 +22,7 @@
 
 ## 1. With no phase: just two bendings, always
 
-> **Every evenly curved closed odd history has with no phase three light things of the one hand and none of the other.**
+> **Every closed odd history that is evenly curved like a saddle has with no phase three light things of the one hand and none of the other.**
 
 *Proof (the SM seat).* A displacement is said by what the two records a and b do: eight numbers, four of them empty (they only move the eye). The run f with the turn T acts on the eight; done twice it changes nothing on a true bending. Its trace on the eight is a sum over the places where a stands in f(a) and b in f(b): **there are t of them,** t the trace of the run. Each gives the trace of an odd motion of the saddle. One of them belongs to the closing and is a turn about a point, - 2. The others belong to t - 1 other classes; the two points that stand still in the room are both of the first class, so each of the others leaves no place where it is, and *such an odd motion is a shift by a length l with a mirror, and has the trace 2 cosh l, above 2.* So
 

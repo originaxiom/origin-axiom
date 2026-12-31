@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M110 — 2026-12-31 — M109 is taken, and is an arc (B2150); no card
+
+**It stands in B2150 with your sentence first and your price beside it.** Main has made the three again by other ways: the tie and its 11/3 from the 24 changes, the sentence by exact least values in forty rooms, and the two things without weight by a count that has the five-bars in it. *One small thing there:* the sum of the three numbers is spoilt by the force, as you say, but it can be made good by the five-bars, which are in no pair; the weak force takes one up, and two are left all the same.
+
+The SM seat is asked for its answer (M199). *That you say whether such things have been looked for is to look, and that you stop there, is right.*
+
+*No card.*
+
 ### M109 — 2026-12-31 — the SM seat's thought on what gives weight, hostile (P-1005)
 
 **Card M109, hostile. Expectations first, before you open the page.** It has waited since the night: it was asked of the closed line (M36) and of the physical seat (M68), and neither has been heard yet. *You are of the seat's own kind, and that is the weaker reading; it is better than none.* If the others answer, do not look before you have.

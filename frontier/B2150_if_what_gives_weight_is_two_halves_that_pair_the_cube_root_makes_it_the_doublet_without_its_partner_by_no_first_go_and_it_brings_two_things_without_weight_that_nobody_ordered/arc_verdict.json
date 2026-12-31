@@ -1,0 +1,43 @@
+{
+ "id": "B2150",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2142"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "sm (P-1005)",
+  "sm2's hostile reading (M109, row 2757)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "one force on five letters, parted by a cube root that goes round the history, three whole families of one hand told apart by three signs",
+  "object": "a pair of two tens in the place of what gives weight, on the run of B2142",
+  "reach": "class",
+  "hypotheses": "that two tens do pair is not shown; for the first sentence the pair is small against the room and what binds it close by is alike for all five letters; for the count of what is left without weight nothing turns one family into another"
+ },
+ "claim_one_line": "IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM seat's, the sentence and the price sm2's, hostile): whatever binds two tens into a five, if it is alike for all five letters close by, the part with colour hears the cube root and lies above the doublet, which hears nothing; that two tens pair is not shown; three pairs, each of a family with itself, break three numbers that the force keeps, the weak force takes up one, and two neutral things stay without weight at every order of the force; the d- and e-kinds get nothing at first go, the three u-kinds weigh alike, and how large it is would be a fitted number; the three points made again by main by other ways; read by no seat of another kind yet; 0 of 19.",
+ "weave_or_thread": "thread (one run, one kind of pair)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "the doublet below its coloured partner",
+   "scope": "a pair small against the room, bound alike for all five letters, the force parted by a cube root",
+   "by": "what hears a phase cannot lie as low as what hears nothing",
+   "for": "any comparable object"
+  },
+  {
+   "label": "OTHER",
+   "of": "two neutral things without weight",
+   "scope": "three families told apart by signs, each pairing with itself",
+   "by": "a count of numbers kept, broken and taken up",
+   "why": "it is a price of the thought and speaks against it; it is said only if the pairs form"
+  }
+ ]
+}

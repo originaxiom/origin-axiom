@@ -1,0 +1,2 @@
+up to a trace of 300: about 4357 closed odd histories; all three signs kept 0.1639, one 0.5014, none 0.3347
+up to a trace of 4500: about 643042 closed odd histories; all three signs kept 0.1667, one 0.4998, none 0.3335

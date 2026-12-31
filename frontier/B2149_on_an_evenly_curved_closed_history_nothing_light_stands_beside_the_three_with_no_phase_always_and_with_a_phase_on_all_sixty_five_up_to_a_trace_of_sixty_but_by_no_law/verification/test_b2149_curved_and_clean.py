@@ -29,4 +29,4 @@ def test_the_kept_table():
 
 
 def test_the_page():
-    for s in ("The SM seat's", "nothing stands behind it", "Scannell", "sm3 is asked", "A number that is just nought has a reason,", "the two lists overlap and are not one", "0 of 19"): assert s in PAGE, s
+    for s in ("The SM seat's", "nothing stands behind it", "Scannell", "Curved like a saddle", "sm3 is on it", "A number that is just nought has a reason,", "the two lists overlap and are not one", "0 of 19"): assert s in PAGE, s

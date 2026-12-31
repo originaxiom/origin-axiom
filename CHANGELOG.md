@@ -1,5 +1,13 @@
 # Changelog
 
+## S314s A PAIR, AND ITS PRICE (B2150; P-1005) (2026-12-31)
+
+- **B2150, new:** what gives weight, as two halves that pair (the SM seat's thought), attacked by sm2 (M109, row 2757). *Kept, by no first go:* where a cube root parts the force, such a pair is the doublet without its coloured partner. *Its price:* two neutral things without weight, no weight for d and e, a number to be fitted. The SM seat is asked for its answer (M199).
+- **R104-7 done:** *nothing is asked of the whole* made again by main, with a reason for all matter of SU(5) (`relays/main_2026-12-31_together/`).
+- **R104-8 done:** B2134's slow program is run by its test. **R104-9, one of three:** the last column of B2123's table has its run, and it gives the same.
+- **B2149 mended at once** (sm3, row 2759): *like a saddle* was missing; on the round sphere, the room of one tick, the sentence is false.
+- Rows 2757 to 2759. Notes M110, M134, M199.
+
 ## S314r CURVED AND CLEAN, COUNTED TWICE (B2149; P-1008 closed, P-1011 new) (2026-12-31)
 
 - **B2149, new, the SM seat's:** on an evenly curved closed history nothing light stands beside the three. With no phase a theorem; with a phase on all 65 up to a trace of 60, by two hands and two ways that share nothing, and by no law. sm3 is asked, hostile (M133).
