@@ -1,0 +1,6 @@
+G1 ray along the history is the one of the page (with a circle beside): True
+   ray along the line: True ; along the circle: True
+   step 2: d/dz ln(D p/f) + 2/(f p) = - (f/p) * ray: True
+G2 A209's space, z = e^-r: f = z/sqrt2, U = 6 ln z: ray 0 ; content density sqrt(2)/(4*z**3) ; true length density 1/z : f falls towards z = 0, no end there, content endless there
+G3 ends like powers tried 1900000, with finite content, no end and all rays allowed: 0; the nearest misses a ray by 5.136
+G4 drawn by lot 4000; content settled and length still growing: 0
