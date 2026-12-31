@@ -1,0 +1,14 @@
+# M144 (sm3): expectation on B2153, before any program
+
+The tables I expect to stand. Here is where the page says more than they do.
+
+1. **"The one three-thing in which order matters", "the one four-thing with a hidden sign": false without a word, "in one piece".** There is a three-thing in which one swaps the two others and those two do nothing; order matters there. For four things I expect the one with two pairs (each turning the other pair over) to have a sign of order two as well.
+2. **Section 2 is not about the tick.** Every move whose parity goes round in a ring of three does the same at that state, add with the other add as well. The four copies are one tick, turned by the records themselves: 1, a, b, ab. *So the four is one ring of parity times the four turns that the records make; nothing in it is of the tick but its parity.*
+3. **"Three ticks are a full turn" says less than it seems.** The same reasoning on the exchange is stronger: done twice it is nothing, and both its carriers squared are minus one. So the carriers never follow the moves, whatever sign one takes. For the tick one may take the sign that hides it; for the exchange one may not.
+4. **"Inverting both records leaves the three traces" is true for every pair of 2 x 2 matrices of determinant one, and only there:** with another determinant, or with three dimensions, the traces see it. *And there it is no forgotten thing:* for a pair with no common direction, both records inverted **is** the same state seen from another side (one half turn takes the one pair to the other). The sign is only there if one counts turns from inside the group of twelve alone.
+5. **Why level 2 and level 3:** the group of six has a sign, the group of twelve has a third; the class of a pair is just the pair of its signs, or its thirds, not both nought: 3 = 4 - 1 and 8 = 9 - 1. *So the moves act there as on exponents, and the level is put in with the group.* "Both inverted" is then minus on the exponents.
+6. **"No level" for the cube's turns is true for all levels, not only those tried** (from books, Wohlfahrt 1964: if there is a level it is the order of the add, or twice that; those are 12 and 24 I think; and 648 does not divide the 1152 of level 12).
+7. **"Past them the moves act through no level", in the title, is false as a general sentence:** the group of the quaternions is past the six and goes through level 2; I expect others (the double of the twelve, the dihedral ones) to have levels too. *Two to one that the group of 60 has none.*
+
+**Is it a renaming of three facts from books?** I expect to say: sections 1 and 3 yes; section 2 is section 1 once more with the records' own turns added.
+What would hurt me: a move of ring parity that does not give the four; a second sign that is not there; a level found for the cube's turns.
