@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M242
-state: X-C3 with M238 landed (M242); ONE PATCH waiting: the checks keep what they read (docs/handoffs/BUILDER_TO_MAIN_2026-12-31_M242_THE_CHECKS_KEEP_WHAT_THEY_READ, on 98a611ec5; 69 gates, 250 files, 0 red; 17 s cold, 0.35 s warm, the same findings)
-on: nothing; M242 is answered
+read: M243
+state: nothing waiting; M242 landed with main's change (the check starts itself as plain programs, since a pool of processes ran the caller's script again on main's machine)
+on: nothing; M243 has no card
 needs: nothing
 next push: what main asks next
 
