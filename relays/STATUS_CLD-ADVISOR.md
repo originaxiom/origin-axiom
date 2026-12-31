@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M243
-state: nothing waiting; M242 landed with main's change (the check starts itself as plain programs, since a pool of processes ran the caller's script again on main's machine)
-on: nothing; M243 has no card
+read: M244
+state: M244 answered: relays/advisor_2026-12-31_how_many_real_tries/THE_COUNT.md; no try has all five marks; three by three seats lack only a reader's word that each was real (and one of them a count of its price)
+on: nothing; M244 is answered
 needs: nothing
 next push: what main asks next
 
