@@ -1,0 +1,19 @@
+([], 0)
+Five exact 256-state tests including both endpoints agree
+Equal clouds, zero transpose contraction
+Simple top eigenspace is spanned by the rank-one matrix E11
+(['--flip'], 1)
+FAIL: pair eigenvector
+(['--density-only'], 1)
+Five exact 256-state tests including both endpoints agree
+FAIL: density alone implies strict exchange
+(['--full-rank'], 1)
+Five exact 256-state tests including both endpoints agree
+Equal clouds, zero transpose contraction
+FAIL: positive map must have full rank maximizer
+([], 0)
+DECISIVE: seam comparisons 5616
+DECISIVE: disjoint extension pairs 254
+DECISIVE: weighted primitive controls 10
+(['--zero-seam'], 1)
+FAILED: missed seam
