@@ -204,7 +204,7 @@ The pair is light against the room only if the strength lies just at the border 
 | left over without weight | two | **none:** one number is broken, and the weak force takes it up |
 | light doublets | three | **one** |
 | u-kinds with a weight | three alike | **the two, alike; or the one** |
-| the others | | **no weight, to every order;** only a term in which the law hears the direction without the spin would lend them some, and it is on no list (sm_M199_B2150/REPORT.md, section 2) **[sm2, M111: such terms are allowed and are no smallness; it is enough that the law weighs forms of unlike degree unlike. Then the others get some, by way of the heavy waves.]** |
+| the others | | **no weight, to every order;** only a term in which the law hears the direction without the spin would lend them some, and it is on no list (sm_M199_B2150/REPORT.md, section 2) **[sm2, M111: such terms are allowed and are no smallness; it is enough that the law weighs forms of unlike degree unlike. Then the others get some, by way of the heavy waves.]** **[If the law is alike in all seven directions, as our record has it since 2026-12-28, they come in only by the curving, two differences further on, and it is less (main, M203).]** |
 
 **Which kind?** By the plainest rule (what binds sits at one place, and the law is stopped at L, in units of the room's curving) *the two.* Their twist is the greater, and a twist makes more low waves: for each number that matter carries the pull on the two is greater by 5 parts in L^4. That is next to nothing, and near the border it is all. *At L = 8:*
 

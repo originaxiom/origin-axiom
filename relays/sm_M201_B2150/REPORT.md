@@ -33,6 +33,8 @@ Three light things of the one hand are its net (B2076). I counted all, like the 
 
 > **88 rooms, 3,883 phases: three and none, but for one. On rows 2, 2, 2 with no phase there are four of the light hand and one of the other.**
 
+**[Main has it by a third way, the run done twice and closed, with words from another program: five on 2, 2, 2 with no phase, three elsewhere (B2150, section 7).]**
+
 *The second way* asks no word in a and b: waves in the room, fitted at its walls (at_the_walls_too.py). On 2, 2, 2: four and one. On 3, 3, 3 and on five ticks: three and none.
 
 *I had laid two to one that all are clean.* At the 13 other phases of 2, 2, 2 it is, and so it is on all rooms that keep a cube root.
