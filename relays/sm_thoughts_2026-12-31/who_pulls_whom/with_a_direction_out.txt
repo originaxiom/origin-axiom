@@ -1,0 +1,4 @@
+4000 draws: two Q pulled more than Q with u in 0; the tightest table of Q with u not positive in 0; the nearest that two Q come: 1.0000
+exit 0
+control, g of both signs: 4000 draws: two Q pulled more than Q with u in 1675; the tightest table of Q with u not positive in 2817; the nearest that two Q come: 2.8639
+exit 1

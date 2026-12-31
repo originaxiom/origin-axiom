@@ -167,3 +167,21 @@ It takes no exchange, no table and no strength. **How much more it costs on the 
 **So this speaks for the direction, but not for nothing.** *And section 7 was reckoned with signs. Who pulls whom with a true direction nobody has asked yet; I should ask it next.*
 
 **Where the thought stands now.** It saves the line for what gives weight, and the sixteen numbers with it. *It costs:* that the strength of the force at the size of the history lies near a border, not above it and not far below, and nothing on our page says why it should; no weight for the d- and e-kinds at first go; and three u-kinds alike, which is again not the world.
+
+## 11. With a true direction, by hand (10:01 UTC)
+
+*What I say was out before the program (EXPECT_WITH_A_DIRECTION.md, ad565569ff). Section 7 told the families apart by signs; our page takes a direction (line 10).*
+
+**One and two.** Spin and direction part into two kinds that never mix, and one exchange keeps them apart as well. So the three families are one of the first kind (the forms once more) and two of the second (the bendings). The clouds of the two overlap, so a cloud is now a table.
+
+**The theorem of section 3 stands.** *Where the wave without weight leads, the doublet is tighter than its coloured partner with a true direction too, in every evenly curved room.*
+
+*Proof.* What decides is the rest, the heavy waves. For Q with u, whose waves are the mirror numbers of Q's, they take a pair table P to the sum of g A P A, for two Q to the sum of g A P A^T, A being the table of the cloud with one wave of the force and g above nought. Take the tightest P of the second kind apart into its own directions, P = sum of s_i u_i v_i^*. Its pull is a sum over products of the A among the u_i and the A^T among the v_i. By Cauchy and Schwarz it is no more than the root of the product of two pulls of the first kind, that of sum s_i u_i u_i^* and that of its fellow with the v_i. Neither is above the greatest of the first kind. *Then comes the parted force:* for Q with u it adds something that is never below nought on such tables, and from Q with Q it leads only to u with e, which is far behind. QED *(4,000 draws of tables, no exception; with g of both signs 1,675: with_a_direction.py.)*
+
+**Nobody is left out.** The tightest table of a kind is positive: every family of it gets its weight, and no two Q go for one u.
+
+**Alike or not?** At first go, with the light halves alone, I see no reason why the one and the two should come out alike. *But in both cases that sm2's reading leaves they do:* if the law is one for all close by, by sm2's sentence; and if it is colour far out, where all pairs are pulled the same and the heavy waves only choose the pattern (that all parts of such a pattern are equally strong I have from memory). *So three u-kinds alike once more, which is not the world.*
+
+**The weightless thing.** How the pattern of the one kind is turned against that of the other costs nothing, for the parted exchange too stays within a kind. With signs there are three such patterns and two are left over; here two, and one is left.
+
+**What is open here:** which of the two kinds pairs first, which hangs on whose cloud is the more uneven; and whether anything on our list turns the one kind into the other. *If nothing does, a neutral thing without weight belongs to this thought, and whoever takes it up has to say so at once.*
