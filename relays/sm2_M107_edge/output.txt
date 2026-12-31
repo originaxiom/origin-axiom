@@ -1,0 +1,10 @@
+the edge lies 1.04636 radii away
+powers of the distance left: c 0.499, a 0.250, b -0.250
+powers of the distance left: c 0.500, a 0.250, b -0.250
+so c goes as the root of r, and the curving across it as 1/(4 r r): without bound
+   turnings                           closed: True  directions reached: 2
+   those of a plane saddle            closed: True  directions reached: 2
+   shears and their turn              closed: True  directions reached: 2
+   stretch and shears                 closed: True  directions reached: 3
+   stretch with a twist, and shears   closed: True  directions reached: 3
+   stretch, turn, shears              closed: True  directions reached: 3
