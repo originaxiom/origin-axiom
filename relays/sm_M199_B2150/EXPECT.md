@@ -19,3 +19,9 @@
 **And with a true direction** a crosswise table is no plain wave with a sign but a step on the room, or a bending. A step costs the square of its first level of curl, and 2 for the curving. *I expect that it comes out below the 4.05 of a plain wave, but only three to two.*
 
 **Controls.** For 1: a room whose ways only turn about one line must keep more. For 3: without a sign the lowest even wave must lie at nought, and the misfit between two levels must be a thousand times what it is on them.
+
+## Added at 10:33 UTC, after the first counts and before the next
+
+*The table of 1 came out on all 88 rooms. The plain waves by the second way: 3.901 within a family, 4.075 with a sign. The step without a phase: its first level of curl squared is 1.71, so it costs 3.71, and is below both.*
+
+**This shows a gap in all that has been said so far, by me and by sm2.** A neutral pair is a table on all that matter carries besides its letters, *and that is the history's own spin too, not only the family.* So also with signs, and also within one family, a pair may be a step (it takes hold of the spin) and no plain wave. What is to be compared is therefore: within a family 3.71 and not 3.90; crosswise the first step with a sign that is odd under the turn. *The steps with a sign begin at 2 (they are the light halves of e), but that one is even, and no neutral pair may be.* The next one I do not know. **I expect between 3 and 4, and lay evens on its being below 3.71.** If it is, neutral pairs go across the families after all, and my answer of 09:32 was right for plain waves only.
