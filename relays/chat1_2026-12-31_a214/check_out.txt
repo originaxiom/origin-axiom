@@ -1,0 +1,11 @@
+R2 three mirrors (control): twice -1 ; trace at the fold 0j ; with the hand of our four (-0+16j)
+R2 A: twice +1 ; trace at the fold 0j ; with the hand of our four 0j
+R2 B: twice +1 ; trace at the fold 0j ; with the hand of our four 0j
+R2 seven: twice -1 ; trace at the fold 0j ; with the hand of our four -16j
+R1 A: motions that turn one of our three over, keep the point, T with its sign, the N turns and the letters, and exchange left and right: 0; the least: []
+   x3 with y1 alone goes with T but for a sign
+   half spins left alone by all:  8.0 , of the two hands [4. 4.] ; P is a projector: True
+R1 B: motions that turn one of our three over, keep the point, T with its sign, the N turns and the letters, and exchange left and right: 8; the least: [('y1', 'u1', 'u2'), ('y1', 'u3', 'u4'), ('y2', 'u1', 'u2')]
+   x3 with y1 alone goes with T but for a sign
+   half spins left alone by all:  8.0 , of the two hands [4. 4.] ; P is a projector: True
+R6 left of the 24 by a turn done twice nothing on the letters: {0: 24, 1: 16, 2: 12}
