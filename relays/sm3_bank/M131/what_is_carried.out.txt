@@ -1,0 +1,11 @@
+ok   A1 the run: the run takes the loop round the puncture to its own inverse, letter for letter; lengths of the images of a and b: 13, 43
+ok   A2 how many phases: kept by the run 36, kept by its ring 3
+ok   A3 at both points: 36 phases, each with both lifts of the turn: the turn acts alike at the two points in every one; the turn at the second point, t times the loop round the puncture, done twice is nothing
+ok   A4 in general: a phase of order n that the turn keeps can be heard at a second point only as k/n with 2k = 0 mod n: {2: [1], 3: [], 4: [2], 5: [], 6: [3]}
+ok   B1 the nine: three labels times three powers of the cube root: closed steps (turn even, turn odd) [(0, 1)] for each of the nine; things that do not change along the history, for all nine together: 0
+ok   C1 the sources: with 1 - |y_P|^2 + c y_B^2 before the history (B one, P two directions, any twist t): along the history p - 2 - c b, in P q + 2, in B q - 1 - 3c; found [-c, 2 - 3*c, 5] for p = 2, b = 1, q = 3
+ok   C2 the shift: the law of bending is nabla* nabla + (3*c) in B and + (-3) in P: c = 0 is allowed and has no shift
+ok   D1 the turn done twice on half spins: m directions to their opposite, one mirror twice being nothing, m = 1..8: [1, -1, -1, 1, 1, -1, -1, 1]
+ok   D2 who does not feel the strong twist: half spins on p directions turned by one field, left alone: {4: 2, 6: 0, 8: 6, 10: 0}
+ok   D3 unlike twists: with another strength in each plane those left alone always come in an even number, never one
+DECISIVE: all as said
