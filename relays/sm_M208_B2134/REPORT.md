@@ -6,7 +6,7 @@
 
 1. **The box in B2134 wants five words more: *as long as the lengths are held.*** The weight of our four fades at a short way when the lengths are held as they are. *At rest it is the other way round:* there it is greatest.
 2. **A short way at rest can be solved for by itself, and it is a hill.** A little shorter and it falls, a little longer and it opens.
-3. **With size and weights free and the lengths held even: one top and no valley, on all 45 runs counted by now (of 65).**
+3. **With size and weights free and the lengths held even: one top and no valley, on all 61 runs that I could count (of 65).**
 4. *My one motion is closed around a very short way.* It is not the one that counts there: the way itself is open downwards.
 
 ## 1. The road and the rest
@@ -46,11 +46,11 @@ The turning point is where two neighbours have the same rim. By itself the tube 
 | 1, 1, 2, 1, 2 | 0.45 | 0.60 | 0.56 | 0.44 |
 | 1, 1, 1, 1, 2 | 0.43 | 0.56 | 0.28 | 0.36 |
 | 2, 2, 3 | 0.35 | 0.54 | 0.10 | 0.29 |
-| 2, 4, 6 | 0.12 | 0.44 | 0.00 | 0.11 |
+| 2, 2, 9 | 0.05 | 0.57 | 0.00 | 0.03 |
 
-*(45 runs counted by now, those with the longest shortest way; each has one hill and no hollow. The 20 others are being counted.)*
+*(21:46 UTC: 61 runs are counted, and each has one hill and no hollow. The four with the very shortest ways, 0.03 to 0.04, are not: 2, 2, k for k = 10 and 11, and 1, 1, 1, 1, k for k = 9 and 10. They ask for more memory than there is here. A hollow asks that the fall of f goes below 0.40 again after the hill; on the 61 it stays above 0.41.)*
 
-A valley would ask that the short ways take four fifths of the curving away before the rest of the room feels anything. That is the small remainder that the paper tunes. *Here they take a quarter to a half and a little more at the top.* **And at that size the shortest way is, on every run counted, shorter than 1.1 c^(1/7):** from 0.77 of it (five ticks) down to 0.11. *For five and seven ticks that is too near to one for so rough a rule. For the others it says: before the size can fall, the short way does.*
+A valley would ask that the short ways take four fifths of the curving away before the rest of the room feels anything. That is the small remainder that the paper tunes. *Here they take a quarter to a half and a little more at the top.* **And at that size the shortest way is, on every run counted, shorter than 1.1 c^(1/7):** from 0.77 of it (five ticks) down to 0.03. *For five and seven ticks that is too near to one for so rough a rule. For the others it says: before the size can fall, the short way does.*
 
 So in M207 *on the 59 others nobody knows* can be said a little better: **by this estimate they do not rest either.** It is an estimate and no proof.
 
