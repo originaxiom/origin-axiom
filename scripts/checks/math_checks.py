@@ -20,8 +20,11 @@ builder (M234; harvest row 1719, owed since then). Both read the syntax of files
        library, no arithmetic).
 
     python3 scripts/checks/math_checks.py one|two [PATH ...]     # each violation: path:line: CHECK: what
+
+  A file's findings are kept under its bytes, this program and the Python (M242), outside the repository, and the files
+  that must be read are read by several processes at once; MATH_CHECKS_NO_CACHE=1 turns the keep off.
 """
-import ast, glob, os, re, sys, warnings
+import ast, glob, json, os, re, sys, warnings
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CLAIM = re.compile(r"^(holds|verified|reproduced|passed|invariant|extends|acyclic|vanishes|ok)$|^(is_|has_|all_)|"
@@ -496,30 +499,130 @@ def files_two(root=ROOT):
 UNREAD = []                                   # files the check could not follow to the end (too deep); named, not passed
 
 
-def scan(check, files, root=ROOT):
+# ADDED 2026-12-31 (main's M242: check one took nearly two minutes on main's machine, the longest gate). What a file
+# gives depends on its bytes, on this program and on the Python that parses it, and on nothing else; so it is kept
+# under those three, and a file that has not changed is not read again. The files that must be read are read by
+# several processes at once. Neither changes what is found (tests/test_math_checks.py compares the two ways). The keep
+# is outside the repository; MATH_CHECKS_CACHE names another, and MATH_CHECKS_NO_CACHE=1 turns it off.
+CACHE = os.environ.get("MATH_CHECKS_CACHE") or os.path.join(os.path.expanduser("~"), ".cache", "origin-axiom", "math_checks.json")
+UNREAD_MARK = "the check could not follow this file to its end"
+
+
+def _keep_key(check):
+    import hashlib, platform
+    me = hashlib.sha256(open(__file__, "rb").read()).hexdigest()[:16]
+    return "%s:%s:%s" % (check, me, ".".join(platform.python_version_tuple()[:2]))
+
+
+def _one_file(args):
+    """(sha of the bytes, [(line, CHECK, what)] or None if it could not be read): one file, in any process"""
+    import hashlib
+    check, path = args
+    try:
+        raw = open(path, "rb").read()
+    except OSError:
+        return None, None
     fn = check_one_source if check == "one" else check_two_source
+    sys.setrecursionlimit(max(sys.getrecursionlimit(), 20000))
+    try:
+        found = [(line, c, what) for _, line, c, what in fn(raw.decode("utf-8", errors="replace"), "<f>")]
+    except RecursionError:
+        found = [(1, check.upper(), UNREAD_MARK)]
+    return hashlib.sha256(raw).hexdigest(), found
+
+
+def _read_many(check, todo, n):
+    """_one_file for each, by n programs at once: this file started by itself with the names on its standard input.
+    (main, 2026-12-31: a pool of processes starts the caller's own script again where processes are spawned, as on
+    macOS, and a caller without a __main__ guard then breaks; so the caller is left out of it.)"""
+    import subprocess
+    lots = [todo[i::n] for i in range(n)]
+    ps = [subprocess.Popen([sys.executable, "-B", os.path.abspath(__file__), "_read", check], stdin=subprocess.PIPE,
+                           stdout=subprocess.PIPE, text=True, encoding="utf-8") for _ in lots]
+    for p, lot in zip(ps, lots):
+        p.stdin.write(json.dumps(lot))
+        p.stdin.close()
+    out = [None] * len(todo)
+    for i, p in enumerate(ps):
+        got = json.loads(p.stdout.read())
+        if p.wait() != 0 or len(got) != len(lots[i]):
+            raise RuntimeError("a reader of math_checks.py stopped before its end")
+        out[i::n] = [(h, None if found is None else [tuple(v) for v in found]) for h, found in got]
+    return out
+
+
+def _read_keep(key):
+    if os.environ.get("MATH_CHECKS_NO_CACHE") == "1":
+        return None
+    try:
+        with open(CACHE, encoding="utf-8") as fh:
+            return json.load(fh).get(key, {})
+    except (OSError, ValueError):
+        return {}
+
+
+def _write_keep(key, entries):
+    if os.environ.get("MATH_CHECKS_NO_CACHE") == "1":
+        return
+    try:
+        try:
+            with open(CACHE, encoding="utf-8") as fh:
+                whole = json.load(fh)
+        except (OSError, ValueError):
+            whole = {}
+        whole = {k: v for k, v in whole.items() if k.split(":")[0] != key.split(":")[0]}    # only this program's keep
+        whole[key] = entries
+        os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+        tmp = "%s.%d.tmp" % (CACHE, os.getpid())
+        with open(tmp, "w", encoding="utf-8") as fh:
+            json.dump(whole, fh)
+        os.replace(tmp, CACHE)
+    except OSError:
+        pass                                          # a keep that cannot be written is no fault of the record's
+
+
+def scan(check, files, root=ROOT, workers=None):
+    import hashlib
     out = []
     del UNREAD[:]
-    old = sys.getrecursionlimit()
-    sys.setrecursionlimit(max(old, 20000))
-    try:
-        for f in files:
-            try:
-                src = open(f, encoding="utf-8", errors="replace").read()
-            except OSError:
-                continue
-            rel = os.path.relpath(f, root).replace(os.sep, "/")
-            try:
-                out += fn(src, rel)
-            except RecursionError:
+    key = _keep_key(check)
+    keep = _read_keep(key)
+    use = keep is not None
+    keep = dict(keep or {})
+    shas, todo = {}, []
+    for f in files:
+        try:
+            raw = open(f, "rb").read()
+        except OSError:
+            continue
+        h = hashlib.sha256(raw).hexdigest()
+        shas[f] = h
+        if not (use and h in keep):
+            todo.append(f)
+    if todo:
+        n = workers if workers is not None else min(8, os.cpu_count() or 1)
+        if n > 1 and len(todo) > 100:
+            results = _read_many(check, todo, n)
+        else:
+            results = [_one_file((check, f)) for f in todo]
+        for f, (h, found) in zip(todo, results):
+            if h is not None:
+                keep[h] = found
+    for f, h in shas.items():
+        rel = os.path.relpath(f, root).replace(os.sep, "/")
+        for line, c, what in keep.get(h, []):
+            out.append((rel, line, c, what))
+            if what == UNREAD_MARK:
                 UNREAD.append(rel)
-                out.append((rel, 1, check.upper(), "the check could not follow this file to its end"))
-    finally:
-        sys.setrecursionlimit(old)
+    if use and todo:
+        _write_keep(key, {h: keep[h] for h in set(shas.values()) if h in keep})
     return out
 
 
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["_read"]:                    # a reader started by _read_many
+        print(json.dumps([_one_file((sys.argv[2], f)) for f in json.loads(sys.stdin.read())]))
+        sys.exit(0)
     which = sys.argv[1] if len(sys.argv) > 1 else "one"
     files = [os.path.abspath(p) for p in sys.argv[2:]] or (files_one() if which == "one" else files_two())
     v = scan(which, files)

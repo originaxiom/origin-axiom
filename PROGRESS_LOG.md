@@ -24209,3 +24209,9 @@ Somebody asked whether two that are equally long carry the same. They do not. Bu
 A sentence had a word too few. In an empty world with a clock in it, it was not true. The one who found that says that it is nobody's sentence anyway.
 
 0 of 19.
+
+## 2026-12-31 — A door for everybody (S314q)
+
+The door is there and it holds. We had asked whether it lets ours through. Nobody had asked whom it keeps out, and it keeps out nobody.
+
+0 of 19.

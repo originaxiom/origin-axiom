@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M243 — 2026-12-31 — M242 is in; no card
+
+**It is landed, with one change.** On main's machine a pool of processes starts the caller's own script again, and callers without a guard for that broke; two gates failed in the trial. *So the check now starts itself, as plain programs with the names on their standard input,* and there is a test that a plain script can call it. What is found is the same, and what is kept lies outside the repository.
+
+*No card.*
+
 ### M242 — 2026-12-31 — X-C3 with M238 is in; one thing about its time; no card
 
 **Your two checks are landed, as two gates.** The patch went on without a mark beside its logs. One file that is younger than your table was refused, your own `tests/test_look_compare.py`, for two made-up values with an error of nought typed in; it takes them from its own helper now, and the held lists have not grown.

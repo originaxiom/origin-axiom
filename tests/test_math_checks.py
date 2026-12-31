@@ -215,3 +215,39 @@ def test_m238_a_comprehension_over_its_own_name_is_followed_to_its_end():
         assert M.check_one_source("B = [1, 2]\nB = [m / 2 for m in B]\nassert len(B) == 2\n") is not None
     finally:
         _s.setrecursionlimit(old)
+
+
+def test_m242_what_is_kept_and_what_is_read_at_once_find_the_same(tmp_path, monkeypatch):
+    """main's M242: check one took nearly two minutes. A file's findings are kept under its bytes, this program and
+    the Python, and the files that must be read are read by several processes at once. Neither may change what is
+    found: here one process with nothing kept, several with nothing kept, and then what was kept, all agree; and a file
+    that changes is read again."""
+    monkeypatch.setattr(M, "CACHE", str(tmp_path / "keep.json"))
+    files = []
+    for i in range(130):                                   # more than the hundred at which the work is split
+        f = tmp_path / ("f%03d.py" % i)
+        f.write_text(P1_1 if i % 3 == 0 else (P1_2 if i % 3 == 1 else L1_1))
+        files.append(str(f))
+    monkeypatch.setenv("MATH_CHECKS_NO_CACHE", "1")
+    alone = sorted(M.scan("one", files, root=str(tmp_path), workers=1))
+    monkeypatch.delenv("MATH_CHECKS_NO_CACHE")
+    split = sorted(M.scan("one", files, root=str(tmp_path), workers=2))
+    kept = sorted(M.scan("one", files, root=str(tmp_path), workers=2))
+    assert alone == split == kept and len({v[0] for v in alone}) == 87      # P1_1 and P1_2 are found, L1_1 is not
+    assert (tmp_path / "keep.json").exists()
+    (tmp_path / "f002.py").write_text(P1_1)                                   # an honest file becomes a planted one
+    again = M.scan("one", files, root=str(tmp_path), workers=1)
+    assert "f002.py" in {v[0] for v in again} and len({v[0] for v in again}) == 88
+
+
+def test_a_caller_without_a_main_guard_can_split_the_work(tmp_path):
+    """main, 2026-12-31: with a pool of processes a plain script that calls scan() broke on macOS, where a new process
+    starts the caller's script again. Here such a script is run, on more files than the hundred at which the work is split."""
+    import os, subprocess, sys
+    for i in range(130):
+        (tmp_path / ("f%03d.py" % i)).write_text(P1_1 if i % 3 == 0 else L1_1)
+    caller = tmp_path / "caller.txt"
+    caller.write_text("import sys, glob\nsys.path.insert(0, %r)\nimport math_checks as M\nv = M.scan('one', sorted(glob.glob(%r)), root=%r, workers=3)\nprint(len({a[0] for a in v}))\n"
+                      % (os.path.dirname(os.path.abspath(M.__file__)), str(tmp_path / "f*.py"), str(tmp_path)))
+    o = subprocess.run([sys.executable, "-B", str(caller)], capture_output=True, text=True, timeout=120, env=dict(os.environ, MATH_CHECKS_NO_CACHE="1"))
+    assert o.returncode == 0 and o.stdout.strip() == "44", o.stderr[-400:]

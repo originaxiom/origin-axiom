@@ -1,6 +1,8 @@
 # B2147 — A closed space in which a curved history lies at rest as a straight sheet, its loops can be drawn together, gravity has finite strength, and nothing weighs less than nothing; and the stuff that holds it is made to measure
 
-**Verdict: PROVED, PROVISIONAL until another seat has attacked it.** **The physical seat's** (M66, part 3, row 2743), in answer to main's question whether the door that B2146 left open is worth anything. **Read by main alone so far:** every step gone through by hand, and the near neighbourhood of the sheet made again from the metric by a program of main's own (`verification/near_the_sheet.py`). The web seat, whose wall it is, is asked, hostile (M215). Data-free. **0 of 19.**
+> **Read this first (2026-12-31, the web seat, M215, row 2753).** *The construction holds, and it hears nothing of a history.* The same steps make a straight sheet of **every** closed space, of any number of directions and curved in any way, in a closed space with positive sources. **So this door is open to all alike: it chooses nothing, and nothing that has been read off a history gains by it.** And the sheet is a place and no more.
+
+**Verdict: PROVED.** **The physical seat's** (M66, part 3, row 2743), in answer to main's question whether the door that B2146 left open is worth anything. **Attacked by the web seat, whose wall it is, and by sm3 (rows 2753, 2750): it holds.** Every step gone through by main by hand, and the near neighbourhood of the sheet made again from the metric by a program of main's own (`verification/near_the_sheet.py`); the web seat has one whole example by number, a bent torus in a round space of four, with the sources positive at every place tried and two plants that fail. Data-free. **0 of 19.**
 
 ## The question
 
@@ -8,7 +10,7 @@ B2146 shuts out all three together, a curved history at rest, gravity of finite 
 
 ## The answer
 
-**Yes, as geometry.** Take any closed, evenly curved history K (one that keeps left and right apart). In enough directions there is a smooth ball-shaped closed space S, *a sphere with another metric,* such that
+**Yes, as geometry.** Take any closed, evenly curved history K. *(Here stood "one that keeps left and right apart". It is not needed: the physical seat's second page, and the web seat.)* In enough directions there is a smooth ball-shaped closed space S, *a sphere with another metric,* such that
 
 1. K lies in S as a straight sheet: whoever goes straight in K goes straight in S, and K has its own even curving;
 2. whoever bends the sheet a little makes its area greater, in every direction: it is at rest, and firm against bending;
@@ -35,9 +37,25 @@ B2146 shuts out all three together, a curved history at rest, gravity of finite 
 1. **Lay K into a round sphere without stretching** (Nash, then each coordinate rolled on a circle). *The round sphere alone will not do:* there K could not be straight, for a straight sheet in a round sphere is itself round.
 2. **Near K another metric:** (1 - r^2) times the history, and outwards flat but for a twist. *From the metric, by main's program:* planes in the history curve by minus one, a plane with one way in and one way out by **plus one,** and so the sources are q - 2 along the sheet and 3 out of it, q being the number of ways out. **The curving that is missing in the sheet is paid by the planes that stick out of it.** The twist is needed: without it a sheet pushed evenly aside would be smaller. *That a strong enough twist makes it firm is by a limit; main has gone through it, and it holds: a field that stays cheap under ever stronger twist must vanish wherever the twist turns.*
 3. **Join it to the round sphere.** The join costs curving, as much as one over its width. It is paid by a change of scale that falls outwards, *and the way back to the round sphere has to be slow:* a sudden one leaves minus three, half the steepest that is allowed leaves plenty (`near_the_sheet_out.txt`).
-4. **Put the metric of step 2 back near K exactly.** Value and first slope agree there already, so a slow cut-off costs as little as one likes, and what lies between two positive sources is positive.
+4. *(Not needed, if the change of scale of step 3 begins a little way off the sheet; the web seat.)* **Put the metric of step 2 back near K exactly.** Value and first slope agree there already, so a slow cut-off costs as little as one likes, and what lies between two positive sources is positive.
 
 *Why it is no bundle:* if K were laid evenly over a base, its loops could be drawn together only if they commuted with all others, and in a curved closed history none does. **So B2146 and this do not touch each other.** The web seat had said that the wall counts ways round (A209); this is the example that shows the count to be sharp.
+
+## Every closed space goes through this door *(the web seat, row 2753; main has followed it by hand)*
+
+Let the planes with one way out bend by c in the place of one. Then the sources are the sheet's own and q c along it, and k c out of it, k the number of the sheet's own directions; *and a large c pays for any sheet.*
+
+> **In any closed space with positive sources any smooth closed sheet that does not cross itself, with two ways out or more, can be made straight, its lengths kept, in as thin a tube round it as one likes, and the sources stay positive.**
+
+*The proof is the physical seat's, read again. Not claimed as new.* With Nash: every closed space is a straight sheet in a sphere with positive sources. **So what is not free, the sign, does not hear the history either.** *Firm against bending* asks for more, and can be had for every one in a large enough sphere.
+
+**The many directions come from Nash alone.** *Whether seven are enough for one of ours is the question whether it lies, bent as it likes and with its own lengths, in some closed space of seven with positive sources. Nobody knows.*
+
+## Can matter stay on the sheet, or a force? *(the web seat; main has followed the three on folds by hand)*
+
+- **Not by the geometry.** What is light in the whole is counted by its holes, and a sphere has none; half spins are not light where the sources are positive. *One light thing does touch the sheet: the size of the whole, which costs nothing.*
+- **A force from a fold cannot sit there while the whole is a sphere.** What a turn of prime order leaves alone in a sphere has the holes of a sphere (Smith), and an odd closed history has at least one more: for it b1 = 1 + b2.
+- **In any whole whose loops can be drawn together a fold on an odd history is the plain one: two letters, and never more.** A turn of order three or more with nothing left alone across it splits what lies across into complex pieces; that has a sense of round, the whole has one, and so the history would have one, and it is odd. *With A211 and B2145 that is three times the same from three sides.* It is said for folds of a smooth whole.
 
 ## With the turn, and with a phase
 
@@ -61,5 +79,5 @@ In a second page (row 2744, `..._M66_TURN.md`) the seat carries an even turn of 
 
 ## What speaks against it
 
-1. One reader so far, main. The three places that the seat itself names for an attack: the sign of the planes that stick out, the limit with the strong twist, and the slow way back.
-2. *Made to measure* can be said of nearly any space: give the source the shape that is wanted. **What is not free is the sign,** and the sign is what the theorem is about.
+1. *At rest* means another thing here than in B2134. There the history is the further space; here it is a sheet without a weight in a space that other stuff holds, at a size that nobody fixes.
+2. *Made to measure* can be said of nearly any space: give the source the shape that is wanted. **What is not free is the sign,** and the sign is what the theorem is about. *And the sign can be had for every closed space.*

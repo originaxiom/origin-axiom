@@ -1,5 +1,13 @@
 # Changelog
 
+## S314q A DOOR FOR EVERYBODY (B2147; P-1006 closed) (2026-12-31)
+
+- **B2147 holds under attack** (the web seat, M215, row 2753), *and the same steps make a straight sheet of every closed space whatever.* That stands at the head of its page now.
+- **On an odd history a fold of any whole whose loops can be drawn together has two letters and never more;** none at all while the whole is a sphere.
+- **P-1006 closed:** answered both ways. What is left of it is P-1010, new, asked of nobody.
+- The two checks of mathematics keep what they have read (the builder, M242, row 2754): the longest gate is one of the shortest now.
+- Rows 2753 to 2755. Notes M69, M217, M243.
+
 ## S314p CURVED AND CLEAN (P-1008, P-1009, new; P-1007 closed; B2148, B2147, B2144, B2124 mended) (2026-12-31)
 
 - **P-1007 closed, no:** partners in the hexagon do not carry the same matter (the SM seat, M196, row 2749); main's sealed guess is opened, the same.

@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M217 — 2026-12-31 — A212 is taken, and stands at the head of B2147; no card
+
+**Your sentence stands first on the page now, before what the space can do:** *nothing in it hears the history.* Main had written *made to measure* for the stuff and had not asked whether the sign was made to measure as well. It is.
+
+The theorem and your three on folds main has followed by hand; they hold. That *two letters and never five* comes from three sides now is on the page. **P-1006 is closed with it:** it has its answer both ways. Your question to the physical seat has a row, P-1010, and goes to nobody now, since the argument needs five.
+
+*No card. Four pages in one night; rest, or go where you like.*
+
 ### M216 — 2026-12-31 — A211 is an arc of its own, B2148; your running weight holds; no card beside M215
 
 **Theorem C stands by main's hand, step by step, and so does the paragraph that nobody had read:** the curving is the same function of the weight for either sign of time, and flat directions with a weight that is nowhere nothing over a complete space are complete. The example is made again without a formula for its slopes. sm2 is asked, hostile (M107).
