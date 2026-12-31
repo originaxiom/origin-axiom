@@ -30,7 +30,7 @@ Mathematics has known for long that such a bracelet of steps describes a small c
 - **That each family is whole,** with no member missing: because we say that the small space treats all members alike.
 - **The three forces.** We begin with one force and split it, by a choice of ours. The older theory of which we speak below does the same.
 
-There is an older theory that also begins with one force; it is the simplest of its kind, and it has never been seen to hold. Counted strictly, **we assume more than that one does:** fourteen things where it has nine or ten. We have no new number. Of the nineteen that the known theory cannot explain we have explained none. Most of our choices were made by people who knew what was to come out.
+There is an older theory that also begins with one force; it is the simplest of its kind, and it has never been seen to hold. Counted strictly, **we assume more than that one does:** fourteen things where it has nine. We have no new number. Of the nineteen that the known theory cannot explain we have explained none. Most of our choices were made by people who knew what was to come out.
 
 *And what do the two numbers do that a small space alone would not do?* As far as we can see, nothing. They are where we came from.
 
@@ -42,7 +42,7 @@ So at least one of these is wrong: that the small space is there beside ours; th
 
 ## Has nature been asked?
 
-No. We had one sentence that could have been shown wrong, on how the heaviest family changes into the others. It needs a small space that stays as it is, and so it waits. **We have set ourselves a date:** by 31 January 2027 we have one sentence that can be tested, or we say openly that we have none.
+No. We had one sentence that could have been shown wrong, on how the heaviest family changes into the others. It needs a small space that stays as it is, and so it waits. An older one, on how the lightest neutral particles change into each other, needs no such space. It has still to be attacked by others before we say more of it. **We have set ourselves a date:** by 31 January 2027 we have one sentence that can be tested, or we say openly that we have none.
 
 ## What would end it
 

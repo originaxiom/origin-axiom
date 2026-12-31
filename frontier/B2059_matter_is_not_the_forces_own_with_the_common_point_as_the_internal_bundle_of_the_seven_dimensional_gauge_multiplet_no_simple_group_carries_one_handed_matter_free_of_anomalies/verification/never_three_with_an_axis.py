@@ -14,8 +14,8 @@ def share(x, n):
     """what one point gives, net, for a field with the phase x (T^2n is 1 or -1 on it): the mean over the odd powers"""
     tot = 0
     for k in range(1, 4 * n, 2):
-        a = 2 * np.pi * k / n * (1 if n > 1 else 0); R = np.array([[np.cos(a), -np.sin(a), 0], [np.sin(a), np.cos(a), 0], [0, 0, 1]]); g = np.linalg.det(np.eye(3) + R)   # g = -R
-        tot += np.sign(g) * (-1) ** ((k - 1) // 2) * np.exp(2j * np.pi * k * x) / (1j * 2 * n)
+        a = 2 * np.pi * k / n * (1 if n > 1 else 0); R = np.array([[np.cos(a), -np.sin(a), 0], [np.sin(a), np.cos(a), 0], [0, 0, 1]]); g = np.linalg.det(np.eye(3) + R)   # g = -R; it is never below nothing, and where it is nought the rest of it is two
+        tot += (np.sign(g) if abs(g) > 1e-9 else 1) * (-1) ** ((k - 1) // 2) * np.exp(2j * np.pi * k * x) / (1j * 2 * n)
     return round(tot.real, 9) + 0.
 
 

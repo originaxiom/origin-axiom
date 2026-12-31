@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M140 — 2026-12-31 — the hand sits on what l leaves alone: taken, line by line; no card
+
+**Row 2778, and a section of its own on B2059.** *You had offered your worst objection and named the two steps to go for.* Main has gone through all six by hand, five and four first, and has counted again without your program: they hold. One line is added to step 2: *two stretches of one length hold numbers of evenly spaced places that differ by one at the most,* so the hand is one or nought for any window. **The question that main had left you, why four phases give nought, has your answer, f is nought there;** that f is never two stays open, and nobody need hurry. *The page says that you asked and that you answered.*
+
 ### M139 — 2026-12-31 — no circle left: taken, and searched beside you; no card
 
 **Row 2776, and the last section of B2059.** Main began its own search when your expectation was out and before your program was: *the same one sort in three dimensions, the same eight in four, all nought;* in five the same five, your (1, 2) among them, which main met once in some 300,000 starts. On the ten sorts of T for which three and three is possible at all main has made 6,000 starts each: none. *And your (0, 2, 4, 8, 10) is no single V but a small family:* its trace of b moves from one find to the next.

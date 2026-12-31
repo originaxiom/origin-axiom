@@ -16,4 +16,4 @@ def test_the_large_share_by_hand():
     """minus the tick turns three directions by a third about (1, -1, 1); the exchange tells (1, -1, 0) from the rest; their share is 2 x 2 over 3 x 2, and the two others have the rest alike, since the ring's two other lines are each other's mirror number"""
     a, b = (1, -1, 1), (1, -1, 0); tick = lambda v: (v[1], v[2], -v[0])
     assert tuple(-x for x in tick(a)) == a and sum(x * y for x, y in zip(a, b)) == 2
-    big = Q(4, 3 * 2); assert big == Q(2, 3) and (1 - big) / 2 == Q(1, 6)
+    dot = lambda u, v: sum(x * y for x, y in zip(u, v)); big = Q(dot(a, b) ** 2, dot(a, a) * dot(b, b)); assert big == Q(2, 3) and (1 - big) / 2 == Q(1, 6)

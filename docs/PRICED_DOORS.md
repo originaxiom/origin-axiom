@@ -1041,3 +1041,16 @@ Touched at Review 104 (its anchor `25a97edc8`). **The window (`78d2ad7fc` to `25
 - what is not there: a reason for the three, the five or the sign; anything that holds the space; the size of anything in nature.
 
 Nothing in the window is compared with data. 0 of 19.
+
+## ⟳ VIEW REFRESH — 2026-12-31 (Review 105)
+
+Touched at Review 105 (its anchor `def9459fb`). **The window (`25a97edc8` to `def9459fb`) holds two fronts, what gives mass and what holds the small space still, with nothing laid beside a measured number:**
+- near a beginning (B2137 to B2139): nothing of matter comes of the rhythm, and nothing there has to rest;
+- what we had separately, side by side (B2141 to B2144): what the argument uses is common among runs, and chooses none;
+- the wall with more directions (B2145 to B2148): not all three of curved and at rest, gravity of finite strength, and nothing that weighs less than nothing, unless the history is a sheet in a closed whole, which is open to every closed space;
+- a pair in the place of what gives weight, and its price (B2150): for the u-kinds alone, with a strength that is fitted, and it does not hold the room at the border;
+- matter as a part of the force (B2059): never three on the least run with a quarter turn and an axis of six (sm3);
+- **Review 105 (B2151):** fourteen of eighteen planted faults caught; one sentence on the first page of the argument broken and mended.
+- what is not there: a reason for the three, the five or the sign; anything that holds the space when all is counted; the size of anything in nature.
+
+Nothing in the window is compared with data. 0 of 19.

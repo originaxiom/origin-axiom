@@ -3,7 +3,7 @@ import itertools
 import mpmath as mp, numpy as np
 mp.mp.dps = 30
 # 1. the edge: how far is it along one of the four, and what does the history's own size do on the way?  rod along the four: 2 (1 - r)^(-1/6), r = s^2; the history's rods: sqrt 3 (1 - r)^(1/3)
-print('1. way from the history to the edge, in the history\'s own unit (curving -1 at rods of length one, so sqrt 3 here):', mp.nstr(mp.quad(lambda s: 2 * (1 - s * s)**(-mp.mpf(1) / 6), [0, 1]) / mp.sqrt(3), 8), '; the history\'s rods there:', mp.nstr(mp.sqrt(3) * mp.mpf(0), 3))
+print('1. way from the history to the edge, in the history\'s own unit (curving -1 at rods of length one, so sqrt 3 here):', mp.nstr(mp.quad(lambda s: 2 * (1 - s * s)**(-mp.mpf(1) / 6), [0, 1]) / mp.sqrt(3), 8), '; the history\'s rods there:', mp.nstr(mp.sqrt(3) * (1 - mp.mpf(1)**2)**(mp.mpf(1) / 3), 3))
 # 2. the size is free: g -> c g keeps Ricci = 0.  Nothing to compute.
 # 3. five adds at one place: y -> y u with u of order five, from the other side, keeps the shape; so do all orders N
 def q(a, b): return np.array([a[0]*b[0]-a[1]*b[1]-a[2]*b[2]-a[3]*b[3], a[0]*b[1]+a[1]*b[0]+a[2]*b[3]-a[3]*b[2], a[0]*b[2]-a[1]*b[3]+a[2]*b[0]+a[3]*b[1], a[0]*b[3]+a[1]*b[2]-a[2]*b[1]+a[3]*b[0]])

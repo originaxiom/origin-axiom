@@ -40,7 +40,7 @@ A run done n times lies n times over the run done once, and the step moves the n
 |---|---|
 | **three times** | three, all of one hand |
 | **once,** with 1, with w, with w w (w a third of a turn) | **one each, all of that same hand** |
-| once, the turn with a minus | the other hand |
+| once, the turn with a minus | one each, of the other hand *(reckoned at Review 105, B2151)* |
 
 - **Three times:** the three families are one, seen with the three cube roots of one. *Plain, with no direction, it is not so: there only the root 1 has a light one.*
 - **Twice:** the roots are plus and minus. The step is odd, so what comes with the minus has the other hand. **That the figure-eight has no hand, and that the one step has one, are one and the same fact:** it holds both hands of the step, and so it is its own mirror picture.

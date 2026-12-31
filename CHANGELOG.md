@@ -1,5 +1,12 @@
 # Changelog
 
+## S315c REVIEW 105 IS ENTERED (B2151; B2134, B2059; P-954, P-965) (2026-12-31)
+
+- **B2151 (Review 105):** fourteen of eighteen planted faults caught; some twenty-five corrections in twelve arcs and six pages; tools R105-1 to R105-5 to the builder.
+- **Correction, docs/THE_ARGUMENT.md, B2134, docs/THE_PLAN.md:** *no history holds all lines at once* had two premises in it that cannot both be held. The two cases are told apart now. R is no number of the argument's list.
+- **B2059, new last section (sm3, row 2778; again by main):** why no three come on L L P closed with an axis of six, for any background that leaves E6, Spin(10) or SU(5).
+- Notes M246, M207, M140, M220.
+
 ## S315b REVIEW 105 IS OPEN (2026-12-31)
 
 - **Review 105 opened** at the 28th landing; held head and the hash of its list in docs/progress/REVIEWS.md.

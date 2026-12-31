@@ -19781,13 +19781,14 @@
     "trace_map",
     "eisenstein",
     "golden",
+    "amphichiral_cp",
     "symplectic"
    ],
    "refs": [],
    "obstacle": "gauge_dict",
-   "obstacle_conf": 19,
+   "obstacle_conf": 20,
    "status": "banked",
-   "domain": "arithmetic"
+   "domain": "topology"
   },
   "B205": {
    "slug": "metallic quantum trace map",
@@ -20983,6 +20984,7 @@
   "B2134": {
    "slug": "by einsteins law in all seven directions no closed curved history stands still beside four flat ones unless something there weighs less than nothing",
    "motifs": [
+    "coupling",
     "metallic",
     "amphichiral_cp"
    ],
@@ -20990,7 +20992,7 @@
    "obstacle": "cancellation",
    "obstacle_conf": 4,
    "status": "open",
-   "domain": "arithmetic"
+   "domain": "physics"
   },
   "B2135": {
    "slug": "on three ticks one heavy thing at least never decays if the two points are alike two if nothing there tells a direction and else none is shown",
@@ -21256,6 +21258,34 @@
    "obstacle_conf": 2,
    "status": "banked",
    "domain": "physics"
+  },
+  "B2151": {
+   "slug": "review 105 entered fourteen of eighteen planted faults caught none of three on the pages of the plan and the reader of the whole found one premise for the curved histories and its opposite for the flat one",
+   "motifs": [],
+   "refs": [
+    "P1",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "P6",
+    "P7",
+    "P8",
+    "P9"
+   ],
+   "obstacle": "particle_dict",
+   "obstacle_conf": 1,
+   "status": "banked",
+   "domain": "dynamics"
   },
   "B215": {
    "slug": "class field period law",

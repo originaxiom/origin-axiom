@@ -46,9 +46,9 @@ def sums(b, tries=300):
 def main():
     ok = True; q = F(1, 8)
     for n in (2, 6, 10):
-        t = table(n, q); stands = [str(x) for x, v in t.items() if v and x < F(1, 2)]
+        t = table(n, q, n - 1); stands = [str(x) for x, v in t.items() if v and x < F(1, 2)]
         print("quarter turn of the cube, axis %d: the common point lets stand %s; the room's own spin only %s" % (n, ", ".join(stands), ", ".join(str(F(k, 4 * n)) for k in range(4 * n) if share(F(k, 4 * n), n, F(1, 4 * n)) and k < 2 * n)))
-        ok &= stands == [str(x) for x in t if q < x < F(1, 2) - q]
+        ok &= stands == [str(x) for x in t if q < x < F(1, 2) - q] and all(v == 1 for x, v in t.items() if q < x < F(1, 2) - q)
     a, c = families(2, q), families(6, q, 5); print("whole families, SU(5) whole: axis two %s, axis six %s" % (a, c)); ok &= a == [0, 1, 2, 4] and c == [0, 1, 2, 3, 4]
     for b in (F(0), q, F(1, 6)): n, good = sums(b); print("b = %s: %d places by lot at which something stands; every term below nothing: %s" % (b, n, good)); ok &= good and n > 50
     return ok

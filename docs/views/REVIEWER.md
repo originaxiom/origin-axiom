@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1847** |
-| words of findings prose | **1,864,045** |
+| research arcs with findings | **1848** |
+| words of findings prose | **1,866,593** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1847** (100.0 %) |
+| arcs carrying an authored verdict | **1848** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and routed alike, and those are a lower bound on the corpus's negatives, not a c
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1376 |
+| PROVED | 1377 |
 | NEGATIVE | 408 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -64,11 +64,11 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2150`** (3818 words, 0 locks)  
-“IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM seat's, the sentence and the price sm2's, hostile): whatever binds two tens into a five, if it is alike for all five letters close by, the part with colour hears the cube root and lies above the doublet, which hears nothing; that two tens pair is not shown; three pairs, each of a family with itself, break three numbers that the force keeps, the weak force takes up one, and two neutral things stay without weight at every order of the force; the d- and e-kinds get nothing at first go, the three u-kinds weigh alike, and how large it is would be a fitted number; the three points made again by main by other ways; read by no seat of another kind yet; 0 of 19.”  
-`B2150_if_what_gives_weight_is_two_halves_that_pair_the_cube_root_makes_it_the_doublet_without_its_partner_by_no_first_go_and_it_brings_two_things_without_weight_that_nobody_ordered/FINDINGS.md`
+**PROVED — `B2151`** (1395 words, 0 locks)  
+“REVIEW 105 ENTERED: FOURTEEN OF THE EIGHTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL OF THE CODE AND OF THE NEWEST ARCS AND NONE OF THREE ON THE PAGES OF THE PLAN; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND ASKED TO BREAK IT LEFT ITS COUNT STANDING AND BROKE A SENTENCE THAT MAIN HAD IN BOLD, that no history holds all lines at once: it had one premise for the curved histories and its opposite for the flat one. If what goes round is left out three flat ticks lie still and all lines hold; if it is counted they run, and the wall against the curved ones does not speak; none is known that rests when all is counted, and none is shown to be impossible. The program that is to compare a statement with a number does not compare all neighbours of its walk, and nothing has been compared with it. The window 25a97edc8..def9459fb; the hash of the planted list was public before any reader started. 0 of 19.”  
+`B2151_review_105_entered_fourteen_of_eighteen_planted_faults_caught_none_of_three_on_the_pages_of_the_plan_and_the_reader_of_the_whole_found_one_premise_for_the_curved_histories_and_its_opposite_for_the_flat_one/FINDINGS.md`
 
-**NEGATIVE — `B2144`** (2665 words, 0 locks)  
+**NEGATIVE — `B2144`** (2809 words, 0 locks)  
 “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argument uses is common, a ring on 70, room for a sign on 129, for a cube root on 88, each sign and a cube root on 14, four of them evenly curved; no two properties go together or shut each other out that are not the same in other words or plain arithmetic by threes; three ticks stand at the edge as every run does whose rows are all one, and the run 3, 3, 3 at none; two in three lose all their curving when closed; and the shorter run 1, 1, 5 is a line times a surface, known since B2080, on which a thing with a true direction and a cube root has four light things of the one hand and one of the other, so a pair beside its three, while on 1, 1, 2, with a trace of six, every phase has three and none (both counts by the SM seat as well, by another way); ten properties, one run at a time; the table counted by nobody else yet, and 0 of 19.”  
 `B2144_all_side_by_side_ten_properties_of_every_closed_odd_run_up_to_a_trace_of_sixty_and_nothing_goes_together_that_is_not_the_same_in_other_words_and_the_shorter_run_is_a_line_times_a_surface_with_a_pair_beside_its_three/FINDINGS.md`
 

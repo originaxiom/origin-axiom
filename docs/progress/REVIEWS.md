@@ -10316,3 +10316,38 @@ looks: 0 new, 107 entries in all (every arc of the window is data-free)
 **The slow tests were run whole before it was opened** (R104-10): 11,273 passed and 2 failed at `c1f48eb06`.
 
 The plant ledger is not read.
+
+## Review 105 (entered 2026-12-31; B2151)
+
+- **held head:** `def9459fb`
+- **plants, SHA-256:** `61afd32576c4b1e923de9a5730b87f6144c5174542bcb31651181e3e31825bcd`
+
+## In one minute
+- **Opened at the 28th landing.** The hash of the planted changes was public before any reader started.
+- **The plants:** eighteen changes; five readers caught fourteen, all of the code, all of the newest arcs, four of five on the older ones, **and none of the three on the pages of the plan.**
+- **One was given the argument whole and asked to break it:** the count stands. *A sentence that main had in bold does not:* that no history holds all lines at once took one premise for the curved histories and its opposite for the flat one. Mended at every living place; the SM seat is asked to attack the new one.
+- **The worst found in the tools:** the program that is to compare a statement with a number does not compare all neighbours of its walk, so that a false NO is possible. *Nothing has been compared with it.* To the builder, first of all.
+- **Main's own, corrected:** some twenty-five, in twelve arcs and six pages; no theorem falls.
+
+**The core, from `scripts/review/review_tools.py`:**
+- the window `25a97edc8` to `def9459fb`: 27 commits on the first-parent line, 28 up to this entry's parent;
+- arcs with a verdict: 14 (B2137 to B2150); law map 16 rows more, theorem registry none;
+- 69 gates, each named by a test; no seal in the window; no hit for a claim of outside verification in the added lines;
+- 33 branches not merged, each registered.
+
+fresh-clone: PASS @ 1985cfcb7 (gates all PASS; belt ok) (the landing that opened the review)
+sample seed: 25a97edc8; drawn: B1883, B2123, B2137, B2139, B2144 (read whole by main; nothing to mend there beyond what the readers found)
+gate controls: 69 registered failing-path tests; unregistered: none
+slow-lane: 11,273 passed, 2 failed @ `c1f48eb06` (2026-12-31; one true fault, mended in S315a, and one of the clone)
+looks: 0 new, 107 entries in all (every arc of the window is data-free)
+
+### Action items (Review 105)
+- [ ] R105-1: compare_one_look.py: neighbours of the walk are looked for by a sum of broken numbers and not all found, at two places; and a test that knows how many pairs there are (owner: the builder, then cc to land; source: B2151, both readers of the code)
+- [ ] R105-2: form.py, form_template.json, measured.json: what the form still lets through, six things, and two words of the template (owner: the builder, then cc to land; source: B2151, both readers of the code; M246)
+- [ ] R105-3: math_checks.py: seven ways round it (owner: the builder, then cc to land; source: B2151, both readers of the code; M246)
+- [ ] R105-4: tests of the look's tools that do not hold what they name (owner: the builder, then cc to land; source: B2151, both readers of the code; M246)
+- [ ] R105-5: views/generate.py, four lines, and the list of writes in queue/land.py (owner: the builder, then cc to land; source: B2151, both readers of the code; M246)
+- [ ] R105-6: the mended sentence of B2134, section 7, attacked by somebody who did not write it (owner: the SM seat; source: B2151, the reader of the whole; M207)
+- [ ] R105-7: the rules of docs/READY_TO_LOOK.md and docs/THE_PLAN.md, section 5b, held by a test, and those pages read by two at the next review (owner: cc; source: B2151, the three plants that were missed)
+
+**anchor-commit: `def9459fb`**

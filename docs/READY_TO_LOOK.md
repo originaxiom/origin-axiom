@@ -23,10 +23,10 @@ Nobody has looked so far. **0 of 19.**
 
 | | state | who |
 |---|---|---|
-| the rule for a yes, a no and neither, for any statement | one for T = R L, written on 2026-12-29, before the number (sm2) | sm2: the same for any statement (M96) |
+| the rule for a yes, a no and neither, for any statement | one for T = R L, written on 2026-12-29, before the number (sm2); **one for any statement stands beside the form** (`docs/look/SM2_RULE_BESIDE_THE_FORM.md`) | done; *what of it the form does not ask yet is in that file* |
 | the sheet | **the empty form is there** (row 2659): `docs/look/THE_EMPTY_FORM.md`, and `scripts/look/form.py`, which calls no form ready that has a blank | done |
 | the list of what is measured: *names, sources and editions, and no value* | **there** (row 2659): `docs/look/WHAT_IS_MEASURED.md`, thirty-seven entries, and the form refuses any other | done |
-| the program that compares | **a first form is there and goes back with seven faults** (row 2667), *one of them a no that is false* | the builder (M232), after everybody has had time to think; *tried on made-up numbers alone* |
+| the program that compares | **it is in** (row 2737), after seven faults (row 2667) and fourteen ways round it. **Review 105 has found one more, and a false no can come of it:** it does not compare all neighbours of its walk (R105-1) | the builder (M232), after everybody has had time to think; *tried on made-up numbers alone* |
 | one rehearsal, from the empty form to the answer, with a made-up statement and made-up numbers | not begun | the builder, and one seat that has not seen how it was made |
 | the ways out after a no | thirty-three written down (row 2635) | done |
 | how often others pass by luck | done for T = R L (row 2620) | again for each new statement |

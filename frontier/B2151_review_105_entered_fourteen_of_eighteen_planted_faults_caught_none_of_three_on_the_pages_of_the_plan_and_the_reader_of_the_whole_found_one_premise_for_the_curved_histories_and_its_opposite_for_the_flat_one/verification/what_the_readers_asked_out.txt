@@ -1,0 +1,6 @@
+1. one of ours shrinks: turning alone 0.85; with gravity's own walls among ours 0.80
+2. once, with 1, w, w w: the turn [[0, 1, 0, 0], [0, 1, 0, 0], [0, 1, 0, 0]] | the turn with a minus [[0, 0, 1, 0], [0, 0, 1, 0], [0, 0, 1, 0]]
+3. steps on which the turn has a minus: with a cube root [1] | with nothing heard 0
+4. rows 1, 1, m - 1: program and formula alike for m from 3 to 60 and every phase: True
+5. m = n - 1: just the window stands, all of one hand: True
+6. the bent sheet, from the metric: what is left over 0

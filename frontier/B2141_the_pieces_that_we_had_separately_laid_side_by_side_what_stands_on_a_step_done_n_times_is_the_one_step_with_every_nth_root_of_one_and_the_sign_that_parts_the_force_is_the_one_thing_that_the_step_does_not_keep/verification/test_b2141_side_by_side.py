@@ -34,7 +34,7 @@ def test_all_three_signs_at_once():
     import numpy as np
     ways = [n for n in itertools.product(range(6), repeat=4) if sum(n) == 5 and n[0] + n[1] == n[1] + n[2] == n[0] + n[2] == 2]; assert ways == [(1, 1, 1, 2)]           # letters with the first, the second, the third sign, with none
     a, b = np.diag([-1., 1, -1, 1, 1]), np.diag([1., -1, -1, 1, 1]); step = np.eye(5)[[1, 2, 0, 3, 4]]                                                              # a letter with the sign (1, 0), (0, 1), (1, 1)
-    assert all((np.diag(x) < 0).sum() == 2 for x in (a, b, a @ b)) and np.allclose(step @ a @ step.T @ np.linalg.inv(step @ a @ step.T), np.eye(5)) and any(np.allclose(step @ a @ step.T, x) for x in (b, a @ b))
+    assert all((np.diag(x) < 0).sum() == 2 for x in (a, b, a @ b)) and any(np.allclose(step @ a @ step.T, x) for x in (b, a @ b))
     def left(gens): return 25 - np.linalg.matrix_rank(np.vstack([np.kron(g, np.eye(5)) - np.kron(np.eye(5), g.T) for g in gens])) - 1
     assert left([a]) == 12 and left([a, b]) == 6 and left([a, b, step]) == 4
 

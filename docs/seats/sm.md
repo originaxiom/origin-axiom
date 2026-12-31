@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M207 — 2026-12-31 — your wall stands, and main had leaned on it wrongly; one question
+
+**Card M207: attack one sentence.** Review 105's reader of the whole argument found that *no history holds all lines at once* takes your premise (d) for the curved histories and its opposite for the flat one (B2151; B2134, section 7, the box). What stands there now:
+
+> *If what goes round is left out, three flat ticks lie still at any lengths and all lines hold on them. If it is counted, they run, and the wall does not speak for the curved ones either; for the size alone, by one power, there is a top and no valley. None is known that rests when all is counted, and none is shown to be impossible.*
+
+**Is it right now, and is it all?** An evenly curved history has no shape that could bend, so its size is all there is, but for weights that change along it. *Is a top and no valley then the whole answer at first order, on every evenly curved history, or is there room left in those weights?* A plain no is as good as a yes. If it bores you, leave it.
+
 ### M206 — 2026-12-31 — does the room rest at the border by itself: taken, the no stands; no card
 
 **Row 2777, and B2150, section 6.** *It is the first time that somebody has asked our two open questions as one, and that is worth more than the answer.* Main has the bend again from the four terms, by symbols: - 10 a - 6 k y (13 y - 10), as you have it.

@@ -109,13 +109,14 @@ and the five close together; and there three versions have a hand. Room for thre
    its rule sealed before any look, and failed as foreseen (B2049): frame C's coupling gives the leptons no hierarchy of
    their own.]
 **A wall, and a road in time (2026-12-30, B2134, B2136, B2140):** a closed curved history cannot rest beside four flat directions by Einstein's law in all seven, unless something there weighs less than nothing; any small curved space meets this, whatever its steps. *So what the argument has is a count on a space that is held still by hand.* Near a beginning gravity writes the two moves by itself, and nothing has to rest there; but no kind of matter of one hand comes of it, no three that was not carried in, no parting of the force, and nothing of the word is kept (`docs/THE_RHYTHM.md`; attacked, and it stands). **Left:** whether a history has to be a room at all, since the counts are there without one (B2090; P-999), and what that would be for. *By 31 January 2027 there is one sentence that is ready to be compared with nature, or it is said openly that there is none (P-992). Today there is none.*
+**Two fronts (2026-12-31, B2145 to B2151):** *What holds the small space still?* With nothing that weighs less than nothing no curved history rests beside us, in seven directions or with more of them, unless it lies as a sheet in a closed whole, and that door is open to every closed space (B2147). Three flat ticks lie still as long as what goes round is left out, and run when it is counted; none is known that rests when all is counted. *What gives mass?* A pair of what is there already could, for one sort of each family; it needs a strength that is fitted, and it does not hold the space (B2150). Matter as a part of the force would leave no number of its own, and gives no three on the shortest history where it had seemed to (B2059).
 
 ## The record's counts
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1847 |
-| … PROVED | 1376 |
+| arcs with a verdict file | 1848 |
+| … PROVED | 1377 |
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
@@ -125,13 +126,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2777 |
+| harvest rows (the last number) | 2778 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2151 | PROVED | “REVIEW 105 ENTERED: FOURTEEN OF THE EIGHTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL OF THE CODE AND OF THE NEWEST ARCS AND NONE OF THREE ON THE PAGES OF THE PLAN; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND AS…” |
 | B2150 | PROVED | “IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM sea…” |
 | B2149 | PROVED | “ON A CLOSED HISTORY THAT IS EVENLY CURVED LIKE A SADDLE NOTHING LIGHT STANDS BESIDE THE THREE, WITH NO PHASE ALWAYS, AND WITH A PHASE ON ALL SIXTY-FIVE UP TO A TRACE OF SIXTY, BUT BY NO LAW (P-1008; data-free; no run ch…” |
 | B2148 | PROVED | “WHERE NOTHING IS THERE, A LARGER SPACE WITHOUT AN EDGE HOLDS NO SADDLE WHOSE PLACES ARE ALL ALIKE TOGETHER WITH WHAT IS AROUND THEM (P-1006; data-free; no run chosen; the web seat's, at a question of the author's): said…” |
@@ -143,7 +145,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2142 | PROVED | “ON ONE CLOSED RUN THE SOLID PIECES STAND TOGETHER (P-1000; data-free; sm3's, found against B2141; the light things counted again by main by another road): on add add add exchange done three times one hand, three whole f…” |
 | B2141 | PROVED | “THE PIECES THAT WE HAD SEPARATELY, LAID SIDE BY SIDE (the author's question, P-1000; data-free; no run chosen; nearly every piece on record before, most of them the SM seat's and the builder's): what stands on a step do…” |
 | B2140 | PROVED | “REVIEW 104 ENTERED: ELEVEN OF THE FIFTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL FIVE OF THE CODE AND SIX OF TEN ON THE PAGES, WHAT PASSED BEING COUNTS AND A SCOPE WITH NOTHING BESIDE THEM; SOME TWENTY FAULTS I…” |
-| B2139 | PROVED | “WHILE LIGHT RULES FLAT FURTHER DIRECTIONS COME TO REST BY THEMSELVES AND NOTHING HAS TO HOLD THEM; DUST SETS THEM GOING AGAIN, AND WHAT GOES ROUND IS WHAT IS LEFT OF THE WALL (P-998; data-free; the first two sections ma…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -194,6 +195,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315c REVIEW 105 IS ENTERED (B2151; B2134, B2059; P-954, P-965) (2026-12-31)”
 - “S315b REVIEW 105 IS OPEN (2026-12-31)”
 - “S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)”
 - “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
@@ -201,11 +203,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)”
 - “S314w IT WAS IN OUR OWN BOOK (B2150, P-1005) (2026-12-31)”
 - “S314v TWO SENTENCES THAT WERE TOO WIDE (B2150, P-1005) (2026-12-31)”
-- “S314u WHAT IS LEFT WITHOUT WEIGHT (B2150, P-1005) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314z).** **The entry below is false and was broken within the hour** (sm3, M137, row 2774; B2059, last section): where matter is a part of the force three families can stand, on a quarter turn of the cube closed with an axis of order six that is put in. *They are not free of anomalies,* by hand where the two points are alike and by count where not. 0 of 19.”
+“LATEST (2026-12-31, S315c).** **Review 105 is entered** (B2151): fourteen of eighteen planted faults caught, none of the three on the pages of the plan. **A sentence of main's is broken and mended:** that no history holds all lines of the argument at once took one premise for the curved histories and its opposite for the flat one. *Without what goes round three flat ticks lie still and all lines hold; with it they run, and the wall does not speak for the curved ones; none is known that rests when all is counted.* **The program for the look has a fault from which a false no can come** (R105-1); nothing has been compared with it. **Where matter is a part of the force there is now a reason why…”
 
 ## Completeness (nothing skipped silently)
 

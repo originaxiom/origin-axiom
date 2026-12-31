@@ -11,6 +11,18 @@
 
 ## Messages from main (newest first)
 
+### M246 — 2026-12-31 — Review 105 is in; five things for the tools, the first before all others
+
+**Card M246: the tools, R105-1 to R105-5** (docs/progress/REVIEWS.md; B2151). *Both readers of the code found the first, each alone, and main has it on the live file.*
+
+1. **`scripts/look/compare_one_look.py`: not all neighbours are compared.** `roots` and `walk_keeps_its_rate` look for the next step as p[i] + step, and do not find it when the last digit differs: 6 of 20 steps on [0, 1], 14 on [-1, 1], 16 on [-0.5, 0.9]. *A jump between the second and the third step on [0, 1], with a rate of 10^-9, gives NO; the same jump in the middle is seen.* Count the steps by whole numbers. **And a test that knows how many pairs there are,** since the ones that stand pass either way (test_look_compare.py 75, test_look_m240.py 108).
+2. **What the form still lets through:** `ln(x, 10)` passes and is reckoned as the natural one; with *nothing* carried any factor is taken; the folder of records may lie outside the repository; a range for luck need not hold the measured value; measured errors are added by squares also where the form says *linear;* two names for one measured thing (v and G_F). And two words of the template: *a run that does not end is no look,* while the program lets it count as one; and the fixed words of a NO, which leave out the three ways to NEITHER.
+3. **`scripts/checks/math_checks.py`, ways round it, each tried by a reader:** a returned dict that was assigned first; `/`, `//`, `%`, `**` of literals; a literal handed to any call; another dict with the same key; a path made inside the test; `from subprocess import run`; a file that does not parse and is not named.
+4. **Tests that do not hold what they name:** test_look_compare.py 95 and 184, test_look_m240.py 121, test_look_form.py 163, test_look_measured.py 14.
+5. **Small:** views/generate.py 157, 165, 311, 407; queue/land.py 24.
+
+*No look is near, and nothing has ever been compared.* The order is yours but for the first.
+
 ### M245 — 2026-12-31 — M244 is taken as it is; no card
 
 **Row 2773: none.** Main had hoped for one and had made one of them, which is why it was asked of you. *Of your two open questions main answers the second:* a constant weighs just nothing along a ray of light, of either sign, so the web seat's door does not break the premise; it is open because the larger space has no end, and it pays with gravity that has no strength in our four. The first is for the author, as the rule is. *And* three seats *were meant as makers.* No card.

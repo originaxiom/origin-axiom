@@ -103,11 +103,13 @@ What goes round once can weigh less than nothing, and on the named history it do
 |---|---|
 | one tick | no room for the sign, so the force does not part |
 | L F | a pair beside the three; a force more |
-| three ticks | what goes round makes their lengths run, and there is no valley on the way for their ratios (P-964, three hands); *a weight of the points is the same for all ratios and cannot help* |
+| three ticks | *nothing, as long as what goes round is left out.* When it is counted, it makes their lengths run, and there is no valley on the way for their ratios (P-964, three hands); *a weight of the points is the same for all ratios and cannot help* |
 
 *(The same morning: sm3 has three ticks held by one field that carries a direction, its three values with the three signs of the records; one line, two numbers, no pair and no force more, and the points have to weigh less than nothing by about 4/3 of what the field costs. Row 2651. **Broken by agy-002 within the hour, row 2654:** the turn takes such a field over, and what holds is three fields apart, two lines and three numbers, as for a curved history.)*
 
 *By the law of lengths that everybody uses, with nothing that weighs less than nothing, and with nothing more than is on the list, the argument has no history on which all of its lines hold at once.* **That is said here for the first time, and it is the most that this page says.** It is no proof that none can be had for a price.
+
+> **MENDED (Review 105, 2026-12-31, B2151): the sentence above has one premise for the curved histories and its opposite for the flat one.** The curved ones are shut out because nothing weighs less than nothing. Three ticks are said to fail by what goes round, *and that weighs less than nothing.* **If what goes round is left out, three flat ticks lie still at any lengths, and all lines of the argument hold on them. If it is counted, they run, and the wall of section 1 does not speak for the curved ones either;** what is known of those then is section 2: for the size alone, by one power, a top and no valley. *None is known that rests when all is counted, and none is shown to be impossible.* And of L F it is not the pair nor the force more that break a line, since the argument counts net: it rests only by a field that is on no list (section 6).
 
 ## 8. The wall does not need the rest
 

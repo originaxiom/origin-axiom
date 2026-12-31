@@ -48,5 +48,9 @@ def test_every_sheet_can_be_paid_for():
 def test_what_a_fold_can_be_on_an_odd_history():
     """an odd closed space of three has b1 = 1 + b2; a free turn of order n across has a mirror number in it only for n = 2"""
     from math import gcd
-    assert all((1 - b1 + b2 == 0) == (b1 == 1 + b2) for b1 in range(6) for b2 in range(6))
+    import sympy as sp                                                                                      # counted from the run itself: its ways round, and its closed sheets
+    for t in ((1,), (2,), (1, 1, 1), (1, 1, 2, 2, 3), (3, 3, 3)):
+        M = sp.eye(2)
+        for n in t: M = M * sp.Matrix([[1, n], [0, 1]]) * sp.Matrix([[0, 1], [1, 0]])
+        still = 2 - (M - sp.eye(2)).rank(); assert M.det() == -1; b1, b2 = 1 + still, still + (1 if M.det() == 1 else 0); assert b1 == 1 + b2
     assert [n for n in range(2, 40) if any(2*k == n for k in range(1, n) if gcd(k, n) == 1)] == [2]

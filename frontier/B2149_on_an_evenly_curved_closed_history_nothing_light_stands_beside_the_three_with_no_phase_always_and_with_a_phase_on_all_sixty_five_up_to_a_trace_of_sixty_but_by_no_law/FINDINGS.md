@@ -46,11 +46,11 @@ The same count holds with a phase c that the run keeps, each place weighed with 
 | found | three and none each time | two bendings on just the phases that the run keeps or turns over, 5,432; never three, never four |
 | the control | a phase that is not kept gives no real number | the four directions left alone by the room: four on just these phases |
 
-The seat has gone on alone to a trace of 150, 622 rooms and 70,274 phases more, and found no pair. *So among evenly curved runs "clean" chooses nothing; it parts them from the rest.*
+The seat has gone on alone to a trace of 150, 622 rooms and 70,274 phases more *(a run and its reverse counted apart; the 376 runs of B2150, section 7, are the same ones, each once)*, and found no pair. *So among evenly curved runs "clean" chooses nothing; it parts them from the rest.*
 
 ## 4. What nobody has a reason for
 
-*By main's way* six of the 65 are odd: rows 1, 1, 1, 2, k for k = 1 to 6, with traces 16, 24, 32, 40, 48, 56. There one single bending stands at some phases that the run neither keeps nor turns over, 16 to 28 of them, all of an order that eight divides; on none of the other 59. *By the seat's way* N(c) is just nought at some phases that the run keeps, of order four and eight, to fifty digits, on twelve of the 88 rooms, and all the same there is no pair. **Those twelve are made of nine runs: the same six, and rows 1, 1, 2, 2, k for k = 2, 3, 4.** *So the two lists overlap and are not one.* A number that is just nought has a reason, and nobody has it. It is P-1011.
+*By main's way* six of the 65 are odd: rows 1, 1, 1, 2, k for k = 1 to 6, with traces 16, 24, 32, 40, 48, 56. There one single bending stands at some phases that the run neither keeps nor turns over, 16 to 28 of them, all of an order that eight divides; on none of the other 59. *By the seat's way* N(c) is just nought at some phases that the run keeps, of order four and eight, to fifty digits, on twelve of the 88 rooms, and all the same there is no pair. **Those twelve are made of nine runs: the same six, and rows 1, 1, 2, 2, k for k = 2, 3, 4.** *So the two lists overlap and are not one.* A number that is just nought has a reason, and nobody had it when this was written. It is P-1011.
 
 **There is a reason now, and it is in the closed room and not in the run** *(2026-12-31; sm3, row 2760, and the SM seat, row 2762; each alone, none of it made again by main but the few lines by hand).*
 

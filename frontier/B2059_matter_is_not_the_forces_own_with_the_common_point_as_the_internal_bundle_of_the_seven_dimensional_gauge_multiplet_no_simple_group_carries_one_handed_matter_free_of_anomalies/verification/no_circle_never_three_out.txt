@@ -1,0 +1,27 @@
+order 8, dimensions 2: (what l leaves alone, the hand) and how often {(0, 0.0): 35}
+order 12, dimensions 3: (what l leaves alone, the hand) and how often {(3, 0.0): 18}
+order 12, dimensions 4: (what l leaves alone, the hand) and how often {(0, 0.0): 199}
+order 12, dimensions 5: (what l leaves alone, the hand) and how often {(1, -1.0): 8, (1, 0.0): 1, (1, 1.0): 3}
+l = 1, evenly spaced: the most that the hand can be, by dimensions {2: 0, 3: 1, 4: 0, 5: 1, 6: 0, 7: 1}
+five dimensions, f = 3, three tens and three fivebars, phases in 1/N:
+  axis 2 N 4 0 [] 
+  axis 4 N 8 0 [] 
+  axis 6 N 12 1 [(2, 2, 2)] all alike
+  axis 8 N 16 0 [] 
+  axis 10 N 20 2 [(3, 3, 3), (3, 3, 4)] 
+  axis 12 N 24 1 [(4, 4, 4)] all alike
+  axis 14 N 28 5 [(4, 4, 4), (4, 4, 5), (4, 4, 6), (4, 5, 5), (5, 5, 5)] 
+  axis 16 N 32 2 [(5, 5, 5), (5, 5, 6)] 
+  axis 18 N 36 8 [(5, 5, 5), (5, 5, 6), (5, 5, 7), (5, 5, 8), (5, 6, 6), (5, 6, 7)] 
+  axis 20 N 40 5 [(6, 6, 6), (6, 6, 7), (6, 6, 8), (6, 7, 7), (7, 7, 7)] 
+  axis 22 N 44 14 [(6, 6, 6), (6, 6, 7), (6, 6, 8), (6, 6, 9), (6, 6, 10), (6, 7, 7)] 
+  axis 24 N 48 8 [(7, 7, 7), (7, 7, 8), (7, 7, 9), (7, 7, 10), (7, 8, 8), (7, 8, 9)] 
+  axis 26 N 52 20 [(7, 7, 7), (7, 7, 8), (7, 7, 9), (7, 7, 10), (7, 7, 11), (7, 7, 12)] 
+  axis 28 N 56 14 [(8, 8, 8), (8, 8, 9), (8, 8, 10), (8, 8, 11), (8, 8, 12), (8, 9, 9)] 
+  axis 30 N 60 30 [(8, 8, 8), (8, 8, 9), (8, 8, 10), (8, 8, 11), (8, 8, 12), (8, 8, 13)] 
+l = 1, axis 2: 28 ways to fall into rings, 6 with as many tens as fivebars and not nought; free of all sums: []
+l = 1, axis 4: 171 ways to fall into rings, 42 with as many tens as fivebars and not nought; free of all sums: []
+l = 1, axis 6: 598 ways to fall into rings, 140 with as many tens as fivebars and not nought; free of all sums: []
+l = 1, axis 10: 2957 ways to fall into rings, 686 with as many tens as fivebars and not nought; free of all sums: []
+l = 1, axis 14: 9334 ways to fall into rings, 2000 with as many tens as fivebars and not nought; free of all sums: []
+all as sm3 has it

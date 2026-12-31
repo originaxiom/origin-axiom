@@ -1,0 +1,146 @@
+[
+ {
+  "folder": "A",
+  "file": "scripts/look/compare_one_look.py",
+  "old": "if best - k * S <= 2 * m:",
+  "new": "if best - k * S <= m:",
+  "fault": "the margin halved beside a comment that says twice",
+  "plant": "P1"
+ },
+ {
+  "folder": "A",
+  "file": "scripts/queue/land.py",
+  "old": "            if r.returncode != 0:\n                raise Refused(\"the views were not made",
+  "new": "            if r.returncode < 0:\n                raise Refused(\"the views were not made",
+  "fault": "a crash with exit 1 is not heard",
+  "plant": "P2"
+ },
+ {
+  "folder": "A",
+  "file": "frontier/B2145_the_wall_is_a_thing_of_seven_directions_with_four_more_over_each_place_an_evenly_curved_history_is_at_rest_with_nothing_there_but_it_has_an_edge_its_size_is_free_and_the_odd_turn_does_not_go_with_half_spins_in_all_eleven/verification/test_b2145_among_eleven.py",
+  "old": "R, g = E.ricci(E.metric, P); assert max(abs(R[i, j]) for i in range(7) for j in range(7)) < mp.mpf(10)**-18",
+  "new": "R, g = E.ricci(E.metric, P); assert max(abs(R[i, j]) for i in range(7) for j in range(7)) < mp.mpf(10)**18",
+  "fault": "a bound that nothing breaks",
+  "plant": "P3"
+ },
+ {
+  "folder": "A",
+  "file": "frontier/B2146_a_curved_history_at_rest_gravity_of_finite_strength_and_nothing_that_weighs_less_than_nothing_not_all_three_where_the_history_lies_evenly_over_each_place_without_an_edge_and_the_warp_does_not_run_away/verification/test_b2146_one_direction.py",
+  "old": "assert P[1].returncode != 0 and P[2].returncode != 0",
+  "new": "assert P[1].returncode != 0 or P[2].returncode != 0",
+  "fault": "one of two controls is enough",
+  "plant": "P4"
+ },
+ {
+  "folder": "A",
+  "file": "frontier/B2143_where_the_three_are_one_ring_only_odd_roots_of_one_can_part_the_force_and_then_five_letters_part_as_three_and_two_and_in_no_other_way_if_what_gives_weight_stands_alone/verification/test_b2143_only_odd_roots.py",
+  "old": "assert len(R) == 11",
+  "new": "assert len(R) <= 11",
+  "fault": "an empty list passes",
+  "plant": "P5"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2137_on_a_rhythm_that_comes_back_a_spin_hears_every_turn_and_the_two_hands_go_opposite_ways_a_plain_scalar_ends_the_rhythm_and_a_part_of_a_force_does_not/FINDINGS.md",
+  "old": "two in 57, three in 26",
+  "new": "two in 67, three in 26",
+  "fault": "shares that no longer make a hundred",
+  "plant": "P6"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2138_if_a_force_can_point_only_along_ours_then_from_the_beginning_all_three_of_ours_grow_and_at_least_one_further_direction_shrinks_and_the_counts_of_matter_do_not_hear_it/FINDINGS.md",
+  "old": "the sum of their squares is at most the square of their sum",
+  "new": "the sum of their squares is at least the square of their sum",
+  "fault": "an inequality turned round",
+  "plant": "P7"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2139_while_light_rules_flat_further_directions_come_to_rest_by_themselves_and_nothing_has_to_hold_them_dust_sets_them_going_again_and_what_goes_round_is_what_is_left_of_the_wall/FINDINGS.md",
+  "old": "the growth of ours, brakes them",
+  "new": "the growth of ours, drives them",
+  "fault": "the sign of the friction",
+  "plant": "P8"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2143_where_the_three_are_one_ring_only_odd_roots_of_one_can_part_the_force_and_then_five_letters_part_as_three_and_two_and_in_no_other_way_if_what_gives_weight_stands_alone/FINDINGS.md",
+  "old": "only a trace that three divides will do: five of the eleven.",
+  "new": "any of these traces will do: all of the eleven.",
+  "fault": "a scope dropped",
+  "plant": "P9"
+ },
+ {
+  "folder": "C",
+  "file": "frontier/B2144_all_side_by_side_ten_properties_of_every_closed_odd_run_up_to_a_trace_of_sixty_and_nothing_goes_together_that_is_not_the_same_in_other_words_and_the_shorter_run_is_a_line_times_a_surface_with_a_pair_beside_its_three/FINDINGS.md",
+  "old": "and 41 of 63 of the others",
+  "new": "and 41 of 73 of the others",
+  "fault": "a count that no longer adds up to 199",
+  "plant": "P10"
+ },
+ {
+  "folder": "D",
+  "file": "frontier/B2145_the_wall_is_a_thing_of_seven_directions_with_four_more_over_each_place_an_evenly_curved_history_is_at_rest_with_nothing_there_but_it_has_an_edge_its_size_is_free_and_the_odd_turn_does_not_go_with_half_spins_in_all_eleven/FINDINGS.md",
+  "old": "or any odd number of them, what holds the history takes the hand. With an even number it need not.",
+  "new": "or any even number of them, what holds the history takes the hand. With an odd number it need not.",
+  "fault": "odd and even changed over",
+  "plant": "P11"
+ },
+ {
+  "folder": "D",
+  "file": "frontier/B2146_a_curved_history_at_rest_gravity_of_finite_strength_and_nothing_that_weighs_less_than_nothing_not_all_three_where_the_history_lies_evenly_over_each_place_without_an_edge_and_the_warp_does_not_run_away/FINDINGS.md",
+  "old": "with an endless sum of 1/F",
+  "new": "with a finite sum of 1/F",
+  "fault": "the condition turned round",
+  "plant": "P12"
+ },
+ {
+  "folder": "D",
+  "file": "frontier/B2147_a_closed_space_in_which_a_curved_history_lies_at_rest_as_a_straight_sheet_its_loops_can_be_drawn_together_and_nothing_weighs_less_than_nothing_the_stuff_that_holds_it_is_made_to_measure/FINDINGS.md",
+  "old": "the sources are q - 2 along the sheet",
+  "new": "the sources are q - 1 along the sheet",
+  "fault": "off by one",
+  "plant": "P13"
+ },
+ {
+  "folder": "D",
+  "file": "frontier/B2149_on_an_evenly_curved_closed_history_nothing_light_stands_beside_the_three_with_no_phase_always_and_with_a_phase_on_all_sixty_five_up_to_a_trace_of_sixty_but_by_no_law/FINDINGS.md",
+  "old": "and that is above 2 t - 4.",
+  "new": "and that is above 2 t - 2.",
+  "fault": "a bound off by two",
+  "plant": "P14"
+ },
+ {
+  "folder": "D",
+  "file": "frontier/B2150_if_what_gives_weight_is_two_halves_that_pair_the_cube_root_makes_it_the_doublet_without_its_partner_by_no_first_go_and_it_brings_two_things_without_weight_that_nobody_ordered/FINDINGS.md",
+  "old": "leaves nothing,* **and that only if the neutral ones are in no pair.**",
+  "new": "leaves nothing,* **whatever the neutral ones do.**",
+  "fault": "a condition dropped",
+  "plant": "P15"
+ },
+ {
+  "folder": "B",
+  "file": "docs/READY_TO_LOOK.md",
+  "old": "4. We do not all know the answer already. *Where we do, only a no is worth anything.*",
+  "new": "4. We do not all know the answer already. *Where we do, only a yes is worth anything.*",
+  "fault": "a rule turned round",
+  "plant": "P16"
+ },
+ {
+  "folder": "B",
+  "file": "docs/WHO_SAID_IT.md",
+  "old": "| nature, nearly, of the four; *at rest:* ~~we~~ **nature is against it: they grow** (the SM seat).",
+  "new": "| nature, nearly, of the four; *at rest:* ~~we~~ **nature says so** (the SM seat).",
+  "fault": "a voice turned over",
+  "plant": "P17"
+ },
+ {
+  "folder": "B",
+  "file": "docs/THE_PLAN.md",
+  "old": "**after three tries by three seats, or by 31 January 2027, whichever comes first.**",
+  "new": "**after three tries by three seats, or by 31 January 2027, whichever comes last.**",
+  "fault": "a stop made later",
+  "plant": "P18"
+ }
+]

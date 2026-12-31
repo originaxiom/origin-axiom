@@ -79,3 +79,12 @@ def test_no_circle_left():
     n, tab = N.search(8, 2, 40); assert {(k[0], k[1]) for k in tab} == {((1, 7), (3, 5)), ((3, 5), (1, 7))}
     n, tab = N.search(12, 3, 40); assert n == 17 and {k[:3] for k in tab} == {((0, 4, 8), (0, 4, 8), 0.0)}
     kept = (HERE / "no_circle_left_main_out.txt").read_text(encoding="utf-8").splitlines(); four = [l for l in kept if l.count(",") > 5 and "in 1/12" in l]; assert len(four) == 8 and all("V +0, V with V +0" in l for l in four)
+
+
+def test_why_none_leaves_three():
+    """sm3's six steps by main's own program: the hand sits on what l leaves alone; evenly spaced phases never give more than one; with the axis six only a sixth three times over; points alike, none free"""
+    import sys
+    sys.path.insert(0, str(HERE)); import no_circle_never_three as W
+    assert W.first(8, 2, 20) and W.first(12, 3, 20) and not W.bad and max(W.second().values()) == 1
+    assert W.third(4) == [] and W.third(12) == [(2, 2, 2)] and W.third(20) == [(3, 3, 3), (3, 3, 4)] and all(W.fourth(2 * n)[1:] == (e, []) for n, e in ((2, 6), (6, 140)))
+    kept = (HERE / "no_circle_never_three_out.txt").read_text(encoding="utf-8"); assert kept.rstrip().endswith("all as sm3 has it") and "{(0, 0.0): " in kept.splitlines()[2] and "dimensions 4" in kept.splitlines()[2]

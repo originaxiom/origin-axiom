@@ -99,3 +99,4 @@ question this arc answers'. That is the distinction B821 warned the raw count co
 | `B2130` | GAP | Whether several that are alike can be told apart at a place (2026-12-29): letters, families, directions — a real topic of the argument that the lexicon misses |
 | `B2135` | GAP | What can never decay on three ticks, by shifts of the history that keep its two special points (2026-12-30) — a real topic of the argument that the lexicon misses |
 | `B2140` | INSTRUMENT | Review 104 (2026-12-30): what six cold readers found in the record's own window — an arc about our own reading, which an object atlas is right to miss |
+| `B2151` | INSTRUMENT | Review 105 (2026-12-31): what six cold readers found in the record's own window — an arc about our own reading, which an object atlas is right to miss |

@@ -24289,3 +24289,9 @@ The one who had broken our sentence looked at its own count, and took that back 
 Twenty-eight landings, most of them in two days, and three sentences of ours that fell in one of them. That is a good time to let others read. They know nothing of us and are told that some of the faults are there on purpose.
 
 0 of 19.
+
+## 2026-12-31 — One premise for this one, another for that one (S315c)
+
+We had said that nothing does all we ask. Somebody who had never seen us read it once and wrote: you shut the one door because there are no ghosts, and the other because there is one.
+
+0 of 19.

@@ -16,4 +16,4 @@ def content(T):
     ev = np.round(np.linalg.eigvalsh(sum(t @ t for t in T)), 6); return {j: int(sum(np.isclose(ev, j * (j + 1)))) // int(2 * j + 1) for j in (0, .5, 1, 1.5, 2) if any(np.isclose(ev, j * (j + 1)))}
 sg = lambda T: T if closes(T) else [-t for t in T]
 for n, T in (('alone (nothing beside turns)', J), ('four more, as a spinor', [x + y for x, y in zip(sg(J), sg(left))]), ('three more, as the directions, and a line', [x + y for x, y in zip(sg(J), sg(along))])):
-    print('%-44s' % n, 'a turning:', closes(T), '| of the 32, by spin under the history\'s turning:', content(T))
+    print('%-44s' % n, 'a turning, one way round or the other:', closes(sg(T)), '| of the 32, by spin under the history\'s turning:', content(T))

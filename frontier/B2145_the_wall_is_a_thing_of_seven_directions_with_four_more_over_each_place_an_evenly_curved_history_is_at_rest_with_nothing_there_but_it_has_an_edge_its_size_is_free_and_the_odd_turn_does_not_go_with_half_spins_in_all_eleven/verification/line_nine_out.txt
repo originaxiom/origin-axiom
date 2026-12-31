@@ -1,3 +1,3 @@
-alone (nothing beside turns)                 a turning: False | of the 32, by spin under the history's turning: {0.5: 16}
-four more, as a spinor                       a turning: True | of the 32, by spin under the history's turning: {0: 4, 0.5: 8, 1: 4}
-three more, as the directions, and a line    a turning: True | of the 32, by spin under the history's turning: {0: 8, 1: 8}
+alone (nothing beside turns)                 a turning, one way round or the other: True | of the 32, by spin under the history's turning: {0.5: 16}
+four more, as a spinor                       a turning, one way round or the other: True | of the 32, by spin under the history's turning: {0: 4, 0.5: 8, 1: 4}
+three more, as the directions, and a line    a turning, one way round or the other: True | of the 32, by spin under the history's turning: {0: 8, 1: 8}

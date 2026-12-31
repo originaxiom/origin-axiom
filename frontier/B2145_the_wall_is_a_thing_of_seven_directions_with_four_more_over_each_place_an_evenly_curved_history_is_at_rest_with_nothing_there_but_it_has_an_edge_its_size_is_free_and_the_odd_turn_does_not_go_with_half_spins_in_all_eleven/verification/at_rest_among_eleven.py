@@ -1,10 +1,10 @@
 """Is a space curved evenly like a saddle at rest, by Einstein's law with nothing there, if four more directions stand over each of its places?
 The shape: Bryant and Salamon (1989) have it for the round space; here the curving is turned round.  g = 3 (1 - r)^(2/3) (saddle space) + 4 (1 - r)^(-1/3) |D y|^2, r = |y|^2 < 1, y a spinor of the space.
-Einstein's law with nothing there is Ricci = 0.  By differences with 60 digits, at places taken by lot.  No measured number.   --control: the same with the wrong power; --alone: the saddle space without the four."""
+Einstein's law with nothing there is Ricci = 0.  By differences with 60 digits, at places taken by lot.  No measured number.   --control: the same with the wrong power."""
 import sys, random
 import mpmath as mp
 mp.mp.dps = 60; H = mp.mpf(10)**-12
-CONTROL, ROUND = '--control' in sys.argv, '--round' in sys.argv
+CONTROL = '--control' in sys.argv
 qm = lambda a, b: [a[0]*b[0]-a[1]*b[1]-a[2]*b[2]-a[3]*b[3], a[0]*b[1]+a[1]*b[0]+a[2]*b[3]-a[3]*b[2], a[0]*b[2]-a[1]*b[3]+a[2]*b[0]+a[3]*b[1], a[0]*b[3]+a[1]*b[2]-a[2]*b[1]+a[3]*b[0]]
 def metric(p):
     """coordinates: x1, x2, z > 0 of the saddle space, rods dx/z; then the four of y"""

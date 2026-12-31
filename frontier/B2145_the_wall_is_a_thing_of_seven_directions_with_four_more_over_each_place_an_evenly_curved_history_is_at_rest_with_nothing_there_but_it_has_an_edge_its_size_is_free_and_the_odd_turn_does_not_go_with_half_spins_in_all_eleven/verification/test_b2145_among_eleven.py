@@ -44,3 +44,8 @@ def test_after_the_attack():
 
 def test_the_page():
     for s in ("Two of the three have been had, and not yet all.", "the headline was wrong", "**The size stays free:**", "With five letters, or any odd number of them, what holds the history takes the hand.", "*and allows every other number as well.*", "**Line 9 of the argument comes by itself.**", "these four do not go together", "0 of 19"): assert s in PAGE, s
+
+
+def test_the_three_programs_give_what_was_kept():
+    for n in ("what_it_costs", "line_nine", "which_turns"):
+        o = subprocess.run([sys.executable, "-B", n + ".py"], cwd=HERE, capture_output=True, text=True, timeout=300); assert o.returncode == 0 and o.stdout == (HERE / (n + "_out.txt")).read_text(encoding="utf-8"), n

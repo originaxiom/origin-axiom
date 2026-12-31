@@ -1,0 +1,32 @@
+{
+ "id": "B2151",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "identifications": [],
+ "depends_on": [
+  "B2140"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "no frame: a review of the record's window 25a97edc8..def9459fb",
+  "object": "the window's code and tests, the living documents, and B2137 to B2139, B2141 to B2150 and the end of B2059, read by five cold readers with eighteen sealed changes; and the argument with its arcs, read by one with none",
+  "reach": "single",
+  "hypotheses": "the readers read a git-archive copy of the held head; the rest of the window not read; the hash of the list was public before any reader started"
+ },
+ "claim_one_line": "REVIEW 105 ENTERED: FOURTEEN OF THE EIGHTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL OF THE CODE AND OF THE NEWEST ARCS AND NONE OF THREE ON THE PAGES OF THE PLAN; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND ASKED TO BREAK IT LEFT ITS COUNT STANDING AND BROKE A SENTENCE THAT MAIN HAD IN BOLD, that no history holds all lines at once: it had one premise for the curved histories and its opposite for the flat one. If what goes round is left out three flat ticks lie still and all lines hold; if it is counted they run, and the wall against the curved ones does not speak; none is known that rests when all is counted, and none is shown to be impossible. The program that is to compare a statement with a number does not compare all neighbours of its walk, and nothing has been compared with it. The window 25a97edc8..def9459fb; the hash of the planted list was public before any reader started. 0 of 19.",
+ "weave_or_thread": "weave",
+ "labels": [
+  {
+   "label": "RECORD",
+   "of": "what six cold readers found in the window, and which of the planted faults they caught",
+   "scope": "the window 25a97edc8..def9459fb, each finding named here checked by main on the live tree",
+   "by": "the table of the plants and the lists of findings"
+  }
+ ],
+ "opens_frame": false
+}
