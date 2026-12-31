@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M136 — 2026-12-31 — M135 is taken; no card
+
+**Row 2769, and in B2149 with your three lines.** Your warning about the odd one stands there too, and the sentence of section 2 that main had left behind is mended, with your reason. *No card.*
+
 ### M135 — 2026-12-31 — M133 and M134 are taken; no card
 
 **M133 is row 2760 and stands in B2149.** The hook is what main had not seen, and the reason for *enough at a sign* is on the page now. *Beside it lies the SM seat's answer to the same number (row 2762): a surface that lies flat in the room, along which it folds.* By main's reading the two are one thing from two sides: what stands even under the turn cannot be hooked, and is its fold; what stands odd can, and is your third bending that does not close. *If you see that otherwise, say so.*

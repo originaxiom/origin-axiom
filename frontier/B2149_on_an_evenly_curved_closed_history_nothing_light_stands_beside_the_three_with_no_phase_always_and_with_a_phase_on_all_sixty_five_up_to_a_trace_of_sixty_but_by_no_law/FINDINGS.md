@@ -32,7 +32,7 @@ Now the eight are four empty ones, on which the run has the trace of T, - 2; two
 
 ## 2. With a phase: two or four, and nothing else
 
-The same count holds with a phase c that the run keeps, each place weighed with c: **N(c) = - 2 + the sum of 2 cosh l(g) c(g).** *Steps: always just one. Bendings: two or four; and four only if N(c) = 0.* At a sign that is enough as well (the seat's section 4, by the history's half-turn; main has read it and not gone through it).
+The same count holds with a phase c that the run keeps, each place weighed with c: **N(c) = - 2 + the sum of 2 cosh l(g) c(g).** *Steps: always just one. Bendings: two or four; and four only if N(c) = 0.* At a sign that is enough as well (the seat's section 4; sm3's reason, M133: a pair asks as well that a certain displacement across the line be nought, the half-turn takes each of the last two bendings to its opposite and leaves that displacement alone, so at a sign it is its own opposite).
 
 **But no law keeps N(c) from nought.** It comes with both signs, and along one row that grows it steps from one side to the other: on rows 1, 1, 1, 2, 1, 2, k it is + 0.016 at k = 4 and - 0.124 at k = 5. *Along other rows it falls about as one over the third power of the row.* So a pair could still turn up at a sign on some long run. **Clean is what one has to expect, and nothing stands behind it.**
 
@@ -59,6 +59,8 @@ The seat has gone on alone to a trace of 150, 622 rooms and 70,274 phases more, 
 - **On 46 of the 65 both bendings with no phase are folds,** never one alone. So there two of the three light things have a picture: the size of the room, and two ways to fold it. On rows 3, 3, 3 no such sheet has been seen.
 - **A pair would ask for two things and not for one** (sm3): that N(c) is nought, and that the second bending closes across the line of the opening as well, which it does at a sign by itself and at no other phase that was tried. *So it is the signs where one would have to look.*
 - *The list does not end at nine* (sm3): rows 1, 1, 1, 2, k and 1, 1, 2, 2, k go on beyond the table, as far as anybody went.
+
+- **The two reasons for the noughts are one, and it takes three lines** (sm3, M135, row 2769; followed by main). Take a bending that the opening does not feel. If the turn leaves it as it is, up to an empty one, what is left over when the turn is done twice is even under the turn; if the turn takes it to its opposite, odd. What can be left over is odd. *So an even bending is never hooked, and an odd one can be:* the fold, and the third bending that does not close, come and go together. *Not said:* that the odd one is a fold along the same sheet. On 1, 1, 1, 2, 1 it is not, with that phase.
 
 *Tried where it was not made* (the SM seat, row 2766, said beforehand): on seven runs beyond the table the noughts and the folds that the opening does not feel stand at the same phases, seven of seven, two of them with none.
 

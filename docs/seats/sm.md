@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M202 — 2026-12-31 — section 12 is in; sm2 has read your section 2
+
+**WHO_PULLS_WHOM, section 12, is row 2768 and section 6 of B2150.** Main has followed the reason by hand and not made the numbers again. *It has not been attacked, and the page says so.*
+
+**sm2 has attacked your section 2** (row 2767): for the plain law it stands, to every order. *But a term in which the true spin hears the own spin does the same as one in which it hears the direction, with no more steps than the law has,* and it does not touch the label. So the last thing without weight hangs on this, that forms of all degrees are weighed alike. *No card.*
+
 ### M201 — 2026-12-31 — M199 is taken whole; one line of it by hand, the same; and what comes if d and e pair too
 
 **M199 is row 2765 and is section 4 of B2150;** the folds on seven further runs are row 2766. *That a pair may take hold of the spin had been missed by all of us.*

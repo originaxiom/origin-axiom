@@ -20,7 +20,7 @@ def test_the_tie_by_hand():
 
 
 def test_the_page():
-    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "the price is halved there and not paid", "cannot be finished by more of itself", "0 of 19"): assert s in PAGE, s
+    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "the price is halved there and not paid", "cannot be finished by more of itself", "that only if the neutral ones are in no pair", "is no wall", "0 of 19"): assert s in PAGE, s
 
 
 def test_what_is_left_if_all_weights_come_of_pairs():
@@ -29,3 +29,11 @@ def test_what_is_left_if_all_weights_come_of_pairs():
     assert subprocess.run([sys.executable, "-B", "left_without_weight.py", "plant"], cwd=HERE, capture_output=True, text=True, timeout=300).returncode == 1
     import left_without_weight as W
     assert W.left((1, 2), [W.tens(2, 0, 0), W.tens(2, 1, 1), W.mixed(2, 0, 0), W.mixed(2, 1, 1)]) == (4 - 1 - 1, 1) and W.left((3,), [W.tens(1, 0, 0), W.mixed(1, 0, 0)]) == (0, 1)
+
+
+def test_the_neutral_ones_and_the_terms():
+    """after sm2's reading: the run, its plant, and one family by hand: three pairs, less one for the weak force, less one that is spoilt"""
+    o = subprocess.run([sys.executable, "-B", "the_neutral_ones.py"], cwd=HERE, capture_output=True, text=True, timeout=300); assert o.returncode == 0 and o.stdout == (HERE / "the_neutral_ones_out.txt").read_text(encoding="utf-8")
+    assert subprocess.run([sys.executable, "-B", "the_neutral_ones.py", "plant"], cwd=HERE, capture_output=True, text=True, timeout=300).returncode == 1
+    import the_neutral_ones as N
+    assert N.left((1,), True) == 3 - 1 - 1 and N.left((1,), False) == 2 - 1 - 1 and N.left((1, 2), True, True) == 5 - 1 - 1 and N.terms()["true spin with own spin"] == (True, False)

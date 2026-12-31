@@ -21251,8 +21251,8 @@
     "eisenstein"
    ],
    "refs": [],
-   "obstacle": null,
-   "obstacle_conf": 0,
+   "obstacle": "measure",
+   "obstacle_conf": 1,
    "status": "banked",
    "domain": "physics"
   },

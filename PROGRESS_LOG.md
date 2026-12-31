@@ -24241,3 +24241,9 @@ One day was given to reading, from the first page to the last. What came of it f
 Two halves find each other and are heavy together, and something is left standing by that weighs nothing. Let more of them find each other, and more is left standing. It ends only where the three are one kind from the beginning.
 
 0 of 19.
+
+## 2026-12-31 — Weighed alike (S314v)
+
+We said that something is always left standing by. Somebody asked who had told us that all things are weighed on one scale. Nobody had. And we had forgotten the quiet ones in the count.
+
+0 of 19.

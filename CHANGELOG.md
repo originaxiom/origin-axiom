@@ -1,5 +1,12 @@
 # Changelog
 
+## S314v TWO SENTENCES THAT WERE TOO WIDE (B2150, P-1005) (2026-12-31)
+
+- **B2150, sections 4 and 5, read hostilely by sm2 (M111, row 2767):** the numbers stand. *Too wide:* that with a direction one thing without weight is always left (it asks that the law weigh forms of all degrees alike, which no line says), and that one kind of families leaves nothing (it asks that the neutral ones be in no pair). Mended; both made again by main, with a plant and a test.
+- **B2150, section 6, new (the SM seat, row 2768):** near the border only one kind of families pairs. Followed by hand, attacked by nobody.
+- **B2149:** the two reasons for the noughts are one (sm3, M135, row 2769); a sentence of section 2 that had been left behind is mended.
+- Rows 2767 to 2769. Notes M112, M136, M202.
+
 ## S314u WHAT IS LEFT WITHOUT WEIGHT (B2150, P-1005) (2026-12-31)
 
 - **B2150, section 4:** the SM seat's whole answer (M199, row 2765). With three signs two things without weight are left, with the argument's direction one; pairs always leave one as long as the law keeps the families apart by two numbers or three. Its coloured partner costs 2 and not 4.8.

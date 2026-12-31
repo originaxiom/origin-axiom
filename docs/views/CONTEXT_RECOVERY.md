@@ -125,7 +125,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2766 |
+| harvest rows (the last number) | 2769 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S314v TWO SENTENCES THAT WERE TOO WIDE (B2150, P-1005) (2026-12-31)”
 - “S314u WHAT IS LEFT WITHOUT WEIGHT (B2150, P-1005) (2026-12-31)”
 - “S314t WHAT HAD STOOD SINCE OCTOBER (P-992, P10; P-1005, P-1010, P-1011) (2026-12-31)”
 - “S314s A PAIR, AND ITS PRICE (B2150; P-1005) (2026-12-31)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314q A DOOR FOR EVERYBODY (B2147; P-1006 closed) (2026-12-31)”
 - “S314p CURVED AND CLEAN (P-1008, P-1009, new; P-1007 closed; B2148, B2147, B2144, B2124 mended) (2026-12-31)”
 - “S314o ALIKE, AND AN EDGE (B2148; P-1006, P-1000) (2026-12-31)”
-- “S314n A CLOSED SPACE WITH ALL THREE (B2147; B2146, B2144; P-1006, P-1007, P-1002, P-963, P-978) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314u).** **What gives weight, one step on** (P-1005; B2150, sections 4 and 5): with the argument's direction one thing without weight is left over, and not two (the SM seat, row 2765); if the d- and e-kinds get theirs in the same way more is left, and not less (main, read by nobody); nothing is left only if the three families are one kind. Out to be broken (M111). 0 of 19.”
+“LATEST (2026-12-31, S314v).** **What is left without weight has been attacked** (P-1005; B2150, sections 4 to 6): the numbers stand, and two sentences were too wide. With a direction it is no wall, but hangs on a choice that nobody had seen; and the neutral ones had been forgotten (sm2, row 2767). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

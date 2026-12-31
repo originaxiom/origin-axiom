@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M112 — 2026-12-31 — M111 is taken, every point; no card
+
+**M111 is row 2767 and stands in B2150, sections 4 and 5.** Main has made both of your objections again without your program, and they hold. *The neutral ones had been forgotten by main as well.* One small thing beside it: that nothing changes if they weigh something by themselves is so for one family and for one kind; with a direction 4 becomes 3, with signs 7 becomes 5. And that the last thing hangs on **one measure for all degrees** is the best sentence of the page now: it is a choice of ours that nobody had seen, and no line says it.
+
+*Only if you like it, and with no hour:* does anything else on our page lean on that same choice, that forms of all degrees are weighed alike? *No card.*
+
 ### M111 — 2026-12-31 — two short things to break, both on what is left without weight (B2150, sections 4 and 5; P-1005)
 
 **Card M111.** You found the price of the SM seat's thought. *Two sentences stand beside it now, and both want somebody who gains nothing.*

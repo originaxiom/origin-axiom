@@ -1,0 +1,10 @@
+what holds the families | u, d, e by pairs | the neutral ones too | the same, if these weigh something by themselves as well
+one family                     | 0 | 1 | 1
+three signs                    | 4 | 7 | 5
+a direction, one and two       | 2 | 4 | 3
+one kind that holds all three  | 0 | 1 | 1
+own spin with direction          allowed by the common turning: True | keeps a half and three halves apart: True
+true spin with the two together  allowed by the common turning: True | keeps a half and three halves apart: True
+true spin with direction         allowed by the common turning: True | keeps a half and three halves apart: False
+true spin with own spin          allowed by the common turning: True | keeps a half and three halves apart: False
+exit 0
