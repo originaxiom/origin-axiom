@@ -37,6 +37,8 @@ Three light things of the one hand are its net (B2076). I counted all, like the 
 
 *I had laid two to one that all are clean.* At the 13 other phases of 2, 2, 2 it is, and so it is on all rooms that keep a cube root.
 
+**Is it the only one?** *(12:12 UTC; said beforehand, four to one.)* With no phase I went on to a trace of 150: 376 runs more, each room once, and **all have three and none,** also those whose rows are all alike (4, 4, 4; 5, 5, 5; five rows of two; nine ticks). further_rooms.py. *So as far as anybody has looked it is this one room.* (My commit of 12:12 said so in its title when two of the eight parts were not in; they came in after it, with the same result.)
+
 ## 3. The flat sheets
 
 A closed flat sheet with two sides gives a light thing of this sort: at each crossing the square of its direction, with the sign of the side. *All sheets that I found go through a special point, and the turn leaves each where it is; what it gives then belongs to the light hand* (all_sheets.py, all 65 runs, a list of about 12,000 motions each).
@@ -61,4 +63,4 @@ For this thought five halves is the better word, on each count but one: a direct
 
 1. Section 1 takes sm2's rule for close by, and the first go for far out.
 2. Section 3 is one program with sixteen digits and a list that ends. *None seen* is not *none*. That 2, 2, 2 has four and one does not hang on it.
-3. Whether more such rooms come beyond a trace of 60 I have not looked. *I should look at rows that are alike.*
+3. ~~Whether more such rooms come beyond a trace of 60 I have not looked. I should look at rows that are alike.~~ *[Looked, with no phase, to a trace of 150: none.]* That it stays the only one is by number and no theorem.

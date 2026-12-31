@@ -2,5 +2,7 @@ traces 61 to 110, part 0 of 4: 41 runs with three and none; others: none; no sha
 traces 61 to 110, part 1 of 4: 41 runs with three and none; others: none; no shape: none | greatest nought 3e-34, least other 3e-03 (19 s)
 traces 61 to 110, part 2 of 4: 41 runs with three and none; others: none; no shape: none | greatest nought 6e-35, least other 1e-02 (20 s)
 traces 61 to 110, part 3 of 4: 41 runs with three and none; others: none; no shape: none | greatest nought 9e-35, least other 4e-03 (19 s)
+traces 111 to 150, part 0 of 4: 53 runs with three and none; others: none; no shape: none | greatest nought 4e-33, least other 2e-03 (107 s)
+traces 111 to 150, part 1 of 4: 53 runs with three and none; others: none; no shape: none | greatest nought 2e-32, least other 9e-04 (87 s)
 traces 111 to 150, part 2 of 4: 53 runs with three and none; others: none; no shape: none | greatest nought 8e-33, least other 1e-03 (50 s)
 traces 111 to 150, part 3 of 4: 53 runs with three and none; others: none; no shape: none | greatest nought 4e-32, least other 7e-04 (53 s)
