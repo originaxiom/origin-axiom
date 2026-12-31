@@ -1,0 +1,4 @@
+axis 2: pairs of turns with net matter 4960, free of anomalies 0 
+axis 6: pairs of turns with net matter 254816, free of anomalies 0 
+axis 10: pairs of turns with net matter 2033632, free of anomalies 0 
+the same sums for one ten and one fivebar, the force alone: 15 states, [0, 0, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0]
