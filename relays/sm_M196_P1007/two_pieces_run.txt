@@ -1,0 +1,12 @@
+THE TEST, p = 2, against the list that is known for a line times a surface, q = 3 to 30, every phase: the same
+rows 3,5,1: 24 phases, as said above: True; far apart: 3 and 0, 13 times, 4 and 1, 11 times
+rows 5,3,1: 24 phases, as said above: True; far apart: 3 and 0, 17 times, 4 and 1, 7 times
+rows 5,5,1: 36 phases, as said above: True; far apart: 3 and 0, 17 times, 4 and 1, 19 times
+rows 3,11,1: 48 phases, as said above: True; far apart: 3 and 0, 13 times, 4 and 1, 35 times
+rows 11,3,1: 48 phases, as said above: True; far apart: 3 and 0, 29 times, 4 and 1, 19 times
+rows 5,7,1: 48 phases, as said above: True; far apart: 3 and 0, 17 times, 4 and 1, 31 times
+rows 7,5,1: 48 phases, as said above: True; far apart: 3 and 0, 21 times, 4 and 1, 27 times
+rows 5,9,1: 60 phases, as said above: True; far apart: 3 and 0, 17 times, 4 and 1, 43 times
+rows 9,5,1: 60 phases, as said above: True; far apart: 3 and 0, 25 times, 4 and 1, 35 times
+ALL GOOD
+exit 0

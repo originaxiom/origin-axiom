@@ -1,0 +1,4 @@
+control 1, the wrong line turned round: phases for which nothing fits with the two special points: 3 on 3,5,1, 5 on 5,3,1, 5 on 5,5,1, 3 on 3,11,1, 11 on 11,3,1, 5 on 5,7,1, 7 on 7,5,1, 5 on 5,9,1, 9 on 9,5,1; it fails on every room, as it must
+   (the test at p = 2 does not see it: true. There the first piece is flat and has a line both ways.)
+control 2, the points counted as if nothing turned there: the test at p = 2 fails, as it must
+exit 1
