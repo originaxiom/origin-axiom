@@ -1,0 +1,11 @@
+([], 0)
+Rays: four exact jets, both contractions agree
+Local: six exact Ricci tensors including off-diagonal entries agree
+Return: six exact jets agree, all leading directions positive
+(['--flip'], 1)
+Rays: four exact jets, both contractions agree
+FAIL: model Ricci[0,0] = -6, expected 2
+(['--fast'], 1)
+Rays: four exact jets, both contractions agree
+Local: six exact Ricci tensors including off-diagonal entries agree
+FAIL: return direction 3, leading coefficient -3, need positive
