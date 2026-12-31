@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1842** |
-| words of findings prose | **1,849,621** |
+| words of findings prose | **1,849,955** |
 | test lock files referenced | **957** |
 | arcs carrying an authored verdict | **1842** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
@@ -63,7 +63,7 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2145`** (1343 words, 0 locks)  
+**PROVED — `B2145`** (1677 words, 0 locks)  
 “THE WALL IS A THING OF SEVEN DIRECTIONS (P-1004, P-995, P-996; data-free; no run chosen): with four more directions over each of its places an evenly curved history is at rest beside four flat ones by Einstein's law with nothing there and nothing that weighs less than nothing, by Bryant and Salamon's shape with its curving turned round, so that of the premises of B2134 the one that falls is that seven directions are all; the price: the four are put in, at 1.29 of the history's own lengths of curving there is an edge where the shape is torn, the size stays free, and five letters are no better than any other number; and on half spins in all eleven the odd turn, which takes three directions to their opposite, done twice is a minus and not nothing, so that in the one larger theory that is known what holds the history would take the hand; attacked by nobody yet, and 0 of 19.”  
 `B2145_the_wall_is_a_thing_of_seven_directions_with_four_more_over_each_place_an_evenly_curved_history_is_at_rest_with_nothing_there_but_it_has_an_edge_its_size_is_free_and_the_odd_turn_does_not_go_with_half_spins_in_all_eleven/FINDINGS.md`
 

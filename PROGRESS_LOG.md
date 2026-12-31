@@ -24155,3 +24155,9 @@ We asked a hundred and ninety-nine of them the same ten questions. Ours is not s
 Then we put two old things on top of each other that had lain in different drawers since October. The one that could not rest alone rests, with four more round it. It has a torn edge, and it does not like the way we turn it over.
 
 0 of 19.
+
+## 2026-12-31 — Perhaps it is already there (S314j)
+
+We had left a place empty for the thing that gives weight, and were about to ask where to get it. One of us looked at what is on the table already and saw two of them leaning towards each other.
+
+0 of 19.

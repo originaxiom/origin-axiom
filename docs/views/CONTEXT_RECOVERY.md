@@ -119,13 +119,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1004 |
-| … “QUEUED” | 290 |
+| register points | 1005 |
+| … “QUEUED” | 291 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 668 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2729 |
+| harvest rows (the last number) | 2730 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -149,8 +149,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 145)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 146)
 
+- **P-1005** (LEAD, 2026-12-31) — “WHAT GIVES WEIGHT, AS TWO HALVES THAT PAIR (the SM seat, of a question of the author's on light; rows 2729, 2730). *On the page what gives weight is not on the list, and would be put in.* The force t…”
 - **P-1004** (LEAD, 2026-12-31) — “ONE HISTORY AMONG ELEVEN DIRECTIONS (B2145; the author's question of 28 October, P-415, and of 31 December: do the pieces give each other what they lack when alone?) With four more directions over ea…”
 - **P-1003** (LEAD, 2026-12-31) — “WHAT DOES A HISTORY PAY FOR BEING CLOSED? (the closed line's second and third sittings, row 2718.) Whoever closes a circle that does not quite close puts the misfit into one place or a little into al…”
 - **P-1002** (LEAD, 2026-12-31) — “WHAT DO THE NEIGHBOURS HAVE TOO? (the builder's third sitting, row 2717; sm2's first, row 2714.) For each thing that we have found and use: is it there on every run of its kind, on some, or on ours a…”
@@ -190,10 +191,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-929** (LEAD, 2026-12-25) — “WHAT DOES A STEP GIVE? (main, after B2087): with a sign on the records a scalar in the five that is a form of degree one has just one light doublet. If that is what gives mass, and matter has a direc…”
 - **P-925** (LEAD, 2026-12-25) — “WHAT GIVES MASS, IF IT IS A CHANGE OF THE HISTORY TOO? (the web seat's A168 of 13:40 UTC, row 2279; the closed line's plan K10 of 16:36 UTC, which did not know of it; and main): on three ticks and th…”
 - **P-921** (LEAD, 2026-12-25) — “SIX FURTHER DIMENSIONS? (agy-002's M142, and main): with one field of forms beside and a history closed without an axis the two things that have no reason in four dimensions have one in six: exactly…”
-- **P-912** (LEAD, 2026-12-25) — “WHY WOULD MATTER STAND IN EVERY VERSION ITS HISTORY KEEPS? (B2067, section 6; agy-exp's critique): in the usual view a space with loops offers several such versions and a world uses one. Is there a r…”
 
 ## The last landings (CHANGELOG)
 
+- “S314j TWO HALVES THAT PAIR (P-1005, P-1004; B2145) (2026-12-31)”
 - “S314i ALL SIDE BY SIDE (B2144, B2145; P-1001 to P-1004, P-978) (2026-12-31)”
 - “S314h TWO PAGES THAT SAID TOO MUCH (B2142, B2143; P-1000, P-1001) (2026-12-31)”
 - “S314g THREE SITTINGS (B2142, B2143; P-899, P-1000, P-1001) (2026-12-30)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314e ALL PIECES SIDE BY SIDE (B2134, B2135, B2136, B2141; P-942, P-999, P-1000) (2026-12-30)”
 - “S314d REVIEW 104 IS ENTERED, AND THE RHYTHM IS SETTLED (B2137, B2140; P-995, P-998, P-999) (2026-12-30)”
 - “S314c THE RHYTHM HAS ITS ANSWERS (B2124, B2128 to B2137; P-944, P-946, P-973, P-974, P-992, P-994, P-995, P-997, P-998, P-999) (2026-12-30)”
-- “S314b OURS GROW, AND WHAT COMES TO REST (B2134, B2137, B2138, B2139; P-964, P-992, P-993, P-994, P-998) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314i).** **All side by side** (B2144, new; a no): 199 closed odd runs, ten properties each, and nothing goes together that is not the same in other words or plain arithmetic. The SM seat's shorter run is a line times a surface, known since Christmas, with a pair beside its three. **The wall is a thing of seven directions** (B2145, new, attacked by nobody yet): with four more over each place a curved history is at rest, with an edge, a free size, and trouble for the odd turn. The physical seat's crowd: rest needs no opposite, and no change passes unseen by the others (rows 2723 to 2726, not attacked yet). 0 of 19.”
+“LATEST (2026-12-31, S314j).** **What gives weight need perhaps not be put in** (P-1005, new; the SM seat, rows 2729, 2730): the force on the page pulls most a pair of light halves that has just its charges. Its table made again by main; attacked by nobody yet. B2145, section 5: the four further directions give line 9 of the argument for nothing; the hand by an odd turn does not go with them. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

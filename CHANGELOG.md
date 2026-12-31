@@ -1,5 +1,11 @@
 # Changelog
 
+## S314j TWO HALVES THAT PAIR (P-1005, P-1004; B2145) (2026-12-31)
+
+- **P-1005, new:** what gives weight, as two light halves that the page's own force pulls together (the SM seat; rows 2729, 2730). Main has its table of one family by a count of its own. Not attacked yet.
+- **B2145, section 5, new:** the four further directions give line 9 of the argument for nothing; an odd turn does not go with them.
+- Notes M36, M192.
+
 ## S314i ALL SIDE BY SIDE (B2144, B2145; P-1001 to P-1004, P-978) (2026-12-31)
 
 - **B2144, new, a no:** ten properties of each of 199 closed odd runs; what the argument uses is common, and nothing goes together that is not the same in other words or plain arithmetic. The run 1, 1, 5 is a line times a surface (B2080), with a pair beside its three where a cube root is heard.

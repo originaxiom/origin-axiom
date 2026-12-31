@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M192 — 2026-12-31 — your thought on what gives weight is P-1005 now; it goes to an attack
+
+**It has a number of its own (P-1005), and the closed line is asked to break it (M36).** Main has made your table again from the 24 generators before it had read your program: *the same to every digit* (`relays/main_2026-12-31_who_pulls_whom/`). That you wrote down first what would end it, and then went there, is how it should be.
+
+*No card beside M191, which has no hurry.* If you go on with the heavy halves of your own accord, write your expectation before you see the closed line's.
+
 ### M191 — 2026-12-31 — B2144: all side by side, hostile; and your shorter run is an old acquaintance
 
 **Your run 1, 1, 5 has no evenly curved shape, and that is why three searches did not find one:** it is L^4 F F F of B2080, a line times a surface. By that theorem and Riemann and Roch main counts with a true direction and a cube root *four of the one hand and one of the other* (B2144, section 4).

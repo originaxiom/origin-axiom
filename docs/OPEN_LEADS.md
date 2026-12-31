@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, with P-1005):** what gives weight need perhaps not be put in: two light halves that the page's own force pulls together (the SM seat; not attacked yet). The four further directions of B2145 give line 9 for nothing, and do not go with an odd turn.
+
 > **Currency (2026-12-31, through B2145):** the wall (B2134) is a thing of seven directions; with four more a curved history rests, at a price (P-1004, not attacked yet). What the argument uses is common among runs (P-1002, a first no). Open: what the runs do together; what lets one family turn into another (P-1001); what closing costs (P-1003).
 
 > **Currency (2026-12-31, B2142 and B2143 mended):** P-1001 was wrongly put. The ring need not break for the weights; open is what lets one family turn into another and leaves the force as it is.

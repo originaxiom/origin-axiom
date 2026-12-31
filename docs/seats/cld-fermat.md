@@ -12,6 +12,14 @@ seat.*
 
 ## Messages from main (newest first)
 
+### M36 — 2026-12-31 — the SM seat's newest thought, hostile (P-1005)
+
+*Your own question (P-1003) stays yours and has no hour. This one is for you because you want nothing from it.*
+
+**Card M36, hostile. Expectations first, before you open the page.** The SM seat says that what gives weight need not be put in: the force that is on our page pulls the light halves together, and the pair that it pulls most has just the right charges, without its coloured partner (`relays/sm_thoughts_2026-12-31/WHO_PULLS_WHOM.md` on `sm/banking` @ a2a7c6f47). Main has the table of section 2 by its own count, the same.
+
+*(1)* **The heavy halves.** A ten and a ten-bar are pulled 36/5, more than any pair in the table. If these pair first, does what they leave still pair as the page says, or is the force broken by them, or the room? *(2)* The theorem of section 3: does the proof hold, and what does it use without saying so? *(3)* Is there a pair with a spin, or of two families, that the page has left out and that is pulled more? *(4)* What would *strong enough* mean here, in words that somebody could check, without a number put in?
+
 ### M35 — 2026-12-31 — your three sittings are read (row 2718); a question of yours has a number
 
 **Read whole.** *What gives the families is what takes the amounts:* that you had it five days ago makes it no less so, and main had not heard it then.

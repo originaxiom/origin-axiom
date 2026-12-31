@@ -45,13 +45,20 @@ Our one hand comes of the turn T, which at the two special points takes all thre
 
 *It falls away if gravity comes alone, without partners of half spin.* Then there is no reason left for just eleven.
 
+## 5. What the same four give besides, and what they cannot *(added on 2026-12-31, before any attack was in)*
+
+- **Line 9 of the argument comes by itself.** *Matter carries the history's own spin beside its spin in all directions:* that is put in, and B2083 says that nobody knows why (point 4). In a space that turns along with the history, what has half a spin in all eleven and lives where the adds meet turns with the history twice, once by its own and once by the directions beside; two halves are nothing and one, and these are the forms (`line_nine.py`: 4 and 4 of the 16 there; the other 16, which do not live at the place, keep their one half). *It is known in books of whatever lives on such a place* (Bershadsky, Sadov and Vafa, 1995, from memory). **So one line put in would pay for rest and for line 9.** Line 10, a direction besides, does not come with it.
+- **The hand cannot be had by a turn of four mirrors.** Main had hoped for it: the history's three and one line more do go with half spins. *But where three adds or more meet at one place, the four directions across have a sense of round, and a turn that takes one of them alone to its opposite turns that sense over:* it is no symmetry of the place that carries the force. An even number of the four may be turned, and in a shape of this kind that is none or all (`which_turns.py`). So it is three or seven in all, and neither goes.
+
+> **Rest by four more directions, a force from adds that meet, half spins in all eleven, and one hand by an odd turn: these four do not go together.** *In books one hand comes there from places that are torn worse, and it needs no odd history.*
+
 ## What it comes to
 
-**The wall is not a no to curved histories. It is a no to being alone.** That is a good deal more than was known yesterday, and it is no way through: four directions are put in, an edge is left, no size comes, and in the one larger theory that is known the odd history is not welcome.
+**The wall is not a no to curved histories. It is a no to being alone.** That is a good deal more than was known yesterday, and it is no way through: four directions are put in, an edge is left, no size comes, and in the one larger theory that is known the odd history is not welcome. *Behind the door stands a house that others have built. It has an answer to our wall, and no room for our own reason for the hand.*
 
 *And it is no accident of this shape.* A larger space of seven that needs nothing to rest and is of this kind (its turnings are the special ones that leave one half spin alone, and no smaller lot) is kept by a turn that changes right for left only if the turn is minus one that keeps the special form. *By hand:* done twice nothing, such a one takes all seven to their opposite, or just three. **So in no space of this kind does an odd turn get past the half spins.**
 
-*To be asked next (P-1004):* four mirrors would do, with either kind of them: the three of the history and one line more. That is another kind of larger space. Does a curved history rest there, and does the hand stay?
+*Four mirrors would do, with either kind of them: the three of the history and one line more. Section 5 has what becomes of that.*
 
 ## What speaks against it
 

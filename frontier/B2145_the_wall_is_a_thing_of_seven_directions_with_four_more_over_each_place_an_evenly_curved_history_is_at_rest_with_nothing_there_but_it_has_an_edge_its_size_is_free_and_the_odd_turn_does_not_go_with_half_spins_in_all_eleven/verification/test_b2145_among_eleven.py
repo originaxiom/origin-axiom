@@ -25,5 +25,16 @@ def test_three_mirrors_done_twice():
     out = (HERE / "what_it_costs_out.txt").read_text(encoding="utf-8"); assert "{1: 1, 2: -1, 3: -1, 4: 1, 5: 1, 6: -1, 7: -1}" in out and "{1: -1, 2: -1, 3: 1, 4: 1, 5: -1, 6: -1, 7: 1}" in out
 
 
+def test_the_digits_do_not_hang_on_the_caller():
+    with mp.workdps(12): R, g = E.ricci(E.metric, P)
+    assert max(abs(R[i, j]) for i in range(7) for j in range(7)) < mp.mpf(10)**-18
+
+
+def test_line_nine_and_the_turns():
+    import line_nine as L
+    c = lambda x, y: L.content([p + q for p, q in zip(L.sg(x), L.sg(y))]); assert c(L.J, L.left) == {0: 4, .5: 8, 1: 4} == c(L.J, L.right) and c(L.J, L.along) == {0: 8, 1: 8} and L.content(L.J) == {.5: 16}
+    rows = [l for l in (HERE / "which_turns_out.txt").read_text(encoding="utf-8").splitlines() if "and over" in l and "nothing on the seven: True" in l]; assert sorted(int(l.split(" in all")[0].split()[-1]) for l in rows) == [3, 3, 7]
+
+
 def test_the_page():
-    for s in ("It is a no to being alone.", "**The size stays free:**", "What holds the history would take the hand.", "*and allows every other number as well.*", "0 of 19"): assert s in PAGE, s
+    for s in ("It is a no to being alone.", "**The size stays free:**", "What holds the history would take the hand.", "*and allows every other number as well.*", "**Line 9 of the argument comes by itself.**", "these four do not go together", "0 of 19"): assert s in PAGE, s

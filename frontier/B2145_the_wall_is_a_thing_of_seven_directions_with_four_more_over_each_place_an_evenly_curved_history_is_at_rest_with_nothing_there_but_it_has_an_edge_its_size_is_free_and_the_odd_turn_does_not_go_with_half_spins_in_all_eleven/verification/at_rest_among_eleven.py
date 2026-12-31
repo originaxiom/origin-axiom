@@ -17,6 +17,9 @@ def metric(p):
         for j in range(n): g[i, j] = b*sum(rows[i][k]*rows[j][k] for k in range(4)) + (a/z**2 if i == j < 3 else 0)
     return g
 def ricci(met, p):
+    """with 60 digits, whatever another program in the same run has set (2026-12-31)"""
+    with mp.workdps(60): return ricci_60(met, p)
+def ricci_60(met, p):
     n = len(p); g = met(p); gi = g**-1
     at = lambda *s: met([p[k] + sum(H*c for m, c in s if m == k) for k in range(n)])
     d = [(at((k, 1)) - at((k, -1)))/(2*H) for k in range(n)]
