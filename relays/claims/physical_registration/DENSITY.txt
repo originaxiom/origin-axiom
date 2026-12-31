@@ -1,0 +1,3 @@
+DECISIVE: seam comparisons 5616
+DECISIVE: disjoint extension pairs 254
+DECISIVE: weighted primitive controls 10
