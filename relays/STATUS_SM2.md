@@ -1,6 +1,6 @@
 seat: sm2
 read: M105
-state: at M105, hostile, on the opposite
+state: nothing due; M105 answered
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: main to look at relays/sm2_short_argument (a mistake of mine stands in docs/IN_FIVE_MINUTES.md); main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -614,3 +614,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - The second sitting: relays/sm2_three_sittings/SECOND.md.
 - The third sitting: relays/sm2_three_sittings/THIRD.md. M104 is done. Next by my own hand: number 3 of the proposal, the argument in at most 1,000 words.
 - Number 3 of the proposal: relays/sm2_short_argument/THE_ARGUMENT_SHORT.md. **And a mistake of mine that is on main:** docs/IN_FIVE_MINUTES.md counts our fourteen against 'the known theory'; the nine are plain SU(5)'s. The mended page lies beside: IN_FIVE_MINUTES_MENDED.md.
+- M105: relays/sm2_M105_companion/ANSWER.md. The physical seat's page stands where I went through it; the sentence made of it does not. What cures is that a history pays for its own track; no companion is needed, a stranger does not help at any price, and with a price that fades as the crowd grows the trembling is back. My page of December has it for the odd ones.

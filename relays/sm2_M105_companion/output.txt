@@ -1,0 +1,22 @@
+1. the count: I((1),(1)), I((1),(2)), I((2),(2)) = 1.0 2.0 3.0  (theirs 1, 2, 3); four times it is my M of December: 4, 12, 20 = [4.0, 12.0, 20.0]
+   their run bound, all pairs of lists up to five adds: broken 0 times;  I(c,c) >= max(m m, adds): True
+
+2. one admission each, price 0.2 per meeting, summed over all lists with n adds
+   n   lists   with a companion on its OWN track   paying for ITSELF by half, alone   with a companion that is always the single tick
+   1      1         0.8187                         0.9048                         0.8187
+   2      2         0.9981                         1.4111                         1.3406
+   3      3         0.8344                         1.5619                         1.8895
+   4      5         0.6542                         1.7215                         2.6886
+   5      7         0.4587                         1.6112                         3.5058
+   6     13         0.3514                         1.7778                         5.6907
+   7     19         0.2403                         1.6088                         7.5914
+   8     35         0.1713                         1.6189                        12.3137
+   9     59         0.1168                         1.4883                        18.5617
+  10    107         0.0804                         1.3929                        29.6907
+  11    187         0.0543                         1.2399                        45.9900
+
+3. is the trembling gone? lists of one digit alone, k = 1, a self price e: x_n = exp(-e(2n-1) - sum I x), and the square of T
+   e = 0.1     square of T =    4.871   (sum of x 0.658, first b 0.658)
+   e = 0.01    square of T =   18.798   grown by 13.927 for ten times less price; half a log ten is 1.151   (sum of x 0.718, first b 0.718)
+   e = 0.001   square of T =   36.399   grown by 17.600 for ten times less price; half a log ten is 1.151   (sum of x 0.725, first b 0.725)
+   e = 0.0001  square of T =   54.700   grown by 18.301 for ten times less price; half a log ten is 1.151   (sum of x 0.725, first b 0.725)
