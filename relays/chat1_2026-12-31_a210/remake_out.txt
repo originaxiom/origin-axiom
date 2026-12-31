@@ -1,0 +1,4 @@
+S2 identity on a curved base of two directions: True
+   exponents: chi^(q+2) u^q |d chi|^2 /chi^2 by Hoelder with (q+2)/q and (q+2)/2: 1/a + 1/b = 1
+S1 warps by lot 3000; the bound is kept, least margin 0.0e+00 (rounding of the sums)
+   least of 1 - 2v + 3c v^2 = (c - 1/3)/c ; at c = 1/2: 1/3
