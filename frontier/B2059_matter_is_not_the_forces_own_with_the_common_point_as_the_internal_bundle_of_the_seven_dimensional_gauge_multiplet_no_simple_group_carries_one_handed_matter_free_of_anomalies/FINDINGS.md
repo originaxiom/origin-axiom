@@ -64,4 +64,20 @@ The fibre backgrounds not covered, those whose own group leaves no circle free f
 
 *By count* (`verification/never_three.py`), all phases of order 4 to 24: 0, 1, 2 and 4. *The count can say three:* it does so for two turns that are unlike when done twice, which no field allows.
 
-**Not touched by it:** an axis of an order that three divides (there agy-002 finds three at one point; B2069 has one 27, with an open end), and states put at the points by hand. The theorem above stands beside it and says that none of the numbers is free of anomalies as long as the turn's circle is a force. *Main's lines have been read hostilely by agy-002 (M180, row 2460): they hold for all phases, and the last had lacked the word on the squares.*
+**Not touched by it:** an axis of an order that three divides (there agy-002 finds three at one point; B2069 has one 27, with an open end) *[the axis is asked in the next section]*, and states put at the points by hand. The theorem above stands beside it and says that none of the numbers is free of anomalies as long as the turn's circle is a force. *Main's lines have been read hostilely by agy-002 (M180, row 2460): they hold for all phases, and the last had lacked the word on the squares.*
+
+## With an axis as well, if the history is closed *(main, 2026-12-31; read by nobody, asked hostile of sm3, M137)*
+
+An axis of an order that three divides was the door that stood open. *At one point, and by a rule that lets a field with the phase a third or a sixth stand, three are there (agy-002, M175).* Does a closed odd history have that rule?
+
+> **No. On a closed odd history closed with an axis of any order, the force's own matter in E8 leaves with SU(5) whole, or parted into the known three, one whole family, two or four, and never three.**
+
+*Proof.* **The rule first.** The hand is heard by the odd powers of the turn alone. The k-th leaves a special point where it is and is there minus a turn round the axis; on the forms of all degrees, which is what the force's own matter is here, its trace over what it leaves is det(1 - g)/|det(1 - g)|, and that is 1 *whatever the angle.* So the axis is not heard, and a field with the phase x gives the mean of one and the same wave over all odd powers: nothing, but for x a quarter or three quarters. *A third and a sixth give nothing.*
+
+**Then the two points.** They have T and T l, and T l T^-1 is the inverse of l; so T l done twice is T done twice, axis or none. *These two are all that the proof above needs:* the quarters less the three quarters at each point, and one square at both. So it goes through as it stands. QED
+
+*For SO(10) whole it is shorter.* The sixteens stand beside a four whose phases a1 to a4 add up to nothing. Three quarters of one kind make the fourth one too; so a point gives four, or two at the most. Three in all asks for four at the one and two at the other. Four at the one make all the squares a half; then the other has quarters and three quarters only, three of the one sort and one of the other, and those add up to a half and not to nothing.
+
+*By count* (`verification/never_three_with_an_axis.py`): the rule for the orders one to six, all phases; the families for one to three, all phases in steps of 1/4n, the one of the parting among them. *The plant:* if the two points need not have one square, three come.
+
+**What it does not say.** A direction beside, as line 10 of the argument has it, is not the force's own, and hears the axis (B2094). An open end is another matter (B2069). States put at the points by hand are what they are put.

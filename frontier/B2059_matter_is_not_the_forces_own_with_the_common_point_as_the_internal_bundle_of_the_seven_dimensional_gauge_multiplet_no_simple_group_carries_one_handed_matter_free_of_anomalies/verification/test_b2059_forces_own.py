@@ -48,3 +48,13 @@ def test_never_three():
     import subprocess, sys
     r = subprocess.run([sys.executable, "-B", str(HERE / "never_three.py")], capture_output=True, text=True, timeout=300); assert r.returncode == 0 and r.stdout == (HERE / "never_three_out.txt").read_text(encoding="utf-8")
     for l in r.stdout.splitlines(): a, b = l.split("; with any square "); assert "3.0" not in a and " 3," not in a and "3.0" in b and l.endswith("are [1.0]")
+
+
+def test_never_three_with_an_axis():
+    """the rule and the count again, the plant, and the four by hand: three quarters make the fourth one too"""
+    import pathlib, subprocess, sys
+    from fractions import Fraction as Q
+    here = pathlib.Path(__file__).resolve().parent; run = lambda *a: subprocess.run([sys.executable, "-B", "never_three_with_an_axis.py", *a], cwd=here, capture_output=True, text=True, timeout=300)
+    o = run(); assert o.returncode == 0 and o.stdout == (here / "never_three_with_an_axis_out.txt").read_text(encoding="utf-8")
+    assert run("plant").returncode == 1
+    assert (-3 * Q(1, 4)) % 1 == Q(1, 4) and (3 * Q(1, 4) + Q(3, 4)) % 1 == Q(1, 2)

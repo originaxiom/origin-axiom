@@ -87,7 +87,7 @@ Section 3 says that this pair gives the d- and e-kinds nothing at first go. *Sup
 - *Only a label under which the three families are one kind leaves nothing,* **and that only if the neutral ones are in no pair.** Three signs are three kinds and a direction is two. **One field with an own spin of five halves and nothing beside has three families in one kind** (P-943; the argument, weak place 1). It has no reason either; *but this is the first thing that has spoken for one word against another.*
 - *And a thing that comes with it, known from books* (Peccei and Quinn, 1977; Weinberg and Wilczek, 1978; from memory; agy-exp and agy-002 had it in November for a doublet that was put in): where every weight comes of pairs, the law keeps a turning that the strong force alone spoils, and **then the strong force has no arrow of its own;** the one thing in the last column is what is left of that. *The question why it has none comes in only with what gives weight:* while a coloured half has no weight at all, there is nothing to ask. *It stands only as long as nothing but this one force spoils that number* (sm2); and if the force is strong at the size of the history it spoils it there already, and the thing is heavy. Whether such a thing has been looked for nobody says here: that would be to look.
 
-## 6. Near the border only one kind pairs *(the SM seat, row 2768; followed by main, attacked by nobody)*
+## 6. Near the border only one kind pairs *(the SM seat, row 2768; attacked by main at the seat's own asking: the numbers stand, one word was too wide)*
 
 That the pair is light against the room asks for a strength that lies just at a border (section 3). *Nobody had asked what follows from this for the families.* Each kind has a border of its own, and two kinds that nothing ties have not the same one. So the kind whose border comes first pairs alone, and by the time the other's comes the first pair is no longer light.
 
@@ -97,7 +97,11 @@ That the pair is light against the room asks for a strength that lies just at a 
 | left without weight, by tens alone | two | **nothing** |
 | the families of the other kind | | no weight, to every order of the plain law |
 
-*Which kind it is hangs on the rule for what binds;* by the plainest one it is the two, by five parts in the fourth power of the length at which the law is stopped. **It does not take the fitted number away, it draws from it.** Section 5 asks that every family have a weight, and so does not speak of this case.
+*Which kind it is hangs on the rule for what binds;* by the plainest one it is the two, by 5/(L L L L), L being the size over the length at which the law is stopped. **It does not take the fitted number away, it draws from it.** Section 5 asks that every family have a weight, and so does not speak of this case.
+
+**How light is light?** *(main, 2026-12-31; `verification/how_light_is_light.py`, from the curving alone and without the seat's waves.)* The seat says: *if the pair is light against the room, only one kind pairs.* Its rule gives the two kinds 1/2 and 5/2 for the first term that parts them, and so 5/(L L L L) for the pull, as the seat has it. **But the second kind stays out only up to a weight of the first of 1.73/L, and not up to the room's own.** Between 1.73/L and 1 the pair is light against the room, *and both kinds pair;* there the square of the one weight less that of the other is 3/(L L), and one thing without weight is left again. At L = 8 that is from 0.22 on, at 128 from 0.014.
+
+> **So it should read: if the pair is lighter than 1.73/L, only one of two kinds pairs that nothing ties.** *That nothing is left over is had only there,* and to be there the strength has to lie closer to its border than the two borders lie to each other. *The fitted number is asked to be finer, and not less fine.*
 
 ## 7. The word under which the three are one kind *(the SM seat, M201, row 2770)*
 

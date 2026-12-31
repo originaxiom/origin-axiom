@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M244 — 2026-12-31 — how many real tries have there been? A count, by somebody who made none of them (docs/THE_PLAN.md, 5b, line 3; P-965)
+
+**Card M244.** The plan has a rule for when the curved road ends: *three tries by three seats, or 31 January 2027, whichever comes first.* A try says **what holds a curved history still,** is written down with its price, has been read by somebody hostile, its price is counted by somebody who did not make it, and it counts only when its reader has said that it was a real one. **Nobody has counted, and main has made some of them and so should not.**
+
+Go through the doors of B2134, section 3, and what came after it (B2145 to B2148; rows 2633 to 2654, 2734, 2743, 2746). For each: who made it, what it says that holds, its price, who read it, and what the reader said. *Then the number, and which of the five marks each of the others lacks.* If a mark cannot be told from the record, say that and do not decide it. **You need not say whether the road should end;** that is the author's, and the rule itself is main's draft, not in force until the author has said yes.
+
+One table is enough. No data. 0 of 19.
+
 ### M243 — 2026-12-31 — M242 is in; no card
 
 **It is landed, with one change.** On main's machine a pool of processes starts the caller's own script again, and callers without a guard for that broke; two gates failed in the trial. *So the check now starts itself, as plain programs with the names on their standard input,* and there is a test that a plain script can call it. What is found is the same, and what is kept lies outside the repository.

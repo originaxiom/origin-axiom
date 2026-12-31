@@ -20,7 +20,7 @@ def test_the_tie_by_hand():
 
 
 def test_the_page():
-    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "the price is halved there and not paid", "cannot be finished by more of itself", "that only if the neutral ones are in no pair", "is no wall", "an old one of ours", "four and one", "0 of 19"): assert s in PAGE, s
+    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "the price is halved there and not paid", "cannot be finished by more of itself", "that only if the neutral ones are in no pair", "is no wall", "an old one of ours", "four and one", "if the pair is lighter than 1.73/L", "0 of 19"): assert s in PAGE, s
 
 
 def test_what_is_left_if_all_weights_come_of_pairs():
@@ -52,3 +52,10 @@ def test_five_halves_on_two_rooms():
         o = subprocess.run([sys.executable, "-B", "five_halves_again.py", run], cwd=HERE, capture_output=True, text=True, timeout=300); assert o.returncode == 0, o.stderr[-300:]
         head = lambda s: s.split("; more than three")[0]; assert head(o.stdout) == head(kept[run.replace(".", ",")])
     assert "5: 1}" in kept["2,2,2"] and not any("5:" in v for k, v in kept.items() if k != "2,2,2")
+
+
+def test_how_light_is_light():
+    """section 6: the terms from the curving, the plant, and by hand: 2 x 2 L over 4 L^5/5 is 5/L^4, and w w is 4 L over 4 L^3/3"""
+    run = lambda *a: subprocess.run([sys.executable, "-B", "how_light_is_light.py", *a], cwd=HERE, capture_output=True, text=True, timeout=120)
+    o = run(); assert o.returncode == 0 and o.stdout == (HERE / "how_light_is_light_out.txt").read_text(encoding="utf-8") and run("plant").returncode == 1
+    assert 4 / Q(4, 5) == 5 and 4 / Q(4, 3) == 3

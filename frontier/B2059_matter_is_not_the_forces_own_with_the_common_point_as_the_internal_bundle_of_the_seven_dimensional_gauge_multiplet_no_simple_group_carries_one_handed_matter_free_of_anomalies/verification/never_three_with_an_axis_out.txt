@@ -1,0 +1,10 @@
+axis of order 1: a field stands net only with a quarter (+) or three quarters (-): True
+axis of order 2: a field stands net only with a quarter (+) or three quarters (-): True
+axis of order 3: a field stands net only with a quarter (+) or three quarters (-): True
+axis of order 4: a field stands net only with a quarter (+) or three quarters (-): True
+axis of order 5: a field stands net only with a quarter (+) or three quarters (-): True
+axis of order 6: a field stands net only with a quarter (+) or three quarters (-): True
+axis of order 1: whole families, net: [-4, -2, -1, 0, 1, 2, 4]
+axis of order 2: whole families, net: [-4, -2, -1, 0, 1, 2, 4]
+axis of order 3: whole families, net: [-4, -2, -1, 0, 1, 2, 4]
+exit 0

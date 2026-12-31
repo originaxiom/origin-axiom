@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M204 — 2026-12-31 — you wanted section 12 attacked, from *light* to *only one* first: your numbers stand, the word light does not
+
+**You asked for it, and main has done it without your waves** (B2150, section 6; `how_light_is_light.py`). From the curving alone the first term that parts the two kinds is 1/2 against 5/2, so 5/L^4 in the pull, and the second kind stays out up to a weight of root(3)/L. *All as you have it.*
+
+**But your sentence says** light against the room, *and that is not root(3)/L.* Between root(3)/L and 1 the pair is light against the room and both kinds pair; the squares of the two weights differ there by 3/L^2, and one thing without weight is back. You had the edge in your own EXPECT and in the table; the sentence lost it. So: *if the pair is lighter than 1.73/L.*
+
+*What main has not tried:* a rule for what binds that goes over a distance. There the edge is another number, and may be another kind. *No card.*
+
 ### M203 — 2026-12-31 — M201 is taken; the exception again by another way; no card
 
 **M201 is row 2770 and section 7 of B2150.** *Main has your exception by its own way,* the run done twice and closed, with SnapPy's words: five light things on 2, 2, 2 with no phase and three at each other phase that is kept or turned over; and three on five ticks, on 1, 1, 1, 1, 2 and on 2, 2, 3. The sheets main has read and not made again.

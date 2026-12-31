@@ -1,5 +1,11 @@
 # Changelog
 
+## S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)
+
+- **B2059, last section, new (main, read by nobody):** on a closed odd history the force's own matter in E8 leaves one whole family, two or four, and never three, whatever the order of the axis. The trace on forms of all degrees does not hear the axis, and the two points have one square. With a program from the rule up, a plant and a test. Asked hostile of sm3 (M137).
+- **B2150, section 6, attacked by main:** the SM seat's numbers stand, made again from the curving alone, with a plant. *Too wide:* "light against the room". Only a pair lighter than 1.73/L leaves the second kind of families out; above that both pair, and one thing without weight is left. Note M204.
+- **P-965:** the builder is asked to count the real tries at holding a curved history still, by the plan's own marks (M244).
+
 ## S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)
 
 - **B2132 and THE_PLAN, section 5b:** the charge on which the one sentence for nature is built is kept only if the law is alike in all seven directions (sm2, M112, row 2771). An assumption more, on its face; R does not move, its error does, and by how much is not reckoned.

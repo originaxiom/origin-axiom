@@ -1,5 +1,9 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, B2150, section 6):** that near the border only one kind of families pairs holds for a pair lighter than 1.73/L, and not for every pair that is light against the room (P-1005). *Open: the same where what binds goes over a distance.*
+
+> **Currency (2026-12-31, B2059):** where matter is a part of the force, three families do not come with an axis either, on closed histories (P-954). Out: that, hostile (M137); and a count of the real tries at holding a curved history still (M244, P-965).
+
 > **Currency (2026-12-31, with rows 2771 and 2772):** the one sentence that waits for nature (B2132) leans on one line more, that the law is alike in all seven directions; *open: how much its error grows if it is not* (P-952).
 
 > **Currency (2026-12-31, through B2150, with row 2770):** that choice is an old one of ours, *the law is alike in all seven directions* (B2126, section 5); on either reading the last thing has a weight. *Open: how small.* An own spin of five halves does better than a direction for what gives weight, and is not clean on one room of 88 (B2150, section 7; P-943, P-1005).

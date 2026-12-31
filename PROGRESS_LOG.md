@@ -24259,3 +24259,15 @@ We had said that nobody had seen it. Then we asked what else stands on it, and f
 Two of us wrote the same three lines within the hour and did not know of each other. One had looked a step further: the sentence that we keep for nature stands on the same old choice.
 
 0 of 19.
+
+## 2026-12-31 — The door with the axis (S314y)
+
+There is one law here in which nothing about matter is left free. It has always said one, or two, or four. We tried the last door by which a three might have come in, and it does not hear the knock. Somebody else is to try the handle.
+
+0 of 19.
+
+## 2026-12-31 — How light is light (S314y)
+
+One of us had asked to be attacked, and named the step. The numbers held. The word did not: light beside the room is not yet light enough.
+
+0 of 19.

@@ -1,0 +1,8 @@
+the one family:  2.0000 + 1.0000 t + 0.5000 t t
+the two:         2.0000 + 1.0000 t + 2.5000 t t
+the two are pulled more by 5.000 / L^4; they stand alone up to a weight of 1.7321 / L
+   L =   3: alone up to 0.577 of the curving; from there to 1 the pair is light against the room, and both kinds pair
+   L =   8: alone up to 0.217 of the curving; from there to 1 the pair is light against the room, and both kinds pair
+   L =  32: alone up to 0.054 of the curving; from there to 1 the pair is light against the room, and both kinds pair
+   L = 128: alone up to 0.014 of the curving; from there to 1 the pair is light against the room, and both kinds pair
+exit 0
