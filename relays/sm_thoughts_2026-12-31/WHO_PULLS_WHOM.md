@@ -86,11 +86,11 @@ Right: the two formulas, the order, and that no other pair is tighter. Wrong: at
 
 *The expectation was out before any program and before the closed line's attack was seen (EXPECT_THE_HEAVY_HALVES.md, 26b3c42062). P-1005, 5.3.*
 
-**In four lines.** The neutral pair of the heavy halves needs two thirds of the strength, so it comes first if the room lets it. It gives nothing light a weight. *With a cube root it takes the ground away from the theorem of section 3,* for Q and u no longer lie alike. **Reckoned on the ring run the doublet stays ahead all the same,** but for one shape and the very shortest distance, where it is a tie. *And it does something that nobody asked of it: it breaks the ring, and leaves the force as it is.*
+**In four lines.** The neutral pair of the heavy halves needs two thirds of the strength, so it comes first if the room lets it. It gives nothing light a weight. *With a cube root it takes the ground away from the theorem of section 3,* for Q and u no longer lie alike. **Reckoned on the ring run the doublet stays ahead all the same,** but for one shape and the very shortest distance, where it is a tie. ~~And it does something that nobody asked of it: it breaks the ring, and leaves the force as it is.~~ **[Taken back at 02:58 UTC: that is so only if all three families share one M, and nothing makes them. Section 9.]**
 
 **By hand.** The neutral pair is a plain weight M in seven directions. The turn changes its sign, so it is a real wave on the room, opposite at a place and at its turned place. A light half obeys (D - i M) psi = 0 with it. The mirror number of Q's wave obeys the law with - M. So with a cube root u's wave is that mirror number no longer. *With a sign* the u that lies like a Q obeys the same law as that Q, for every M, and the theorem stands to all orders.
 
-**The lowest waves of this kind come as two alike,** which the ring turns into each other; the next one, which the ring keeps, costs more than twice as much. So M has to choose a direction among two. *Then the three families do not lie alike any more, and no force is touched.* That is what P-1001 asked for when it was first put, what breaks the ring and leaves the force as it is, and nobody puts it in. It does not turn one family into another, since each sign is still kept.
+**The lowest waves of this kind come as two alike,** which the ring turns into each other; the next one, which the ring keeps, costs more than twice as much. So M has to choose a direction among two. *Then the three families do not lie alike any more, and no force is touched.* That is what P-1001 asked for when it was first put, what breaks the ring and leaves the force as it is, and nobody puts it in. It does not turn one family into another, since each sign is still kept. **[This falls: section 9.]**
 
 **Reckoned** (heavy_halves.py: the room cut into 8,448 pieces, and into 67,584 where it says so; M at its greatest place is g, in the room's own curving; the light halves solved in it, one for each kind and sign, as it must be):
 
@@ -108,3 +108,33 @@ Right: the two formulas, the order, and that no other pair is tighter. Wrong: at
 
 **What stands against this section.** The pieces are coarse for g = 8: between the two cuts one lead went from 1.01 to 1.13, and another from 1.06 to 1.09. The true shape of M for a strong pull is not its lowest wave. Whether the neutral pair comes at all in a small room I have not asked. And as before nobody knows whether the pull is strong enough; *what can be said is that by the pulls alone there is no strength at which the doublet comes and the neutral pair does not.*
 
+## 9. In a small room, and a sentence of section 8 that falls (02:58 UTC)
+
+*Main's hint (M194). The expectation was out before the program (EXPECT_A_SMALL_ROOM.md, 58085e552c); the closed line's attack is not in and not seen.*
+
+**What falls.** In section 8 I had one M for all three families, and had not said so. *One exchange never leads from one family to another.* So each family has a neutral pair of its own, and each chooses the shape that is best for its own waves. **The three shapes are then one shape, turned by a third each time, and the ring stays whole.** That the heavy halves break the ring by themselves is so only if something makes the three share one M, and I know of nothing that does.
+
+**What gets better by it.** With a neutral pair of its own each Q goes with its own u, and the lead no longer runs down to a tie:
+
+| the doublet over the best pair of any other kind, cube root, each family with its own M in the shape that comes first | at 0.5 | at 8 | at the shortest distance |
+|---|---|---|---|
+| g = 1 | 1.016 | 1.094 | 1.143 |
+| g = 2 | 1.019 | 1.097 | 1.097 |
+| g = 4 | 1.026 | 1.119 | 1.090 |
+| g = 8 (finer pieces) | | 1.147 | 1.127 |
+
+**Does it come at all?** M cannot be the same everywhere, and the doublet can. So I have taken both loops from the waves of matter in the room itself, with the law stopped at L the same way for both (small_room.py). R is the neutral pair's loop over the doublet's; it comes first if R is more than two thirds.
+
+| shape of M | R is two thirds at L = | in first heavy levels of matter (1.35) |
+|---|---|---|
+| **the one that comes first** (where the family's e is least) | **2.5** | **1.9** |
+| the other of the two | 2.7 | 2.0 |
+| the one that the ring keeps | 3.5 | 2.6 |
+
+> **If the law stops below about twice the first heavy wave, the doublet comes first, there is no M, and section 7 holds as it stands. If it goes further up, the neutral pairs come first, one for each family, and the doublet is still the tightest of what is left.** *Either way it is the doublet.*
+
+Below that border there are only some eight heavy waves of each kind. *Checks:* the light half stays without weight to second order in M, as it must (0.862 against 0.836, 1.104 against 1.095); the waves found are as many as books say up to their level (153 of 153); the levels are freed of what the cut adds to them, as seen on the lowest odd wave at three cuts.
+
+**My odds:** the border between 2.4 and 3.6, right, and near its lower end; by hand with two terms I had 3.3, and the third term is worth more than I had thought. That there is one, right.
+
+**What stands against it.** The loops are the first step of a theory of pairs, with the law cut off by hand; where the force is strong that is a sketch. The levels are by pieces. *And strong enough is as open as before:* in so small a room there is little room for the force to grow, and that may be the harder condition now.

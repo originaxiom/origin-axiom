@@ -1,0 +1,109 @@
+== S1_least
+pieces 8448, corners 1416, edges 9864 on the closed room; volume 9.1033 (0 s)
+M: the lowest waves that are odd under the turn: 2 alike; the turn's parities of the first waves: +1 -1 -1 -1 +1 +1 +1 -1 +1 +1 +1 +1 +1 -1 (1 s)
+shape of M: of the two, where the first family is least
+Q and u  waves found 153, up to a level of 40.6 (books: 153 so far); the lowest 0.00 1.82 1.85 2.80 2.84; the light half stays light: 0.862 against 0.836 (25 s)
+e        waves found 153, up to a level of 40.3 (books: 152 so far); the lowest 0.00 2.34 2.37 3.91 4.10; the light half stays light: 0.592 against 0.545 (51 s)
+M of shape 'least' has the level 4.34 (by its slope); the first heavy level of matter is 1.35
+  law stopped at | in first heavy levels | R, reckoned | by hand, two terms | first is
+  1.4            | 1.04                  | 0.218       | -0.750             | the doublet
+  1.8            | 1.33                  | 0.414       | -0.059             | the doublet
+  2.2            | 1.63                  | 0.578       | 0.291              | the doublet
+  2.6            | 1.93                  | 0.694       | 0.493              | the neutral pair
+  3.0            | 2.22                  | 0.770       | 0.619              | the neutral pair
+  3.4            | 2.52                  | 0.821       | 0.703              | the neutral pair
+  3.8            | 2.82                  | 0.855       | 0.762              | the neutral pair
+  4.4            | 3.26                  | 0.887       | 0.823              | the neutral pair
+  5.0            | 3.71                  | 0.908       | 0.863              | the neutral pair
+  6.0            | 4.45                  | 0.930       | 0.905              | the neutral pair
+the border, R = two thirds: at L = 2.51, that is 1.86 first heavy levels
+== S1_most
+pieces 8448, corners 1416, edges 9864 on the closed room; volume 9.1033 (0 s)
+M: the lowest waves that are odd under the turn: 2 alike; the turn's parities of the first waves: +1 -1 -1 -1 +1 +1 +1 -1 +1 +1 +1 +1 +1 -1 (1 s)
+shape of M: of the two, where the first family is most
+Q and u  waves found 153, up to a level of 40.6 (books: 153 so far); the lowest 0.00 1.82 1.85 2.80 2.84; the light half stays light: 1.104 against 1.095 (32 s)
+e        waves found 153, up to a level of 40.3 (books: 152 so far); the lowest 0.00 2.34 2.37 3.91 4.10; the light half stays light: 1.296 against 1.285 (52 s)
+M of shape 'most' has the level 4.33 (by its slope); the first heavy level of matter is 1.35
+  law stopped at | in first heavy levels | R, reckoned | by hand, two terms | first is
+  1.4            | 1.04                  | 0.202       | -0.750             | the doublet
+  1.8            | 1.33                  | 0.386       | -0.059             | the doublet
+  2.2            | 1.63                  | 0.538       | 0.291              | the doublet
+  2.6            | 1.93                  | 0.652       | 0.493              | the doublet
+  3.0            | 2.22                  | 0.733       | 0.619              | the neutral pair
+  3.4            | 2.52                  | 0.790       | 0.703              | the neutral pair
+  3.8            | 2.82                  | 0.831       | 0.762              | the neutral pair
+  4.4            | 3.26                  | 0.872       | 0.823              | the neutral pair
+  5.0            | 3.71                  | 0.898       | 0.863              | the neutral pair
+  6.0            | 4.45                  | 0.926       | 0.905              | the neutral pair
+the border, R = two thirds: at L = 2.67, that is 1.98 first heavy levels
+== S1_ring
+pieces 8448, corners 1416, edges 9864 on the closed room; volume 9.1033 (0 s)
+M: the lowest waves that are odd under the turn: 2 alike; the turn's parities of the first waves: +1 -1 -1 -1 +1 +1 +1 -1 +1 +1 +1 +1 +1 -1 (1 s)
+shape of M: the lowest one that the ring keeps
+Q and u  waves found 200, up to a level of 48.4 (books: 201 so far); the lowest 0.00 1.82 1.85 2.80 2.84; the light half stays light: 0.978 against 0.970 (27 s)
+e        waves found 200, up to a level of 48.0 (books: 198 so far); the lowest 0.00 2.34 2.37 3.91 4.10; the light half stays light: 0.922 against 0.909 (52 s)
+M of shape 'ring' has the level 9.33 (by its slope); the first heavy level of matter is 1.35
+  law stopped at | in first heavy levels | R, reckoned | by hand, two terms | first is
+  1.4            | 1.04                  | -0.011      | -2.587             | the doublet
+  1.8            | 1.33                  | 0.107       | -1.170             | the doublet
+  2.2            | 1.63                  | 0.276       | -0.453             | the doublet
+  2.6            | 1.93                  | 0.436       | -0.040             | the doublet
+  3.0            | 2.22                  | 0.561       | 0.219              | the doublet
+  3.4            | 2.52                  | 0.654       | 0.392              | the doublet
+  3.8            | 2.82                  | 0.720       | 0.513              | the neutral pair
+  4.4            | 3.26                  | 0.787       | 0.637              | the neutral pair
+  5.0            | 3.71                  | 0.829       | 0.719              | the neutral pair
+  6.0            | 4.45                  | 0.872       | 0.805              | the neutral pair
+the border, R = two thirds: at L = 3.48, that is 2.58 first heavy levels
+== own_least_1,2,4
+pieces 8448, corners 1416, edges 9864 on the closed room; volume 9.1033 (0 s)
+M: the lowest waves that are odd under the turn: 2 alike; the turn's parities of the first waves: +1 -1 -1 -1 +1 +1 +1 -1 +1 +1 +1 +1 +1 -1 (1 s)
+shape of M: of the two, where the first family is least
+g = 1    light to 2.9e-02 (the next one 1.96), parity +1.00; Q and the u that lay alike differ now in 0.167 of their cloud; the exchange between them is 0.563 of what it can be (10 s)
+     0.5    the doublet over the best of any other kind 1.0158   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     8      the doublet over the best of any other kind 1.0935   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     nearest the doublet over the best of any other kind 1.1429   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))  (11 s)
+g = 2    light to 1.1e-01 (the next one 2.15), parity +0.99; Q and the u that lay alike differ now in 0.259 of their cloud; the exchange between them is 0.636 of what it can be (18 s)
+     0.5    the doublet over the best of any other kind 1.0188   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     8      the doublet over the best of any other kind 1.0967   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     nearest the doublet over the best of any other kind 1.0969   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))  (18 s)
+g = 4    light to 3.9e-01 (the next one 2.51), parity +0.99; Q and the u that lay alike differ now in 0.319 of their cloud; the exchange between them is 0.731 of what it can be (26 s)
+     0.5    the doublet over the best of any other kind 1.0258   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     8      the doublet over the best of any other kind 1.1190   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     nearest the doublet over the best of any other kind 1.0896   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))  (26 s)
+with a cube root the doublet is ahead at every distance and strength tried: yes
+== own_least_8
+pieces 8448, corners 1416, edges 9864 on the closed room; volume 9.1033 (0 s)
+M: the lowest waves that are odd under the turn: 2 alike; the turn's parities of the first waves: +1 -1 -1 -1 +1 +1 +1 -1 +1 +1 +1 +1 +1 -1 (1 s)
+shape of M: of the two, where the first family is least
+g = 8    light to 1.3e+00 (the next one 3.29), parity +0.98; Q and the u that lay alike differ now in 0.367 of their cloud; the exchange between them is 0.761 of what it can be (11 s)
+     0.5    the doublet over the best of any other kind 1.0320   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     8      the doublet over the best of any other kind 1.1438   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     nearest the doublet over the best of any other kind 1.1221   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))  (11 s)
+with a cube root the doublet is ahead at every distance and strength tried: yes
+== own_most_1,2,4
+pieces 8448, corners 1416, edges 9864 on the closed room; volume 9.1033 (0 s)
+M: the lowest waves that are odd under the turn: 2 alike; the turn's parities of the first waves: +1 -1 -1 -1 +1 +1 +1 -1 +1 +1 +1 +1 +1 -1 (1 s)
+shape of M: of the two, where the first family is most
+g = 1    light to 1.4e-02 (the next one 1.87), parity +0.99; Q and the u that lay alike differ now in 0.046 of their cloud; the exchange between them is 0.488 of what it can be (10 s)
+     0.5    the doublet over the best of any other kind 1.0128   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     8      the doublet over the best of any other kind 1.0773   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     nearest the doublet over the best of any other kind 1.1414   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))  (10 s)
+g = 2    light to 5.7e-02 (the next one 1.84), parity +0.99; Q and the u that lay alike differ now in 0.070 of their cloud; the exchange between them is 0.432 of what it can be (18 s)
+     0.5    the doublet over the best of any other kind 1.0096   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     8      the doublet over the best of any other kind 1.0520   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     nearest the doublet over the best of any other kind 1.0876   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))  (18 s)
+g = 4    light to 2.4e-01 (the next one 1.82), parity +0.99; Q and the u that lay alike differ now in 0.081 of their cloud; the exchange between them is 0.399 of what it can be (25 s)
+     0.5    the doublet over the best of any other kind 1.0084   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     8      the doublet over the best of any other kind 1.0449   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     nearest the doublet over the best of any other kind 1.0706   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))  (26 s)
+with a cube root the doublet is ahead at every distance and strength tried: yes
+== own_most_8
+pieces 8448, corners 1416, edges 9864 on the closed room; volume 9.1033 (0 s)
+M: the lowest waves that are odd under the turn: 2 alike; the turn's parities of the first waves: +1 -1 -1 -1 +1 +1 +1 -1 +1 +1 +1 +1 +1 -1 (1 s)
+shape of M: of the two, where the first family is most
+g = 8    light to 9.6e-01 (the next one 2.33), parity +0.99; Q and the u that lay alike differ now in 0.081 of their cloud; the exchange between them is 0.426 of what it can be (11 s)
+     0.5    the doublet over the best of any other kind 1.0113   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     8      the doublet over the best of any other kind 1.0522   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
+     nearest the doublet over the best of any other kind 1.0694   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))  (11 s)
+with a cube root the doublet is ahead at every distance and strength tried: yes
