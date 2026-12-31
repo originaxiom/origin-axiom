@@ -18,9 +18,9 @@
 | m_s | the middle d-kind's weight | mass | at 2 GeV | yes, MS-bar |
 | m_c, m_b | the middle u-kind's and the heaviest d-kind's weights | mass | each at its own size | yes, MS-bar |
 | m_t | the heaviest u-kind's weight | mass | the direct measurement is the event generators' mass | **yes, and which mass it is, is not settled** |
-| m_u/m_d, m_s/m_d | ratios of the light weights | mass ratio | the same at every size, to first order | no, at the order that matters |
+| m_u_over_m_d, m_s_over_m_d | ratios of the light weights | mass ratio | the same at every size, to first order | no, at the order that matters |
 | m_e, m_mu, m_tau | the e-kinds' weights | mass | the pole | no |
-| V_ud … V_tb (nine) | the share of each u-kind in each d-kind, as a modulus | quark mixing | low energy; it runs only at the history's size | no |
+| V_ud … V_tb (nine) | the share of each u-kind in each d-kind, as a modulus | quark mixing | low energy, but V_tb at the heaviest u-kind's own mass, in its decays and its single making (M237); it runs only at the history's size | no |
 | J_q | the quarks' invariant of matter against its opposite (Jarlskog's) | quark mixing | low energy | no |
 | delta_q | the quarks' phase | quark mixing | low energy | no, but it hangs on the parametrisation, and J_q does not |
 | alpha_s | the strong force's strength | strength | at M_Z | yes, MS-bar |
@@ -35,5 +35,7 @@
 **The sources:**
 - the Particle Data Group's Review of Particle Physics, for all but the neutral ones. *The record has used its 2024 edition and the 2025 update.*
 - NuFIT, for the neutral ones. *The record has used 6.0 and 6.1.*
+
+**Every key is a name,** so that a form can write an observable as an expression in its entries (tool 3).
 
 **What a form must still say beside a key:** which of the possible entries is meant. *The heavy u-kind's row* is V_td and V_ts; *the heavy d-kind's column* is V_ub and V_cb (the first misreading of the sheet).

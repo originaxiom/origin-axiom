@@ -50,6 +50,11 @@ def test_the_context_view_reads_its_counts(monkeypatch):
     assert "resolved %d" % len(patch) in note and "1 of the 2 recorded here as not computed" in note and "B0 - a closure of nobody's" in note
     assert "Of the 3 counted above, 1 has no record either way" in note and "`B1`" not in note
     assert "All 1 recorded here" in gen.b799_note([{"id": patch[0]["id"].replace(" - ", " \u2014 "), "fact_computed": False}])     # a dash is a dash
+    # M237, item 6: the counts that were typed (2, 5 and 5) are asserted as the file counts them
+    from collections import Counter
+    words = {"COMPUTED": "computed in exact arithmetic", "IN-REPO-CITED": "shown to rest on locks", "HONEST-DOWNGRADE": "relabelled honestly"}
+    for k, n in Counter(r["disposition"] for r in patch).items():
+        assert "%d %s" % (n, words[k]) in note, k
 
 
 def test_the_provenance_self_test_fails_on_a_fault_of_the_live_map(monkeypatch, capsys):
@@ -68,6 +73,10 @@ def test_the_appendix_counts_claims_and_says_what_its_table_holds():
     with_script = sum(1 for l in rows if l.rstrip(" \\").endswith("script + lock"))
     assert ("ship a standalone re-running script" in r.stdout) and ("; %d additionally" % with_script) in r.stdout.replace("\n", " ")
     assert "listed here against the record" not in r.stdout and "manifest of the verification package" in r.stdout
+    # M237, item 6: the appendix's own count, of claims and of their pairs with the record
+    pp = _load("scripts/checks/paper_provenance.py", "pp_m237")
+    claims, pairs = len(pp.CLAIMS), sum(len(c[2]) for c in pp.CLAIMS)
+    assert ("All %d claims below (over %d claim--record pairs)" % (claims, pairs)) in r.stdout.replace("\n", " ")
 
 
 def test_a_lock_added_twice_or_moved_keeps_its_first_day(tmp_path):
@@ -113,3 +122,13 @@ def test_the_landing_prints_the_landings_since_the_anchor(monkeypatch, capsys):
     finally:
         sys.path.pop(0)
     assert "landings since the last review's anchor: %s (a review is opened by %d, and fires at %d)" % (n, G.REVIEW_OPEN, G.REVIEW_HARD) in out
+
+
+def test_the_landings_are_counted_in_the_tree_landed_in(tmp_path, monkeypatch, capsys):
+    """M237, item 6: the tree in which the landings are counted was not asserted: it is the clone the landing returns"""
+    (tmp_path / "scripts" / "gates").mkdir(parents=True)
+    (tmp_path / "scripts" / "gates" / "gates.py").write_text("REVIEW_OPEN, REVIEW_HARD = 71, 93\ndef review_status():\n    return 47, None\n")
+    land = _load("scripts/queue/land.py", "land_m237_tree")
+    monkeypatch.setattr(land, "land", lambda *a, **k: (0, ["landed"], tmp_path))
+    assert land.main(["--landing", "x"]) == 0
+    assert "landings since the last review's anchor: 47 (a review is opened by 71, and fires at 93)" in capsys.readouterr().out

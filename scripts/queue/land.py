@@ -471,10 +471,16 @@ def write_landing(clone, d, meta, rec, arc, row, at):
 
 
 def regenerate(clone):
+    # CHANGED 2026-12-30 (M237, item 4): a view generator that crashed was not heard, and the landing went on with the
+    # views as they were. The line as it stood ran each and read nothing back:
+    #     subprocess.run([sys.executable, "-B", *parts], cwd=clone, capture_output=True, text=True)
     for cmd in REGENERATE:
         parts = shlex.split(cmd)
         if (pathlib.Path(clone) / parts[0]).is_file():
-            subprocess.run([sys.executable, "-B", *parts], cwd=clone, capture_output=True, text=True)
+            r = subprocess.run([sys.executable, "-B", *parts], cwd=clone, capture_output=True, text=True)
+            if r.returncode != 0:
+                raise Refused("the views were not made: %s ended with exit %d: %s" % (
+                    parts[0], r.returncode, (r.stderr.strip().splitlines() or ["no words"])[-1][:300]))
 
 
 GATES_RUN = ("import importlib.util, json, sys\n"
@@ -516,6 +522,14 @@ def suite_failures(clone, suite=SUITE):
 # landing's own files, or numbers taken meanwhile, refuses it: land again.
 REWRITTEN = ("CHANGELOG.md", "PROGRESS_LOG.md", "docs/HARVEST_LEDGER.md", "docs/CAMPAIGN_STATUS.md")   # M89: its LATEST line
 REBASES = 3
+
+
+def suite_not_rerun(moved):
+    """why the suite was not rerun on main as it stands, said truly of the files that every landing writes again (M237)"""
+    shared = [p for p in moved if p in REWRITTEN]
+    if not shared:
+        return "no file that it writes moved"
+    return "of the files that it writes, main moved %s, and it wrote them again on main's" % ", ".join(shared)
 
 
 def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, failures, rebases=REBASES, *, chain=None):
@@ -575,11 +589,14 @@ def onto_main_as_it_stands(clone, landing, meta, rec, arc, row, at, written, fai
         if new:
             raise Refused("written again on main as it stands (%s), new against queue/KNOWN_FAILURES.json: %s" % (
                 now[:9], "; ".join(new)))
+        # CHANGED 2026-12-30 (M237, item 4): "only files outside its writes moved" was not so of the four that every
+        # landing writes again (REWRITTEN): main may have moved them too. The report now names those apart.
         out.append("main moved from %s to %s while the landing was checked (%d file(s), none of the landing's own: %s); "
                    "the landing is written again on main as it stands, %s, its log pair, harvest row and views made there; "
-                   "the gates rerun on it: %d red (%s); the suite was not rerun, since only files outside its writes moved"
+                   "the gates rerun on it: %d red (%s); the suite was not rerun: %s"
                    % (base[:9], now[:9], len(moved), ", ".join(moved[:6]) + (" ..." if len(moved) > 6 else ""),
-                      _git(clone, "rev-parse", "HEAD").strip()[:9], len(red), ", ".join(red) or "none"))
+                      _git(clone, "rev-parse", "HEAD").strip()[:9], len(red), ", ".join(red) or "none",
+                      suite_not_rerun(moved)))
     return out
 
 
@@ -671,7 +688,9 @@ def main(argv):
     status, report, _ = land(arg("--landing"), source=arg("--source"), work=arg("--work"), queue_dir=arg("--queue-dir"),
                              at=arg("--at"), suite=arg("--suite") or SUITE, lock=arg("--lock"))
     print("\n".join(report))
-    print(landings_since_anchor(_ or ROOT))
+    # CHANGED 2026-12-30 (M237, item 4): a clone that failed is no tree to count in; the line as it stood:
+    #     print(landings_since_anchor(_ or ROOT))
+    print(landings_since_anchor(_ if _ and pathlib.Path(_).is_dir() else ROOT))
     return status
 
 
@@ -679,7 +698,14 @@ def landings_since_anchor(tree):
     """main's wish of 2026-12-28 (M213): the landings since the last review's anchor, counted as the review gates count them, in the tree landed in"""
     code = ("import sys; sys.path.insert(0, 'scripts/gates'); import gates as g; n, _ = g.review_status(); "
             "print(n, g.REVIEW_OPEN, g.REVIEW_HARD)")
-    r = subprocess.run([sys.executable, "-c", code], cwd=str(tree), capture_output=True, text=True, timeout=120)
+    # CHANGED 2026-12-30 (M237, item 4): a count that took too long, or a tree that is not there, ended in a traceback
+    # after the landing had been reported
+    try:
+        r = subprocess.run([sys.executable, "-c", code], cwd=str(tree), capture_output=True, text=True, timeout=120)
+    except subprocess.TimeoutExpired:
+        return "landings since the last review's anchor: not counted here (the count took more than 120 seconds)"
+    except OSError as e:
+        return "landings since the last review's anchor: not counted here (%s)" % e
     try:
         n, opens, fires = r.stdout.split()
     except ValueError:

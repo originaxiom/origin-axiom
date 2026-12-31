@@ -1,5 +1,11 @@
 # Changelog
 
+## S314l THE PROGRAM THAT COMPARES (P-992, P-1005; R104-1 to R104-6) (2026-12-31)
+
+- **`scripts/look/compare_one_look.py`** and its page, by the builder (row 2737): reads a sealed form and a sealed file of values and says YES, NO or NEITHER; sm2's fourteen ways of cheating it are tests now. Made-up values alone; no look is approved.
+- **The form's three further fields,** sm2's rule beside it, the views' closures counted rightly, the landing and the spine mended, `measured.json`: V_tb.
+- **P-1005:** the SM seat against its own thought (row 2736). Notes M194, M241.
+
 ## S314k FOUR ATTACKS (B2145, B2144; P-1006, P-1004, P-1001, P-978, P-963) (2026-12-31)
 
 - **B2145, mended:** the wall does not count directions but ways round, and it stands (the web seat, row 2734). A cheaper door, with gravity lost, made again by main. The odd turn goes with a quarter turn on the four, not with five adds.

@@ -67,7 +67,7 @@ def collect():
             continue
         text = open(fp, encoding="utf-8").read()
         h1 = next((l for l in text.splitlines() if l.startswith("# ")), "")
-        a = {"id": m.group(1), "n": int(m.group(1)[1:]), "dir": d,
+        a = {"id": m.group(1), "n": int(m.group(1)[1:]), "dir": d, "findings_doc": os.path.basename(fp),
              "title": _title(h1), "words": len(text.split()),
              "tests": sorted(set(re.findall(r"tests/(test_[A-Za-z0-9_]+\.py)", text))),
              "has_verdict_block": bool(re.search(r"^#{2,3}\s*Verdict", text, re.M | re.I))}
@@ -82,6 +82,17 @@ def collect():
 def earned_count():
     """how many of the nineteen are earned, as the total-inputs scoreboard keeps it (Review 103, R103-3: the view had a typed 0)"""
     return int(json.load(open(os.path.join(ROOT, "docs", "total_inputs_scoreboard.json"), encoding="utf-8"))["earned"])
+
+
+def not_computed(kills):
+    """the closures recorded as not computed: the field is false. A field that is not set is no record either way
+    (M237, item 2: `not r["fact_computed"]` took None for False, and 538 unset fields were told as classified as not computed)"""
+    return [r for r in kills if r.get("fact_computed") is False]
+
+
+def not_recorded(kills):
+    """the closures with no record of whether the fact was computed: the field is not set"""
+    return [r for r in kills if r.get("fact_computed") is None]
 
 
 def b799_note(unc):
@@ -114,9 +125,11 @@ def view_coverage(arcs, kills):
          "How much of the record these views actually project. This view exists so that no other\n"
          "view can quietly imply completeness it does not have.\n",
          "| layer | count | of | share |", "|---|---|---|---|",
-         f"| arcs with `FINDINGS.md` | **{n}** | — | 100 % |",
+         f"| arcs with `FINDINGS.md` | **{sum(1 for a in arcs if a.get('findings_doc', 'FINDINGS.md') == 'FINDINGS.md')}** | {n} | — |",
+         f"| arcs with only a `VERDICT.md` | **{sum(1 for a in arcs if a.get('findings_doc') == 'VERDICT.md')}** | {n} | — |",
          f"| arcs with an authored verdict (W1) | **{len(authored)}** | {n} | {len(authored)/n*100:.1f} % |",
-         f"| classified in `kill_graph` | **{len(kills)}** | — | — |",
+         f"| recorded in `kill_graph` | **{len(kills)}** ({sum(1 for r in kills if r.get('kill_form') != 'unrouted-unclassified')} classified, "
+         f"{sum(1 for r in kills if r.get('kill_form') == 'unrouted-unclassified')} routed only) | — | — |",
          f"| kill records resolving to an arc | **{len(kg_ids & arc_ids)}** | {len(kills)} | {len(kg_ids & arc_ids)/len(kills)*100:.0f} % |",
          f"| kill records with no arc directory | **{len(kg_ids - arc_ids)}** | {len(kills)} | {len(kg_ids - arc_ids)/len(kills)*100:.0f} % |",
          ""]
@@ -220,14 +233,16 @@ def view_closed_doors(arcs, kills):
          "arc yet: their `kill_form`, `fact_computed` and revival fields are deliberately UNSET\n"
          "rather than guessed (B836). Indexed by the mechanism that shut them rather than by arc\n"
          "number. A programme whose firewall works is mostly negatives; this is the shape of them.\n",
-         "| mechanism | doors | facts not computed |", "|---|---|---|"]
+         "| mechanism | doors | facts recorded as not computed | no record either way |", "|---|---|---|---|"]
     for form, rs in sorted(byform.items(), key=lambda kv: -len(kv[1])):
-        unc = sum(1 for r in rs if not r["fact_computed"])
-        L.append(f"| `{quoted(form)}` | {len(rs)} | {unc or ''} |")   # a mechanism as the kill graph names it, quoted
-    unc = [r for r in kills if not r["fact_computed"]]
-    L += ["", f"## Closures whose discriminating fact was not computed ({len(unc)})\n",
+        unc, unset = len(not_computed(rs)), len(not_recorded(rs))
+        L.append(f"| `{quoted(form)}` | {len(rs)} | {unc or ''} | {unset or ''} |")   # a mechanism as the kill graph names it, quoted
+    unc, unset = not_computed(kills), not_recorded(kills)
+    L += ["", f"## Closures whose discriminating fact is recorded as not computed ({len(unc)})\n",
           "The standing rule is that a negative is only as sound as the in-sandbox computation of\n"
           "its discriminating fact. " + b799_note(unc) + "\n",
+          f"**{len(unset)} more closures carry no record either way** of whether their fact was computed: the field "
+          "is not set. They are neither counted as computed nor told as not computed.\n",
           "| arc | claim killed | mechanism |", "|---|---|---|"]
     for r in unc:
         L.append(f"| `{r['id']}` | {quoted(clip(r['claim_killed'], 110))} | `{quoted(r['kill_form'])}` |")
@@ -241,7 +256,7 @@ def view_reviewer(arcs, kills):
     disposition, and how to falsify any of it -- NOT 470,639 words of findings."""
     authored = [a for a in arcs if a["verdict_record"]]
     byv = Counter(a["verdict_record"]["verdict"] for a in authored)
-    unc = [r for r in kills if not r["fact_computed"]]
+    unc, unset = not_computed(kills), not_recorded(kills)
     forms = Counter(r["kill_form"] for r in _apply_taxonomy(kills))
 
     def exemplar(kind):
@@ -268,8 +283,8 @@ def view_reviewer(arcs, kills):
          f"{sum(1 for r in kills if r['kill_form'] == 'unrouted-unclassified')} routed-only) |",
          "",
          "**Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger\n"
-         "projects only the authored fraction; the closed-door map projects only classified closures,\n"
-         "and those are a lower bound on the corpus's negatives, not a census.\n",
+         "projects only the authored fraction; the closed-door map projects every recorded closure, classified\n"
+         "and routed alike, and those are a lower bound on the corpus's negatives, not a census.\n",
          "## Verdicts, so far\n", "| verdict | arcs |", "|---|---|"]
     for k in ("PROVED", "NEGATIVE", "OPEN", "RETRACTED"):
         if byv.get(k):
@@ -281,8 +296,9 @@ def view_reviewer(arcs, kills):
         L.append(f"| `{quoted(f)}` | {n} |")
     L += [f"| *(all {len(forms)} mechanisms in `CLOSED_DOORS.md`)* | |", "",
           "### The quality signal a reviewer should check first\n",
-          f"**{len(unc)} closures** were classified as having had their discriminating fact *not* "
-          "computed in-sandbox -- a violation of the programme's own standing rule.\n" + b799_note(unc) + "\n",
+          f"**{len(unc)} closures** are recorded as having had their discriminating fact *not* "
+          "computed in-sandbox -- a violation of the programme's own standing rule.\n" + b799_note(unc) + "\n"
+          f"**{len(unset)} more** carry no record either way, and are counted neither as computed nor as not computed.\n",
           "## Worked exemplars\n",
           "One of each disposition, so the ledger's vocabulary can be checked against real arcs.\n"]
     for kind in ("PROVED", "NEGATIVE", "RETRACTED"):
@@ -290,7 +306,7 @@ def view_reviewer(arcs, kills):
         if a:
             L += [f"**{kind} — `{a['id']}`** ({a['words']} words, {len(a['tests'])} locks)  ",
                   f"{quoted(a['verdict_record']['claim_one_line'])}  ",
-                  f"`{a['dir']}/FINDINGS.md`\n"]
+                  f"`{a['dir']}/{a.get('findings_doc', 'FINDINGS.md')}`\n"]
     L += ["## How to falsify any of this\n",
           "1. Every closure names an **escape hatch** -- the computation that would reopen it. Pick a\n"
           "   door in `CLOSED_DOORS.md`, run its hatch; the door holds or it does not.\n"

@@ -61,7 +61,7 @@
    "scheme": "yes: which mass the direct measurement is, is not settled; the MS-bar value is got from the cross-section, with another error"
   },
   {
-   "key": "m_u/m_d",
+   "key": "m_u_over_m_d",
    "words": "the two light weights' ratio",
    "kind": "mass ratio",
    "source": "Particle Data Group, Review of Particle Physics",
@@ -70,7 +70,7 @@
    "scheme": "no, at the order that matters"
   },
   {
-   "key": "m_s/m_d",
+   "key": "m_s_over_m_d",
    "words": "the middle over the lightest d-kind",
    "kind": "mass ratio",
    "source": "Particle Data Group, Review of Particle Physics",
@@ -183,7 +183,7 @@
    "kind": "quark mixing",
    "source": "Particle Data Group, Review of Particle Physics",
    "edition_on_record": "2024, and its 2025 update (both named on the record)",
-   "at_size": "measured at low energy; it runs only at the history's size",
+   "at_size": "measured at the heaviest u-kind's own mass, in its decays and its single making at colliders, not at low energy (M237, item 5); it runs only at the history's size",
    "scheme": "no"
   },
   {

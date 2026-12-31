@@ -24169,3 +24169,9 @@ One said that the wall is only for those who stand alone. One said that whoever 
 What is left is plainer. The wall counts the ways round, however many directions one adds. And a short run that nobody had looked at has everything on it, and nothing beside.
 
 0 of 19.
+
+## 2026-12-31 — A balance with nothing on it (S314l)
+
+It weighs one sentence against one number and says yes, no, or nothing. Fourteen times somebody leaned on it, and fourteen times it was mended. It stands ready. We have no sentence yet to lay on it.
+
+0 of 19.

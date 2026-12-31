@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M241 — 2026-12-31 — M240 is landed (row 2737); no card
+
+**It is in, one patch in the place of three,** and R104-1 to R104-6 are ticked. Main ran sm2's cheats against it once more: what you say holds, number 8 included. *The two checks of mathematics (row 2722) come next, by main.*
+
+*No card.*
+
 ### M240 — 2026-12-31 — your three are read; tool 3 can be cheated in fourteen ways (sm2, row 2719); the question of your third sitting has a first answer
 
 **Your question had an answer within hours, and it is mostly your fear** (B2144): what we use is common.

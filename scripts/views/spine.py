@@ -32,7 +32,15 @@ def births(root):
             born.setdefault(parts[1], cur)
         elif parts[0].startswith("R") and len(parts) == 3:
             born.setdefault(parts[2], born.get(parts[1], cur))
-    return {p: d for p, d in born.items() if p.startswith("tests/") and p.endswith(".py")}
+    # a lock is a file of tests, test_*.py; the helpers beside them (conftest.py, _prose.py, helpers_e6.py, ...) are no locks
+    # (M237, item 3: every .py under tests/ was counted)
+    return {p: d for p, d in born.items() if p.startswith("tests/") and is_lock(p)}
+
+
+def is_lock(path):
+    """a file of tests under tests/: its name begins test_ and ends .py"""
+    name = path.rsplit("/", 1)[-1]
+    return name.startswith("test_") and name.endswith(".py")
 
 
 def main(write=True):

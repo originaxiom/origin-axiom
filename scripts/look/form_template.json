@@ -1,69 +1,133 @@
 {
-  "form": "the empty form for one look (docs/look/THE_EMPTY_FORM.md); every null is a blank, and a blank at the seal is NEITHER",
-  "form_version": 1,
-  "statement": {
-    "text": null,
-    "said_of": null,
-    "how_it_can_turn_out_wrong": null,
-    "does_the_plain_theory_say_it_too": null,
-    "do_we_know_the_answer_already": null
-  },
-  "history": {
-    "name": null,
-    "sign": null,
-    "chosen_because": null,
-    "chosen_on": null,
+ "form": "the empty form for one look (docs/look/THE_EMPTY_FORM.md); every null is a blank, and a blank at the seal is NEITHER",
+ "form_version": 1,
+ "statement": {
+  "text": null,
+  "said_of": null,
+  "how_it_can_turn_out_wrong": null,
+  "does_the_plain_theory_say_it_too": null,
+  "do_we_know_the_answer_already": null
+ },
+ "history": {
+  "name": null,
+  "sign": null,
+  "chosen_because": null,
+  "chosen_on": null,
+  "rows": null,
+  "sizes_with_a_unit": null,
+  "others_reckoned_and_not_asked": null,
+  "price_of_standing_still": null
+ },
+ "observables": [
+  {
+   "symbol": null,
+   "words": null,
+   "entries": null,
+   "from_entries": null,
+   "taken_as": null,
+   "under_a_change_of_basis": null,
+   "basis_named": null,
+   "at_size": null,
+   "carried_there_by": null,
+   "carry_factor": null,
+   "carrying_benchmark": {
+    "case": null,
+    "file": null,
+    "sha256": null
+   }
+  }
+ ],
+ "prediction": {
+  "residual": null,
+  "parameters": [
+   {
+    "symbol": null,
+    "value": null,
+    "hand": null,
     "rows": null,
-    "others_reckoned_and_not_asked": null,
-    "price_of_standing_still": null
-  },
-  "observables": [
-    {
-      "symbol": null,
-      "words": null,
-      "entries": null,
-      "taken_as": null,
-      "at_size": null,
-      "carried_there_by": null
-    }
+    "other_hands_and_their_values": null
+   }
+  ]
+ },
+ "error": {
+  "pieces": [
+   {
+    "name": null,
+    "expression": null,
+    "hands": null,
+    "rows": null
+   }
   ],
-  "prediction": {
-    "residual": null,
-    "parameters": [
-      {"symbol": null, "value": null, "hand": null, "rows": null, "other_hands_and_their_values": null}
-    ]
+  "summed": null,
+  "measurement_error": null,
+  "spread_between_hands": null
+ },
+ "inputs": [
+  {
+   "symbol": null,
+   "measured": null,
+   "key": null,
+   "used_for": null,
+   "bound_if_not_measured": null,
+   "combined_by": null,
+   "rate_bound": null
+  }
+ ],
+ "assumptions": [
+  {
+   "name": null,
+   "symbol": null,
+   "bound": null,
+   "used_to": null,
+   "if_the_test_fails": null,
+   "combined_by": null,
+   "rate_bound": null
+  }
+ ],
+ "band": {
+  "rule": {
+   "file": null,
+   "commit": null,
+   "sha256": null,
+   "written_before_the_number": null
   },
-  "error": {
-    "pieces": [
-      {"name": null, "expression": null, "hands": null, "rows": null}
-    ],
-    "summed": null,
-    "measurement_error": null,
-    "spread_between_hands": null
+  "k": null,
+  "s_max": null
+ },
+ "verdicts": {
+  "no": "abs(residual) > k * S, with S <= s_max",
+  "yes": "abs(residual) <= k * S, with S <= s_max",
+  "neither": "a blank on this form at the seal; or S > s_max; or a value the program needs is not in the file of values"
+ },
+ "ties": {
+  "said": null,
+  "of_the_same_form": null,
+  "what_they_change_in_the_band": null
+ },
+ "ways_out_named": null,
+ "look": {
+  "who_allows_it": null,
+  "who_runs_it": null,
+  "program": {
+   "file": null,
+   "sha256": null,
+   "checker_sha256": null
   },
-  "inputs": [
-    {"symbol": null, "measured": null, "key": null, "used_for": null, "bound_if_not_measured": null}
+  "once": "a run that does not end is no look; one that ends is the look, whatever is found afterwards",
+  "records": null
+ },
+ "what_is_not_on_this_form_when_it_is_sealed_counts_as_not_there": true,
+ "values_edition": null,
+ "values_sha256": null,
+ "luck": {
+  "ranges": [
+   {
+    "key": null,
+    "range": null,
+    "spaced": null
+   }
   ],
-  "assumptions": [
-    {"name": null, "symbol": null, "bound": null, "used_to": null, "if_the_test_fails": null, "combined_by": null}
-  ],
-  "band": {
-    "rule": {"file": null, "commit": null, "sha256": null, "written_before_the_number": null},
-    "k": null,
-    "s_max": null
-  },
-  "verdicts": {
-    "no": "abs(residual) > k * S, with S <= s_max",
-    "yes": "abs(residual) <= k * S, with S <= s_max",
-    "neither": "a blank on this form at the seal; or S > s_max; or a value the program needs is not in the file of values"
-  },
-  "ties": {"said": null, "of_the_same_form": null, "what_they_change_in_the_band": null},
-  "ways_out_named": null,
-  "look": {
-    "who_allows_it": null,
-    "who_runs_it": null,
-    "program": {"file": null, "sha256": null},
-    "once": "a run that does not end is no look; one that ends is the look, whatever is found afterwards"
-  },
-  "what_is_not_on_this_form_when_it_is_sealed_counts_as_not_there": true
+  "reason": null,
+  "given_by": null
+ }
 }

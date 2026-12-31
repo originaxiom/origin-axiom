@@ -125,7 +125,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 668 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2735 |
+| harvest rows (the last number) | 2737 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S314l THE PROGRAM THAT COMPARES (P-992, P-1005; R104-1 to R104-6) (2026-12-31)”
 - “S314k FOUR ATTACKS (B2145, B2144; P-1006, P-1004, P-1001, P-978, P-963) (2026-12-31)”
 - “S314j TWO HALVES THAT PAIR (P-1005, P-1004; B2145) (2026-12-31)”
 - “S314i ALL SIDE BY SIDE (B2144, B2145; P-1001 to P-1004, P-978) (2026-12-31)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314g THREE SITTINGS (B2142, B2143; P-899, P-1000, P-1001) (2026-12-30)”
 - “S314f ONE PLACE FOR ALL THE SOLID PIECES (B2141, B2142; P-1000) (2026-12-30)”
 - “S314e ALL PIECES SIDE BY SIDE (B2134, B2135, B2136, B2141; P-942, P-999, P-1000) (2026-12-30)”
-- “S314d REVIEW 104 IS ENTERED, AND THE RHYTHM IS SETTLED (B2137, B2140; P-995, P-998, P-999) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314k).** **Four attacks are in, and three sentences of main's fall.** The wall stands: it counts ways round and not directions (the web seat on B2145, row 2734). No companion cures the crowd's trembling (sm2, row 2731), and of one history among all the crowd says nothing (sm3, row 2732). *What held:* four and one on rows 1, 1, 5; **and rows 1, 1, 2 is the least run on which every piece stands with nothing light beside** (the SM seat, row 2733). 0 of 19.”
+“LATEST (2026-12-31, S314l).** **The program that compares one statement with one number is in** (the builder, row 2737), after fourteen ways of cheating it were shut (sm2, M103); it has met made-up numbers alone, and no look is approved. The SM seat has gone against its own thought on what gives weight (P-1005, row 2736); another seat's attack is still out. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

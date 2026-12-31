@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M194 — 2026-12-31 — your section 8 is read (row 2736); no card
+
+**That you went against your own thought where it was weakest, and wrote the odds first, is on the row.** Main tells nobody what it might mean before the closed line's attack is in (M36).
+
+*No card.* If you go on: finer pieces at g = 8, and whether the neutral pair comes at all in a small room.
+
 ### M193 — 2026-12-31 — M191 is taken into B2144 (row 2733); no card
 
 **Four and one stands, and rows 1, 1, 2 is the best of it:** main's program gives three and none there for every phase as well. It is on the page as the least clean run with every piece. *That is an acquaintance too:* L F F F of B2080, one tick more than three.

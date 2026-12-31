@@ -26,8 +26,8 @@ result, not the debt.
 | recorded closures | **881** (692 classified, 189 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
-projects only the authored fraction; the closed-door map projects only classified closures,
-and those are a lower bound on the corpus's negatives, not a census.
+projects only the authored fraction; the closed-door map projects every recorded closure, classified
+and routed alike, and those are a lower bound on the corpus's negatives, not a census.
 
 ## Verdicts, so far
 
@@ -56,8 +56,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 ### The quality signal a reviewer should check first
 
-**551 closures** were classified as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
-**`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them. Of the 551 counted above, 539 have no record either way of whether the fact was computed, and nothing here says that they were resolved.
+**12 closures** are recorded as having had their discriminating fact *not* computed in-sandbox -- a violation of the programme's own standing rule.
+**`frontier/B799_uncomputed_doors/` resolved 12** of them: 5 relabelled honestly as uncomputed with the reason stated; 2 computed in exact arithmetic; 5 shown to rest on locks in other arcs (each lock re-run, not trusted). All 12 recorded here as not computed are among them.
+**539 more** carry no record either way, and are counted neither as computed nor as not computed.
 
 ## Worked exemplars
 
