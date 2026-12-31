@@ -1,0 +1,17 @@
+1. A HISTORY WITH ITS PLACE AT REST AT A HALF POINT (reader: 2+2+1, traces 6,6,6,6,34 after two rounds)
+   counts of letters: [(1, 2), (2, 5)]
+   as a braid of four: (3, 1, -2, -2) ; the four points end as [1, 0, 3, 2]
+   after two rounds, seen from the five sides: [(True, 6), (True, 6), (True, 6), (True, 6), (True, 34)]
+   beside the seam, all words in s1, s2 up to seven letters: the three others see plain winding only
+     views 22012 ; not plain winding: 0
+2. PLUS AND MINUS PARTS (reader: 1,4 ; with four exchanged 1,1 ; with five exchanged 1,0)
+Traceback (most recent call last):
+  File "relays/chat1_2026-12-31_a216/check.py", line 48, in <module>
+    print("   none exchanged", sign([]), "; four exchanged", sign(four), "(turnings left:", len(four), "of", len(roots), ") ; five exchanged", sign(roots))
+                               ~~~~^^^^
+  File "relays/chat1_2026-12-31_a216/check.py", line 46, in sign
+    ev = [sp.re(sp.N(e)) for e, m in G.eigenvals().items() for _ in range(m)]; return sum(e > 0 for e in ev), sum(e < 0 for e in ev)
+                                                                                      ~~~^^^^^^^^^^^^^^^^^^^
+  File "sympy/logic/boolalg.py", line 249, in _noop
+    raise TypeError('BooleanAtom not allowed in this context.')
+TypeError: BooleanAtom not allowed in this context.
