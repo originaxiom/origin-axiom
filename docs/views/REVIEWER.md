@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1842** |
-| words of findings prose | **1,850,888** |
+| research arcs with findings | **1843** |
+| words of findings prose | **1,851,855** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1842** (100.0 %) |
+| arcs carrying an authored verdict | **1843** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and routed alike, and those are a lower bound on the corpus's negatives, not a c
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1371 |
+| PROVED | 1372 |
 | NEGATIVE | 408 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -64,9 +64,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2145`** (2295 words, 0 locks)  
-“WITH FOUR MORE DIRECTIONS OVER EACH OF ITS PLACES AN EVENLY CURVED HISTORY IS AT REST UP TO AN EDGE, AND THE WALL STANDS (P-1004, P-1006; data-free; no run chosen): beside four flat directions, by Einstein's law with nothing there, by Bryant and Salamon's shape with its curving turned round; at 1.29 of the history's own lengths of curving the shape is torn, the four are put in, the size stays free, and five letters are no better than any other number; what the wall of B2134 counts is not directions but ways round, so that no closed larger space of any number of directions that keeps the history's loops has it at rest with nothing that weighs less than nothing, while an endless one with one further direction and a constant below nothing has, with gravity of no strength in our four (the web seat, hostile, made again by main); half spins in all eleven do not go with an odd turn that done twice is nothing on all seven, and go with a quarter turn on the four, for an even number of adds and so not for five; a space that turns along with the history gives line 9 of the argument for nothing; 0 of 19.”  
-`B2145_the_wall_is_a_thing_of_seven_directions_with_four_more_over_each_place_an_evenly_curved_history_is_at_rest_with_nothing_there_but_it_has_an_edge_its_size_is_free_and_the_odd_turn_does_not_go_with_half_spins_in_all_eleven/FINDINGS.md`
+**PROVED — `B2146`** (942 words, 0 locks)  
+“A CURVED HISTORY AT REST, GRAVITY OF FINITE STRENGTH, AND NOTHING THAT WEIGHS LESS THAN NOTHING: NOT ALL THREE (P-1006; data-free; no run chosen; the web seat's): in any complete larger space, closed or endless, of any number of directions, where the history lies evenly over each place of a base, without an edge and with a warp that is bounded or grows at most in proportion to the distance; for the ray along the history says that the logarithm of one over its size has a Laplacian of at least twice the square of one over its size, and with a finite content and a cut-off that leaves nothing; the first step made again by main from the metric for any warp and size; open are several endless directions with a warp that runs away faster, uneven histories, closed spaces in which the history's loops can be drawn together, and what stands at an edge; 0 of 19.”  
+`B2146_a_curved_history_at_rest_gravity_of_finite_strength_and_nothing_that_weighs_less_than_nothing_not_all_three_where_the_history_lies_evenly_over_each_place_without_an_edge_and_the_warp_does_not_run_away/FINDINGS.md`
 
 **NEGATIVE — `B2144`** (2009 words, 0 locks)  
 “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argument uses is common, a ring on 70, room for a sign on 129, for a cube root on 88, each sign and a cube root on 14, four of them evenly curved; no two properties go together or shut each other out that are not the same in other words or plain arithmetic by threes; three ticks stand at the edge as every run does whose rows are all one, and the run 3, 3, 3 at none; two in three lose all their curving when closed; and the shorter run 1, 1, 5 is a line times a surface, known since B2080, on which a thing with a true direction and a cube root has four light things of the one hand and one of the other, so a pair beside its three, while on 1, 1, 2, with a trace of six, every phase has three and none (both counts by the SM seat as well, by another way); ten properties, one run at a time; the table counted by nobody else yet, and 0 of 19.”  

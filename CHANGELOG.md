@@ -1,5 +1,12 @@
 # Changelog
 
+## S314m NOT ALL THREE (B2146; P-1006, P-1007, P-1005) (2026-12-31)
+
+- **B2146, new, the web seat's:** a curved history at rest, gravity of finite strength in our four, and nothing that weighs less than nothing: not all three, where the history lies evenly over each place, there is no edge, and the warp does not run away. Its first step made again by main from the metric. The physical seat is asked, hostile (M66).
+- **P-1007, new:** all runs that keep each sign and one cube root are the closed ways in one hexagon of six mirrors (the SM seat, row 2738).
+- **P-1005:** the SM seat takes back that the heavy halves break the ring (row 2739).
+- Row 2740. Notes M66, M195, M214.
+
 ## S314l THE PROGRAM THAT COMPARES (P-992, P-1005; R104-1 to R104-6) (2026-12-31)
 
 - **`scripts/look/compare_one_look.py`** and its page, by the builder (row 2737): reads a sealed form and a sealed file of values and says YES, NO or NEITHER; sm2's fourteen ways of cheating it are tests now. Made-up values alone; no look is approved.

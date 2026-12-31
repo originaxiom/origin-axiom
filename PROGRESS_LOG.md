@@ -24175,3 +24175,11 @@ What is left is plainer. The wall counts the ways round, however many directions
 It weighs one sentence against one number and says yes, no, or nothing. Fourteen times somebody leaned on it, and fourteen times it was mended. It stands ready. We have no sentence yet to lay on it.
 
 0 of 19.
+
+## 2026-12-31 — Two out of three (S314m)
+
+It may be curved and still. What we stand on may have a weight that can be felt. Nothing need weigh less than nothing. Any two of these, says the proof, and it takes ten lines and one ray of light.
+
+On the same night somebody asked all the runs at once, and they answered with a figure of six sides.
+
+0 of 19.

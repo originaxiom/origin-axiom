@@ -114,24 +114,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1842 |
-| … PROVED | 1371 |
+| arcs with a verdict file | 1843 |
+| … PROVED | 1372 |
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1006 |
-| … “QUEUED” | 292 |
+| register points | 1007 |
+| … “QUEUED” | 293 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 668 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2737 |
+| harvest rows (the last number) | 2740 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2146 | PROVED | “A CURVED HISTORY AT REST, GRAVITY OF FINITE STRENGTH, AND NOTHING THAT WEIGHS LESS THAN NOTHING: NOT ALL THREE (P-1006; data-free; no run chosen; the web seat's): in any complete larger space, closed or endless, of any…” |
 | B2145 | PROVED | “WITH FOUR MORE DIRECTIONS OVER EACH OF ITS PLACES AN EVENLY CURVED HISTORY IS AT REST UP TO AN EDGE, AND THE WALL STANDS (P-1004, P-1006; data-free; no run chosen): beside four flat directions, by Einstein's law with no…” |
 | B2144 | NEGATIVE | “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argu…” |
 | B2143 | PROVED | “WHERE THE THREE ARE ONE RING ONLY PHASES OF ODD ORDER CAN PART THE FORCE, AND IF FIVE LETTERS THEN FALL INTO TWO GROUPS, ONE OF WHICH HEARS NOTHING, THEY ARE THREE AND TWO (P-1000; data-free; no run chosen; the author's…” |
@@ -143,14 +144,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2137 | PROVED | “ON A RHYTHM THAT COMES BACK A SPIN HEARS EVERY TURN AND THE TWO HANDS GO OPPOSITE WAYS; A PLAIN SCALAR ENDS THE RHYTHM AND A PART OF A FORCE DOES NOT (P-993, P-998; data-free; main alone, read by nobody of another kind…” |
 | B2136 | PROVED | “NEAR A BEGINNING GRAVITY ITSELF WRITES HISTORIES IN OUR TWO MOVES, AND THE RULE FOR THE NEXT LETTER NEED NOT BE CHOSEN THERE; AND WHAT OF MATTER LIVES THERE HAS NOT BEEN ASKED (P-973, P-995; data-free; the web seat had…” |
 | B2135 | PROVED | “ON THREE TICKS ONE HEAVY THING AT LEAST NEVER DECAYS IF THE TWO POINTS ARE ALIKE, TWO IF NOTHING THERE TELLS A DIRECTION, AND ELSE NONE IS SHOWN (P-992; data-free; the SM seat had it first, sm3 attacked it, the SM seat…” |
-| B2134 | PROVED | “BY EINSTEIN'S LAW IN ALL SEVEN DIRECTIONS NO CLOSED CURVED HISTORY STANDS STILL BESIDE FOUR FLAT ONES, UNLESS SOMETHING THERE WEIGHS LESS THAN NOTHING (P-965; data-free; the SM seat had it first, made again by main by a…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 147)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 148)
 
+- **P-1007** (LEAD, 2026-12-31) — “ALL THE RUNS THAT CAN CARRY OUR PIECES, TOGETHER (the author's question of the same night: is it looked at alone, or together with the rest? the SM seat, row 2738). *All runs that keep each sign and…”
 - **P-1006** (LEAD, 2026-12-31) — “TWO OF THREE (the web seat, A209, row 2734; B2134, B2145). *A curved history at rest; gravity of finite strength in our four; nothing that weighs less than nothing.* Each two of them have been had: w…”
 - **P-1005** (LEAD, 2026-12-31) — “WHAT GIVES WEIGHT, AS TWO HALVES THAT PAIR (the SM seat, of a question of the author's on light; rows 2729, 2730). *On the page what gives weight is not on the list, and would be put in.* The force t…”
 - **P-1004** (LEAD, 2026-12-31) — “ONE HISTORY AMONG ELEVEN DIRECTIONS (B2145; the author's question of 28 October, P-415, and of 31 December: do the pieces give each other what they lack when alone?) With four more directions over ea…”
@@ -190,10 +191,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-943** (LEAD, 2026-12-26) — “A WORLD THAT IS NOT OURS (sm2, sitting back, section 4.) One field with an own spin of 1/2, 3/2, 5/2 or 7/2 gives one, two, three or four families, each by one word; so the page could have been writt…”
 - **P-936** (LEAD, 2026-12-26) — “THE SECOND DISTINCTION: WHERE DO THREE AND TWO COME FROM? (what is left of P-934.) Most of what the argument puts in is odd and even, if the measure stands on the history itself; what parts three let…”
 - **P-929** (LEAD, 2026-12-25) — “WHAT DOES A STEP GIVE? (main, after B2087): with a sign on the records a scalar in the five that is a form of degree one has just one light doublet. If that is what gives mass, and matter has a direc…”
-- **P-925** (LEAD, 2026-12-25) — “WHAT GIVES MASS, IF IT IS A CHANGE OF THE HISTORY TOO? (the web seat's A168 of 13:40 UTC, row 2279; the closed line's plan K10 of 16:36 UTC, which did not know of it; and main): on three ticks and th…”
 
 ## The last landings (CHANGELOG)
 
+- “S314m NOT ALL THREE (B2146; P-1006, P-1007, P-1005) (2026-12-31)”
 - “S314l THE PROGRAM THAT COMPARES (P-992, P-1005; R104-1 to R104-6) (2026-12-31)”
 - “S314k FOUR ATTACKS (B2145, B2144; P-1006, P-1004, P-1001, P-978, P-963) (2026-12-31)”
 - “S314j TWO HALVES THAT PAIR (P-1005, P-1004; B2145) (2026-12-31)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314h TWO PAGES THAT SAID TOO MUCH (B2142, B2143; P-1000, P-1001) (2026-12-31)”
 - “S314g THREE SITTINGS (B2142, B2143; P-899, P-1000, P-1001) (2026-12-30)”
 - “S314f ONE PLACE FOR ALL THE SOLID PIECES (B2141, B2142; P-1000) (2026-12-30)”
-- “S314e ALL PIECES SIDE BY SIDE (B2134, B2135, B2136, B2141; P-942, P-999, P-1000) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314l).** **The program that compares one statement with one number is in** (the builder, row 2737), after fourteen ways of cheating it were shut (sm2, M103); it has met made-up numbers alone, and no look is approved. The SM seat has gone against its own thought on what gives weight (P-1005, row 2736); another seat's attack is still out. 0 of 19.”
+“LATEST (2026-12-31, S314m).** **The wall is stronger than it was** (B2146, new; the web seat): a curved history at rest, gravity of finite strength, and nothing that weighs less than nothing do not go together, in two wide kinds of endless spaces as well. **All runs that can carry our pieces are the closed ways in one hexagon of six mirrors** (P-1007, new; the SM seat, row 2738). The SM seat has taken a sentence of its own back (row 2739). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

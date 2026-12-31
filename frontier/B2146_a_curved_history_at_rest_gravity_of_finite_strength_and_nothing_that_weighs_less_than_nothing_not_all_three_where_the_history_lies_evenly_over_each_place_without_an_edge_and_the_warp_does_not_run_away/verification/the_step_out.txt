@@ -1,0 +1,2 @@
+the ray along an evenly curved history is Lap_m ln(1/f) - 2/f^2, nothing left over: True
+control, a flat history with the same sentence without its curving: True ; and with the curving where there is none: False

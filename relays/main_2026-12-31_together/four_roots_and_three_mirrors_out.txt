@@ -1,0 +1,3 @@
+cube roots: [(0, 1), (1, 0), (1, 1), (1, 2)] | roads between them: [('0-oo', (1, 1), (1, 2)), ('1-oo', (1, 0), (1, 1)), ('0-1', (0, 1), (1, 1))]
+one stands in the middle: True | roads, one fewer than roots, so no way round: True
+free edges, a mirror each: 6 | size: four triangles of pi, a hexagon with all corners at infinity has (6 - 2) pi: True

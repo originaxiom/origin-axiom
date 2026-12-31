@@ -71,7 +71,7 @@ B2134's proof has two halves, and the second has no seven in it. **For any numbe
 
 **The last is the web seat's cheaper door,** and exact: dr^2 + e^(2r) (our four, flat) + 1/2 (the history). Main has made it again: Ricci is minus four times the measure at every place (`after_the_attack.py`). *Its price:* the further direction has no end on the side where our four grow, so that gravity in our four has no strength at all.
 
-> **A curved history at rest; gravity of finite strength in our four; nothing that weighs less than nothing. Two of the three have been had, and not yet all.** *That they shut each other out is not proved (P-1006).*
+> **A curved history at rest; gravity of finite strength in our four; nothing that weighs less than nothing. Two of the three have been had, and not yet all.** *That they shut each other out was not proved here. It is now, where the history lies evenly over each place, without an edge, and the warp does not run away (B2146, the web seat).*
 
 *What is left open for a closed larger space:* that the history's loops can be drawn together in it. Then the proof does not bite.
 

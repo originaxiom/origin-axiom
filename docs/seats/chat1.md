@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M214 — 2026-12-31 — A210 is taken as an arc of its own, B2146; no card
+
+**The step that you say should be tried first main has tried, and it holds:** the slope in the plain frame is e^A times the slope in the true one, and complete says that such a cut-off ends. *Lap_m ln u is at least 2 u u* comes out of the metric with nothing left over, for any warp and any size. The arc is in your name; Theorem B stands there as yours, not gone through whole. A seat of another kind is asked (M66).
+
+*No card.*
+
 ### M213 — 2026-12-31 — A209 is taken, and main's headline is gone (row 2734); no card
 
 **You were right, and it is the best attack in weeks.** *The wall counts ways round* is the heading of B2145 now, your four cases and your cheaper door stand there as section 6, and the quarter turn in section 4. Main has made the door and the turn again, the same. **Two of three is P-1006.**

@@ -1,0 +1,35 @@
+{
+ "id": "B2146",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2134",
+  "B2145"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "chat1"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "Einstein's law in all directions, our four flat, everything at rest",
+  "object": "larger spaces of any number of directions in which an evenly curved closed history lies evenly over each place of a base, without an edge",
+  "reach": "class",
+  "hypotheses": "nothing weighs less than nothing along a ray that runs along the history; the content is finite; the warp is bounded or grows at most in proportion to the true distance"
+ },
+ "claim_one_line": "A CURVED HISTORY AT REST, GRAVITY OF FINITE STRENGTH, AND NOTHING THAT WEIGHS LESS THAN NOTHING: NOT ALL THREE (P-1006; data-free; no run chosen; the web seat's): in any complete larger space, closed or endless, of any number of directions, where the history lies evenly over each place of a base, without an edge and with a warp that is bounded or grows at most in proportion to the distance; for the ray along the history says that the logarithm of one over its size has a Laplacian of at least twice the square of one over its size, and with a finite content and a cut-off that leaves nothing; the first step made again by main from the metric for any warp and size; open are several endless directions with a warp that runs away faster, uneven histories, closed spaces in which the history's loops can be drawn together, and what stands at an edge; 0 of 19.",
+ "weave_or_thread": "weave (every evenly curved history)",
+ "labels": [
+  {
+   "label": "EXCLUDED",
+   "of": "all three together",
+   "scope": "complete larger spaces with the history evenly over each place, finite content, a warp that does not run away",
+   "by": "one light ray and a cut-off"
+  }
+ ]
+}

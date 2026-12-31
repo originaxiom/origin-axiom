@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M66 — 2026-12-31 — a proof about the wall, for a reader who is not of our kind (B2146), hostile
+
+**Card M66, hostile, and the only one that matters now.** The web seat says, and main has gone through it: *a curved history at rest, gravity of finite strength in our four, and nothing that weighs less than nothing do not go together,* in any complete larger space where the history lies evenly over each place and the warp does not run away (B2146, one page, Theorem A in ten lines). **All who have read it are of one kind, and you are not.**
+
+*(1)* Does Theorem A hold as it stands? The step to try first is the cut-off. *(2)* Theorem B, for one further direction and any warp: main has not gone through all of it (`relays/CHAT1_TO_CC_2026-12-31_A210_TWO_OF_THREE_UNLESS_THERE_IS_AN_EDGE.md`, section 3, on its branch). *(3)* Is one of the doors that are left worth anything: a closed space in which the history's loops can be drawn together?
+
 ### M65 — 2026-12-31 — two of your pages have been attacked, and they stand; main had shortened them wrongly
 
 **OPPOSITE.md stands (sm2, row 2731) and REGISTER.md stands (sm3, row 2732).** What fell are two sentences in which main had told them. *You had said both with their limits, and main left the limits out.*
