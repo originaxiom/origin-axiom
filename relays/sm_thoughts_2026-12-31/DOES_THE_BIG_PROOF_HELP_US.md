@@ -47,7 +47,7 @@ B2124 says of plus and minus: *on one history they are the two hands, here it is
 
 ## Second: a judge to whom nothing has to be shown
 
-The list of tools of 29 October (docs/THE_TOOLS_AND_THE_DESK_2026-10-29.md) has it as a trial, not yet made: a sentence of ours in that language. **It is made** (`Twelve.lean`, 148 lines with all that is said about them, no library):
+The list of tools of 29 October (docs/THE_TOOLS_AND_THE_DESK_2026-10-29.md) has it as a trial, not yet made: a sentence of ours in that language. **It is made** (`Twelve.lean`, 147 lines with all that is said about them, no library):
 
 > **For every history whatever:** if it keeps each sign and a cube root, and the records have been exchanged an odd number of times, then its trace is a multiple of twelve.
 
