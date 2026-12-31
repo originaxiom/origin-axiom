@@ -58,3 +58,15 @@ def test_never_three_with_an_axis():
     o = run(); assert o.returncode == 0 and o.stdout == (here / "never_three_with_an_axis_out.txt").read_text(encoding="utf-8")
     assert run("plant").returncode == 1
     assert (-3 * Q(1, 4)) % 1 == Q(1, 4) and (3 * Q(1, 4) + Q(3, 4)) % 1 == Q(1, 2)
+
+
+def test_the_state_and_the_axis():
+    """after sm3's break: the run, its plant, sm3's case by hand, and the page says that it was wrong"""
+    import subprocess, sys
+    from fractions import Fraction as Q
+    from itertools import combinations
+    run = lambda *a: subprocess.run([sys.executable, "-B", "state_and_axis.py", *a], cwd=HERE, capture_output=True, text=True, timeout=300)
+    o = run(); assert o.returncode == 0 and o.stdout == (HERE / "state_and_axis_out.txt").read_text(encoding="utf-8") and run("plant").returncode == 1
+    hand = lambda x: (Q(1, 8) < x % 1 < Q(3, 8)) - (Q(5, 8) < x % 1 < Q(7, 8)); u = [Q(1, 3)] * 3 + [Q(0)] * 2
+    assert sum(u) == 1 and sum(map(hand, u)) == 3 == sum(hand(a + b) for a, b in combinations(u, 2))
+    t = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8"); assert "It is false, and sm3 has broken it" in t and "three only with an axis that is put in" in t

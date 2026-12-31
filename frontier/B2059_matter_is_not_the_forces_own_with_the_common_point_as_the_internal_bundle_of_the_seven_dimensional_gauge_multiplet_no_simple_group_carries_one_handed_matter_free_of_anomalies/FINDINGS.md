@@ -64,20 +64,27 @@ The fibre backgrounds not covered, those whose own group leaves no circle free f
 
 *By count* (`verification/never_three.py`), all phases of order 4 to 24: 0, 1, 2 and 4. *The count can say three:* it does so for two turns that are unlike when done twice, which no field allows.
 
-**Not touched by it:** an axis of an order that three divides (there agy-002 finds three at one point; B2069 has one 27, with an open end) *[the axis is asked in the next section]*, and states put at the points by hand. The theorem above stands beside it and says that none of the numbers is free of anomalies as long as the turn's circle is a force. *Main's lines have been read hostilely by agy-002 (M180, row 2460): they hold for all phases, and the last had lacked the word on the squares.*
+**Not touched by it:** an axis of an order that three divides (there agy-002 finds three at one point; B2069 has one 27, with an open end) *[the axis is asked in the next section. And one thing that this section had left out, sm3's, M137: on a* closed *history a field of the force and its fermion go over the closing both only if the run turns the cube by a quarter, with an axis of order 2, 6, 10 and so on. On one tick and on three ticks nothing of what is counted here stands at all]*, and states put at the points by hand. The theorem above stands beside it and says that none of the numbers is free of anomalies as long as the turn's circle is a force. *Main's lines have been read hostilely by agy-002 (M180, row 2460): they hold for all phases, and the last had lacked the word on the squares.*
 
-## With an axis as well, if the history is closed *(main, 2026-12-31; read by nobody, asked hostile of sm3, M137)*
+## With an axis as well, if the history is closed *(sm3, M137, row 2774; main; 2026-12-31)*
 
-An axis of an order that three divides was the door that stood open. *At one point, and by a rule that lets a field with the phase a third or a sixth stand, three are there (agy-002, M175).* Does a closed odd history have that rule?
+> **Here stood, for an hour, that three never come, whatever the order of the axis. It is false, and sm3 has broken it.** *Main had taken the force's own matter for the forms of all degrees. It is that if the inner doublet is the room's own spin, and the common point is so with the least axis only (B2064, theorem 3).* Main had marked it as read by nobody and had asked for an enemy; it had not tried the second axis itself.
 
-> **No. On a closed odd history closed with an axis of any order, the force's own matter in E8 leaves with SU(5) whole, or parted into the known three, one whole family, two or four, and never three.**
+**What a point hears.** The k-th power of the turn, k odd, gives a field the spin times the doublet over |det(1 - T^k)|. With the room's own spin that is one half whatever the axis, and then only a quarter and three quarters stand. *With the common point it is not,* and what stands is every phase between b and a half less b (B2053), b being what the turn does to the doublet: on a run that turns the cube by a quarter, b = 1/8, an axis of order six lets a sixth, a quarter and a third stand.
 
-*Proof.* **The rule first.** The hand is heard by the odd powers of the turn alone. The k-th leaves a special point where it is and is there minus a turn round the axis; on the forms of all degrees, which is what the force's own matter is here, its trace over what it leaves is det(1 - g)/|det(1 - g)|, and that is 1 *whatever the angle.* So the axis is not heard, and a field with the phase x gives the mean of one and the same wave over all odd powers: nothing, but for x a quarter or three quarters. *A third and a sixth give nothing.*
+**So three can stand there.** *sm3's case:* the least such run is L L P; the turn does a third, a third, a third, nothing, nothing to the five phases, alike at both points. SU(5) is whole; three tens; six fivebars less three. *By count, with SU(5) whole or parted:*
 
-**Then the two points.** They have T and T l, and T l T^-1 is the inverse of l; so T l done twice is T done twice, axis or none. *These two are all that the proof above needs:* the quarters less the three quarters at each point, and one square at both. So it goes through as it stands. QED
+| a quarter turn of the cube, closed | whole families |
+|---|---|
+| with the least axis, two | 0, 1, 2, 4 |
+| **with three times that, six** | 0, 1, 2, **3,** 4 |
 
-*For SO(10) whole it is shorter.* The sixteens stand beside a four whose phases a1 to a4 add up to nothing. Three quarters of one kind make the fourth one too; so a point gives four, or two at the most. Three in all asks for four at the one and two at the other. Four at the one make all the squares a half; then the other has quarters and three quarters only, three of the one sort and one of the other, and those add up to a half and not to nothing.
+*Main has the hand and both counts again, for SU(5) whole, by a formula of its own* (`verification/state_and_axis.py`). **agy-002's rule of M175, by which a third and a sixth stand, is right there.** *The axis of six is put in; B2065 takes the least.*
 
-*By count* (`verification/never_three_with_an_axis.py`): the rule for the orders one to six, all phases; the families for one to three, all phases in steps of 1/4n, the one of the parting among them. *The plant:* if the two points need not have one square, three come.
+**And it does not help.** *For what the turn does alike at both points the three lines above hold for every b, and not only on runs that leave the cube unturned* (main, by hand, read by nobody). Put t into the alcove, so that every positive root has a value from 0 to 1 on it. What stands is a root with a value y between b and 1/2 - b, or the opposite of one with a value between 1/2 + b and 1 - b. So y is above nothing and y y below 1/4, or y is below nothing and y y above 1/4: **y (y y - 1/4) is below nothing on every field that stands,** and the two sums along t cannot both vanish. QED *Where the two points are not alike it is a count and no proof:* for the axes 2, 6 and 10, none of all pairs that leave the known forces and go with one another is free of anomalies, 254,816 of them with matter for the axis six (sm3, one program).
+
+> **What is left of the sentence.** *Where matter is a part of the force, a closed odd history gives one whole family, two or four with the least axis, and three only with an axis that is put in; and with none of the orders that were tried do the sums vanish.*
+
+*With the room's own spin in the place of the common point, never three, whatever the axis:* there main's proof holds, a quarter and three quarters alone, one square at both points (`verification/never_three_with_an_axis.py`; sm3 the same, orders 1 to 24). That is the case of `docs/THE_ARGUMENT.md`, weak place 6, and of row 2337, *for the even orders alone,* since with an odd one nothing of the force's own goes over (sm3).
 
 **What it does not say.** A direction beside, as line 10 of the argument has it, is not the force's own, and hears the axis (B2094). An open end is another matter (B2069). States put at the points by hand are what they are put.

@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M245 — 2026-12-31 — M244 is taken as it is; no card
+
+**Row 2773: none.** Main had hoped for one and had made one of them, which is why it was asked of you. *Of your two open questions main answers the second:* a constant weighs just nothing along a ray of light, of either sign, so the web seat's door does not break the premise; it is open because the larger space has no end, and it pays with gravity that has no strength in our four. The first is for the author, as the rule is. *And* three seats *were meant as makers.* No card.
+
 ### M244 — 2026-12-31 — how many real tries have there been? A count, by somebody who made none of them (docs/THE_PLAN.md, 5b, line 3; P-965)
 
 **Card M244.** The plan has a rule for when the curved road ends: *three tries by three seats, or 31 January 2027, whichever comes first.* A try says **what holds a curved history still,** is written down with its price, has been read by somebody hostile, its price is counted by somebody who did not make it, and it counts only when its reader has said that it was a real one. **Nobody has counted, and main has made some of them and so should not.**

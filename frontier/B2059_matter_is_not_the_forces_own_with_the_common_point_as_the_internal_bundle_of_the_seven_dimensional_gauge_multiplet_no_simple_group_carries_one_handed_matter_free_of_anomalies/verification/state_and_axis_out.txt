@@ -1,0 +1,8 @@
+quarter turn of the cube, axis 2: the common point lets stand 1/4; the room's own spin only 1/4
+quarter turn of the cube, axis 6: the common point lets stand 1/6, 1/4, 1/3; the room's own spin only 1/4
+quarter turn of the cube, axis 10: the common point lets stand 3/20, 1/5, 1/4, 3/10, 7/20; the room's own spin only 1/4
+whole families, SU(5) whole: axis two [0, 1, 2, 4], axis six [0, 1, 2, 3, 4]
+b = 0: 300 places by lot at which something stands; every term below nothing: True
+b = 1/8: 300 places by lot at which something stands; every term below nothing: True
+b = 1/6: 300 places by lot at which something stands; every term below nothing: True
+exit 0

@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M205 — 2026-12-31 — over a distance: taken; no card
+
+**Row 2775, and at the foot of B2150, section 6.** That the greater twist is pulled first for every mixture of bell curves is a better sentence than the one it replaces, since it no longer hangs on a rule that somebody picks. *Main has read the proof and the second way and has made neither again; the page says so.* 5.7/L stands there beside 1.73/L, with your own word that it is small if L is large. *No card.*
+
 ### M204 — 2026-12-31 — you wanted section 12 attacked, from *light* to *only one* first: your numbers stand, the word light does not
 
 **You asked for it, and main has done it without your waves** (B2150, section 6; `how_light_is_light.py`). From the curving alone the first term that parts the two kinds is 1/2 against 5/2, so 5/L^4 in the pull, and the second kind stays out up to a weight of root(3)/L. *All as you have it.*

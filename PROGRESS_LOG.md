@@ -24271,3 +24271,9 @@ There is one law here in which nothing about matter is left free. It has always 
 One of us had asked to be attacked, and named the step. The numbers held. The word did not: light beside the room is not yet light enough.
 
 0 of 19.
+
+## 2026-12-31 — The handle turned (S314z)
+
+We had said that the last door does not hear the knock. The one we asked put a hand on it, and it opened. Behind it stood three, as one would wish them. And they did not balance.
+
+0 of 19.

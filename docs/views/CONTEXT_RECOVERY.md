@@ -125,7 +125,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2772 |
+| harvest rows (the last number) | 2775 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
 - “S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)”
 - “S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)”
 - “S314w IT WAS IN OUR OWN BOOK (B2150, P-1005) (2026-12-31)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314u WHAT IS LEFT WITHOUT WEIGHT (B2150, P-1005) (2026-12-31)”
 - “S314t WHAT HAD STOOD SINCE OCTOBER (P-992, P10; P-1005, P-1010, P-1011) (2026-12-31)”
 - “S314s A PAIR, AND ITS PRICE (B2150; P-1005) (2026-12-31)”
-- “S314r CURVED AND CLEAN, COUNTED TWICE (B2149; P-1008 closed, P-1011 new) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314y).** **The law that leaves matter no number of its own gives one family, two or four, and three with no axis either** (B2059, last section; P-954; main, read by nobody, asked hostile, M137). 0 of 19.”
+“LATEST (2026-12-31, S314z).** **The entry below is false and was broken within the hour** (sm3, M137, row 2774; B2059, last section): where matter is a part of the force three families can stand, on a quarter turn of the cube closed with an axis of order six that is put in. *They are not free of anomalies,* by hand where the two points are alike and by count where not. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

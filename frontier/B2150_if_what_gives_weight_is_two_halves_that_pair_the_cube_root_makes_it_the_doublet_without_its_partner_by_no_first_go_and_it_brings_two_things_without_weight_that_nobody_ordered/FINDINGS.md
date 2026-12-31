@@ -103,6 +103,8 @@ That the pair is light against the room asks for a strength that lies just at a 
 
 > **So it should read: if the pair is lighter than 1.73/L, only one of two kinds pairs that nothing ties.** *That nothing is left over is had only there,* and to be there the strength has to lie closer to its border than the two borders lie to each other. *The fitted number is asked to be finer, and not less fine.*
 
+**Where what binds goes over a distance** *(the SM seat, row 2775; read by main, not made again):* let it be any mixture of bell curves, as each wave of a force is. Then, at first go and for a pair that is small against the room, the kind with the greater twist is pulled more, always, *so the two before the one,* if the force holds the spin parts of a pair by more than a third of what holds the plain one; for a force like ours that is 3/7. The edge is another number: for the force's own wave, stopped at L, at least 5.7/L in the place of 1.73/L. *Still small if L is large.*
+
 ## 7. The word under which the three are one kind *(the SM seat, M201, row 2770)*
 
 Main had asked for an own spin of five halves with nothing beside. *Who leads there, and is it clean?*

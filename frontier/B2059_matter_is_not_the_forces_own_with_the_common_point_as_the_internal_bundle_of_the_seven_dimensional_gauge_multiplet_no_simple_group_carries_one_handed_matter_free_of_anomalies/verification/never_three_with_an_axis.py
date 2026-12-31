@@ -1,4 +1,5 @@
 """B2059, the last section: E8, matter a part of the force, a closed odd history closed with an axis of order n. How many whole families, if the force is SU(5), whole or parted into the known three?
+ONLY IF the inner doublet is the room's own spin; the common point is that with the least axis alone (sm3, M137; state_and_axis.py has it as it is).
 1. The rule for the hand, made from the forms themselves: at a special point the k-th power of the turn is minus a turn round the axis; on the forms of all degrees its trace over what it leaves is
    det(1 - g)/|det(1 - g)|, and the hand is heard by the odd powers alone. A field with the phase x stands net only if x is a quarter or three quarters, whatever n is.
 2. The count: five phases f of the letters' partners and a phase y beside, in steps of 1/4n; the two points have T and T l with T l T^-1 = l^-1, so one and the same square.

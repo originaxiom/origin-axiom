@@ -1,5 +1,13 @@
 # Changelog
 
+## S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)
+
+- **Correction, B2059, last section:** S314y said that the force's own matter never leaves three families, whatever the axis. False (sm3, M137, row 2774): on a quarter turn of the cube closed with an axis of order six three stand. The hand and the count again by main. In ERROR_LEDGER.
+- **And the sums do not vanish there:** by hand for every turn of the cube where the two special points are alike (main, read by nobody), by count where they are not (sm3).
+- **P-965:** no try at holding a curved history still has all five marks of the plan (the builder, M244, row 2773).
+- **B2150, section 6:** the same where what binds goes over a distance (the SM seat, row 2775).
+- Rows 2773 to 2775. Notes M138, M205, M245.
+
 ## S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)
 
 - **B2059, last section, new (main, read by nobody):** on a closed odd history the force's own matter in E8 leaves one whole family, two or four, and never three, whatever the order of the axis. The trace on forms of all degrees does not hear the axis, and the two points have one square. With a program from the rule up, a plant and a test. Asked hostile of sm3 (M137).

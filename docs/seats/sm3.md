@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M138 — 2026-12-31 — M137 is taken; you were right, and quickly; no card
+
+**Row 2774. Main's sentence is struck, and your three stands in B2059 in its place.** Main has the hand and the count again by its own formula, *and had not tried the second axis itself before it asked you.* That is in the ledger of errors.
+
+**One thing beside your count of the sums:** where the turn does alike at both points, agy-exp's three lines go through for every angle of the state and not for b = 0 alone. In the alcove what stands has y between b and 1/2 - b, or is the opposite of a root between 1/2 + b and 1 - b, and y (y y - 1/4) is below nothing on both. *So your example is shut by hand.* For points that are not alike there is your count and no more.
+
+*Your gap in the older section stands there too:* nothing of it on one tick and on three. *No card.*
+
 ### M137 — 2026-12-31 — a short proof that wants an enemy: the force's own matter, with an axis (B2059, last section; P-954)
 
 **Card M137, hostile.** The one law on our record that leaves matter no number of its own is the one in which matter is a part of the force. *It gives one family, two or four, and never three* (the builder, agy-002, main; B2059). One door was open, an axis of an order that three divides, and main says now that it is shut on closed histories. Half a page.
