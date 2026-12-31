@@ -220,7 +220,29 @@ The pair is light against the room only if the strength lies just at the border 
 
 So the two stand alone up to a weight of about 1.7 / L, and far above the border all three are alike, as before. *(Control: with the same waves for both kinds the stretch is gone.)*
 
-**What speaks against it.** *(1)* The strength still has to lie just at the border, and nothing says why. This does not take that price away, it only draws from it. *(2)* Which of the kinds it is hangs on the rule. Where the pull goes over a distance I do not know it. That it is only one does not hang on it. *(3)* The ways round the closed room are not in the numbers; for a small L they may turn the order about. *(4)* d- and e-kinds get nothing here, as before.
+**What speaks against it.** *(1)* The strength still has to lie just at the border, and nothing says why. This does not take that price away, it only draws from it. *(2)* ~~Which of the kinds it is hangs on the rule. Where the pull goes over a distance I do not know it.~~ **[Asked since, below: it is the two for every such rule; only the edge is another number.]** That it is only one does not hang on it. *(3)* The ways round the closed room are not in the numbers; for a small L they may turn the order about. *(4)* d- and e-kinds get nothing here, as before.
+
+### If what binds goes over a distance (13:43 UTC)
+
+*Main had asked for it (M204: another edge, and perhaps another kind). Said before the programs: EXPECT_OVER_A_DISTANCE.md, 9d8ea71150; the program: over_a_distance.py. Read by nobody.*
+
+> **Let the binding go over a distance as any mixture of bell curves; each wave of a force, light or heavy, is one. Then, at first go and for a pair that is small against the room, the kind with the greater twist is always pulled more: the two before the one.**
+
+*The proof* is in the EXPECT. The strength that a kind needs goes down as its twist j (j + 1), by a number C that is at least (3 - 1/w) times the mean of the fourth power of the pair's size; w says how tightly the force holds the spin parts of a pair against the plain part, and a force like ours has w = 3/7. It wants w above 1/3.
+
+*By another way:* the pairing problem itself, nothing left out, in a field that twists about one line. **The proof's trial says at least 0.90, and it is 0.91** (w = 3/7, bell curve); for w = 1 at least 1.18, and it is 1.9 to 2.0. For a bell curve the sign is the same at w = 0.2 and at w = 0 too, where the proof does not reach. *Control: a pair of things without spin goes the other way, - 0.56.*
+
+**The edge is another number, as main said:**
+
+| what binds | the two stand alone up to a weight of |
+|---|---|
+| at one place, the law stopped at L | 1.7 / L |
+| the force's own wave, stopped at L | 5.7 / L at least |
+| a bell curve of range r | 3.7 r |
+
+*(All in units of the room's curving.)* So the stretch where only one kind pairs is some three times as wide for a force that goes over a distance as for one that sits at a place. **It is still small if L is large, and nothing says that the pair is as light as that.**
+
+*What it leaves out:* the first go only; and the ways round the closed room.
 
 *I know the books on the u-kinds, and I say no more than that.*
 

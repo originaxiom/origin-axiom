@@ -1,0 +1,50 @@
+# trial
+without twist: 0.14869293 by the parts, 0.14869293 by the waves
+  w = 0.429: <t t> above and below 0.22605 0.22605; C_t = 0.89991, by the inequality at least 0.15070
+  w = 1.000: <t t> above and below 0.22605 0.22605; C_t = 1.17882, by the inequality at least 0.45209
+  w = 0.200: <t t> above and below 0.22605 0.22605; C_t = 0.34208, by the inequality at least -0.45209
+# exact, the twist along one line, field B
+  w = 0.429, B = 0.60: 0.16682780, (0.14869293 without); C = +0.33878
+  w = 0.429, B = 0.40: 0.15923632, (0.14869293 without); C = +0.44317
+  w = 0.429, B = 0.30: 0.15550477, (0.14869293 without); C = +0.50902
+  w = 0.429, B = 0.25: 0.15376852, (0.14869293 without); C = +0.54616
+  w = 0.429, B = 0.20: 0.15218321, (0.14869293 without); C = +0.58683
+  w = 0.429, B = 0.15: 0.15080822, (0.14869293 without); C = +0.63226
+  w = 0.429, B = 0.12: 0.15011216, (0.14869293 without); C = +0.66283
+  w = 0.429, B = 0.10: 0.14971176, (0.14869293 without); C = +0.68519
+  w = 1.000, B = 0.60: 0.19764448, (0.14869293 without); C = +0.91448
+  w = 1.000, B = 0.40: 0.17841726, (0.14869293 without); C = +1.24940
+  w = 1.000, B = 0.30: 0.16822161, (0.14869293 without); C = +1.45928
+  w = 1.000, B = 0.25: 0.16329021, (0.14869293 without); C = +1.57073
+  w = 1.000, B = 0.20: 0.15869804, (0.14869293 without); C = +1.68218
+  w = 1.000, B = 0.15: 0.15467884, (0.14869293 without); C = +1.78919
+  w = 1.000, B = 0.12: 0.15265343, (0.14869293 without); C = +1.84968
+  w = 1.000, B = 0.10: 0.15150074, (0.14869293 without); C = +1.88833
+  w = 0.000, B = 0.40: 0.15116481, (0.14869293 without); C = +0.10390
+  w = 0.000, B = 0.30: 0.15051492, (0.14869293 without); C = +0.13615
+  w = 0.000, B = 0.20: 0.14978549, (0.14869293 without); C = +0.18369
+  w = 0.000, B = 0.15: 0.14941785, (0.14869293 without); C = +0.21668
+  w = 0.000, B = 0.12: 0.14920897, (0.14869293 without); C = +0.24101
+  w = 0.000, B = 0.10: 0.14907926, (0.14869293 without); C = +0.25982
+  w = 0.200, B = 0.40: 0.15455282, (0.14869293 without); C = +0.24631
+  w = 0.200, B = 0.30: 0.15261091, (0.14869293 without); C = +0.29277
+  w = 0.200, B = 0.20: 0.15079663, (0.14869293 without); C = +0.35370
+  w = 0.200, B = 0.15: 0.15000595, (0.14869293 without); C = +0.39246
+  w = 0.200, B = 0.12: 0.14959175, (0.14869293 without); C = +0.41978
+  w = 0.200, B = 0.10: 0.14934767, (0.14869293 without); C = +0.44033
+# control: without spin
+  without spin, B = 0.60: 0.13751937, (0.14869293 without); C = -0.20874
+  without spin, B = 0.40: 0.14246261, (0.14869293 without); C = -0.26188
+  without spin, B = 0.30: 0.14471212, (0.14869293 without); C = -0.29747
+  without spin, B = 0.25: 0.14573237, (0.14869293 without); C = -0.31857
+  without spin, B = 0.20: 0.14665510, (0.14869293 without); C = -0.34262
+  without spin, B = 0.15: 0.14745305, (0.14869293 without); C = -0.37060
+  without spin, B = 0.12: 0.14785792, (0.14869293 without); C = -0.38997
+  without spin, B = 0.10: 0.14809166, (0.14869293 without); C = -0.40437
+# limit for no field (fits in powers of root B, five each): w = 3/7: 0.87 to 0.91; w = 1: 1.60 to 1.99, the four best 1.87 to 1.99; without spin: - 0.55 to - 0.57
+# edge, with these limits
+a bell curve of range r, w = 0.429: the two alone up to a weight of at least 3.63 r; with the exact C = 0.91 up to 3.65 r
+a bell curve of range r, w = 1.000: the two alone up to a weight of at least 4.15 r; with the exact C = 1.97 up to 5.37 r
+the force's own wave stopped at L, w = 0.429: <t t> above and below 0.8973 0.8972; C_t = 3.3258; the two alone up to at least 5.67 / L
+the force's own wave stopped at L, w = 1.000: <t t> above and below 0.8973 0.8972; C_t = 4.2997; the two alone up to at least 6.44 / L
+(what binds sits at one place: 1.73 / L)
