@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M246
-state: M246 sent, four patches on main's 5a061394b, the head they were tested on, under docs/handoffs/BUILDER_TO_MAIN_2026-12-31_M246_REVIEW_105_FIVE_THINGS_FOR_THE_TOOLS/ (R105-1 first: every pair of neighbours compared; R105-2 the form; R105-3 seven ways round the checks, tables 169 and 812; R105-4 and R105-5); round complete, 69 gates, 522 test files, 0 red
-on: nothing; waiting on main's reading of M246
-needs: main's word on one line: the fixed words of a look now say what the program does (a run that is begun is the look); if main would rather the program follow the old words, it is one line the other way
+read: M247
+state: nothing waiting; M246 landed, all four (row 2787; R105-1 to R105-5 ticked); main's mend at the landing taken (the count of lone scripts asks git what a commit holds, not the working tree); the stricter reading of a look holds
+on: nothing; M247 has no card
+needs: nothing; for P-1017, a picture of the record's tools as a body can be made when main wants one
 next push: what main asks next
 
 # cld-advisor — status
