@@ -1,0 +1,15 @@
+(1, 1, 1, 2, 3) phases ((0, 0), (0.25, 0.75), (0.375, 0.625))
+   angle 0.10 of a turn, volume 14.1131, trace of the turn +1.9021:  N(c) = +600.302452679, -2.321192771, -1.340000118
+   angle 0.40 of a turn, volume 13.3169, trace of the turn +0.6180:  N(c) = +568.693942339, -1.895259314, -1.395499356
+   angle 0.70 of a turn, volume 11.6169, trace of the turn -1.1756:  N(c) = +512.726015068, -0.982436971, -1.897015396
+   angle 1.00 of a turn, volume 9.0808, trace of the turn -2.0000:  N(c) = +471.342947196, -0.000000000, -4.704929925
+(1, 1, 1, 2, 2) phases ((0, 0), (0.25, 0), (0.25, 0.5))
+   angle 0.10 of a turn, volume 13.1769, trace of the turn +1.9021:  N(c) = +340.717643536, -4.186093401, -13.462606368
+   angle 0.40 of a turn, volume 12.3727, trace of the turn +0.6180:  N(c) = +316.563219811, -3.682072864, -13.012293664
+   angle 0.70 of a turn, volume 10.6905, trace of the turn -1.1756:  N(c) = +271.399799782, -2.237467609, -10.269028205
+   angle 1.00 of a turn, volume 8.2609, trace of the turn -2.0000:  N(c) = +225.664371542, -0.000000000, -0.000000000
+(1, 1, 2, 2, 2) phases ((0, 0), (0.25, 0.25), (0.3333333333333333, 0.6666666666666666))
+   angle 0.10 of a turn, volume 14.8583, trace of the turn +1.9021:  N(c) = +712.167678346, -7.926651706, +0.397905559
+   angle 0.40 of a turn, volume 14.1423, trace of the turn +0.6180:  N(c) = +665.541539329, -7.012102403, +1.249849095
+   angle 0.70 of a turn, volume 12.6336, trace of the turn -1.1756:  N(c) = +574.414411513, -4.491540981, +3.163462185
+   angle 1.00 of a turn, volume 10.4547, trace of the turn -2.0000:  N(c) = +460.999261357, +0.000000000, +5.772699245
