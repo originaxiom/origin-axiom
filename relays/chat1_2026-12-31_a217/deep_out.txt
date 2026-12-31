@@ -1,0 +1,13 @@
+1. control: free states
+   F2[t]/t^5 {'nothing': 2004, 'OUTSIDE': 61, 'inside': 935} 3 s
+   F2[t]/t^8 {'inside': 446, 'OUTSIDE': 44, 'nothing': 110} 8 s
+   Z/2^5 {'nothing': 717, 'inside': 283} 9 s
+   Z/2^8 {'inside': 503, 'nothing': 97} 13 s
+   Z/2^12 {'inside': 295, 'nothing': 5} 20 s
+2. our own pairs
+   F2[t]/t^8 {'nothing': 9587, 'inside': 1009} ; odd run begins at step: {14: 1009} [] 60 s
+   F2[t]/t^12 {'inside': 579, 'nothing': 482} ; odd run begins at step: {14: 97, 16: 96, 17: 71, 18: 87, 19: 27, 20: 121, 21: 25, 22: 42} [] 120 s
+   F2[t]/t^20 {'inside': 160, 'OUTSIDE': 62, 'nothing': 15} ; odd run begins at step: {14: 25, 16: 21, 17: 14, 18: 20, 19: 10, 20: 23, 21: 6, 22: 8} [((702315, 30256, 46334, 821655), (649353, 346526, 601586, 807093), 'odd begins at step', (20, 0, 0), 'left over at', (37, 0, 0)), ((471225, 539770, 854420, 633713), (437707, 327571, 662052, 337491), 'odd begins at step', (24, 0, 0), 'left over at', (29, 0, 0))] 210 s
+   Z/2^8 {'inside': 2501, 'nothing': 1548} ; odd run begins at step: {12: 721, 13: 766, 14: 543, 15: 471} [] 250 s
+   Z/2^12 {'inside': 980, 'nothing': 48} ; odd run begins at step: {12: 201, 13: 176, 14: 130, 15: 157, 16: 41, 17: 83, 18: 77, 19: 31} [] 310 s
+   Z/2^18 {'inside': 409, 'nothing': 2} ; odd run begins at step: {12: 91, 13: 86, 14: 45, 15: 56, 16: 16, 17: 27, 18: 28, 19: 14} [] 390 s
