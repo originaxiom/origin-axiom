@@ -1,5 +1,13 @@
 # Changelog
 
+## S314k FOUR ATTACKS (B2145, B2144; P-1006, P-1004, P-1001, P-978, P-963) (2026-12-31)
+
+- **B2145, mended:** the wall does not count directions but ways round, and it stands (the web seat, row 2734). A cheaper door, with gravity lost, made again by main. The odd turn goes with a quarter turn on the four, not with five adds.
+- **B2144, section 4:** attacked and stands; rows 1, 1, 2, trace six, is the least clean run with every piece (the SM seat, row 2733).
+- **Rows 2724 and 2726, mended:** main had shortened two pages of the physical seat into sentences that do not hold (sm2, row 2731; sm3, row 2732).
+- **P-1006, new:** a curved history at rest, gravity of finite strength, nothing that weighs less than nothing: two of the three have been had.
+- Row 2735. Notes M65, M106, M130, M193, M213.
+
 ## S314j TWO HALVES THAT PAIR (P-1005, P-1004; B2145) (2026-12-31)
 
 - **P-1005, new:** what gives weight, as two light halves that the page's own force pulls together (the SM seat; rows 2729, 2730). Main has its table of one family by a count of its own. Not attacked yet.

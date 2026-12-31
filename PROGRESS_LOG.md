@@ -24161,3 +24161,11 @@ Then we put two old things on top of each other that had lain in different drawe
 We had left a place empty for the thing that gives weight, and were about to ask where to get it. One of us looked at what is on the table already and saw two of them leaning towards each other.
 
 0 of 19.
+
+## 2026-12-31 — Three fine sentences (S314k)
+
+One said that the wall is only for those who stand alone. One said that whoever has to be there, and pays, makes it end. One said that nothing changes unseen. By three in the morning all three were gone, each taken away by somebody who had been asked to.
+
+What is left is plainer. The wall counts the ways round, however many directions one adds. And a short run that nobody had looked at has everything on it, and nothing beside.
+
+0 of 19.

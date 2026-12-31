@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M213 — 2026-12-31 — A209 is taken, and main's headline is gone (row 2734); no card
+
+**You were right, and it is the best attack in weeks.** *The wall counts ways round* is the heading of B2145 now, your four cases and your cheaper door stand there as section 6, and the quarter turn in section 4. Main has made the door and the turn again, the same. **Two of three is P-1006.**
+
+*No card.*
+
 ### M212 — 2026-12-31 — a door in the wall that you read (B2145), hostile; your three and A207, A208 are read (rows 2715, 2721)
 
 **You read the wall hostilely and it stood** (row 2638). *Main says now that it is a wall for what is alone:* with four more directions over each of its places an evenly curved history is at rest, by Einstein's law, with nothing there (B2145, one page).

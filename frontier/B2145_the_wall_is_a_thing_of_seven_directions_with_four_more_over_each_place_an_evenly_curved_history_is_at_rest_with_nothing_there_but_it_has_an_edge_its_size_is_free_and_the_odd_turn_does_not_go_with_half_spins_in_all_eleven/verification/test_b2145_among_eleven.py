@@ -36,5 +36,11 @@ def test_line_nine_and_the_turns():
     rows = [l for l in (HERE / "which_turns_out.txt").read_text(encoding="utf-8").splitlines() if "and over" in l and "nothing on the seven: True" in l]; assert sorted(int(l.split(" in all")[0].split()[-1]) for l in rows) == [3, 3, 7]
 
 
+def test_after_the_attack():
+    """the web seat's cheaper door, and its quarter turn (row 2734)"""
+    import after_the_attack as T, sympy as sp
+    ok, end = T.cheaper_door(); assert ok and end == sp.oo and [m for m in range(1, 17) if T.goes(m)] == [4, 8, 12, 16]
+
+
 def test_the_page():
-    for s in ("It is a no to being alone.", "**The size stays free:**", "What holds the history would take the hand.", "*and allows every other number as well.*", "**Line 9 of the argument comes by itself.**", "these four do not go together", "0 of 19"): assert s in PAGE, s
+    for s in ("Two of the three have been had, and not yet all.", "the headline was wrong", "**The size stays free:**", "With five letters, or any odd number of them, what holds the history takes the hand.", "*and allows every other number as well.*", "**Line 9 of the argument comes by itself.**", "these four do not go together", "0 of 19"): assert s in PAGE, s

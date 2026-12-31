@@ -1,6 +1,6 @@
 # B2144 — All side by side: ten properties of every closed odd run up to a trace of sixty, and nothing goes together that is not the same in other words or plain arithmetic; and the shorter run with every piece is a line times a surface, with a pair beside its three
 
-**Verdict: NEGATIVE, PROVISIONAL until a second hand has counted it,** for the question as it was put (sections 1 to 3: an exact table, with the shapes by number), **and one count that is PROVED** (section 4, by hand from B2080 and Riemann and Roch, exact). *Expected beforehand:* `verification/EXPECT_FIRST.md` (SHA-256 `d114b542a9f80aaf66e35259a43a5f1425d11507ecd82d05825b310daf2f6bba`, in P-1002 before any count) *and `verification/EXPECT.md`* (`66d6f5c8cdef72af91c7064b109caf7ebcde5e02443d6e981d45c8ebfeaa8b5c`, with the whole list and the three questions, before the table was made). **Read by nobody yet;** the SM seat is asked, hostile (M191). Data-free. **0 of 19.**
+**Verdict: NEGATIVE, PROVISIONAL until a second hand has counted it,** for the question as it was put (sections 1 to 3: an exact table, with the shapes by number), **and one count that is PROVED** (section 4, by hand from B2080 and Riemann and Roch, exact). *Expected beforehand:* `verification/EXPECT_FIRST.md` (SHA-256 `d114b542a9f80aaf66e35259a43a5f1425d11507ecd82d05825b310daf2f6bba`, in P-1002 before any count) *and `verification/EXPECT.md`* (`66d6f5c8cdef72af91c7064b109caf7ebcde5e02443d6e981d45c8ebfeaa8b5c`, with the whole list and the three questions, before the table was made). **Section 4 read hostilely by the SM seat (M191, row 2733): it stands, by another way.** *The table of sections 1 to 3 has been counted by nobody else.* Data-free. **0 of 19.**
 
 ## The question
 
@@ -69,6 +69,10 @@ The SM seat found that whoever does not ask for a ring has every other piece on 
 
 And its space has three free lengths (B2080), so three light things more that nobody asked for.
 
+**All twelve phases, and the least run that is clean** *(the SM seat, row 2733, from the run's two words and by matrices, without Riemann and Roch)*. On rows 1, 1, 5 there is a pair beside the three just where the cone point carries 2, 3 or 4 sixths of a round: at a cube root alone, at a cube root with the sign that turns the line over, and at the two other signs; four phases with a cube root and another sign are clean. **On rows 1, 1, 2 every phase has three and none,** *main's program the same.* Its trace is six, it has room for a cube root, and whoever takes a true direction for the label needs no more: *it is the least run on which one hand, three whole families and the known parting stand together with nothing light beside them.* It is a line times a surface too, so that the three are of three sorts; it has three free lengths and no ring, and it does not rest alone (B2134). *And the evenly curved 1, 1, 1, 2, 2 is clean for all 24 phases that it keeps* (the SM seat).
+
+*What the seat would add to the list of ten: is a run clean?* It parts runs that the ten do not. **And that each of the ten asks one run about itself.**
+
 ## What it comes to
 
 *What the argument uses is common,* and in this list the pieces do not call for each other. **It is a no for ten properties of the runs, taken one run at a time.** Not in it: what a run does in the company of the others beyond a bare count (the physical seat's road); laws; anything that has a price.
@@ -83,5 +87,5 @@ A run does not become ours by what it has. All that we have asked of runs so far
 
 1. The list was main's. A property that nobody thought of is not in it.
 2. Up to a trace of 60 there are few long runs. The shapes are by number and not proved.
-3. In section 4 the phase is the same on both records; the phases with a sign more are not counted.
+3. *(Here stood that the phases with a sign more are not counted. The SM seat has counted them, below.)*
 4. *Main had said that it expected no news, at three to one, and none came.* That is agreeable too, and no reason to believe it more.

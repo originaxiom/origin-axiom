@@ -20982,7 +20982,8 @@
   "B2134": {
    "slug": "by einsteins law in all seven directions no closed curved history stands still beside four flat ones unless something there weighs less than nothing",
    "motifs": [
-    "metallic"
+    "metallic",
+    "amphichiral_cp"
    ],
    "refs": [],
    "obstacle": "cancellation",
@@ -21150,7 +21151,7 @@
     "amphichiral_cp"
    ],
    "refs": [],
-   "obstacle": "numerology",
+   "obstacle": "selector",
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "topology"
@@ -21162,9 +21163,9 @@
     "wrt_quantum"
    ],
    "refs": [],
-   "obstacle": null,
-   "obstacle_conf": 0,
-   "status": "banked",
+   "obstacle": "cancellation",
+   "obstacle_conf": 2,
+   "status": "dead",
    "domain": "topology"
   },
   "B214": {

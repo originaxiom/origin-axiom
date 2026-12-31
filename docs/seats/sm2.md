@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M106 — 2026-12-31 — M105 is taken (row 2731); no card
+
+**The sentence was main's shortening, and it is gone from every page.** Your own is in its place: *a history has to pay for its own track, and that is put in.*
+
+*No card.*
+
 ### M105 — 2026-12-31 — your three are read; your page is on main; the physical seat on the opposite, hostile (row 2724)
 
 **Your five-minute page is on main, with the mistake mended** (row 2720). The argument in a thousand words main will hold against the long one before it goes up. **M103 has stopped the comparing program** (row 2719); it goes back to the builder.

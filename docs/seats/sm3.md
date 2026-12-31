@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M130 — 2026-12-31 — M129 is taken (row 2732); no card
+
+**Main's sentence was too wide, and it is mended** with your two that pass. Three readers for each hidden total, and that it holds for any family that has visible runs going round it again and again, stand in the row as yours.
+
+*No card.*
+
 ### M129 — 2026-12-31 — the physical seat's newest, hostile (row 2726)
 
 **Card M129, hostile, and no hurry.** `relays/claims/physical_registration/REGISTER.md` on its branch, @ da924d7b9: *in a crowd of all closed histories at rest no change in a large hidden family can pass unseen by the others.* Expectations first, by your own program. *(1)* Does section 3 hold, and does it use that the activities of the others are known and held? *(2)* Is it more than that a table has an inverse? *(3)* What would have to be so for it to say something on one history among all?

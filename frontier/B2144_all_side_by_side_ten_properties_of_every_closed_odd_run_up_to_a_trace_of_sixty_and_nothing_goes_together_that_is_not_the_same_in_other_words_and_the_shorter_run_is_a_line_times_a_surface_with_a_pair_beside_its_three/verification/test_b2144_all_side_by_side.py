@@ -29,7 +29,7 @@ def test_a_line_times_a_surface():
     for m in range(3, 25):
         for k in range(m): a, b = L.light(m, k); assert len(a) - len(b) == 3, (m, k)
         assert [len(x) for x in L.light(m, 0)] == [3, 0]
-    assert all([len(x) for x in L.light(3 * j, j)] == [4, 1] for j in range(2, 8)) and [len(x) for x in L.light(3, 1)] == [3, 0]
+    assert all([len(x) for x in L.light(3 * j, j)] == [4, 1] for j in range(2, 8)) and all([len(x) for x in L.light(3, k)] == [3, 0] for k in range(3)) and [k for k in range(6) if L.light(6, k)[1]] == [2, 3, 4]
     assert L.sections(1, 6, 2, 0) == 0 and L.sections(1, 6, 2, 1) == 1 and L.sections(2, 6, 2, 0) == 2                                       # by hand on the page's margin: 1 - 2/m - (1 - 2/m), and 2 - 4/m - (1 - 4/m)
 
 

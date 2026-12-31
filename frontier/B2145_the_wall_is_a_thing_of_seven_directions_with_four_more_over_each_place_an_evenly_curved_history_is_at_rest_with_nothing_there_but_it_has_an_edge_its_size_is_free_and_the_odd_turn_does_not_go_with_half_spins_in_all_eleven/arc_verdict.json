@@ -12,7 +12,8 @@
  ],
  "rests_on_seat": [],
  "cites_seat": [
-  "sm"
+  "sm",
+  "chat1"
  ],
  "supersedes": null,
  "superseded_by": null,
@@ -23,12 +24,12 @@
   "reach": "class",
   "hypotheses": "four further directions are put in; the shape is known only as far as its edge; section 4 asks for half spins in all eleven with mirrors that done twice are nothing"
  },
- "claim_one_line": "THE WALL IS A THING OF SEVEN DIRECTIONS (P-1004, P-995, P-996; data-free; no run chosen): with four more directions over each of its places an evenly curved history is at rest beside four flat ones by Einstein's law with nothing there and nothing that weighs less than nothing, by Bryant and Salamon's shape with its curving turned round, so that of the premises of B2134 the one that falls is that seven directions are all; the price: the four are put in, at 1.29 of the history's own lengths of curving there is an edge where the shape is torn, the size stays free, and five letters are no better than any other number; and on half spins in all eleven the odd turn, which takes three directions to their opposite, done twice is a minus and not nothing, so that in the one larger theory that is known what holds the history would take the hand; attacked by nobody yet, and 0 of 19.",
+ "claim_one_line": "WITH FOUR MORE DIRECTIONS OVER EACH OF ITS PLACES AN EVENLY CURVED HISTORY IS AT REST UP TO AN EDGE, AND THE WALL STANDS (P-1004, P-1006; data-free; no run chosen): beside four flat directions, by Einstein's law with nothing there, by Bryant and Salamon's shape with its curving turned round; at 1.29 of the history's own lengths of curving the shape is torn, the four are put in, the size stays free, and five letters are no better than any other number; what the wall of B2134 counts is not directions but ways round, so that no closed larger space of any number of directions that keeps the history's loops has it at rest with nothing that weighs less than nothing, while an endless one with one further direction and a constant below nothing has, with gravity of no strength in our four (the web seat, hostile, made again by main); half spins in all eleven do not go with an odd turn that done twice is nothing on all seven, and go with a quarter turn on the four, for an even number of adds and so not for five; a space that turns along with the history gives line 9 of the argument for nothing; 0 of 19.",
  "weave_or_thread": "weave (every evenly curved history)",
  "labels": [
   {
    "label": "ADMITTED",
-   "of": "an evenly curved history at rest beside four flat directions",
+   "of": "an evenly curved history at rest beside four flat directions, up to an edge",
    "scope": "eleven directions, up to an edge",
    "by": "a known shape, checked by number at 60 digits"
   },
