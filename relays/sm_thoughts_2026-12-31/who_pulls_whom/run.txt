@@ -1,0 +1,19 @@
+three letters and two. A pair is named by the letters that it carries (of the three, of the two); + is like a sum of two families, - like their difference
+  b = 0    doublet of Q with u 2.800000 (by hand 2.800000) | its coloured partner 2.800000 (by hand 2.800000) | the next of another kind 2.600000, carries (0, 1)+ | tightest: the doublet, with its coloured partner and the same doublet as a difference of two families
+  b = 0.1  doublet of Q with u 3.000000 (by hand 3.000000) | its coloured partner 2.839230 (by hand 2.839230) | the next of another kind 2.614889, carries (0, 1)+ | tightest: the doublet, alone
+  b = 0.25 doublet of Q with u 3.300000 (by hand 3.300000) | its coloured partner 3.024745 (by hand 3.024745) | the next of another kind 2.689725, carries (0, 1)+ | tightest: the doublet, alone
+  b = 0.5  doublet of Q with u 3.800000 (by hand 3.800000) | its coloured partner 3.532051 (by hand 3.532051) | the next of another kind 2.922876, carries (0, 1)+ | tightest: the doublet, alone
+  b = 0.75 doublet of Q with u 4.300000 (by hand 4.300000) | its coloured partner 4.145208 (by hand 4.145208) | the next of another kind 3.239360, carries (0, 1)+ | tightest: the doublet, alone
+  b = 0.9  doublet of Q with u 4.600000 (by hand 4.600000) | its coloured partner 4.534959 (by hand 4.534959) | the next of another kind 3.452026, carries (0, 1)+ | tightest: the doublet, alone
+  b = 1    doublet of Q with u 4.800000 (by hand 4.800000) | its coloured partner 4.800000 (by hand 4.800000) | the next of another kind 3.600000, carries (1, 0)+ | tightest: the doublet, with its coloured partner
+so of all pairs the doublet is the tightest, and for 0 < b < 1 alone: yes
+
+not foretold: the other partings of five, at b = 1/2: the tightest pair, what it carries of each block, how many it is, and whether anything is as tight
+  4+1              pull 4.8000 | (4, 0)+, 1 | next 3.8000
+  3+1+1            pull 3.8000 | (3, 1, 0)+, 1; (3, 0, 1)+, 1 | next 3.1508
+  2+2+1            pull 3.5321 | (2, 2, 0)+, 1 | next 3.1508
+  2+1+1+1          pull 3.1508 | (2, 1, 1, 0)+, 1; (2, 1, 0, 1)+, 1; (2, 0, 1, 1)+, 1 | next 2.8000
+  1+1+1+1+1        pull 2.8000 | (1, 1, 1, 1, 0)+, 1; (1, 1, 1, 0, 1)+, 1; (1, 1, 0, 1, 1)+, 1; (1, 0, 1, 1, 1)+, 1; (0, 1, 1, 1, 1)+, 1 | next 2.1000
+
+by hand, from three small numbers, for all six partings and four values of b: the same as the matrices to 4e-10; the tightest pair always lacks a letter of the smallest part: yes
+exit 0

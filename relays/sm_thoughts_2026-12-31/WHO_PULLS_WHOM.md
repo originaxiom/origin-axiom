@@ -1,0 +1,59 @@
+# Who pulls whom the most? (the SM seat, 2026-12-31, 00:35 UTC; a thought with a small theorem)
+
+*It comes from the author's question whether everything might come from light. A weight is what stands between two weightless halves (COULD_IT_BE_LIGHT.md). Has it to be put in at all? The expectation was out before any program and any search (who_pulls_whom/EXPECT.md, c5cdeb52a3). Nobody else has gone through this. No measured number. 0 of 19.*
+
+**In three lines.** On our page what gives weight is not on the list, and would have to be put in. *Perhaps not:* the force that is on the list pulls the light halves together, and **the pair that it pulls most has just the charges of what gives weight, and stands without its coloured partner.** The reason is that two is less than three. *Whether it pulls hard enough I do not know, and our page cannot say it.*
+
+## 1. What the books have
+
+- That weightless halves pull each other until they pair, and that then they weigh: Nambu and Jona-Lasinio (1961, from memory), after the superconductor. *Nearly all the weight of the things around us is made in this way, by the strong force, and not by a scalar* ([looked up](https://arxiv.org/pdf/1501.06581)).
+- That the pair with the strongest pull goes first, and for ten and five-bar of five letters this is ten with ten to a five-bar ([looked up](https://arxiv.org/pdf/hep-ph/9401231)).
+- **That a force which lives in more than four directions grows strong by itself, and that the tightest pair is then the doublet,** with no scalar put in: for the known forces in six or eight directions, Arkani-Hamed, Cheng, Dobrescu and Hall ([looked up, abstract](https://arxiv.org/abs/hep-ph/0006238)). *They set numbers beside it. That I have seen them and know how it came out I say, and not how.*
+- Five letters in five directions: Uekusa ([looked up, abstract](https://arxiv.org/abs/1103.3341)). There a pair with the charges of the force comes first, if there are light halves of the other hand as well; the five comes second.
+
+*On our record I found nobody who had asked it, by the words that such a page would have.* What follows in 2 and 3 I have not found in three searches.
+
+## 2. By hand
+
+A pair of two tens carries four letters and lacks one. Four letters can be taken as two and two in three ways, and from one way to another lead two exchanges of a letter. An exchange within a part of the force counts 1, between the parts b. So there are three small numbers x, y, z, and **the pull is 4/5 and the largest root of the table (0 x y; x 0 z; y z 0).** For three letters and two:
+
+| the pair lacks | it is | x, y, z | its pull |
+|---|---|---|---|
+| a letter of the two | **Q with u: the doublet** | 1+b, 1+b, 1+b | 14/5 + 2 b |
+| a letter of the three | its coloured partner | 2, 2b, 2b | 9/5 + root of (1 + 8 b b) |
+
+**The first is the larger for every b between 0 and 1,** and they are the same at both ends. The parted forces are the heavier ones and pull less, so b is between. *For all six ways to part five letters the tightest pair lacks a letter of the smallest part* (who_pulls_whom.py, by matrices and by hand, the same). So it is a doublet and not a triplet since two is less than three. No other pair comes near.
+
+## 3. With the waves of matter laid in
+
+*Here I had passed over something.* I had taken the pull of the kept force for one number. But it is greater for two halves that lie alike in the room. In made-up rooms with one family and a sign the coloured partner won in 292 of 300; with a cube root in none (a_phase_only_cancels.py). So:
+
+> **Who lies alike pairs first.** *Where the wave without weight leads, that is at long distance, the doublet is tighter than its coloured partner in every closed room in which the Q that pulls itself the most finds a u that lies just as it does.*
+
+*Proof.* The wave without weight pulls Q with u and Q with Q alike, 14/5, and u with e far less. What decides is the rest, the heavy waves. They pull two clouds the more, the more alike these lie. So the best pair of two Q is no better than Q with that u. And Q with u has the parted force on top, which leads from it to a pair of the same kind at once; from Q with Q it leads only to u with e, which is far behind. QED
+
+| what parts the force | which u lies like Q | who pairs |
+|---|---|---|
+| **a cube root** | *its own:* the phases are each other's opposite, so the waves are mirror numbers | each family with itself, **all three alike** |
+| a sign | that of another family, whose sign is shifted by it | two families crosswise, alike, **and one is left over** |
+
+*(who_lies_alike.py: 300 rooms of 300 at long distance, crosswise in 292.)* These are the patterns that stand on our record for a letter that is put in: 0, m, m with a sign (26 December), and three alike with a ring (B2142). **It is the same answer without putting the letter in.**
+
+## 4. What it would mean
+
+- The line for what gives weight, and the sixteen numbers that come with it, might not be needed. In their place there would be one thing to show: *that the pull is strong enough.*
+- What gives weight would be no thing by itself, but two halves, and would come apart when hit hard enough.
+- *At first go it gives weight to the u-kinds only.* One exchange cannot give any to the d- and e-kinds. That could be wrong, and it is good that it could.
+- It speaks for the cube root and against the sign, for a second time (sm3's B2142 has the first).
+
+## 5. What stands against it
+
+1. **Strong enough? Nobody here knows.** In seven directions a force does grow strong, but where the law stops is not on our page.
+2. **At short distance, where it is strong, the theorem does not hold.** With a sign the coloured partner wins there in most made-up rooms. With a cube root the doublet won at every distance tried, with one family.
+3. **The heavy halves of the other hand are there as well.** A ten with a ten-bar is pulled more than any pair in the table (36/5 against 24/5). Such a pair carries nothing and holds no two light halves, but what it does to the room I have not asked. Uekusa's result says that it matters.
+4. Made-up rooms are not ours. One exchange is a first go, and the strong case is just where a first go is not to be trusted.
+5. That three alike ones weigh the same is again not the world, and one need not know a number for that. This leaves P-1001's question where it is.
+
+## 6. How the expectation did
+
+Right: the two formulas, the order, and that no other pair is tighter. Wrong: at b = 0 a third pair is as tight, the same doublet as a difference of two families. *Not seen:* section 3, that the pull is no single number. **What to ask next:** the same on the ring run's own waves, at every distance. If the coloured partner wins there where the pull is strong, this is over.
