@@ -2,7 +2,7 @@
 
 *It comes from the author's question whether everything might come from light. A weight is what stands between two weightless halves (COULD_IT_BE_LIGHT.md). Has it to be put in at all? The expectation was out before any program and any search (who_pulls_whom/EXPECT.md, c5cdeb52a3). Nobody else has gone through this. No measured number. 0 of 19.*
 
-**In three lines.** On our page what gives weight is not on the list, and would have to be put in. *Perhaps not:* the force that is on the list pulls the light halves together, and **the pair that it pulls most has just the charges of what gives weight, and stands without its coloured partner.** The reason is that two is less than three. *Whether it pulls hard enough I do not know, and our page cannot say it.* **[Asked since on the ring run's own waves, where it could have ended: it holds there at every distance, section 7.]** **[Read hostilely by sm2 (M109): two sentences fall, one comes in that is better than mine, and there is a hard new objection. Section 10.]**
+**In three lines.** On our page what gives weight is not on the list, and would have to be put in. *Perhaps not:* the force that is on the list pulls the light halves together, and **the pair that it pulls most has just the charges of what gives weight, and stands without its coloured partner.** The reason is that two is less than three. *Whether it pulls hard enough I do not know, and our page cannot say it.* **[Asked since on the ring run's own waves, where it could have ended: it holds there at every distance, section 7.]** **[Read hostilely by sm2 (M109): two sentences fall, one comes in that is better than mine, and there is a hard new objection. Section 10.]** **[With a true direction the families are one and two, section 11; and near the border only one of the two kinds pairs, which meets that objection at another price, section 12.]**
 
 ## 1. What the books have
 
@@ -180,8 +180,44 @@ It takes no exchange, no table and no strength. **How much more it costs on the 
 
 **Nobody is left out.** The tightest table of a kind is positive: every family of it gets its weight, and no two Q go for one u.
 
-**Alike or not?** At first go, with the light halves alone, I see no reason why the one and the two should come out alike. *But in both cases that sm2's reading leaves they do:* if the law is one for all close by, by sm2's sentence; and if it is colour far out, where all pairs are pulled the same and the heavy waves only choose the pattern (that all parts of such a pattern are equally strong I have from memory). *So three u-kinds alike once more, which is not the world.*
+**Alike or not?** At first go, with the light halves alone, I see no reason why the one and the two should come out alike. *But in both cases that sm2's reading leaves they do:* if the law is one for all close by, by sm2's sentence; and if it is colour far out, where all pairs are pulled the same and the heavy waves only choose the pattern (that all parts of such a pattern are equally strong I have from memory). *So three u-kinds alike once more, which is not the world.* **[Not where the pair is light against the room, as it has to be: there only one kind pairs, section 12.]**
 
 **The weightless thing.** How the pattern of the one kind is turned against that of the other costs nothing, for the parted exchange too stays within a kind. With signs there are three such patterns and two are left over; here two, and one is left.
 
 **What is open here:** which of the two kinds pairs first, which hangs on whose cloud is the more uneven; and whether anything on our list turns the one kind into the other. *If nothing does, a neutral thing without weight belongs to this thought, and whoever takes it up has to say so at once.*
+
+## 12. Near the border only one kind pairs (11:16 UTC)
+
+*Of my own accord. Said before the program: EXPECT_NEAR_THE_BORDER.md, b0afa67270; the program: near_the_border.py. Read by nobody.*
+
+The pair is light against the room only if the strength lies just at the border (sm2; B2150, section 3). *That was put down as a price, a number to be fitted. Nobody had asked what follows from it for the families.*
+
+> **If the pair is light against the room, then of two kinds of families that nothing ties to each other only one pairs.**
+
+*Reason.* Each kind has a border of its own, and two kinds that nothing ties have not the same one. The kind whose border is reached first pairs, and what it gives grows with the root of the distance from the border. When the other border is reached, the first pair is no longer light. And the one cannot lend to the other, for the other's number is kept.
+
+**With a true direction, as line 10 has it, this takes the hardest objection away, at another price.** The two kinds are the one family and the two, not even equally many, so nothing ties them.
+
+| | three signs, on the ring run | a true direction |
+|---|---|---|
+| what pairs near the border | all three, the ring ties them | one kind |
+| left over without weight | two | **none:** one number is broken, and the weak force takes it up |
+| light doublets | three | **one** |
+| u-kinds with a weight | three alike | **the two, alike; or the one** |
+| the others | | **no weight, to every order;** only a term in which the law hears the direction without the spin would lend them some, and it is on no list (sm_M199_B2150/REPORT.md, section 2) |
+
+**Which kind?** By the plainest rule (what binds sits at one place, and the law is stopped at L, in units of the room's curving) *the two.* Their twist is the greater, and a twist makes more low waves: for each number that matter carries the pull on the two is greater by 5 parts in L^4. That is next to nothing, and near the border it is all. *At L = 8:*
+
+| strength, in parts of what the one would need | weight of the two | of the one |
+|---|---|---|
+| 0.9988 | 0 | 0 |
+| 0.9995 | 0.14 | 0 |
+| 1 | 0.20 | 0 |
+| 1.002 | 0.34 | 0.28 |
+| 1.1 | 1.94 | 1.93 |
+
+So the two stand alone up to a weight of about 1.7 / L, and far above the border all three are alike, as before. *(Control: with the same waves for both kinds the stretch is gone.)*
+
+**What speaks against it.** *(1)* The strength still has to lie just at the border, and nothing says why. This does not take that price away, it only draws from it. *(2)* Which of the kinds it is hangs on the rule. Where the pull goes over a distance I do not know it. That it is only one does not hang on it. *(3)* The ways round the closed room are not in the numbers; for a small L they may turn the order about. *(4)* d- and e-kinds get nothing here, as before.
+
+*I know the books on the u-kinds, and I say no more than that.*

@@ -1,0 +1,32 @@
+one force at one place
+   L | the pull on the two over that on the one, less 1, times L^4 | the greatest weight of the two while the one has none, times L
+   2 | 2.1565 | 1.0069
+   4 | 3.5458 | 1.4002
+   8 | 4.2885 | 1.5888
+  16 | 4.6510 | 1.6672
+  32 | 4.8275 | 1.7012
+L = 8, by the strength, in parts of what the one would need: weight of the two, of the one (in units of the curving)
+   0.99885: 0.0000  0.0000
+   0.99948: 0.1404  0.0000
+   1.00000: 0.1986  0.0000
+   1.00050: 0.2415  0.1377
+   1.00200: 0.3391  0.2755
+   1.01000: 0.6462  0.6161
+   1.10000: 1.9389  1.9305
+exit 0
+CONTROL, both kinds with the waves of the one
+   L | the pull on the two over that on the one, less 1, times L^4 | the greatest weight of the two while the one has none, times L
+   2 | 0.0000 | 0.0000
+   4 | 0.0000 | 0.0000
+   8 | 0.0000 | 0.0000
+  16 | 0.0000 | 0.0000
+  32 | 0.0000 | 0.0000
+L = 8, by the strength, in parts of what the one would need: weight of the two, of the one (in units of the curving)
+   0.99990: 0.0000  0.0000
+   1.00000: 0.0000  0.0000
+   1.00000: 0.0000  0.0000
+   1.00050: 0.1377  0.1377
+   1.00200: 0.2755  0.2755
+   1.01000: 0.6161  0.6161
+   1.10000: 1.9305  1.9305
+exit 1
