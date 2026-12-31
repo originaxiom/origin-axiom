@@ -38,6 +38,8 @@ The force does not see what tells the families apart. **So to every order the la
 | a term at one of the two special points (row 2456) | it could | it could |
 | a term in which the direction hears the curving without the spin (sm3 has named it, B2118, section 7) | there is none | **it does, and then nothing is left over** |
 
+**[sm2 has attacked this section (M111, sm2/banking, 44cec56942). The line on the bending stands, to every order and at the special points. But the table wants one row more: true spin with own spin. It does not touch the label at all, it is allowed by the turn, it is as large as the law itself, and it mixes the one and the two just as well; in words, that forms of unlike degree weigh unlike.]**
+
 The last two are on no list. *Nothing brings them in, and on a curved room I see nothing that forbids them.* (In its simplest form the last one is a weight for matter, and the turn forbids that; with one step more in it the turn lets it pass.) Of what size they are nobody can say, and so neither what the weightless thing would weigh.
 
 **This is a third place where the readings of line 10 are different worlds:** signs leave two, a direction one, a direction that the law hears none.

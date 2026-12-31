@@ -204,7 +204,7 @@ The pair is light against the room only if the strength lies just at the border 
 | left over without weight | two | **none:** one number is broken, and the weak force takes it up |
 | light doublets | three | **one** |
 | u-kinds with a weight | three alike | **the two, alike; or the one** |
-| the others | | **no weight, to every order;** only a term in which the law hears the direction without the spin would lend them some, and it is on no list (sm_M199_B2150/REPORT.md, section 2) |
+| the others | | **no weight, to every order;** only a term in which the law hears the direction without the spin would lend them some, and it is on no list (sm_M199_B2150/REPORT.md, section 2) **[sm2, M111: such terms are allowed and are no smallness; it is enough that the law weighs forms of unlike degree unlike. Then the others get some, by way of the heavy waves.]** |
 
 **Which kind?** By the plainest rule (what binds sits at one place, and the law is stopped at L, in units of the room's curving) *the two.* Their twist is the greater, and a twist makes more low waves: for each number that matter carries the pull on the two is greater by 5 parts in L^4. That is next to nothing, and near the border it is all. *At L = 8:*
 
@@ -221,3 +221,5 @@ So the two stand alone up to a weight of about 1.7 / L, and far above the border
 **What speaks against it.** *(1)* The strength still has to lie just at the border, and nothing says why. This does not take that price away, it only draws from it. *(2)* Which of the kinds it is hangs on the rule. Where the pull goes over a distance I do not know it. That it is only one does not hang on it. *(3)* The ways round the closed room are not in the numbers; for a small L they may turn the order about. *(4)* d- and e-kinds get nothing here, as before.
 
 *I know the books on the u-kinds, and I say no more than that.*
+
+**[11:57 UTC: main asked for the word under which the three families are one kind, an own spin of five halves. There all three pair, alike, with one light doublet and nothing left over, and the partner is dearer, 3 and not 2. But it is not clean on rows 2, 2, 2. relays/sm_M201_B2150/REPORT.md]**
