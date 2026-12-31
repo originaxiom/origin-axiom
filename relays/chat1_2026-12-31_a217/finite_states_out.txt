@@ -1,0 +1,20 @@
+A. small solvable groups in full: the group of 24 (over the field of three), the group of 48 (over the field of seven)
+   group of 24 classes for X1: 7 {'nothing': 3040, 'inside': 992} 3 s
+   group of 48 classes for X1: 8 {'nothing': 11312, 'inside': 7120} 30 s
+B. rings, by drawing: X's of determinant one, half of the draws from the 2-part (upper triangular modulo the prime)
+   Z/4 {'nothing': 3341, 'inside': 659} first outside: [] 32 s
+   F2[t]/t^2 {'nothing': 3342, 'inside': 658} first outside: [] 35 s
+   Z/8 {'nothing': 2213, 'inside': 787} first outside: [] 40 s
+   F2[t]/t^3 {'nothing': 2226, 'inside': 774} first outside: [] 44 s
+   Z[r2]/u^3 {'nothing': 2224, 'inside': 776} first outside: [] 49 s
+   Z[i]/u^3 {'nothing': 2202, 'inside': 798} first outside: [] 54 s
+   Z/16 {'nothing': 847, 'inside': 353} first outside: [] 57 s
+   F2[t]/t^4 {'nothing': 840, 'inside': 360} first outside: [] 61 s
+   Z[r2]/u^4 {'nothing': 834, 'inside': 366} first outside: [] 65 s
+   Z[r-2]/u^4 {'nothing': 824, 'inside': 376} first outside: [] 69 s
+   Z[i]/u^4 {'nothing': 827, 'inside': 373} first outside: [] 72 s
+   F4[t]/t^2 {'inside': 882, 'nothing': 318} first outside: [] 83 s
+   F2[t]/t^5 {'nothing': 145, 'inside': 153, 'OUTSIDE': 2} first outside: [([(19, 3, 4, 11), (13, 5, 4, 25), (19, 6, 30, 19)], 'group', 4096, 'even runs', 2), ([(11, 5, 8, 15), (3, 11, 28, 3), (29, 14, 14, 9)], 'group', 4096, 'even runs', 2)] 86 s
+   Z/32 {'nothing': 137, 'inside': 163} first outside: [] 90 s
+   Z[r2]/u^5 {'nothing': 126, 'inside': 174} first outside: [] 93 s
+   Z[i]/u^5 {'inside': 167, 'nothing': 133} first outside: [] 96 s
