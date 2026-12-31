@@ -1,0 +1,6 @@
+refused/without_the_signs.lean:97:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1 ≤ a - 4*b ≤ 3
+where
+ a := trace h / 3
+ b := trace h / 12

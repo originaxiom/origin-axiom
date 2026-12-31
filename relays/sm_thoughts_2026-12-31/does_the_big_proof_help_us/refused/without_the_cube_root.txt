@@ -1,0 +1,6 @@
+refused/without_the_cube_root.lean:97:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1 ≤ a - 3*b ≤ 2
+where
+ a := trace h / 4
+ b := trace h / 12

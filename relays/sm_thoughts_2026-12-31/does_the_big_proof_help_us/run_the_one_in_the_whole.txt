@@ -1,0 +1,19 @@
+numbers of the field up to its unit, with a size of 1, 2, 3, 4, 9, 12, 13, 17, 27: [1, 0, 2, 1, 3, 2, 1, 2, 4]
+ONE ROW OF THE RING, the surface with remainders by 13
+  back with a plus , pitch 2.629469: largest fault 2.1e-14   A TONE
+  back with a plus , pitch 5.258938: largest fault 1.4e-13   A TONE
+  back with a minus, pitch 1.314734: largest fault 1.2e-14   A TONE
+  back with a minus, pitch 3.944203: largest fault 2.0e-14   A TONE
+THE RING ITSELF, three rows: a wave that needs all three rounds, the surface with remainders by 52
+  pitch 0.876490 (1 thirds of the first): A TONE, with one of the two cube roots and not with the other
+  pitch 1.752979 (2 thirds of the first): A TONE, with one of the two cube roots and not with the other
+  pitch 3.505958 (4 thirds of the first): A TONE, with one of the two cube roots and not with the other
+THE CONTROL
+  a pitch that does not fit: largest fault 0.20   fails, as it must
+  the plus's pitch on the side of the minus: largest fault 1.58   fails, as it must
+  the minus's pitch on the side of the plus: largest fault 2.00   fails, as it must
+ALL AS IT SHOULD BE
+
+real	0m0.401s
+user	0m0.679s
+sys	0m0.048s

@@ -1,0 +1,193 @@
+refused/a_wrong_move.lean:61:48: error: `grind` failed
+case grind.2.1.1.2
+h : History
+ih :
+  (exchanges h % 2 = 0 → (after h).a * (after h).d - (after h).b * (after h).c = 1) ∧
+    (exchanges h % 2 = 1 → (after h).a * (after h).d - (after h).b * (after h).c = -1)
+e : (exchanges h + 1) % 2 = 0
+this : (after h).a * (after h).d - (after h).b * (after h).c = -1
+h_1 : ¬(after h).c * (after h).d + -1 * ((after h).d * (after h).c) + -1 = 0
+h_2 : ¬exchanges h % 2 = 0
+h_3 : (after h).c = (after h).d
+h_4 : (after h).b = (after h).d
+h_5 : ¬(after h).a = (after h).d
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] (exchanges h % 2 = 0 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + -1 = 0) ∧
+          (exchanges h % 2 = 1 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1 = 0)
+    [prop] ↑(exchanges h) % 2 + -1 ≤ 0
+    [prop] -1 * (↑(exchanges h) % 2) ≤ 0
+    [prop] -1 * ↑(exchanges h) + 2 * (↑(exchanges h) / 2) + ↑(exchanges h) % 2 = 0
+    [prop] (exchanges h + 1) % 2 = 0
+    [prop] (↑(exchanges h) + 1) % 2 + -1 ≤ 0
+    [prop] -1 * ((↑(exchanges h) + 1) % 2) ≤ 0
+    [prop] -1 * ↑(exchanges h) + 2 * ((↑(exchanges h) + 1) / 2) + (↑(exchanges h) + 1) % 2 + -1 = 0
+    [prop] (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1 = 0
+    [prop] ¬(after h).c * (after h).d + -1 * ((after h).d * (after h).c) + -1 = 0
+    [prop] ¬exchanges h % 2 = 0
+    [prop] (after h).c = (after h).d
+    [prop] (after h).b = (after h).d
+    [prop] ¬(after h).a = (after h).d
+  [eqc] True propositions
+    [prop] (exchanges h % 2 = 0 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + -1 = 0) ∧
+          (exchanges h % 2 = 1 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1 = 0)
+    [prop] (after h).b = (after h).c
+    [prop] (after h).b = (after h).d
+    [prop] (after h).c = (after h).d
+    [prop] (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1 = 0
+    [prop] ↑(exchanges h) % 2 + -1 ≤ 0
+    [prop] (↑(exchanges h) + 1) % 2 + -1 ≤ 0
+    [prop] -1 * (↑(exchanges h) % 2) ≤ 0
+    [prop] -1 * ((↑(exchanges h) + 1) % 2) ≤ 0
+    [prop] exchanges h % 2 = 0 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + -1 = 0
+    [prop] exchanges h % 2 = 1 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1 = 0
+  [eqc] False propositions
+    [prop] (after h).a = (after h).b
+    [prop] (after h).a = (after h).c
+    [prop] (after h).a = (after h).d
+    [prop] (after h).c * (after h).d + -1 * ((after h).d * (after h).c) + -1 = 0
+    [prop] exchanges h % 2 = 0
+  [eqc] Equivalence classes
+    [eqc] {(after h).b, (after h).c, (after h).d}
+    [eqc] {0, (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1}
+      [eqc] {↑0,
+          ↑((exchanges h + 1) % 2),
+          -1 * ↑(exchanges h) + 2 * ((↑(exchanges h) + 1) / 2) + (↑(exchanges h) + 1) % 2 + -1,
+          -1 * ↑(exchanges h) + 2 * (↑(exchanges h) / 2) + ↑(exchanges h) % 2}
+    [eqc] {0, (exchanges h + 1) % 2}
+    [eqc] {(after h).b * (after h).c, (after h).c * (after h).d, (after h).d * (after h).c}
+    [eqc] {-1 * ((after h).b * (after h).c), -1 * ((after h).d * (after h).c)}
+  [cases] Case analyses
+    [cases] [2/2]: exchanges h % 2 = 0
+      [cases] source: Initial goal
+    [cases] [1/2]: (after h).c = (after h).d
+      [cases] source: Model-based theory combination at argument #5 of
+            (after h).b * (after h).c
+          and
+            (after h).a * (after h).d
+    [cases] [1/2]: (after h).b = (after h).d
+      [cases] source: Model-based theory combination at argument #4 of
+            (after h).d * (after h).c
+          and
+            (after h).b * (after h).c
+    [cases] [2/2]: (after h).a = (after h).d
+      [cases] source: Model-based theory combination at argument #4 of
+            (after h).d * (after h).c
+          and
+            (after h).a * (after h).d
+  [cutsat] Assignment satisfying linear constraints
+    [assign] (after h).a := 1
+    [assign] (after h).b := 0
+    [assign] (after h).c := 0
+    [assign] (after h).d := 0
+    [assign] exchanges h := 1
+  [ring] Ring `Int`
+    [basis] Basis
+      [_] (after h).a * (after h).c + -1 * ((after h).b * (after h).c) + 1 = 0
+      [_] (after h).d + -1 * (after h).c = 0
+      [_] (after h).b + -1 * (after h).c = 0
+      [_] ↑(exchanges h) % 2 + -1 * ↑(exchanges h) + 2 * (↑(exchanges h) / 2) = 0
+      [_] ↑(exchanges h) + -1 * ((↑(exchanges h) + 1) % 2) + -2 * ((↑(exchanges h) + 1) / 2) + 1 = 0
+    [diseqs] Disequalities
+      [_] ¬(after h).a + -1 * (after h).c = 0
+      [_] ¬(after h).a + -1 * (after h).c = 0
+      [_] ¬(after h).a + -1 * (after h).c = 0
+refused/a_wrong_move.lean:61:92: error: `grind` failed
+case grind.2.1.1.2
+h : History
+ih :
+  (exchanges h % 2 = 0 → (after h).a * (after h).d - (after h).b * (after h).c = 1) ∧
+    (exchanges h % 2 = 1 → (after h).a * (after h).d - (after h).b * (after h).c = -1)
+e : (exchanges h + 1) % 2 = 1
+this : (after h).a * (after h).d - (after h).b * (after h).c = 1
+h_1 : ¬(after h).c * (after h).d + -1 * ((after h).d * (after h).c) + 1 = 0
+h_2 : ¬exchanges h % 2 = 1
+h_3 : (after h).c = (after h).d
+h_4 : (after h).b = (after h).d
+h_5 : ¬(after h).a = (after h).d
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] (exchanges h % 2 = 0 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + -1 = 0) ∧
+          (exchanges h % 2 = 1 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1 = 0)
+    [prop] ↑(exchanges h) % 2 + -1 ≤ 0
+    [prop] -1 * (↑(exchanges h) % 2) ≤ 0
+    [prop] -1 * ↑(exchanges h) + 2 * (↑(exchanges h) / 2) + ↑(exchanges h) % 2 = 0
+    [prop] (exchanges h + 1) % 2 = 1
+    [prop] (↑(exchanges h) + 1) % 2 + -1 ≤ 0
+    [prop] -1 * ((↑(exchanges h) + 1) % 2) ≤ 0
+    [prop] -1 * ↑(exchanges h) + 2 * ((↑(exchanges h) + 1) / 2) + (↑(exchanges h) + 1) % 2 + -1 = 0
+    [prop] (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + -1 = 0
+    [prop] ¬(after h).c * (after h).d + -1 * ((after h).d * (after h).c) + 1 = 0
+    [prop] ¬exchanges h % 2 = 1
+    [prop] (after h).c = (after h).d
+    [prop] (after h).b = (after h).d
+    [prop] ¬(after h).a = (after h).d
+  [eqc] True propositions
+    [prop] (exchanges h % 2 = 0 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + -1 = 0) ∧
+          (exchanges h % 2 = 1 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1 = 0)
+    [prop] (after h).b = (after h).c
+    [prop] (after h).b = (after h).d
+    [prop] (after h).c = (after h).d
+    [prop] (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + -1 = 0
+    [prop] ↑(exchanges h) % 2 + -1 ≤ 0
+    [prop] (↑(exchanges h) + 1) % 2 + -1 ≤ 0
+    [prop] -1 * (↑(exchanges h) % 2) ≤ 0
+    [prop] -1 * ((↑(exchanges h) + 1) % 2) ≤ 0
+    [prop] exchanges h % 2 = 0 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + -1 = 0
+    [prop] exchanges h % 2 = 1 → (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1 = 0
+  [eqc] False propositions
+    [prop] (after h).a = (after h).b
+    [prop] (after h).a = (after h).c
+    [prop] (after h).a = (after h).d
+    [prop] (after h).c * (after h).d + -1 * ((after h).d * (after h).c) + 1 = 0
+    [prop] exchanges h % 2 = 1
+  [eqc] Equivalence classes
+    [eqc] {(after h).b, (after h).c, (after h).d}
+    [eqc] {0, (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + -1}
+      [eqc] {↑0,
+          -1 * ↑(exchanges h) + 2 * ((↑(exchanges h) + 1) / 2) + (↑(exchanges h) + 1) % 2 + -1,
+          -1 * ↑(exchanges h) + 2 * (↑(exchanges h) / 2) + ↑(exchanges h) % 2}
+    [eqc] {1, (after h).c * (after h).d + -1 * ((after h).d * (after h).c) + 1}
+      [eqc] {↑1, ↑((exchanges h + 1) % 2)}
+    [eqc] {1, (exchanges h + 1) % 2}
+    [eqc] {(after h).b * (after h).c, (after h).c * (after h).d, (after h).d * (after h).c}
+    [eqc] {-1 * ((after h).b * (after h).c), -1 * ((after h).d * (after h).c)}
+    [eqc] others
+      [eqc] {↑2, (after h).a * (after h).d + -1 * ((after h).b * (after h).c) + 1}
+  [cases] Case analyses
+    [cases] [2/2]: exchanges h % 2 = 1
+      [cases] source: Initial goal
+    [cases] [1/2]: (after h).c = (after h).d
+      [cases] source: Model-based theory combination at argument #5 of
+            (after h).b * (after h).c
+          and
+            (after h).a * (after h).d
+    [cases] [1/2]: (after h).b = (after h).d
+      [cases] source: Model-based theory combination at argument #4 of
+            (after h).d * (after h).c
+          and
+            (after h).b * (after h).c
+    [cases] [2/2]: (after h).a = (after h).d
+      [cases] source: Model-based theory combination at argument #4 of
+            (after h).d * (after h).c
+          and
+            (after h).a * (after h).d
+  [cutsat] Assignment satisfying linear constraints
+    [assign] (after h).a := 1
+    [assign] (after h).b := 0
+    [assign] (after h).c := 0
+    [assign] (after h).d := 0
+    [assign] exchanges h := 0
+  [ring] Ring `Int`
+    [basis] Basis
+      [_] (after h).a * (after h).c + -1 * ((after h).b * (after h).c) + -1 = 0
+      [_] (after h).d + -1 * (after h).c = 0
+      [_] (after h).b + -1 * (after h).c = 0
+      [_] ↑(exchanges h) % 2 + -1 * ↑(exchanges h) + 2 * (↑(exchanges h) / 2) = 0
+      [_] ↑(exchanges h) + -1 * ((↑(exchanges h) + 1) % 2) + -2 * ((↑(exchanges h) + 1) / 2) + 1 = 0
+    [diseqs] Disequalities
+      [_] ¬(after h).a + -1 * (after h).c = 0
+      [_] ¬(after h).a + -1 * (after h).c = 0
+      [_] ¬(after h).a + -1 * (after h).c = 0
