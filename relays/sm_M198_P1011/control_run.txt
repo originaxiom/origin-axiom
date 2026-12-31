@@ -1,0 +1,2 @@
+control: the fold along a closed sheet fits the room to 4e-12; with a phase that is not deaf on the sheet it misses by 3e-03 at least, along a plane that does not close by 2e-02: both fail, as they must
+exit 1

@@ -1,0 +1,41 @@
+1,1,1,1,2  t=16 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 2; 2.00 one-sided deaf for 8; 2.00 deaf for 2; 2.00 deaf for 16; 2.00 deaf for 16; 2.00 deaf for 2; 4.00 deaf for 2; 4.00 deaf for 2; 4.03 deaf for 16; 4.03 deaf for 16
+      folds that the rim does not feel at [(4, 6), (4, 14), (8, 4), (8, 12), (12, 2), (12, 10)]
+      N just nought at                    [(4, 6), (4, 14), (8, 4), (8, 12), (12, 2), (12, 10)]   THE SAME   (most felt there 5e-12, least elsewhere 0.577; the folds fit the room to 4e-12)
+1,1,1,2,2  t=24 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 2; 2.00 one-sided deaf for 12; 4.00 deaf for 24; 4.00 deaf for 4; 4.00 deaf for 24; 4.00 deaf for 4; 4.01 deaf for 24; 4.05 deaf for 4; 4.07 deaf for 4; 4.07 deaf for 24
+      folds that the rim does not feel at [(0, 6), (0, 18), (12, 6), (12, 18)]
+      N just nought at                    [(0, 6), (0, 18), (12, 6), (12, 18)]   THE SAME   (most felt there 8e-12, least elsewhere 0.262; the folds fit the room to 1e-11)
+1,1,2,2,4  t=60 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 4.00 deaf for 2; 4.00 deaf for 2; 4.03 deaf for 60
+      folds that the rim does not feel at [(15, 0), (45, 0)]
+      N just nought at                    [(15, 0), (45, 0)]   THE SAME   (most felt there 3e-10, least elsewhere 0.404; the folds fit the room to 2e-07)
+GOOD
+1,1,1,2,3  t=32 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 2; 4.00 deaf for 2; 4.00 deaf for 2; 4.01 deaf for 32; 4.01 deaf for 32
+      folds that the rim does not feel at [(8, 16), (24, 16)]
+      N just nought at                    [(8, 16), (24, 16)]   THE SAME   (most felt there 1e-11, least elsewhere 0.212; the folds fit the room to 2e-09)
+1,1,1,3,2  t=32 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 16; 4.00 deaf for 32; 4.00 deaf for 32; 4.02 deaf for 2; 4.02 deaf for 2
+      folds that the rim does not feel at [(8, 12), (8, 28), (16, 8), (16, 24), (24, 4), (24, 20)]
+      N just nought at                    [(8, 12), (8, 28), (16, 8), (16, 24), (24, 4), (24, 20)]   THE SAME   (most felt there 1e-10, least elsewhere 0.150; the folds fit the room to 1e-09)
+1,1,4,2,2  t=60 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 4.00 deaf for 60; 4.00 deaf for 60; 4.00 deaf for 2; 4.00 deaf for 2
+      folds that the rim does not feel at [(15, 0), (45, 0)]
+      N just nought at                    [(15, 0), (45, 0)]   THE SAME   (most felt there 1e-09, least elsewhere 0.289; the folds fit the room to 2e-07)
+GOOD
+1,1,2,2,3  t=48 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 4.00 deaf for 4; 4.00 deaf for 4; 4.01 deaf for 48; 4.01 deaf for 48
+      folds that the rim does not feel at [(12, 0), (12, 24), (36, 0), (36, 24)]
+      N just nought at                    [(12, 0), (12, 24), (36, 0), (36, 24)]   THE SAME   (most felt there 3e-10, least elsewhere 0.780; the folds fit the room to 2e-08)
+1,1,1,2,5  t=48 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 2; 4.00 deaf for 2; 4.00 deaf for 2; 4.00 deaf for 48; 4.00 deaf for 48
+      folds that the rim does not feel at [(12, 24), (36, 24)]
+      N just nought at                    [(12, 24), (36, 24)]   THE SAME   (most felt there 6e-10, least elsewhere 0.059; the folds fit the room to 8e-08)
+1,1,1,5,2  t=48 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 24; 4.00 deaf for 48; 4.00 deaf for 48; 4.00 deaf for 2; 4.00 deaf for 2
+      folds that the rim does not feel at [(12, 18), (12, 42), (24, 12), (24, 36), (36, 6), (36, 30)]
+      N just nought at                    [(12, 18), (12, 42), (24, 12), (24, 36), (36, 6), (36, 30)]   THE SAME   (most felt there 4e-10, least elsewhere 0.030; the folds fit the room to 6e-08)
+GOOD
+1,1,1,4,2  t=40 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 20; 4.00 deaf for 40; 4.00 deaf for 40; 4.00 deaf for 4; 4.00 deaf for 4
+      folds that the rim does not feel at [(0, 10), (0, 30), (20, 10), (20, 30)]
+      N just nought at                    [(0, 10), (0, 30), (20, 10), (20, 30)]   THE SAME   (most felt there 4e-10, least elsewhere 0.032; the folds fit the room to 9e-09)
+1,1,1,6,2  t=56 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 2.00 one-sided deaf for 28; 4.00 deaf for 56; 4.00 deaf for 56; 4.00 deaf for 4; 4.00 deaf for 4
+      folds that the rim does not feel at [(0, 14), (0, 42), (28, 14), (28, 42)]
+      N just nought at                    [(0, 14), (0, 42), (28, 14), (28, 42)]   THE SAME   (most felt there 1e-09, least elsewhere 0.008; the folds fit the room to 1e-07)
+GOOD
+1,1,2,2,2  t=36 closed sheets through the rim's line (size in parts of 2 pi, kept phases): 4.00 deaf for 2; 4.00 deaf for 2; 4.00 deaf for 36; 4.00 deaf for 36
+      folds that the rim does not feel at [(9, 0), (27, 0)]
+      N just nought at                    [(9, 0), (27, 0)]   THE SAME   (most felt there 8e-11, least elsewhere 0.644; the folds fit the room to 2e-10)
+GOOD

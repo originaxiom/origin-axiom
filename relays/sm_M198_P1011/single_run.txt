@@ -1,0 +1,10 @@
+1,1,1,2,2  t=24 all 576 phases of the room: two bendings at 44, which are those kept or turned over: True; one at 24 | one-sided closed sheets 2; deaf there and neither kept nor turned over: 24   THE SAME (least true part of these folds 0.167)
+1,1,1,1,2  t=16 all 256 phases of the room: two bendings at 30, which are those kept or turned over: True; one at 16 | one-sided closed sheets 2; deaf there and neither kept nor turned over: 16   THE SAME (least true part of these folds 0.399)
+GOOD
+1,1,1,2,4  t=40 all 1600 phases of the room: two bendings at 76, which are those kept or turned over: True; one at 20 | one-sided closed sheets 1; deaf there and neither kept nor turned over: 20   THE SAME (least true part of these folds 0.070)
+1,1,1,2,3  t=32 all 1024 phases of the room: two bendings at 62, which are those kept or turned over: True; one at 16 | one-sided closed sheets 1; deaf there and neither kept nor turned over: 16   THE SAME (least true part of these folds 0.133)
+GOOD
+1,1,1,2,5  t=48 all 2304 phases of the room: two bendings at 94, which are those kept or turned over: True; one at 24 | one-sided closed sheets 1; deaf there and neither kept nor turned over: 24   THE SAME (least true part of these folds 0.041)
+GOOD
+1,1,1,2,6  t=56 all 3136 phases of the room: two bendings at 108, which are those kept or turned over: True; one at 28 | one-sided closed sheets 1; deaf there and neither kept nor turned over: 28   THE SAME (least true part of these folds 0.026)
+GOOD
