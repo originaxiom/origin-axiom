@@ -8,7 +8,8 @@ import numpy as np, scipy.sparse as sp, scipy.sparse.linalg as sla
 import how_uneven as H
 src = open(H.__file__).read(); body = src[src.index("def room(r):"):src.index("    mean = lambda f:")].replace("def room(r):", "def even(r):") + "    return Y, K, lump, vol, r0, shortest\n"; exec(compile(body, "even", "exec"), H.__dict__)
 def run(r):
-    t0 = time.time(); Y, K, lump, vol, r0, short = H.even(r); m = (lump * r0).sum() / vol; ks = np.exp(np.linspace(np.log(1e-5 / m), np.log(max(3e6 / m, 60 / np.median(r0))), 190))                  # far enough that also the places where little goes round feel it; f, least = [], []
+    # k goes far enough that also the places where little goes round feel it
+    t0 = time.time(); Y, K, lump, vol, r0, short = H.even(r); m = (lump * r0).sum() / vol; ks = np.exp(np.linspace(np.log(1e-5 / m), np.log(max(3e6 / m, 60 / np.median(r0))), 190)); f, least = [], []
     for k in ks:
         u = sla.spsolve((-3 * K + sp.diags(lump * (6 - k * r0))).tocsc(), lump); s = (lump * u).sum(); f.append(vol / s); least.append((u / s).min())
     # in the deep of a fading the pieces overshoot by a hundredth, so a little below nought is let pass
