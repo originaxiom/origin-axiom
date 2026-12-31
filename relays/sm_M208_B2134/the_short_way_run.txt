@@ -1,0 +1,24 @@
+y = 0.1      e^(2A) = 0.9975  l = 1.007     y A' = -0.0024  y l'/l = +0.0146  y R'/R = +0.9967  constraint 3e-13
+y = 1        e^(2A) = 0.8855  l = 1.44      y A' = -0.0679  y l'/l = +0.4076  y R'/R = +0.8974  constraint 7e-13
+y = 3        e^(2A) = 0.7408  l = 2.46      y A' = -0.0888  y l'/l = +0.5326  y R'/R = +0.8454  constraint 4e-12
+y = 10       e^(2A) = 0.5956  l = 4.732     y A' = -0.0912  y l'/l = +0.5474  y R'/R = +0.8262  constraint 4e-11
+y = 100      e^(2A) = 0.3915  l = 16.66     y A' = -0.0910  y l'/l = +0.5459  y R'/R = +0.8190  constraint 3e-09
+y = 10000    e^(2A) = 0.1694  l = 205.6     y A' = -0.0909  y l'/l = +0.5455  y R'/R = +0.8182  constraint 1e-05
+y = 1e+06    e^(2A) = 0.0733  l = 2534      y A' = -0.0909  y l'/l = +0.5455  y R'/R = +0.8182  constraint 6e-02
+y = 1e+08    e^(2A) = 0.0318  l = 3.124e+04 y A' = -0.0909  y l'/l = +0.5455  y R'/R = +0.8182  constraint 2e+02
+far out: A' : l'/l : R'/R as -0.09091 : 0.54545 : 0.81818 of 1/y (4 a + p + q = 1.000000, squares 1.000000)
+l grows as y^0.5455; two sevenths are 0.2857; so at a fixed place far out l goes as l0^-0.9091
+out to y = 1      the bend along my motion, 80 X - 35 [r], in parts of 35 [r]: -0.956
+out to y = 3      the bend along my motion, 80 X - 35 [r], in parts of 35 [r]: -0.850
+out to y = 10     the bend along my motion, 80 X - 35 [r], in parts of 35 [r]: -0.635
+out to y = 30     the bend along my motion, 80 X - 35 [r], in parts of 35 [r]: -0.321
+out to y = 100    the bend along my motion, 80 X - 35 [r], in parts of 35 [r]: +0.206
+out to y = 1000   the bend along my motion, 80 X - 35 [r], in parts of 35 [r]: +2.161
+out to y = 10000  the bend along my motion, 80 X - 35 [r], in parts of 35 [r]: +6.675
+J is above nought near the way and below nought from y = 0.5840 l0^(7/2) on (far out -1.0909 = - 12/11)
+my motion of M207 is closed for a tube wider than y = 66.4 l0^(7/2)
+evenly curved, a tube of radius 0.5: a way shorter than 0.934 c^(1/7) has lost its hold
+evenly curved, a tube of radius 1.0: a way shorter than 1.075 c^(1/7) has lost its hold
+evenly curved, a tube of radius 1.5: a way shorter than 1.127 c^(1/7) has lost its hold
+evenly curved, a tube of radius 2.0: a way shorter than 1.147 c^(1/7) has lost its hold
+evenly curved, a tube of radius 3.0: a way shorter than 1.157 c^(1/7) has lost its hold
