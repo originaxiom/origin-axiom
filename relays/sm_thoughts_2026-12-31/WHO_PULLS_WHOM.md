@@ -2,7 +2,7 @@
 
 *It comes from the author's question whether everything might come from light. A weight is what stands between two weightless halves (COULD_IT_BE_LIGHT.md). Has it to be put in at all? The expectation was out before any program and any search (who_pulls_whom/EXPECT.md, c5cdeb52a3). Nobody else has gone through this. No measured number. 0 of 19.*
 
-**In three lines.** On our page what gives weight is not on the list, and would have to be put in. *Perhaps not:* the force that is on the list pulls the light halves together, and **the pair that it pulls most has just the charges of what gives weight, and stands without its coloured partner.** The reason is that two is less than three. *Whether it pulls hard enough I do not know, and our page cannot say it.* **[Asked since on the ring run's own waves, where it could have ended: it holds there at every distance, section 7.]**
+**In three lines.** On our page what gives weight is not on the list, and would have to be put in. *Perhaps not:* the force that is on the list pulls the light halves together, and **the pair that it pulls most has just the charges of what gives weight, and stands without its coloured partner.** The reason is that two is less than three. *Whether it pulls hard enough I do not know, and our page cannot say it.* **[Asked since on the ring run's own waves, where it could have ended: it holds there at every distance, section 7.]** **[Read hostilely by sm2 (M109): two sentences fall, one comes in that is better than mine, and there is a hard new objection. Section 10.]**
 
 ## 1. What the books have
 
@@ -41,7 +41,7 @@ A pair of two tens carries four letters and lacks one. Four letters can be taken
 
 ## 4. What it would mean
 
-- The line for what gives weight, and the sixteen numbers that come with it, might not be needed. In their place there would be one thing to show: *that the pull is strong enough.*
+- The line for what gives weight, and the sixteen numbers that come with it, might not be needed. In their place there would be one thing to show: *that the pull is strong enough.* **[Not one but three, and this is not the right one: section 10.]**
 - What gives weight would be no thing by itself, but two halves, and would come apart when hit hard enough.
 - *At first go it gives weight to the u-kinds only.* One exchange cannot give any to the d- and e-kinds. That could be wrong, and it is good that it could.
 - It speaks for the cube root and against the sign, for a second time (sm3's B2142 has the first).
@@ -72,7 +72,7 @@ Right: the two formulas, the order, and that no other pair is tighter. Wrong: at
 | 500 | 1.186 | 1.302 | 1.024 |
 | the shortest distance | **1.188** | **1.305** | **1.024** |
 
-**The doublet is the tightest of all pairs at every distance, and its lead is greatest where the force is strongest.** With a cube root each Q goes with its own u, all three alike; with a sign two families go crosswise. The two programs agree to every digit shown. *Checks:* the light steps fit the walls to 4e-06, the pull obeys its sum rule to 2e-05 and is the same both ways to 2e-05, and with more terms (23 and 28 for 21 and 24) nothing changes in the four digits; the control, with the parted exchange taken the wrong way round, fails.
+**The doublet is the tightest of all pairs at every distance,** ~~and its lead is greatest where the force is strongest~~ **[taken back, sm2: this is said of the light halves alone; close by the heavy waves of matter take part, and there the lead goes away; section 10].** With a cube root each Q goes with its own u, all three alike; with a sign two families go crosswise. The two programs agree to every digit shown. *Checks:* the light steps fit the walls to 4e-06, the pull obeys its sum rule to 2e-05 and is the same both ways to 2e-05, and with more terms (23 and 28 for 21 and 24) nothing changes in the four digits; the control, with the parted exchange taken the wrong way round, fails.
 
 *How round Q's step is,* on which it hung: half way between a line and a circle (0.51).
 
@@ -112,7 +112,7 @@ Right: the two formulas, the order, and that no other pair is tighter. Wrong: at
 
 *Main's hint (M194). The expectation was out before the program (EXPECT_A_SMALL_ROOM.md, 58085e552c); the closed line's attack is not in and not seen.*
 
-**What falls.** In section 8 I had one M for all three families, and had not said so. *One exchange never leads from one family to another.* So each family has a neutral pair of its own, and each chooses the shape that is best for its own waves. **The three shapes are then one shape, turned by a third each time, and the ring stays whole.** That the heavy halves break the ring by themselves is so only if something makes the three share one M, and I know of nothing that does.
+**What falls.** In section 8 I had one M for all three families, and had not said so. *One exchange never leads from one family to another.* So each family has a neutral pair of its own, and each chooses the shape that is best for its own waves. **[This does not follow (sm2): a pair across two families is pulled as hard. Counted since, it holds on the ring run all the same, by a small margin: section 10.]** **The three shapes are then one shape, turned by a third each time, and the ring stays whole.** That the heavy halves break the ring by themselves is so only if something makes the three share one M, and I know of nothing that does.
 
 **What gets better by it.** With a neutral pair of its own each Q goes with its own u, and the lead no longer runs down to a tie:
 
@@ -138,3 +138,32 @@ Below that border there are only some eight heavy waves of each kind. *Checks:* 
 **My odds:** the border between 2.4 and 3.6, right, and near its lower end; by hand with two terms I had 3.3, and the third term is worth more than I had thought. That there is one, right.
 
 **What stands against it.** The loops are the first step of a theory of pairs, with the law cut off by hand; where the force is strong that is a sketch. The levels are by pieces. *And strong enough is as open as before:* in so small a room there is little room for the force to grow, and that may be the harder condition now.
+
+## 10. After sm2's attack (M109; 09:32 UTC)
+
+*sm2/banking, relays/sm2_M109_pull/ANSWER.md, 95d191383b. The closed line and the physical seat, who were asked first, are not in. The expectations for the two counts were out before them (EXPECT_ACROSS_FAMILIES.md).*
+
+**What falls.**
+
+1. *"Its lead is greatest where the force is strongest."* It was reckoned with the light halves alone. At distances shorter than the room the heavy waves of matter take part, and close by nobody can tell that the force is parted at all, for the phase is heard only by going round. There the lead goes away. **The 1.188 is a number of the light halves and does not belong to the place where the force is strong.**
+2. *"One thing to show, that the pull is strong enough."* Something pairs in any case, since colour grows with the distance by itself. **What is open is the size of what comes,** and two things more, below.
+3. The border of section 9 is a sketch, and I would not quote its number either.
+
+**What stands, and better than I had it.** sm2's sentence:
+
+> *Whatever it is that binds two tens into a five, if it is the same for all five letters close by, then the coloured part costs more than the doublet: it hears the cube root, and what hears a phase cannot lie as low as what hears nothing.*
+
+It takes no exchange, no table and no strength. **How much more it costs on the ring run** (across_families.py): if the law is the same everywhere, just the lowest wave of the room with that phase, 5.65, 5.18 and 4.93 at three cuts, so some 4.8, with the room's curving as one. *That is more than two and a half times the square of the first heavy level of matter (1.8).* So the partner is not a little behind but far away. And at long distance the doublet leads by colour alone, whichever way the clouds lie (sm2, 1a).
+
+**What sm2 asked for: neutral pairs across the families.** They must be odd under the turn and carry a sign. *I had laid five to one that they are the lower ones. They are not:* 5.37, 4.57 and 4.24 at three cuts, against 4.99, 4.33 and 4.05 within a family. **So on the ring run each family's own comes first, by five parts in a hundred.** The sentence of section 9 holds by this number and not by the reason that I gave, and the margin is small.
+
+**The hardest: two things without weight.** Three families that are told apart by signs keep the number of tens in each family by itself. Pairs break the three numbers, and two neutral things without weight are left over that nobody ordered. *For signs that is right, and I have nothing against it.* **But it hangs on the label, and our page does not take a sign. It takes a direction (line 10).**
+
+- On three ticks that is the same: each direction comes back to itself up to a sign.
+- *On an evenly curved room it is not.* There the direction is turned about on the ways round, in all ways, and what goes with every turning of three directions is a number alone (Schur). **So only the number of all tens together is kept.** The force itself spoils it, but for the mixture with the five-bars that has no such fault, and of that one a part stays whole (the pair carries the label of the force too, and one of the two together it leaves alone). *Nothing without weight is left over.*
+- What such things weigh there instead I have not reckoned. *Light ones may still come.*
+- And sm2's sentence works once more: of all ways to put two directions together only the sum over the three alike hears nothing. Each other way hears the turnings and costs more. So the pair is again the one that gives all three u-kinds the same weight.
+
+**So this speaks for the direction and against the sign.** *But section 7 was reckoned with signs. Who pulls whom with a true direction nobody has asked yet; I should ask it next.*
+
+**Where the thought stands now.** It saves the line for what gives weight, and the sixteen numbers with it. *It costs:* that the strength of the force at the size of the history lies near a border, not above it and not far below, and nothing on our page says why it should; no weight for the d- and e-kinds at first go; and three u-kinds alike, which is again not the world.

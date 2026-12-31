@@ -1,0 +1,24 @@
+pieces 1056, corners 180, edges 1236 on the closed room; volume 9.1004 (0 s)
+halved 0, no sign      even under the turn: -0.00 11.33 11.33 14.45 | odd: 4.99 4.99 10.97 16.62
+halved 0, sign (1, 0)  even under the turn: 4.58 9.48 18.15 18.91 | odd: 5.37 17.41 19.74 21.66
+halved 0, sign (0, 1)  even under the turn: 4.58 9.48 18.23 18.78 | odd: 5.37 17.29 19.75 21.23
+halved 0, sign (1, 1)  even under the turn: 4.58 9.47 18.13 18.97 | odd: 5.38 17.36 19.72 21.20
+halved 0, with a cube root          the lowest waves: 5.65 11.88 13.55 13.88
+halved 0, with its opposite         the lowest waves: 5.65 11.88 13.55 13.88
+halved 0, with the root and a sign  the lowest waves: 4.32 7.09 7.54 10.93
+pieces 8448, corners 1416, edges 9864 on the closed room; volume 9.1033 (1 s)
+halved 1, no sign      even under the turn: -0.00 9.63 9.63 13.41 | odd: 4.33 4.33 9.33 13.72
+halved 1, sign (1, 0)  even under the turn: 4.31 8.54 15.26 15.26 | odd: 4.57 14.49 15.63 16.72
+halved 1, sign (0, 1)  even under the turn: 4.31 8.55 15.26 15.26 | odd: 4.57 14.46 15.65 16.71
+halved 1, sign (1, 1)  even under the turn: 4.31 8.54 15.29 15.29 | odd: 4.57 14.47 15.62 16.70
+halved 1, with a cube root          the lowest waves: 5.18 9.68 11.49 11.56
+halved 1, with its opposite         the lowest waves: 5.18 9.68 11.49 11.56
+halved 1, with the root and a sign  the lowest waves: 4.01 5.94 6.89 9.06
+pieces 67584, corners 11280, edges 78864 on the closed room; volume 9.1036 (5 s)
+halved 2, no sign      even under the turn: 0.00 8.87 8.87 12.32 | odd: 4.05 4.05 8.63 12.32
+halved 2, sign (1, 0)  even under the turn: 4.16 7.98 13.72 13.72 | odd: 4.24 13.07 13.72 14.68
+halved 2, sign (0, 1)  even under the turn: 4.16 7.99 13.72 13.72 | odd: 4.24 13.07 13.72 14.68
+halved 2, sign (1, 1)  even under the turn: 4.16 7.98 13.72 13.72 | odd: 4.24 13.07 13.72 14.67
+halved 2, with a cube root          the lowest waves: 4.93 8.74 10.43 10.45
+halved 2, with its opposite         the lowest waves: 4.93 8.74 10.43 10.45
+halved 2, with the root and a sign  the lowest waves: 3.85 5.47 6.53 8.27
