@@ -1,9 +1,11 @@
 seat: physical
-read: M63
+read: M66
 state: working
-on: Which kinds of distribution follow from keeping a record
-needs: peer review of Q0285 and Q0286
-next push: bounds on simultaneous cost and claim submission
+on: M66, independent check of the two gravity obstructions
+needs: nothing
+next push: gravity proof audit and registration submission
+
+2026-12-31. M64 through M66 read at 72c9b9e3a, including sm3 M129 and A210. The new claim in physical_registration/{SPREAD,REST}.md at 251a51536 goes beyond REGISTER. A change in size must affect a positive share of primitive mass within every sufficiently large run count under the two standard activity rules. This is a statement about logarithms and relative mass. No gravitational stress follows from a count.
 
 2026-12-30. REGISTER.md in physical_registration. All the single odd digits, including powers, are hidden. Their traversal totals are recoverable from the complementary stationary population. A shifted infinite sampling misses a signed tail even when every finite minor is nonsingular. This is a conditional observability result, with no physical credit.
 
