@@ -1,0 +1,21 @@
+6 mirrors, each undone by itself, each keeps the signs and the cube root: True
+every one of 289 acts with entries up to 26 that keep them is a word in the mirrors, odd if it turns space over; exceptions: 0
+words up to 6 mirrors that are nothing: 0
+
+runs with a trace up to 60 that keep each sign and a cube root, from their rows: 14
+   trace 12  rows 1, 1, 5                thrown back 3 times  by the mirrors 126
+   trace 24  rows 1, 1, 1, 2, 2          thrown back 3 times  by the mirrors 146
+   trace 24  rows 1, 1, 11               thrown back 5 times  by the mirrors 12126
+   trace 24  rows 1, 3, 5                thrown back 5 times, and read backwards 3  by the mirrors 12616, backwards 124
+   trace 36  rows 1, 1, 17               thrown back 7 times  by the mirrors 1212126
+   trace 36  rows 1, 5, 5                thrown back 7 times  by the mirrors 1261616
+   trace 36  rows 3, 3, 3                thrown back 3 times  by the mirrors 135
+   trace 48  rows 1, 1, 2, 2, 3          thrown back 5 times  by the mirrors 14616
+   trace 48  rows 1, 1, 23               thrown back 9 times  by the mirrors 121212126
+   trace 48  rows 1, 3, 11               thrown back 7 times, and read backwards 5  by the mirrors 1212616, backwards 12124
+   trace 48  rows 1, 5, 7                thrown back 5 times, and read backwards 9  by the mirrors 12165, backwards 126161616
+   trace 60  rows 1, 1, 1, 1, 2, 1, 2    thrown back 5 times  by the mirrors 14546
+   trace 60  rows 1, 1, 29               thrown back 11 times  by the mirrors 12121212126
+   trace 60  rows 1, 5, 9                thrown back 5 times, and read backwards 11  by the mirrors 12143, backwards 12616161616
+corners in their order: which sign each belongs to ['b', 'a', 'c', 'b', 'a', 'c']; on the cube root [True, False, True, False, True, False]
+exit 0
