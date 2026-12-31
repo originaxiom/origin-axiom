@@ -1,0 +1,42 @@
+0. control: the pair of A217: TELLS
+1. general pairs, products of pure units, by residue modulo two
+   elsewhere {'inside': 16, 'nothing': 9}
+   beside the common point {'nothing': 7, 'inside': 5, 'TELLS': 1}
+2. beside the common point: A = i(1 + 2^k ..), B = j(1 + 2^l ..), by v(x), v(y), v(z) of the three traces 231 s
+   (3, 3, 3) {'inside': 3}
+   (3, 3, 4) {'TELLS': 10}
+   (3, 3, 5) {'TELLS': 9, 'inside': 3}
+   (3, 3, 6) {'inside': 3}
+   (3, 3, 7) {'inside': 2}
+   (3, 4, 4) {'inside': 7}
+   (3, 4, 5) {'inside': 8}
+   (3, 4, 6) {'inside': 6}
+   (3, 4, 7) {'inside': 3}
+   (3, 4, 8) {'inside': 1}
+   (3, 4, 9) {'inside': 1}
+   (3, 5, 5) {'inside': 4}
+   (3, 5, 6) {'inside': 3}
+   (3, 5, 7) {'inside': 2}
+   (3, 6, 7) {'inside': 1}
+   (3, 7, 7) {'inside': 1}
+   (4, 4, 4) {'inside': 3}
+   (4, 4, 5) {'TELLS': 5}
+   (4, 4, 6) {'TELLS': 1, 'inside': 1}
+   (4, 4, 7) {'TELLS': 2}
+   (4, 4, 8) {'inside': 3}
+   (4, 4, 9) {'inside': 1}
+   (4, 4, 10) {'inside': 1}
+   (4, 5, 5) {'inside': 5}
+   (4, 5, 6) {'inside': 1}
+   (4, 5, 7) {'inside': 3}
+   (4, 5, 8) {'inside': 2}
+   (4, 5, 10) {'inside': 1}
+   (4, 6, 6) {'inside': 2}
+   (4, 7, 8) {'inside': 1}
+   (5, 5, 7) {'TELLS': 1}
+   (5, 5, 8) {'TELLS': 1}
+   (5, 6, 6) {'inside': 2}
+   (5, 6, 9) {'nothing': 1}
+   (5, 7, 9) {'nothing': 1}
+   (6, 6, 7) {'nothing': 1}
+   by differences: {(0, 0): {'inside': 6}, (0, 1): {'TELLS': 15, 'nothing': 1}, (0, 2): {'TELLS': 11, 'inside': 4}, (0, 3): {'inside': 3, 'TELLS': 3}, (0, 4): {'inside': 5}, (0, 5): {'inside': 1}, (0, 6): {'inside': 1}, (1, 1): {'inside': 14}, (1, 2): {'inside': 9}, (1, 3): {'inside': 9}, (1, 4): {'inside': 5, 'nothing': 1}, (1, 5): {'inside': 1}, (1, 6): {'inside': 2}, (2, 2): {'inside': 6}, (2, 3): {'inside': 3}, (2, 4): {'inside': 2, 'nothing': 1}, (3, 4): {'inside': 2}, (4, 4): {'inside': 1}}
