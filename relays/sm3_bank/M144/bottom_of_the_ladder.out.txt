@@ -1,0 +1,38 @@
+1  ALL THREE-THINGS AND FOUR-THINGS (a thing moves the others; it keeps itself)
+   3 things, moved by each ((0, 1, 2), (0, 1, 2), (0, 1, 2)) | order matters: False | in one piece: False | hidden: free 6, signs []
+   3 things, moved by each ((0, 1, 2), (0, 1, 2), (1, 0, 2)) | order matters: True | in one piece: False | hidden: free 2, signs []
+   3 things, moved by each ((0, 2, 1), (2, 1, 0), (1, 0, 2)) | order matters: True | in one piece: True | hidden: free 0, signs []
+   -> 3 kinds; order matters in 2; a sign of even order in 0; in one piece as the page means it 1
+   4 things, moved by each ((0, 1, 2, 3), (0, 1, 2, 3), (0, 1, 2, 3), (0, 1, 2, 3)) | order matters: False | in one piece: False | hidden: free 12, signs []
+   4 things, moved by each ((0, 1, 2, 3), (0, 1, 2, 3), (0, 1, 2, 3), (0, 2, 1, 3)) | order matters: True | in one piece: False | hidden: free 6, signs []
+   4 things, moved by each ((0, 1, 2, 3), (0, 1, 2, 3), (0, 1, 2, 3), (1, 2, 0, 3)) | order matters: True | in one piece: False | hidden: free 2, signs []
+   4 things, moved by each ((0, 1, 2, 3), (0, 1, 2, 3), (1, 0, 2, 3), (1, 0, 2, 3)) | order matters: True | in one piece: False | hidden: free 6, signs []
+   4 things, moved by each ((0, 1, 2, 3), (0, 1, 3, 2), (0, 3, 2, 1), (0, 2, 1, 3)) | order matters: True | in one piece: False | hidden: free 2, signs []
+   4 things, moved by each ((0, 1, 3, 2), (0, 1, 3, 2), (1, 0, 2, 3), (1, 0, 2, 3)) | order matters: True | in one piece: False | hidden: free 2, signs [2, 2]
+   4 things, moved by each ((0, 2, 3, 1), (3, 1, 0, 2), (1, 3, 2, 0), (2, 0, 1, 3)) | order matters: True | in one piece: True | hidden: free 0, signs [2]
+   -> 7 kinds; order matters in 6; a sign of even order in 2; in one piece as the page means it 1
+2  THE STATE (i, j) UNDER EVERY WORD OF ADD, OTHER ADD, EXCHANGE UP TO SIX STEPS
+   parity ((0, 1), (1, 0)) of order 2: turns met 4, orders of the two carriers [(4, 4), (8, 8)], first words ['P', 'LLP', 'RRP', 'LLRRP']
+   parity ((0, 1), (1, 1)) of order 3: turns met 4, orders of the two carriers [(3, 6)], first words ['LR', 'RP', 'LLLR', 'LLRP']
+   parity ((1, 0), (0, 1)) of order 1: turns met 4, orders of the two carriers [(2, 1), (4, 4)], first words ['LL', 'RR', 'PP', 'LLRR']
+   parity ((1, 0), (1, 1)) of order 2: turns met 4, orders of the two carriers [(4, 4), (8, 8)], first words ['R', 'LLR', 'LRP', 'RLL']
+   parity ((1, 1), (0, 1)) of order 2: turns met 4, orders of the two carriers [(4, 4), (8, 8)], first words ['L', 'LLL', 'LRR', 'RRL']
+   parity ((1, 1), (1, 0)) of order 3: turns met 4, orders of the two carriers [(3, 6)], first words ['LP', 'RL', 'LRRP', 'RLLL']
+   exchange: carriers [(0, -1, -1, 0), (0, 1, 1, 0)] squared [(-2, 0, 0, 0), (-2, 0, 0, 0)] | the tick's carriers [(-1, -1, -1, 1), (1, 1, 1, -1)] | turned by 1, i, j, k: 4 copies
+3  PAIRS THAT MAKE A GROUP, UP TO A COMMON TURN, UNDER THE TWO ADDS. From books (Wohlfahrt): if there is a level, the order N of the add serves, or 2 N
+   the six (three things)       order   6 | pairs   3 | order of the add   2 | moves make a group of 6 | level 2 | both inverted: pairs that stay 3
+   the twelve (four things)     order  12 | pairs   8 | order of the add   3 | moves make a group of 24 | level 3 | both inverted: pairs that stay 0
+   the cube's 24 turns          order  24 | pairs   9 | order of the add  12 | moves make a group of 648 | level none at all | both inverted: pairs that stay 9
+   quaternions, 8               order   8 | pairs   6 | order of the add   2 | moves make a group of 6 | level 2 | both inverted: pairs that stay 6
+   double of the twelve, 24     order  24 | pairs  32 | order of the add  12 | moves make a group of 36864 | level none at all | both inverted: pairs that stay 0
+   square's turns and flips, 8  order   8 | pairs   6 | order of the add   2 | moves make a group of 6 | level 2 | both inverted: pairs that stay 6
+   pentagon's, 10               order  10 | pairs   6 | order of the add   2 | moves make a group of 6 | level 2 | both inverted: pairs that stay 6
+   five things, 20              order  20 | pairs  12 | order of the add   4 | moves make a group of 48 | level 4 | both inverted: pairs that stay 0
+   heptagon's, 14               order  14 | pairs   9 | order of the add   2 | moves make a group of 6 | level 2 | both inverted: pairs that stay 9
+   seven things, 21             order  21 | pairs  16 | order of the add   3 | moves make a group of 24 | level 3 | both inverted: pairs that stay 0
+   seven things, 42             order  42 | pairs  24 | order of the add   6 | moves make a group of 144 | level 6 | both inverted: pairs that stay 0
+   the sixty                    order  60 | pairs  38 | order of the add  30 | moves make a group of more than 40000 | level none at all | both inverted: pairs that stay 38
+   double of the sixty, 120     order 120 | pairs 152 | order of the add  60 | moves make a group of more than 40000 | level none at all | both inverted: pairs that stay 152
+   the eight pairs of thirds, each moving the others, are one piece: True | minus one folds them two to one onto the four things: True
+4  TRACES: determinant one, inverting both leaves the three traces: 200 of 200; and ab - ba turns the pair into its inverse: 200 of 200; any determinant: the trace sees it in 200 of 200
+DECISIVE: order matters in 2 three-things, an even sign in 2 four-things; levels past the twelve: ['quaternions, 8', "square's turns and flips, 8", "pentagon's, 10", 'five things, 20', "heptagon's, 14", 'seven things, 21', 'seven things, 42'] | the cube's turns: None
