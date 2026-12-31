@@ -26,3 +26,9 @@ Rooms by my own solver of M35 (no SnapPy), sharpened to forty digits or so: the 
 ## In books
 
 That such rooms have bendings: Scannell, Kapovich, known to me by name. That the turn over with still points forces them, and that it is just two: I do not know it from books and expect not to find it. I will look, after this is pushed.
+
+## Added after the first run (2026-12-31), before the second
+
+*The first run (nine rooms, 270 phases) is in. Section 1 holds on all. My three to one is lost: N(c) is nought at kept phases of order four and eight and two bendings stand. My slip: the run need not be split on the eight numbers; a bending can be hooked onto an empty one.*
+
+**Laid down now, for what follows:** the nine runs of P-1011 end where the table ends (a trace of 60) and nowhere else. So N(c) is just nought at a phase of order four on 1, 1, 1, 2, k for k = 7 and 8 (traces 64, 72) and on 1, 1, 2, 2, k for k = 5 and 6 (72, 84). Four to one. *And no pair at any of them,* nine to one.
