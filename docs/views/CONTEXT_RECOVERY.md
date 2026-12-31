@@ -116,8 +116,8 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1849 |
-| … PROVED | 1378 |
+| arcs with a verdict file | 1850 |
+| … PROVED | 1379 |
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
@@ -127,13 +127,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2790 |
+| harvest rows (the last number) | 2791 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2153 | PROVED | “THE BOTTOM OF THE LISTENING SEATS' LADDER IS OUR MOVES (P-1017, for the skeleton that the author asked for; data-free; exact and finite; main's laying side by side of the SM seat's parities of October, B1607, and the li…” |
 | B2152 | PROVED | “WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main's; attacked by sm3, M142, row 2790: the sign holds, and the lightest thing with a minus is never a silent one…” |
 | B2151 | PROVED | “REVIEW 105 ENTERED: FOURTEEN OF THE EIGHTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL OF THE CODE AND OF THE NEWEST ARCS AND NONE OF THREE ON THE PAGES OF THE PLAN; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND AS…” |
 | B2150 | PROVED | “IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM sea…” |
@@ -145,7 +146,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2144 | NEGATIVE | “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argu…” |
 | B2143 | PROVED | “WHERE THE THREE ARE ONE RING ONLY PHASES OF ODD ORDER CAN PART THE FORCE, AND IF FIVE LETTERS THEN FALL INTO TWO GROUPS, ONE OF WHICH HEARS NOTHING, THEY ARE THREE AND TWO (P-1000; data-free; no run chosen; the author's…” |
 | B2142 | PROVED | “ON ONE CLOSED RUN THE SOLID PIECES STAND TOGETHER (P-1000; data-free; sm3's, found against B2141; the light things counted again by main by another road): on add add add exchange done three times one hand, three whole f…” |
-| B2141 | PROVED | “THE PIECES THAT WE HAD SEPARATELY, LAID SIDE BY SIDE (the author's question, P-1000; data-free; no run chosen; nearly every piece on record before, most of them the SM seat's and the builder's): what stands on a step do…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315g THE BOTTOM OF TWO LADDERS (B2153; P-1017) (2027-01-01)”
 - “S315f THE TOOLS MENDED, AND A SKELETON ASKED FOR (R105-1 to R105-5; P-992, P-1017) (2026-12-31)”
 - “S315e WHAT STANDS BESIDE THE KNOWN THINGS (B2152; P-1014, P-1015, P-1016) (2026-12-31)”
 - “S315d WHAT OTHERS HAVE, AND WHAT WE MAKE OURSELVES (B2059, B2134, B2147, B2150; P-954, P-965, P-1005, P-1010, P-1012 to P-1015) (2026-12-31)”
@@ -203,17 +204,16 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315b REVIEW 105 IS OPEN (2026-12-31)”
 - “S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)”
 - “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
-- “S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S315f).** **The author has asked for another way of working: a skeleton of the whole record first** (P-1017): all parts in one body, the listening work heard first, nothing forced to physics; no new reckoning on the two walls until it stands. *The record has two pictures of what a history is, and December had forgotten the older one:* the history's own space as space itself, growing (B1708). **The comparing program's fault is mended** (the builder, row 2787; R105-1 to R105-5 closed). **The sign that is left over (B2152) is real and makes no silent thing** (sm3, row 2790): main's question has a plain no. 0 of 19.”
+“LATEST (2027-01-01, S315g).** **The first joint of the skeleton is made** (B2153, P-1017; main's, read by nobody yet, asked hostile of sm3): the bottom of the listening seats' ladder is our moves. Its three things are the three moves read by parity, its four things are the four ways the tick turns the state that no move disturbs, their hidden sign is both records inverted, which our three traces cannot see, and past four the moves act through no level. *The halves stood on three pages.* A second draft of the skeleton is with the author; **it has one history in two places:** as our own space, growing, and as a small space beside ours. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
 | check | count | first items |
 |---|---|---|
 | arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 41 | B1840_the_principled_ends, B1842_the_closure_instruments, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program, B501_universe_word |
-| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 826 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
+| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 827 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
 | register rows not in the 7-cell form | 0 | — |
 

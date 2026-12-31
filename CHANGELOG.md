@@ -1,5 +1,11 @@
 # Changelog
 
+## S315g THE BOTTOM OF TWO LADDERS (B2153; P-1017) (2027-01-01)
+
+- **B2153, new:** the listening seats' three things and four things are our three moves read by parity and the four ways the tick turns the state that no move disturbs; the hidden sign is both records inverted; pairs of records are moved through level 2, through level 3, or through none. Three programs, each with a plant.
+- **B1607:** a last section that points to B2153; nothing above it changed.
+- **Row 2791:** the web seat's A217, begun. **P-1017:** the state of the skeleton. **P-1015:** one line of sm3's.
+
 ## S315f THE TOOLS MENDED, AND A SKELETON ASKED FOR (R105-1 to R105-5; P-992, P-1017) (2026-12-31)
 
 - **The builder's four patches of M246 are in** (row 2787): `scripts/look/compare_one_look.py` compares every pair of neighbours of its walk; `scripts/look/form.py`, the template and the list of what is measured refuse what they still let through; `scripts/checks/math_checks.py` has seven ways round it shut; tests that hold what they name; `scripts/views/generate.py` and `scripts/queue/land.py` say what they do.

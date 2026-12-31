@@ -1,0 +1,9 @@
+add       (i, j) -> (k, j); a carrier has length squared 2; among the 24: no (it turns the cube in a way that the 24 do not hold; the group that holds it has 48)
+exchange  (i, j) -> (j, i); a carrier has length squared 2; among the 24: no (it turns the cube in a way that the 24 do not hold; the group that holds it has 48)
+tick      (i, j) -> (k, i); a carrier has length squared 4; among the 24: yes
+the tick's carrier (+1 -1 -1 -1)/2 order 6, real part 1/2, its cube is -1; its turned copies: 4; each keeps itself and turns the three others in a ring: True
+the tick's carrier (-1 +1 +1 +1)/2 order 3, real part -1/2, its cube is 1; its turned copies: 4; each keeps itself and turns the three others in a ring: True
+the four axes: [(-1, -1, -1), (-1, 1, 1), (1, -1, 1), (1, 1, -1)] (the four diagonals of a cube)
+three ticks: the state is (i, j) again; the carrier of order six, three times, is -1
+so: the four things are the four ways the tick turns the state; the turn is a third of a turn about a diagonal, three are a full turn,
+and a full turn is minus one on the carrier of order six. Which of the two carriers is meant, the turn itself does not say.

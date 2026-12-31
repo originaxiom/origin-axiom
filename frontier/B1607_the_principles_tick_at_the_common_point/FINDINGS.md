@@ -96,3 +96,7 @@ of W22 becomes the ℤ/3 of (ii) there, is one computation (the B1608 design).
 `verification/principle_tick.py` (sealed), `principle_tick.json`, `principle_tick_run.txt`; `post_seal_lp.py` →
 `post_seal_lp.json`; `adoption/amend.py` (GENESIS v1.29), `received/GENESIS_v1_28_main.md`. Test:
 `tests/test_b1607_the_principles_tick_at_the_common_point.py`.
+
+## 5. Laid beside the listening seats' chain (2027-01-01)
+
+*The tick's two carriers of section C2a, and the three parities of C3, are the listening seats' four things and three things:* their chain from two things that can be told apart reaches, by itself, what this page found at the state that no move disturbs. The tables, who had which half first, and what the hidden sign is in our own words: **B2153.** *Nothing above is changed.*

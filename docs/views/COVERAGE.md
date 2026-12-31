@@ -10,9 +10,9 @@ view can quietly imply completeness it does not have.
 
 | layer | count | of | share |
 |---|---|---|---|
-| arcs with `FINDINGS.md` | **1848** | 1849 | — |
-| arcs with only a `VERDICT.md` | **1** | 1849 | — |
-| arcs with an authored verdict (W1) | **1849** | 1849 | 100.0 % |
+| arcs with `FINDINGS.md` | **1849** | 1850 | — |
+| arcs with only a `VERDICT.md` | **1** | 1850 | — |
+| arcs with an authored verdict (W1) | **1850** | 1850 | 100.0 % |
 | recorded in `kill_graph` | **881** (692 classified, 189 routed only) | — | — |
 | kill records resolving to an arc | **834** | 881 | 95 % |
 | kill records with no arc directory | **47** | 881 | 5 % |
@@ -33,11 +33,11 @@ Ambiguous arcs were counted as NON-negative, so the true count is likely **at or
 
 Measured, not assumed. The W1 pilot's original premise — that malformed titles mark the
 hard arcs — was **refuted**: 74 % of uninformative-title arcs carry an explicit `## Verdict`
-block against 9 % of the rest (counted now, over 90 and 1759 arcs), so the title heuristic
+block against 9 % of the rest (counted now, over 90 and 1760 arcs), so the title heuristic
 *anti*-correlates with difficulty.
 
 | stratum | meaning | count | share |
 |---|---|---|---|
-| **A** | explicit `## Verdict` block — directly extractable | 221 | 12.0 % |
-| **B** | no block, but the title carries the verdict | 1605 | 86.8 % |
+| **A** | explicit `## Verdict` block — directly extractable | 221 | 11.9 % |
+| **B** | no block, but the title carries the verdict | 1606 | 86.8 % |
 | **C** | neither — genuinely hard, needs a full read | 23 | 1.2 % |

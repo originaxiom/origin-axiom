@@ -1,0 +1,3 @@
+modulo 2: 6 invertible matrices; the three moves differ: True; each is undone by itself: True; they are all such things: True; each keeps itself and swaps the two others: True; the tick has order 3
+control, modulo 3: 48 matrices; each undone by itself: False; all such things: False; R_3: False; the tick has order 8
+so: the three things are our three moves read by parity, and the group of six is all there is modulo two

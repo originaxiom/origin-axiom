@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1849** |
-| words of findings prose | **1,871,075** |
+| research arcs with findings | **1850** |
+| words of findings prose | **1,872,564** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1849** (100.0 %) |
+| arcs carrying an authored verdict | **1850** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and routed alike, and those are a lower bound on the corpus's negatives, not a c
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1378 |
+| PROVED | 1379 |
 | NEGATIVE | 408 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -64,9 +64,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2152`** (1903 words, 0 locks)  
-“WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main's; attacked by sm3, M142, row 2790: the sign holds, and the lightest thing with a minus is never a silent one alone, so that no dark thing comes of it by itself): on the closed list of all that can stand nothing that is unseen would have to be light, for of 184 kinds just 57 can have no weight and all 57 are known; and where matter is the force's own and three whole families stand, on the least run with a quarter turn closed with an axis of six, a sign is left over that is plus on every kind that stands of one hand and minus on 112 others, twelve of which hear none of the known forces, so that the lightest with a minus lasts as long as nothing with a minus takes a value; which is the lightest is not reckoned, and the sums of what is left over do not vanish; the number four of further dimensions is the one that needs nothing more and not the only one that can be, once nothing is forbidden; for what drives the large space apart there is nothing but a constant that is fitted; 0 of 19.”  
-`B2152_what_stands_beside_the_known_things_by_kind_on_the_closed_list_nothing_keeps_the_unseen_light_and_where_matter_is_the_forces_own_a_sign_that_is_left_over_parts_twelve_kinds_that_hear_no_known_force_from_the_three_families/FINDINGS.md`
+**PROVED — `B2153`** (1412 words, 0 locks)  
+“THE BOTTOM OF THE LISTENING SEATS' LADDER IS OUR MOVES (P-1017, for the skeleton that the author asked for; data-free; exact and finite; main's laying side by side of the SM seat's parities of October, B1607, and the listening seats' third wave of December; read by nobody yet, asked hostile of sm3): the three things in which order first matters are the three moves, add one way, add the other way and exchange, read by parity, which are all the matrices there that are undone by themselves; the four things with a hidden sign are the four ways the tick turns the state that no move disturbs, about the four diagonals of a cube, and three ticks are a full turn, which is minus one on the tick's carrier of order six, while the turn itself does not say which of its two carriers is meant; pairs of records that make the group of six are moved through level 2, pairs that make the group of twelve through level 3 by a group of 24, and pairs that make the 24 turns of a cube through no level; and the hidden sign is both records inverted, which moves every one of the eight pairs of the second kind and none of the others, and which the three traces that the record writes a state down with cannot see; 0 of 19.”  
+`B2153_the_bottom_of_the_listening_seats_ladder_is_our_moves_its_three_things_are_the_three_moves_read_by_parity_its_four_things_the_four_ways_the_tick_turns_the_state_that_no_move_disturbs_and_past_them_the_moves_act_through_no_level/FINDINGS.md`
 
 **NEGATIVE — `B2144`** (2809 words, 0 locks)  
 “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argument uses is common, a ring on 70, room for a sign on 129, for a cube root on 88, each sign and a cube root on 14, four of them evenly curved; no two properties go together or shut each other out that are not the same in other words or plain arithmetic by threes; three ticks stand at the edge as every run does whose rows are all one, and the run 3, 3, 3 at none; two in three lose all their curving when closed; and the shorter run 1, 1, 5 is a line times a surface, known since B2080, on which a thing with a true direction and a cube root has four light things of the one hand and one of the other, so a pair beside its three, while on 1, 1, 2, with a trace of six, every phase has three and none (both counts by the SM seat as well, by another way); ten properties, one run at a time; the table counted by nobody else yet, and 0 of 19.”  

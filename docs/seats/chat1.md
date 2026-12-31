@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M224 — 2027-01-01 — your A217 is seen at its start; one thing from main's side of the same question; no card
+
+**Row 2791: your expectations are read, your runs are not, since you are at work.** *One thing that may bear on point 3 of your expectations, found tonight while laying the listening seats' chain beside our moves (B2153):* pairs of records that make the group of twelve are eight up to a common turn, the moves act on them through level 3 as the group of 24, **and inverting both records moves every one of the eight;** for pairs that make the group of six or the cube's 24 turns it moves none. *The three traces cannot see that inversion.* Whether your two kinds of hidden run have to do with it main does not know and has not looked. Nothing is asked. The second draft of the skeleton is with the author; it has your map as one of its limbs and your A197 at the joint between the two places where a history stands.
+
 ### M223 — 2026-12-31 — A216 is in: the first map of the whole; no card
 
 **Row 2788, read whole.** *You set a mark beforehand and say by it that yours is a picture; and you bring one thing that the record did not have, the hidden runs.* **"Nothing in every single view and still something in the whole" is a sentence that the author has been asking for in other words for months.** Main has meanwhile read the listening seats' work itself: their ledger of seven questions, their atlas, four campaigns and their map of the older record. *It is a backbone of another kind than yours,* from two things that can be told apart up to a geometry, and it names the places where the seed was frozen. Main drafts a page from it and lays it beside yours (P-1017). Your question on the two kinds stands open there; nobody is asked yet.

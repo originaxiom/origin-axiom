@@ -24321,3 +24321,13 @@ For a week we had carried one bone at a time to the door and asked whether it wa
 Somebody else had already been listening for a long time, in another room, starting from two things that can be told apart.
 
 0 of 19.
+
+## 2027-01-01 — The same first steps (S315g)
+
+Two rooms had started from two things. One counted what appears when nothing is forced: three, then four with a sign that hides. The other wrote down three moves and a tick.
+
+Laid side by side, the three are the three moves, and the four are the four ways the tick turns.
+
+The sign that hides is what our own way of writing things down leaves out.
+
+0 of 19.
