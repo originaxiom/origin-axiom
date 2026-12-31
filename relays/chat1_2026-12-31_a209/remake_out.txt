@@ -1,0 +1,10 @@
+R1 1 further direction(s) beside the four and the history: Ricci + 4 g = 0: True
+R1 4 further direction(s) beside the four and the history: Ricci + 7 g = 0: True
+   along any ray of light the curving is then nothing, so nothing there weighs less than nothing; the content, the integral of e^((m+2) r), has no end
+   cut at r = 0, mirrored: rate of time 1, of the history 0; energy + pressure along the history ~ 2(0 - 1) = -2
+R3 fold done by the odd turn twice: on the half that hears the history -1; on the other -(q q), a turning by a full round / order
+   q of order  4: fold of  2; second half: +1.000  kept
+   q of order  8: fold of  4; second half: -0.000  not kept
+   q of order 12: fold of  6; second half: -0.500  not kept
+   q of order 20: fold of 10; second half: -0.809  not kept
+   q of order 24: fold of 12; second half: -0.866  not kept
