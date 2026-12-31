@@ -16,3 +16,7 @@ for q in signs:
             A = f[:, k:j]; m = np.linalg.lstsq(A, A[img], rcond=None)[0]; e = np.linalg.eigvals(m).real; odd += [ew[k:j].mean()] * int((e < 0).sum()); even += [ew[k:j].mean()] * int((e > 0).sum())
         k = j
     print("halved %d, %-12s even under the turn: %s | odd: %s" % (HALVE, "no sign" if not q.any() else "sign %s" % (tuple(int(x) * 2 // t for x in q),), " ".join("%.2f" % x for x in even[:4]), " ".join("%.2f" % x for x in odd[:4])), flush=True)
+rt = next(np.array(q) * (t // 3) for q in itertools.product(range(3), repeat=2) if q != (0, 0) and O.np.all([(np.array(O.record_pages(run, t)[-1][k]) @ (np.array(q) * (t // 3)) - (np.array(q) * (t // 3))[k]) % t == 0 for k in (0, 1)]))
+for name, q in (("a cube root", rt), ("its opposite", (-rt) % t), ("the root and a sign", (rt + signs[1]) % t)):
+    a = lift(Gv, q); keep = np.nonzero(np.asarray(abs(a).sum(0)).ravel() > 0)[0]; a = a[:, keep]; ew = sla.eigsh((a.conj().T @ S0 @ a).tocsc(), 4, (a.conj().T @ M0 @ a).tocsc(), sigma=-.1, return_eigenvectors=False)
+    print("halved %d, with %-20s the lowest waves: %s" % (HALVE, name, " ".join("%.2f" % x for x in np.sort(ew))), flush=True)
