@@ -60,6 +60,8 @@ The seat has gone on alone to a trace of 150, 622 rooms and 70,274 phases more, 
 - **A pair would ask for two things and not for one** (sm3): that N(c) is nought, and that the second bending closes across the line of the opening as well, which it does at a sign by itself and at no other phase that was tried. *So it is the signs where one would have to look.*
 - *The list does not end at nine* (sm3): rows 1, 1, 1, 2, k and 1, 1, 2, 2, k go on beyond the table, as far as anybody went.
 
+*Tried where it was not made* (the SM seat, row 2766, said beforehand): on seven runs beyond the table the noughts and the folds that the opening does not feel stand at the same phases, seven of seven, two of them with none.
+
 *Why these runs have a flat sheet nobody can say.*
 
 ## What speaks against it

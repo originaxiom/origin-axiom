@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, through B2150, with rows 2765 and 2766):** what gives weight, as two halves that pair, always leaves something without weight as long as the families are told apart by two numbers or three; with the argument's direction one thing, and two if d and e pair as well (B2150, sections 4 and 5; P-1005). Out: both sentences, hostile (M111).
+
 > **Currency (2026-12-31, through B2150, with rows 2760 to 2764):** curved and clean stands a hostile reading, and the number that was just nought has a reason, a surface that lies flat in the room (P-1011). With a true direction the thought on what gives weight leaves one thing without weight and not two (P-1005). P-1010 is answered as far as spaces go. A statement of October stands in the register and is being gone through (P-992, P10). Out: the rest of the SM seat's answer (M199).
 
 > **Currency (2026-12-31, through B2150):** what gives weight, as two halves that pair, has been attacked for the first time and does not end, but it is not for nothing: two things without weight come with it (P-1005, B2150). Out: the SM seat's answer (M199); the theorem on curved and clean, hostile (M133).

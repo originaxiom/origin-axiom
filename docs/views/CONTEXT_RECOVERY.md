@@ -125,7 +125,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2764 |
+| harvest rows (the last number) | 2766 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S314u WHAT IS LEFT WITHOUT WEIGHT (B2150, P-1005) (2026-12-31)”
 - “S314t WHAT HAD STOOD SINCE OCTOBER (P-992, P10; P-1005, P-1010, P-1011) (2026-12-31)”
 - “S314s A PAIR, AND ITS PRICE (B2150; P-1005) (2026-12-31)”
 - “S314r CURVED AND CLEAN, COUNTED TWICE (B2149; P-1008 closed, P-1011 new) (2026-12-31)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314p CURVED AND CLEAN (P-1008, P-1009, new; P-1007 closed; B2148, B2147, B2144, B2124 mended) (2026-12-31)”
 - “S314o ALIKE, AND AN EDGE (B2148; P-1006, P-1000) (2026-12-31)”
 - “S314n A CLOSED SPACE WITH ALL THREE (B2147; B2146, B2144; P-1006, P-1007, P-1002, P-963, P-978) (2026-12-31)”
-- “S314m NOT ALL THREE (B2146; P-1006, P-1007, P-1005) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314t).** **The whole record has been read by main, from the first arc to the last, at the author's word.** *What it showed at once:* the page of the goal said that we have no statement that could be a no, and one stood in the register since October (P10). It is named there now, with what speaks against it, and it is not called ready. Four answers of the seats are in (rows 2760 to 2764): curved and clean stands; a number that was just nought has its reason; with a true direction one thing without weight is left and not two. 0 of 19.”
+“LATEST (2026-12-31, S314u).** **What gives weight, one step on** (P-1005; B2150, sections 4 and 5): with the argument's direction one thing without weight is left over, and not two (the SM seat, row 2765); if the d- and e-kinds get theirs in the same way more is left, and not less (main, read by nobody); nothing is left only if the three families are one kind. Out to be broken (M111). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

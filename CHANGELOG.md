@@ -1,5 +1,13 @@
 # Changelog
 
+## S314u WHAT IS LEFT WITHOUT WEIGHT (B2150, P-1005) (2026-12-31)
+
+- **B2150, section 4:** the SM seat's whole answer (M199, row 2765). With three signs two things without weight are left, with the argument's direction one; pairs always leave one as long as the law keeps the families apart by two numbers or three. Its coloured partner costs 2 and not 4.8.
+- **B2150, section 5, new (main):** if the d- and e-kinds get their weight from pairs as well more is left over, and not less: two with a direction, three or four with signs, none only if the three families are one kind. With a program, a plant and a test; read by nobody, asked of sm2 (M111).
+- **B2149:** the folds hold on seven runs that they were not made on (row 2766). B2144's word on *evenly curved* mended.
+- **P-1010:** the web seat's section 4 gone through by main, and it holds as spaces.
+- Rows 2765 and 2766. Notes M111, M201, M219.
+
 ## S314t WHAT HAD STOOD SINCE OCTOBER (P-992, P10; P-1005, P-1010, P-1011) (2026-12-31)
 
 - **`docs/READY_TO_LOOK.md` corrected:** it said that we have no statement, and that none is known which needs no history. One stands in `docs/FALSIFIER_REGISTER.md` since 2026-10-08 (P10). It is named with what speaks against it, and is not called ready. A note in the register tells its pair in our own two acts, with a small program and its test; its wording and its status are untouched.

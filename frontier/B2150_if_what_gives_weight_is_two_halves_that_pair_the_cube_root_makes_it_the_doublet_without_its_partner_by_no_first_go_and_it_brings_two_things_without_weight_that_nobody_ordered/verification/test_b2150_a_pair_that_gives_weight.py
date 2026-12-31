@@ -20,4 +20,12 @@ def test_the_tie_by_hand():
 
 
 def test_the_page():
-    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "the price is halved there and not paid", "0 of 19"): assert s in PAGE, s
+    for s in ("the sentence and the price are sm2's", "Nothing here is claimed as new", "that would be to look", "M199", "the price is halved there and not paid", "cannot be finished by more of itself", "0 of 19"): assert s in PAGE, s
+
+
+def test_what_is_left_if_all_weights_come_of_pairs():
+    """section 5: the run and its plant, and the direction by hand: four pairs, less one for the weak force, less one for the strong"""
+    o = subprocess.run([sys.executable, "-B", "left_without_weight.py"], cwd=HERE, capture_output=True, text=True, timeout=300); assert o.returncode == 0 and o.stdout == (HERE / "left_without_weight_out.txt").read_text(encoding="utf-8")
+    assert subprocess.run([sys.executable, "-B", "left_without_weight.py", "plant"], cwd=HERE, capture_output=True, text=True, timeout=300).returncode == 1
+    import left_without_weight as W
+    assert W.left((1, 2), [W.tens(2, 0, 0), W.tens(2, 1, 1), W.mixed(2, 0, 0), W.mixed(2, 1, 1)]) == (4 - 1 - 1, 1) and W.left((3,), [W.tens(1, 0, 0), W.mixed(1, 0, 0)]) == (0, 1)

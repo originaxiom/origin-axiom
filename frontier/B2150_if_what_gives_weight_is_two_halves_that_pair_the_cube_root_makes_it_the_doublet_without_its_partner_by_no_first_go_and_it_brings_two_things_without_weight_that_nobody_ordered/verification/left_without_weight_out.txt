@@ -1,0 +1,4 @@
+three signs: 39 patterns of tens, 247 with five-bars | tens alone: left [1, 2] | all by pairs: left [3, 4], and one more that the strong force makes weigh: True
+a direction, one and two: 3 patterns of tens, 5 with five-bars | tens alone: left [1] | all by pairs: left [2], and one more that the strong force makes weigh: True
+one kind that holds all three: 1 patterns of tens, 1 with five-bars | tens alone: left [0] | all by pairs: left [0], and one more that the strong force makes weigh: True
+exit 0

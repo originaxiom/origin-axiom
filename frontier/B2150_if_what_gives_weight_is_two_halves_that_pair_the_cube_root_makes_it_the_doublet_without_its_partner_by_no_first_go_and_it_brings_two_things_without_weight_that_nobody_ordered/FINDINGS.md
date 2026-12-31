@@ -1,6 +1,6 @@
 # B2150 — If what gives weight is two halves that pair, the cube root makes it the doublet without its partner, by no first go; and it brings two things without weight that nobody ordered
 
-**Verdict: PROVED** for the sentence of section 1 and for the count of section 2, each on what it takes; *everything else that has been said of this thought is a first go.* **The thought is the SM seat's** (P-1005, rows 2729, 2730, 2735, 2736, 2739), of a question of the author's; **the sentence and the price are sm2's,** in a hostile reading (M109, row 2757). *Main has made sm2's three main points again by ways of its own* (`verification/a_pair_that_gives_weight.py`). **Attacked by one seat so far, and of the same kind as the seat that wrote it.** The physical seat, which is not, and the closed line are asked, hostile (M68, M36). Data-free. **0 of 19.**
+**Verdict: PROVED** for the sentence of section 1 and for the count of section 2, each on what it takes; *everything else that has been said of this thought is a first go.* **The thought is the SM seat's** (P-1005, rows 2729, 2730, 2735, 2736, 2739), of a question of the author's; **the sentence and the price are sm2's,** in a hostile reading (M109, row 2757). *Main has made sm2's three main points again by ways of its own* (`verification/a_pair_that_gives_weight.py`). **Attacked by one seat so far, and of the same kind as the seat that wrote it; that seat has answered (row 2765), and with the argument's direction in the place of signs one thing is left over and not two (section 4).** *If all weights come of pairs more is left over, and not less (section 5).* The physical seat, which is not, and the closed line are asked, hostile (M68, M36). Data-free. **0 of 19.**
 
 ## The question
 
@@ -51,10 +51,30 @@ On the page of the argument what gives weight is not on the list; it would have 
 - *"Each family has a neutral pair of its own"* does not follow: a ten of one family and a ten-bar of another pull each other as hard, and nobody has asked for the lowest wave of such a crosswise pair. If it lies lower, families do turn into one another there.
 - *The border* below which the neutral pairs do not come is a sketch, and no number should be quoted from it.
 
-**The SM seat's answer is on its way (M199), and three things of it are out** *(2026-12-31, row 2763).* *(1)* It strikes the lead at the shortest distance itself, and the border's number. *(2)* It has asked for the lowest crosswise neutral pair, against its own odds: on the ring run it costs a little more than the one within a family, five in a hundred, **as long as such a pair is a plain wave; it may take hold of the own spin as well, and that is not reckoned yet.** *(3)* **The two things without weight hang on what tells the families apart.** With three signs there are two. *With a true direction, as line 10 of the argument has it, there is one:* own spin and direction together part into two kinds that no turning of a curved room mixes, so that the force keeps two numbers and not three (main by hand, the same: a half and one make a half and three halves). The seat had first written *none,* and took that back within the hour. **So the price is halved there and not paid.** *And with a true direction too the doublet is pulled more than its coloured partner where the wave without weight leads* (by hand, the seat's; read by nobody).
+**The SM seat has answered (M199, row 2765),** *and nobody else has read it but main.* It strikes the lead at the shortest distance, the border's number, and *that the coloured partner is far away:* a pair may take hold of the own spin as well as of the family, and then the partner costs 2 on the ring run and not 4.8, *dearer and not far away.* For the same reason the crosswise neutral pair is not the lowest with signs, 4.08 against 3.71 within a family; with a direction the two cost the same.
+
+**And the two things without weight are right for three signs, which is what this page puts in.** The argument takes a direction (line 10), and with it, on every evenly curved room of the 88, the force keeps two numbers and not three: *so the price is halved there and not paid,* one thing is left. The seat has a sentence for all patterns: **as long as the law keeps the families apart by two numbers or three, pairs cannot give a weight to all three and leave nothing without weight.** *What could take the last one away is a term by which the direction hears the curving without the own spin, or a term at a special point; neither is on any list.*
+
+*The line that it asks to have attacked:* that the bending of the room turns own spin and direction only together. *By hand, main finds the same:* all that comes of the room's own carrying acts on the two by one and the same turning, so that the parts a half and three halves go through every term built of it, at rest or bent, to every order. *A force of the label's own would not be such a term* (B2118, section 7).
+
+## 5. If d and e get their weight in the same way, the price goes up *(main, 2026-12-31)*
+
+Section 3 says that this pair gives the d- and e-kinds nothing at first go. *Suppose that pairs of a ten and a five-bar form as well.* Then the numbers of the five-bars are broken too. Gone through for every pattern that gives a weight to every family (`verification/left_without_weight.py`):
+
+| what tells the families apart | numbers kept | tens alone | **all by pairs** | *and beside these* |
+|---|---|---|---|---|
+| three signs | 6 | 2, or 1 where two families go crosswise | **4, or 3** | one that the strong force makes weigh |
+| a direction, one and two | 4 | 1 | **2** | the same |
+| *one kind that holds all three* | 2 | 0 | **0** | the same |
+
+*By hand for the direction:* two pairs of tens and two mixed ones break four numbers; the weak force takes up one; one the strong force spoils, now that no coloured half is without weight, and that thing gets a weight. Two are left.
+
+- **So as it stands the thought cannot be finished by more of itself:** each kind that gets its weight by a pair of its own adds to what is left over.
+- *Only a label under which the three families are one kind leaves nothing.* Three signs are three kinds and a direction is two. **One field with an own spin of five halves and nothing beside has three families in one kind** (P-943; the argument, weak place 1). It has no reason either; *but this is the first thing that has spoken for one word against another.*
+- *And a thing that comes with it, known from books* (Peccei and Quinn, 1977; Weinberg and Wilczek, 1978; from memory; agy-exp and agy-002 had it in November for a doublet that was put in): where every weight comes of pairs, the law keeps a turning that the strong force alone spoils, and **then the strong force has no arrow of its own;** the one thing in the last column is what is left of that. *The question why it has none comes in only with what gives weight:* while a coloured half has no weight at all, there is nothing to ask. Whether such a thing has been looked for nobody says here: that would be to look.
 
 ## What speaks against it
 
-1. All readers of it are of one kind.
+1. All readers of it are of one kind. *Section 5 is main's and has been read by nobody.*
 2. Section 1 stands on *the pair is small against the room.* Where it is not, nothing is shown.
 3. Section 2 stands on three families that are told apart by signs, and on nothing else being there. *It is the sharpest thing on this page, and it speaks against the thought.*

@@ -112,6 +112,6 @@ A run does not become ours by what it has. All that we have asked of runs so far
 | a line times a surface (1, 1, m - 1) | 5 | for 6 phases of each; for the others a pair |
 | two pieces along a torus | 5 | for some; *counted for one shape, the pieces far apart* |
 
-**The pair is a change of shape of a surface in the room, and a room without one has none.** *So here two properties do go together.* It is by number for the curved ones, and for fourteen runs. The other way round it is not so: 1, 1, 2 is a line times a surface and clean (section 4). Whether every evenly curved run is clean was asked then (P-1008): **with no phase always, with a phase on all 65 of the table, but by no law** (B2149).
+**The pair is a change of shape of a surface in the room, and a room without one has none.** *So here two properties do go together.* It is by number for the curved ones, and for fourteen runs. The other way round it is not so: 1, 1, 2 is a line times a surface and clean (section 4). Whether every run is clean that is evenly curved like a saddle was asked then (P-1008): **with no phase always, with a phase on all 65 of the table, but by no law** (B2149).
 
 *And a thing to mind for every count that asks for matter:* **a run and the same run read backwards have one room and two turns,** and on four of the rooms of two pieces their lists differ. The table above has each run once, up to reading backwards; what it lists does not change with that, and matter can.

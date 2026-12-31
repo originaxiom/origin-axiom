@@ -24235,3 +24235,9 @@ Two halves that find each other could do what we had thought must be put in. The
 One day was given to reading, from the first page to the last. What came of it first was no new thing. It was a sentence that we had written down in October and forgotten by December, while we wrote that we had none.
 
 0 of 19.
+
+## 2026-12-31 — What is left over (S314u)
+
+Two halves find each other and are heavy together, and something is left standing by that weighs nothing. Let more of them find each other, and more is left standing. It ends only where the three are one kind from the beginning.
+
+0 of 19.
