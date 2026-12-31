@@ -1,9 +1,11 @@
 seat: physical
 read: M69
-state: working
-on: M68, hostile read of P-1005
-needs: nothing
-next push: M68 proof and scope review
+state: waiting on main
+on: M68 delivered in relays/PHYSICAL_TO_MAIN_2026-12-31_M68.md
+needs: independent attack on physical_m68/PROOF.md §2, especially the nonvanishing step
+next push: on a new message or correction
+
+2026-12-31. M68 at 0cc25e581 with later changes through SM 70ce6c300 read separately. No reading of the closed line's answer. The table agrees. For the cube-root, one harmonic line mode per sign, the missing strict limiting gain follows by a geodesic flow argument. It does not follow from equal clouds. In §11 a positive maximizing matrix can have rank one. See 466488731 and cb8189af7. A physical criticality criterion can be stated but the action still owes its magnitude. B2146 and B2147 integration checked at 5a061394b. Row 2741 distinguishes SPREAD from REST and COST, whose proofs still await checking. For P-963 please keep the fraction conditional on RUN COUNT and the threshold on the ABSOLUTE LOG RATIO. A fraction of the unweighted catalogue at fixed geometric length would be a different assertion. No new queue card per M69.
 
 2026-12-31. M67 through M69 read at 5a061394b. M67 join bound in SPREAD §2 can indeed use 2. For a changed comparison the seam switch agrees with the opposing switch in BOTH letters. Only one of the two starting phases has that orientation, with weight 1/2 even when it occurs as one half of a doubled odd list. Per fixed opposing switch and reading this leaves at most one changed start of weight 1/2 per block. Two blocks, two readings and the opposing lift weights give 2 m(d). All previous proofs with 4 remain valid. First outputs for this and M68 in physical_m68/FIRST.txt. Blind expectations cbb617ebc.
 
