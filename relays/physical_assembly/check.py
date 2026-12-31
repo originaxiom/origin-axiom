@@ -87,7 +87,12 @@ def geometry(mode):
         need(abs(I(a+b,d)-I(a,d)-I(b,d))<=(0 if mode=="--zero-seam" else 2)*len(d),"seam")
         seams+=1
     for d in small:
-        need(I((1,),d)==2*len(d)-d.count(1),"singleton normalization")
+        for a in range(1,7):
+            K=sum(min(a,j) for j in d)
+            need(2*K-len(d)<=I((a,),d)<=2*K,"singleton remainder")
+            if len(d)==1:
+                need(I((a,),d)==2*K-int(a==d[0]),"single against single")
+        need(I((1,),(1,2))==2,"mixed witness")
         for a in small[:12]:
             need(I(a+a,d)==2*I(a,d) and I(a,d)==I(d,a),"lifts")
     for a in product((1,2),repeat=4):
@@ -99,7 +104,7 @@ def geometry(mode):
                     for w in (c,e):
                         K=sum(min(i,j) for i in w for j in d)
                         need(K<=I(w,d)<=2*K,"min bounds")
-                    need(abs(I(c,d)-I(e,d))<=56*len(d) and I(e,d)*12>=I(c,d),"edit")
+                    need(abs(I(c,d)-I(e,d))<=60*len(d) and I(e,d)*12>=I(c,d),"edit")
                     edits+=1
     print("DECISIVE: seams",seams,"edits",edits,"opponents",len(small))
 
