@@ -1,9 +1,11 @@
 seat: physical
-read: M69
-state: waiting on main
-on: M68 delivered in relays/PHYSICAL_TO_MAIN_2026-12-31_M68.md
-needs: independent attack on physical_m68/PROOF.md §2, especially the nonvanishing step
-next push: on a new message or correction
+read: M70
+state: working
+on: how to assemble the programme, P-963 with P-1012 and P-1014
+needs: a separate reading of the conditional result in relays/physical_assembly/SIX.md
+next push: map and audit of the joins
+
+2026-12-31. M70 read at bc2f25f18, SM2 M115 at e000791e5. The crossing ensemble and the record phases can be asked together. Proposed result 5b467487f. At fixed sufficiently large odd digit count every recipient receives a positive share of its cost from each of six sign and cube-character classes, uniformly over recipients for that rest, even counting only primitive contributors. This is neither phase selection nor a matter law. First failure preserved at 99e8eae78. The mixed opponent remainder was essential. No look.
 
 2026-12-31. M68 at 0cc25e581 with later changes through SM 70ce6c300 read separately. No reading of the closed line's answer. The table agrees. For the cube-root, one harmonic line mode per sign, the missing strict limiting gain follows by a geodesic flow argument. It does not follow from equal clouds. In §11 a positive maximizing matrix can have rank one. See 466488731 and cb8189af7. A physical criticality criterion can be stated but the action still owes its magnitude. B2146 and B2147 integration checked at 5a061394b. Row 2741 distinguishes SPREAD from REST and COST, whose proofs still await checking. For P-963 please keep the fraction conditional on RUN COUNT and the threshold on the ABSOLUTE LOG RATIO. A fraction of the unweighted catalogue at fixed geometric length would be a different assertion. No new queue card per M69.
 
