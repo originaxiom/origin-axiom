@@ -1,0 +1,19 @@
+LLLLFFF: trace 12, phases that it keeps: 12
+  the surface: a six times is nothing to 2e-15, and so is a^-1 b b to 2e-13; they turn the same way; determinants of a and b +1, -1; the remainder is a way along the surface: True; the run done twice gives a and b back to 3e-12; the turn is a half-turn of the surface (trace 2e-14, determinant +1, fits to 2e-16)
+  a cube root              steps: in the surface 1, along the line 1; changes of shape 3, the turn's trace on them +1.000: of the one hand 4, of the other 1 | 2 phases (a carries 2 sixths, a carries 4 sixths)
+  a cube root with a sign  steps: in the surface 1, along the line 1; changes of shape 1, the turn's trace on them +1.000: of the one hand 3, of the other 0 | 4 phases (a carries 1 sixths, a carries 5 sixths)
+  a cube root with a sign  steps: in the surface 1, along the line 1; changes of shape 3, the turn's trace on them +1.000: of the one hand 4, of the other 1 | 2 phases (a carries 2 sixths, a carries 4 sixths)
+  a sign                   steps: in the surface 1, along the line 1; changes of shape 1, the turn's trace on them +1.000: of the one hand 3, of the other 0 | 1 phases (a carries 0 sixths)
+  a sign                   steps: in the surface 1, along the line 1; changes of shape 3, the turn's trace on them +1.000: of the one hand 4, of the other 1 | 2 phases (a carries 3 sixths)
+  nothing                  steps: in the surface 1, along the line 1; changes of shape 1, the turn's trace on them +1.000: of the one hand 3, of the other 0 | 1 phases (a carries 0 sixths)
+exit 0
+LFLFFFF: trace 24, phases that it keeps: 24
+  steps (or the size) 1, bendings 2, the turn's trace on the bendings +2.000: of the one hand 3, of the other 0 | for 23 phases
+  steps (or the size) 1, bendings 2, the turn's trace on the bendings +2.000: of the one hand 3, of the other 0 | for 1 phases
+  (the relations hold to 2e-08)
+exit 0
+LLFLLFLLF: trace 36, phases that it keeps: 36
+  steps (or the size) 1, bendings 2, the turn's trace on the bendings +2.000: of the one hand 3, of the other 0 | for 35 phases
+  steps (or the size) 1, bendings 2, the turn's trace on the bendings +2.000: of the one hand 3, of the other 0 | for 1 phases
+  (the relations hold to 1e-07)
+exit 0
