@@ -26,7 +26,10 @@ that two banking seats and main are not three writers of arc numbers, ledger row
      at the end (B6, B7), and the harvest row, which the tool writes itself from the queue's record. [ADDED 2026-11-29,
      main's M94] And the arc's chain of evidence, BANKING_RECORD.json in the arc's folder, written by the tool alone: the
      card, both opened verdicts (each seat's code, branch, verdict file, its commit, its seal, its word and its reason), how
-     the card was banked, and for a settlement the entry's commit, its settler, its outcome and its reason;
+     the card was banked, and for a settlement the entry's commit, its settler, its outcome and its reason. [ADDED
+     2026-12-31, Review 105, R105-5: the list left out two writes that the tool makes] And docs/CAMPAIGN_STATUS.md's
+     LATEST line (main's M89), and the views that step 6 regenerates; REWRITTEN below names the four files that every
+     landing writes again;
   6. THE COMMIT, then the views regenerated (D16) and the commit amended with them;
   7. THE CHECKS on that commit: every gate (D17) and the full suite with `-rfE` (D18), compared with
      queue/KNOWN_FAILURES.json (T10). A failure or a red gate the list does not hold refuses the landing;

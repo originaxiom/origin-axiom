@@ -1,6 +1,6 @@
 # B2152 — What stands beside the known things, by kind: on the closed list nothing keeps the unseen light; and where matter is the force's own, a sign that is left over parts twelve kinds that hear no known force from the three families
 
-**Verdict: PROVED** for its two tables, which are arithmetic; *everything that is said of dark matter here is by kind, and a question.* Main, at two questions of the author's (P-1014, P-1015), 2026-12-31. **Read by nobody yet;** asked hostile of sm3 (M142). Data-free: no share, no weight and no measured number is on this page. **0 of 19.**
+**Verdict: PROVED** for its two tables, which are arithmetic; *everything that is said of dark matter here is by kind, and a question.* Main, at two questions of the author's (P-1014, P-1015), 2026-12-31. **Attacked by sm3 within hours (M142; in, row 2790): the sign holds, and what main had asked of it gets a plain no** (section 2). Data-free: no share, no weight and no measured number is on this page. **0 of 19.**
 
 ## The question
 
@@ -42,6 +42,14 @@ The run is L L P, closed with an axis of six that is put in, with the five phase
 > **Every kind that stands of one hand is plus. Twelve kinds hear none of the known forces and are minus.** *So as long as nothing with a minus takes a value, the lightest of all kinds with a minus can never decay into what we know.*
 
 **What this does not say.** *Which* of the 112 with a minus is the lightest: a hundred of them hear known forces, and if one of those is, it is no dark thing. How heavy it is. Whether the force that is left over is still there, since its sums are not nought (B2059); in books such a circle becomes heavy, and a sign of it stays if what makes it heavy is plus. *And the axis, the run and the phases are put in.* **sm3 has asked what the left-over forces themselves want, of its own accord, with what it expected out before this page** (row 2786; read whole by main, its sums for this example the same): *they are forces between the families.* On this run three families stand in 38 ways, the known force balances in each, **and what is left over always asks for something more: in 30 ways for matter that hears it and not the known force, in 8 for two fields and no more matter.** *Nobody has attacked that yet, and the field that it needs is named and not found.*
+
+> **ANSWERED BY sm3 (M142, row 2790): the sign is real, and it makes no silent thing.** *What holds:* it is a half turn of the circle that is left over; all that stands with one hand is plus; what gives weight and what parts the five letters are plus. **The plain no:** the lightest thing with a minus is never a silent one alone. The background has a free angle. Below about 64 degrees of it the lightest with a minus is a ten, *which hears the known forces;* above, the twelve silent ones lie lowest, **and with them, wave for wave, a twin that hears.** Only what lies beyond the first reckoning parts the two, and nobody has reckoned that. And the sign does not outlive every mending: a field that takes up the circle keeps it or breaks it, as it moves an even or an odd number of steps.
+>
+> **And the history has no field of its own that mends what is left over.** The force has none; the room has place for one field of forms, which would be put in, and that one mends none of the 38 ways with the axis six and none of the 262 with ten. *So what is left over asks for something that is not there of itself. sm3 does not call it forbidden.*
+>
+> *Heard on the way, and not looked for:* one kind that hears the known force stands without weight on this room, as one field without direction in our four, **with just the charges that would give the lower ones of all three families their weight.** For the upper ones there is none. Three things against joy, in sm3's words: it brings its coloured partner along; *without weight* is the first reckoning only; and whether it couples at all is not reckoned.
+>
+> *(Its weights are for waves without direction; a wave with a direction or a matter wave with a minus may lie lower, and then the 64 degrees move. The twin does not.)*
 
 ## 3. Beside the ledger of August, by kind and not by number
 

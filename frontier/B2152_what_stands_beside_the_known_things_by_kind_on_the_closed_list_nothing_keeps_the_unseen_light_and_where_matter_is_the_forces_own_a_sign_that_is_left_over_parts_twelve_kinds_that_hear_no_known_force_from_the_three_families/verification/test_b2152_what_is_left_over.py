@@ -13,4 +13,4 @@ def test_the_sums_of_the_page():
 
 
 def test_the_page_says_what_it_is_not():
-    for s in ("Read by nobody yet", "none of it read", "The thought came after the wish", "That dark matter is this.", "Nothing of ours, neither then nor now"): assert s in PAGE, s
+    for s in ("it makes no silent thing", "never a silent one alone", "none of it read", "The thought came after the wish", "That dark matter is this.", "Nothing of ours, neither then nor now"): assert s in PAGE, s

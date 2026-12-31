@@ -24313,3 +24313,11 @@ On another sheet a small sign was left over that we had been treating as a fault
 And the same voice asked since when the world stands still. Since Christmas, we had to say. Before that nobody here had thought so.
 
 0 of 19.
+
+## 2026-12-31 — All the parts on one table (S315f)
+
+For a week we had carried one bone at a time to the door and asked whether it was an animal. Tonight we were asked to lay all of them out first.
+
+Somebody else had already been listening for a long time, in another room, starting from two things that can be told apart.
+
+0 of 19.

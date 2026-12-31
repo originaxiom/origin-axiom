@@ -40,7 +40,7 @@
 6. **At what size, as a number, and carried there by what?** *(observables: at_size, carried_there_by)*
 7. **What do the ties change in the band?** *Nothing, or how much* (ties).
 8. **How many hands has each piece?** *Each piece's hands, by name* (error: pieces[].hands; prediction: parameters[].hand).
-9. **What is a look?** *Fixed: a run that does not end is no look; one that ends is the look, whatever is found afterwards* (look: once).
+9. **What is a look?** *Fixed: a run that is begun is the look, whether it ends or not: its record is written before the values are opened, and it is never run again, whatever is found afterwards* (look: once). *Changed in Review 105 (R105-2): the words said that a run that does not end is no look, while the program counted it as one.*
 
 *And one that the plan added since:* **what has the history's standing still cost** (history: price_of_standing_still)?
 

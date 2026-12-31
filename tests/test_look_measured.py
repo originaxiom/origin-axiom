@@ -5,7 +5,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 LIST = json.loads((ROOT / "scripts" / "look" / "measured.json").read_text(encoding="utf-8"))
 PAGE = (ROOT / "docs" / "look" / "WHAT_IS_MEASURED.md").read_text(encoding="utf-8")
 NAMED_DIGITS = re.compile(r"\b(2024|2025|6\.0|6\.1|B1066|2 GeV)\b|\(M2\d\d(, item \d)?\)")   # the only digits an entry may hold
-FIELDS = {"key", "words", "kind", "source", "edition_on_record", "at_size", "scheme", "note"}
+FIELDS = {"key", "words", "kind", "source", "edition_on_record", "at_size", "scheme", "note", "same_as"}
 
 
 def test_every_entry_has_its_fields_and_no_value():
@@ -19,6 +19,16 @@ def test_every_entry_has_its_fields_and_no_value():
         # size of 2 GeV, and the arc that read an edition (B1066).
         said = json.dumps({f: v for f, v in e.items() if f != "key"}, ensure_ascii=False)    # the key names; it holds no value
         assert not re.search(r"\d", NAMED_DIGITS.sub("", said)), (e["key"], NAMED_DIGITS.sub("", said))
+        # CHANGED 2026-12-31 (Review 105, R105-4): a named number was let through in any field, so that "6.1 GeV" in the
+        # words passed. Each field may hold only its own: the editions in edition_on_record, a size in at_size, and in
+        # no other field any digit at all
+        for f, v in e.items():
+            if f == "key":
+                continue
+            own = {"edition_on_record": re.compile(r"\b(2024|2025|6\.0|6\.1|B1066)\b"),
+                   "at_size": re.compile(r"\b2 GeV\b|\(M2\d\d(, item \d)?\)")}.get(f)
+            rest = own.sub("", str(v)) if own else str(v)
+            assert not re.search(r"\d", rest), (e["key"], f, v)
         assert not re.search(r"10\^|e-\d|±|\+-", text), e["key"]
 
 
@@ -51,3 +61,11 @@ def test_m237_a_whole_number_or_a_fraction_is_a_value():
     for named in ("2024, and its 2025 update", "at 2 GeV", "6.0 and 6.1 (B1066 read 6.1)", "(M237, item 5)"):
         assert not re.search(r"\d", NAMED_DIGITS.sub("", named)), named
     assert "v" not in NAMED or any(c.split()[0] == "v" for c in FIRST_CELLS)      # v is named by a row of its own, if at all
+
+
+def test_r105_4_a_number_in_the_wrong_field_is_a_value():
+    for f, v in (("words", "about 6.1 GeV"), ("scheme", "2024"), ("at_size", "6.0")):
+        own = {"edition_on_record": re.compile(r"\b(2024|2025|6\.0|6\.1|B1066)\b"),
+               "at_size": re.compile(r"\b2 GeV\b|\(M2\d\d(, item \d)?\)")}.get(f)
+        rest = own.sub("", v) if own else v
+        assert re.search(r"\d", rest), (f, v)

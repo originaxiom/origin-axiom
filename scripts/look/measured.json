@@ -283,7 +283,8 @@
    "source": "Particle Data Group, Review of Particle Physics",
    "edition_on_record": "2024, and its 2025 update (both named on the record)",
    "at_size": "at no energy",
-   "scheme": "no; it is G_F said otherwise, and not a separate measurement"
+   "scheme": "no; it is G_F said otherwise, and not a separate measurement",
+   "same_as": "G_F"
   },
   {
    "key": "dm2_21",

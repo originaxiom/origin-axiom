@@ -91,13 +91,26 @@ def _collect(scope, body):
                             scope.add(x.id, ("opaque", None))
                 if not (isinstance(sub.func, ast.Name) and sub.func.id in FOLD_BUILTINS):
                     for a in list(sub.args) + [k.value for k in sub.keywords]:
-                        if isinstance(a, ast.Name):
+                        # CHANGED 2026-12-31 (Review 105, R105-3): a name handed to any call was taken as changed by it,
+                        # so that print(holds) let a typed claim through. A call cannot change what is a plain literal.
+                        if isinstance(a, ast.Name) and not all(_immutable(v) for v in scope.assigns.get(a.id, [None])):
                             scope.add(a.id, ("opaque", None))
             elif isinstance(sub, (ast.Assign, ast.AugAssign, ast.Delete)):
                 for tg in (sub.targets if isinstance(sub, (ast.Assign, ast.Delete)) else [sub.target]):
                     for x in ast.walk(tg):
                         if isinstance(x, (ast.Subscript, ast.Attribute)) and isinstance(x.value, ast.Name):
                             scope.add(x.value.id, ("opaque", None))
+
+
+def _immutable(v):
+    """a value that no call can change: a literal number, string, True, False or None, or a tuple of such"""
+    if isinstance(v, ast.Constant):
+        return True
+    if isinstance(v, ast.UnaryOp) and isinstance(v.operand, ast.Constant):
+        return True
+    if isinstance(v, ast.Tuple):
+        return all(_immutable(x) for x in v.elts)
+    return False
 
 
 class Taint:
@@ -219,7 +232,11 @@ class Taint:
                 a, b = self.fold(e.left, depth + 1), self.fold(e.right, depth + 1)
                 if UNKNOWN in (a, b):
                     return UNKNOWN
-                return {ast.Add: lambda: a + b, ast.Sub: lambda: a - b, ast.Mult: lambda: a * b}.get(type(e.op), lambda: UNKNOWN)()
+                if isinstance(e.op, ast.Pow) and isinstance(b, (int, float)) and abs(b) > 64:
+                    return UNKNOWN                       # no huge power is reckoned
+                # CHANGED 2026-12-31 (Review 105, R105-3): / // % and ** of literals fold too; only + - * did
+                return {ast.Add: lambda: a + b, ast.Sub: lambda: a - b, ast.Mult: lambda: a * b, ast.Div: lambda: a / b,
+                        ast.FloorDiv: lambda: a // b, ast.Mod: lambda: a % b, ast.Pow: lambda: a ** b}.get(type(e.op), lambda: UNKNOWN)()
             if isinstance(e, ast.Compare):                     # M238, 3: {'holds': 1 == 1}
                 left = self.fold(e.left, depth + 1)
                 rights = [self.fold(c, depth + 1) for c in e.comparators]
@@ -332,8 +349,8 @@ def check_one_source(src, path="<src>"):
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")              # an old file's escape warnings are not this check's business
             tree = ast.parse(src)
-    except SyntaxError:
-        return []
+    except SyntaxError as e:                   # Review 105, R105-3: a file that does not parse was passed, and named nowhere
+        return [(path, getattr(e, "lineno", 1) or 1, "ONE", "the file does not parse, so the check cannot read it")]
     out = []
     for scope, body in _scopes(tree):
         t = Taint(scope)
@@ -342,17 +359,33 @@ def check_one_source(src, path="<src>"):
         # M238: a claim key that takes two different values in one scope (ok=False on one path, ok=True on the last; a
         # literal on an early return and a computed value elsewhere) is chosen by the computation around it, as differing
         # literals in branches already were (check one, the name rule)
+        # CHANGED 2026-12-31 (Review 105, R105-3): any other dict in the scope with the same key, never returned, made the
+        # claim "chosen" and let it through. Only what flows out counts now: a dict that is returned or written, a dict
+        # assigned to a name that a return or a write uses, and what is stored into such a name.
+        nodes = list(_own_nodes(body))
+        is_dict = lambda d: isinstance(d, ast.Dict) or (isinstance(d, ast.Call) and isinstance(d.func, ast.Name) and d.func.id == "dict")
+        out_exprs = [n.value for n in nodes if isinstance(n, ast.Return) and n.value is not None] + \
+                    [n.args[0] for n in nodes if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)
+                     and n.func.attr in ("dump", "dumps") and n.args]
+        outward = {x.id for e in out_exprs for x in ast.walk(e) if isinstance(x, ast.Name)}
         taken = {}
         def take(k, v):
             taken.setdefault(k, set()).add(repr(t.fold(v)) if t.tainted(v) else "computed")
-        for n in _own_nodes(body):
-            for k, v in _pairs(n):
-                take(k, v)
+        for e in out_exprs:
+            for d in ast.walk(e):
+                for k, v in _pairs(d):
+                    take(k, v)
+        for n in nodes:
             if isinstance(n, ast.Assign):
                 for tg in n.targets:
-                    if isinstance(tg, ast.Subscript) and isinstance(tg.slice, ast.Constant) and isinstance(tg.slice.value, str):
+                    if isinstance(tg, ast.Name) and tg.id in outward and is_dict(n.value):
+                        for k, v in _pairs(n.value):
+                            take(k, v)
+                    if isinstance(tg, ast.Subscript) and isinstance(tg.value, ast.Name) and tg.value.id in outward \
+                            and isinstance(tg.slice, ast.Constant) and isinstance(tg.slice.value, str):
                         take(tg.slice.value, n.value)
-            if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr == "update":
+            if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr == "update" \
+                    and isinstance(n.func.value, ast.Name) and n.func.value.id in outward:
                 for k in n.keywords:
                     if k.arg is not None:
                         take(k.arg, k.value)
@@ -367,11 +400,12 @@ def check_one_source(src, path="<src>"):
                     and isinstance(n.func.value, ast.Name):
                 stores += [(n.func.value.id, k.arg, k.value) for k in n.keywords if k.arg is not None]
             dicts = []
-            is_dict = lambda d: isinstance(d, ast.Dict) or (isinstance(d, ast.Call) and isinstance(d.func, ast.Name) and d.func.id == "dict")
             if isinstance(n, ast.Return) and n.value is not None:
                 dicts += [d for d in ast.walk(n.value) if is_dict(d)]
                 if isinstance(n.value, ast.Name):
                     given.add(n.value.id)
+                    _, vals = t.lookup(n.value.id)              # R105-3: d = {'holds': True}; return d
+                    dicts += [v for v in vals or [] if is_dict(v)]
             if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr in ("dump", "dumps"):
                 for a in n.args[:1]:
                     dicts += [d for d in ast.walk(a) if is_dict(d)]
@@ -435,18 +469,39 @@ def check_two_source(src, path="<src>"):
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")              # an old file's escape warnings are not this check's business
             tree = ast.parse(src)
-    except SyntaxError:
-        return []
+    except SyntaxError as e:                   # Review 105, R105-3
+        return [(path, getattr(e, "lineno", 1) or 1, "TWO", "the file does not parse, so the check cannot read it")]
     out = []
-    mod = Scope(tree); _collect(mod, tree.body)
-    for scope, body in _scopes(tree):
-        _collect(scope, []) if scope is mod else None
-    t = Taint(mod)
-    path_into_frontier = False
+    # CHANGED 2026-12-31 (Review 105, R105-3): names were looked up in the module alone, so that a path made inside a
+    # test function was not followed; and only subprocess.run written out was seen, not `from subprocess import run`
+    # nor `import subprocess as sp`. Each call is read now in the scope it stands in, with the names it was imported by.
+    alias = {}                                          # a local name -> "subprocess", "os", "sys", "subprocess.run", ...
     for n in ast.walk(tree):
-        if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute):
+        if isinstance(n, ast.Import):
+            for a in n.names:
+                alias[a.asname or a.name.split(".")[0]] = a.name if a.asname else a.name.split(".")[0]
+        elif isinstance(n, ast.ImportFrom) and n.module in ("subprocess", "os", "sys", "runpy", "importlib", "importlib.util"):
+            for a in n.names:
+                alias[a.asname or a.name] = "%s.%s" % (n.module, a.name)
+    path_into_frontier = False
+    calls = []
+    for scope, body in _scopes(tree):
+        st = Taint(scope)
+        calls += [(n, st) for n in _own_nodes(body) if isinstance(n, ast.Call)]
+    for n, t in calls:
+        if isinstance(n.func, ast.Name) and alias.get(n.func.id, "").count(".") == 1:
+            mod_, attr_ = alias[n.func.id].split(".")
+            if (mod_ == "subprocess" and attr_ in ("run", "check_output", "check_call", "call", "Popen")) or \
+                    (mod_ == "os" and attr_ == "system"):
+                if any(_mentions_frontier(a, t) for a in n.args):
+                    out.append((path, n.lineno, "TWO", "a frontier/ script is run as the lock"))
+            if attr_ in ("spec_from_file_location", "run_path", "run_module", "import_module") and any(_mentions_frontier(a, t) for a in n.args):
+                out.append((path, n.lineno, "TWO", f"a frontier/ producer is loaded by {attr_}"))
+        if isinstance(n.func, ast.Attribute):
             f = n.func
             owner = ast.unparse(f.value) if hasattr(ast, "unparse") else ""
+            head = owner.split(".")[0]
+            owner = (alias.get(head, head) + owner[len(head):]) if head in alias and "." not in alias.get(head, "") else owner
             if owner == "sys.path" and f.attr in ("insert", "append") and any(_mentions_frontier(a, t) for a in n.args):
                 path_into_frontier = True
                 out.append((path, n.lineno, "TWO", "a path into frontier/ is put on sys.path"))
@@ -457,7 +512,7 @@ def check_two_source(src, path="<src>"):
                 out.append((path, n.lineno, "TWO", "a frontier/ script is run as the lock"))
             if owner == "os" and f.attr == "system" and any(_mentions_frontier(a, t) for a in n.args):
                 out.append((path, n.lineno, "TWO", "a frontier/ script is run as the lock"))
-        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in ("exec", "eval", "__import__") and \
+        if isinstance(n.func, ast.Name) and n.func.id in ("exec", "eval", "__import__") and \
                 any(_mentions_frontier(a, t) for a in n.args):
             out.append((path, n.lineno, "TWO", f"{n.func.id} of a frontier/ file"))
     if path_into_frontier:

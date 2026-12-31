@@ -221,6 +221,34 @@ HELD_TABLES = {"CITES_NO_LOCK_AS_FOUND": "scripts/gates/gates.py", "CANNOT_FAIL_
 ENTERED_BY_NAME = {    # the table -> {the name that entered it: "the date -- why"}
     "STANDS_AS_FOUND": {"frontier/B1640_the_frame_audit/FINDINGS.md :: every coupling is" " degenerate at ω":
                         "2026-12-27 -- the sweep reads over a line break since that day; the audit that corrected the sentence quotes it"},
+    "LITERAL_PROOF_AS_FOUND": {
+        'frontier/B1215_codex_transcript_harvest/verification/tail_selection.py':
+            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
+        'frontier/B1871_one_tick_or_two_acts_verified/verification/test_b1871_one_tick_or_two_acts_verified.py':
+            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
+        'frontier/B1893_the_second_enforcement_series_verified_and_landed/verification/test_b1893_the_second_enforcement_series_verified_and_landed.py':
+            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
+        'tests/test_b556_three_half_law.py':
+            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
+        'tests/test_b713_chirality.py':
+            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
+        'tests/test_wave_b931_b933.py':
+            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
+    },
+    "PRODUCER_IN_LOCK_AS_FOUND": {
+        'tests/test_b1407_l209.py':
+            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
+        'tests/test_b1408_precision.py':
+            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
+        'tests/test_b1707_w111_on_main.py':
+            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
+        'tests/test_b511_d5.py':
+            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
+        'tests/test_b578_massey.py':
+            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
+        'tests/test_b775_phase2.py':
+            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
+    },
 }
 
 

@@ -153,7 +153,10 @@ class Reckoning:
                     raise Neither(f"the error of {name} at its two ends ({ends:.3g}) and by the slope ({slope:.3g}) disagree; "
                                   "the residual is not straight enough over the error to say")
                 dev.append(ends)
-            pieces.append(math.sqrt(sum(d * d for d in dev)))
+            # CHANGED 2026-12-31 (Review 105, R105-2): the measured errors were added by squares whatever the form said;
+            # they are summed as the form says the pieces are. The line as it stood:
+            #     pieces.append(math.sqrt(sum(d * d for d in dev)))
+            pieces.append(combine(dev, form["error"]["summed"]))
         if form["error"]["spread_between_hands"] == "in S":
             spread = 0.0
             for p in form["prediction"]["parameters"]:
@@ -197,6 +200,26 @@ def points(axes):
     return [tuple(p) for p in itertools.product(*grids)] if grids else [()]
 
 
+def neighbours(axes):
+    """every pair of neighbouring points of the walk, (p, q, i) with q one step past p along axis i, found by counting
+    the steps in whole numbers. CHANGED 2026-12-31 (Review 105, R105-1, both readers of the code): the next step was
+    looked for as p[i] + step, a sum of broken numbers that differs in its last digit from the point of the grid, so that
+    6 of 20 pairs were missed on [0, 1], 14 on [-1, 1] and 16 on [-0.5, 0.9]. The line as it stood, in roots and in
+    walk_keeps_its_rate:
+        q = list(p); q[i] = p[i] + step; q = tuple(q)
+        if q not in index:
+            continue"""
+    grids = [[lo + (hi - lo) * j / (GRID - 1) for j in range(GRID)] for _, (lo, hi) in axes]
+    out = []
+    for idx in itertools.product(range(GRID), repeat=len(axes)):
+        p = tuple(g[j] for g, j in zip(grids, idx))
+        for i in range(len(axes)):
+            if idx[i] + 1 < GRID:
+                q = p[:i] + (grids[i][idx[i] + 1],) + p[i + 1:]
+                out.append((p, q, i))
+    return out
+
+
 def refine(f, start, axes, sense):
     """Coordinate search in the cell around a point of the grid; sense +1 finds a smaller f, -1 a larger one."""
     x = list(start)
@@ -221,25 +244,19 @@ def roots(rk, axes, pts, cache):
     """Every step of the grid at which the residual changes sign, bisected to its root (M232, fault 1)."""
     out = []
     names = [s for s, _ in axes]
-    index = {p: n for n, p in enumerate(pts)}
-    for p in pts:
-        for i, (_, (lo, hi)) in enumerate(axes):
-            step = (hi - lo) / (GRID - 1)
-            q = list(p); q[i] = p[i] + step; q = tuple(q)
-            if q not in index:
-                continue
-            ra, rb = cache[p][0], cache[q][0]
-            if ra == 0 or ra * rb > 0:
-                continue
-            a, b = p[i], q[i]
-            for _ in range(60):
-                m = (a + b) / 2
-                rm = rk.at(dict(zip(names, p[:i] + (m,) + p[i + 1:])))[0]
-                if (rm > 0) == (ra > 0):
-                    a = m
-                else:
-                    b = m
-            out.append(p[:i] + ((a + b) / 2,) + p[i + 1:])
+    for p, q, i in neighbours(axes):                     # R105-1: every pair, counted in whole steps
+        ra, rb = cache[p][0], cache[q][0]
+        if ra == 0 or ra * rb > 0:
+            continue
+        a, b = p[i], q[i]
+        for _ in range(60):
+            m = (a + b) / 2
+            rm = rk.at(dict(zip(names, p[:i] + (m,) + p[i + 1:])))[0]
+            if (rm > 0) == (ra > 0):
+                a = m
+            else:
+                b = m
+        out.append(p[:i] + ((a + b) / 2,) + p[i + 1:])
     return out
 
 
@@ -255,6 +272,9 @@ def luck(form, values):
     for r in form["luck"]["ranges"]:
         lo, hi = float(r["range"][0]), float(r["range"][1])
         logs = r["spaced"] == "evenly in its logarithm"
+        held = values["values"][r["key"]]["value"]
+        if not lo <= held <= hi:                  # Review 105, R105-2: a range that does not hold the value asks nothing of it
+            raise Neither(f"the range for luck of {r['key']} does not hold its measured value")
         c = {"YES": 0, "NO": 0, "NEITHER": 0}
         for j in range(LUCK_POINTS):
             t = (j + 0.5) / LUCK_POINTS
@@ -289,17 +309,13 @@ def walk_keeps_its_rate(form, axes, pts, cache, k):
     rates = rates_of(form)
     if not axes or any(r is None for r in rates):
         return
-    index = set(pts)
-    for p in pts:
-        for i, ((sym, (lo, hi)), rate) in enumerate(zip(axes, rates)):
-            step = (hi - lo) / (GRID - 1)
-            q = list(p); q[i] = p[i] + step; q = tuple(q)
-            if q not in index:
-                continue
-            (ra, Sa), (rb, Sb) = cache[p], cache[q]
-            room = rate * step * (1 + 1e-9) + 1e-12 * (1 + abs(ra) + abs(rb))
-            if abs((abs(ra) - k * Sa) - (abs(rb) - k * Sb)) > room or abs(k * Sa - k * Sb) > room:
-                raise Neither(f"the form's rate bound for {sym} is false: two steps of the walk differ by more than it allows")
+    for p, q, i in neighbours(axes):                     # R105-1: every pair, counted in whole steps
+        (sym, (lo, hi)), rate = axes[i], rates[i]
+        step = (hi - lo) / (GRID - 1)
+        (ra, Sa), (rb, Sb) = cache[p], cache[q]
+        room = rate * step * (1 + 1e-9) + 1e-12 * (1 + abs(ra) + abs(rb))
+        if abs((abs(ra) - k * Sa) - (abs(rb) - k * Sb)) > room or abs(k * Sa - k * Sb) > room:
+            raise Neither(f"the form's rate bound for {sym} is false: two steps of the walk differ by more than it allows")
 
 
 def verdict_at(form, values):
@@ -391,7 +407,12 @@ def sha(path):
 
 
 def records_dir(form, root):
-    return pathlib.Path(root) / form["look"]["records"]
+    """the form's one folder of records, which must lie inside the repository (Review 105, R105-2)"""
+    root = pathlib.Path(root).resolve()
+    rec = (root / form["look"]["records"]).resolve()
+    if rec != root and root not in rec.parents:
+        raise Neither("the form's folder of records lies outside the repository")
+    return rec
 
 
 def already_looked(records, seal):

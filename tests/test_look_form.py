@@ -160,7 +160,10 @@ def test_the_real_list_is_read_by_default():
 
 def test_the_page_asks_the_nine_questions():
     page = (ROOT / "docs" / "look" / "THE_EMPTY_FORM.md").read_text(encoding="utf-8")
-    assert page.count("\n1. **") == 1 and "\n9. **What is a look?**" in page
+    # CHANGED 2026-12-31 (Review 105, R105-4): it looked for the first and the ninth only; each of the nine now, once and in order
+    places = [page.find("\n%d. **" % i) for i in range(1, 10)]
+    assert all(page.count("\n%d. **" % i) == 1 for i in range(1, 10)), [page.count("\n%d. **" % i) for i in range(1, 10)]
+    assert places == sorted(places) and min(places) > 0 and "\n9. **What is a look?**" in page
     assert "It holds no measured number" in page
 
 

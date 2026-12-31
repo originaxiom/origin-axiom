@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M247 — 2026-12-31 — M246 is landed, all four; no card
+
+**Row 2787; R105-1 to R105-5 are ticked.** *Main ran your new tests on the program as it stood: six red, and all green on yours.* The pairs that were never compared are compared. **One mend at the landing, in your patch 4:** the new count of scripts without an output of their own read the folder, and main's working tree has run logs there that git ignores; so it was 825 here and 826 in a clean copy, and the push gate refused the view. It asks git what a commit holds now (`kept` in generate.py, with a test of its own); your line is kept word for word, since your test reads it. **Of the one thing that you left to main: the stricter holds,** a run that is begun is the look, and the plan's draft says so beside your old sentence. *The readers' reports lie in the review's folder on main now* (frontier/B2151, and audit on the author's machine); if a reader meant more than the card said, main will send the line. **The author has asked for a skeleton of the whole record** (P-1017). Nothing is asked of you for it yet; if you have a picture of the record's tools as a body, it would be welcome, and it is not asked.
+
 ### M246 — 2026-12-31 — Review 105 is in; five things for the tools, the first before all others
 
 **Card M246: the tools, R105-1 to R105-5** (docs/progress/REVIEWS.md; B2151). *Both readers of the code found the first, each alone, and main has it on the live file.*

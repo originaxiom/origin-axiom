@@ -124,6 +124,17 @@ def m240_checks(form):
            [x.get("key") for x in listed(form, "inputs") if x.get("measured") is True]
     for k in sorted({k for k in keys if keys.count(k) > 1}):
         out.append(f"the measured name {k!r} is taken twice; one key, one name")
+    alias = same_as()                             # R105-2: two names for one measured thing are one key
+    for k in sorted({k for k in keys if k in alias and alias[k] in keys}):
+        out.append(f"the measured names {k!r} and {alias[k]!r} are one thing; one key, one name")
+    # R105-2: with nothing carried, the factor is one, and no other
+    for i, o in enumerate(obs):
+        if o.get("carried_there_by") == NOT_CARRIED and o.get("carry_factor") not in (None, "") and str(o.get("carry_factor")).strip() != "1":
+            out.append(f"observables[{i}].carry_factor: it is carried by nothing, so its factor is 1")
+    # R105-2: the one folder of records lies inside the repository
+    rec = form.get("look", {}).get("records") if isinstance(form.get("look"), dict) else None
+    if isinstance(rec, str) and rec and (rec.startswith(("/", "\\", "~")) or ".." in rec.replace("\\", "/").split("/") or ":" in rec):
+        out.append("look.records: a folder inside the repository, named from its root, with no .. in it")
     # way 4: an input that is not measured says how its cases combine
     for i, x in enumerate(listed(form, "inputs")):
         c = x.get("combined_by")
@@ -226,6 +237,8 @@ def symbols_in(expr):
         if isinstance(n, ast.Call):
             if not (isinstance(n.func, ast.Name) and n.func.id in FUNCS) or n.keywords:
                 raise ValueError("only abs, ln, exp and sqrt may be called")
+            if len(n.args) != 1:                  # Review 105, R105-2: ln(x, 10) passed, and was reckoned as ln(x)
+                raise ValueError(f"{n.func.id} takes one thing, and is given {len(n.args)}")
         elif isinstance(n, ast.Name):
             if n.id not in FUNCS:
                 names.add(n.id)
@@ -336,6 +349,11 @@ def wrong_kinds(form):
             if rb is not None and rb != "none" and not (is_number(rb) and rb > 0):
                 out.append(f"{where}[{i}].rate_bound: a positive finite number, or the word none")
     return out
+
+
+def same_as():
+    """{key: the key that it is another name for} (Review 105, R105-2: v is G_F said otherwise)"""
+    return {e["key"]: e["same_as"] for e in json.loads(MEASURED.read_text(encoding="utf-8"))["entries"] if e.get("same_as")}
 
 
 def measured_keys():

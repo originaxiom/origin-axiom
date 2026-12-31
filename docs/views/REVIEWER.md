@@ -20,7 +20,7 @@ result, not the debt.
 | | |
 |---|---|
 | research arcs with findings | **1849** |
-| words of findings prose | **1,870,700** |
+| words of findings prose | **1,871,075** |
 | test lock files referenced | **957** |
 | arcs carrying an authored verdict | **1849** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
@@ -64,8 +64,8 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2152`** (1542 words, 0 locks)  
-“WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main alone, read by nobody yet): on the closed list of all that can stand nothing that is unseen would have to be light, for of 184 kinds just 57 can have no weight and all 57 are known; and where matter is the force's own and three whole families stand, on the least run with a quarter turn closed with an axis of six, a sign is left over that is plus on every kind that stands of one hand and minus on 112 others, twelve of which hear none of the known forces, so that the lightest with a minus lasts as long as nothing with a minus takes a value; which is the lightest is not reckoned, and the sums of what is left over do not vanish; the number four of further dimensions is the one that needs nothing more and not the only one that can be, once nothing is forbidden; for what drives the large space apart there is nothing but a constant that is fitted; 0 of 19.”  
+**PROVED — `B2152`** (1903 words, 0 locks)  
+“WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main's; attacked by sm3, M142, row 2790: the sign holds, and the lightest thing with a minus is never a silent one alone, so that no dark thing comes of it by itself): on the closed list of all that can stand nothing that is unseen would have to be light, for of 184 kinds just 57 can have no weight and all 57 are known; and where matter is the force's own and three whole families stand, on the least run with a quarter turn closed with an axis of six, a sign is left over that is plus on every kind that stands of one hand and minus on 112 others, twelve of which hear none of the known forces, so that the lightest with a minus lasts as long as nothing with a minus takes a value; which is the lightest is not reckoned, and the sums of what is left over do not vanish; the number four of further dimensions is the one that needs nothing more and not the only one that can be, once nothing is forbidden; for what drives the large space apart there is nothing but a constant that is fitted; 0 of 19.”  
 `B2152_what_stands_beside_the_known_things_by_kind_on_the_closed_list_nothing_keeps_the_unseen_light_and_where_matter_is_the_forces_own_a_sign_that_is_left_over_parts_twelve_kinds_that_hear_no_known_force_from_the_three_families/FINDINGS.md`
 
 **NEGATIVE — `B2144`** (2809 words, 0 locks)  
@@ -78,8 +78,8 @@ One of each disposition, so the ledger's vocabulary can be checked against real 
 
 ## How to falsify any of this
 
-1. Every closure names an **escape hatch** -- the computation that would reopen it. Pick a
-   door in `CLOSED_DOORS.md`, run its hatch; the door holds or it does not.
+1. **349 of the 881 closures** name an **escape hatch** -- the computation that would reopen it
+   (R105-5: it said every closure). Pick such a door in `CLOSED_DOORS.md`, run its hatch; the door holds or it does not.
 2. An arc names its **test locks**, where it has some; many of the older PROVED arcs name none. Run them, and ask about those.
 3. The gates (`python3 scripts/gates/gates.py`) enforce the governance invariants, and each
    was verified by deliberate breakage -- a gate never observed to fail is not a gate.

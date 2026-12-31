@@ -251,3 +251,39 @@ def test_a_caller_without_a_main_guard_can_split_the_work(tmp_path):
                       % (os.path.dirname(os.path.abspath(M.__file__)), str(tmp_path / "f*.py"), str(tmp_path)))
     o = subprocess.run([sys.executable, "-B", str(caller)], capture_output=True, text=True, timeout=120, env=dict(os.environ, MATH_CHECKS_NO_CACHE="1"))
     assert o.returncode == 0 and o.stdout.strip() == "44", o.stderr[-400:]
+
+
+# Review 105, R105-3: seven ways round the checks of mathematics, each tried by a reader of the code; each refused now
+R105_WAYS_ROUND = {
+    "a returned dict that was assigned first": ("one", "def run():\n    d = {'holds': True}\n    return d\n"),
+    "/ of literals": ("one", "def run():\n    return {'defect': 4 / 2 - 2}\n"),
+    "// % and ** of literals": ("one", "def run():\n    return {'defect': 7 // 2 - 3 + 9 % 3 + 2 ** 3 - 8}\n"),
+    "a literal handed to any call": ("one", "def run():\n    holds = True\n    print(holds)\n    return {'holds': holds}\n"),
+    "another dict with the same key": ("one", "def run(x):\n    other = {'holds': x > 0}\n    return {'holds': True}\n"),
+    "a path made inside the test": ("two", "import subprocess, sys, pathlib\ndef test_it():\n"
+                                           "    p = pathlib.Path(__file__).parents[1] / 'frontier' / 'B9999_planted' / 'produce.py'\n"
+                                           "    subprocess.run([sys.executable, str(p)], check=True)\n"),
+    "from subprocess import run": ("two", "import sys\nfrom subprocess import run\ndef test_it():\n"
+                                          "    run([sys.executable, 'frontier/B9999_planted/produce.py'], check=True)\n"),
+    "a file that does not parse, one": ("one", "def run(:\n    return {'holds': True}\n"),
+    "a file that does not parse, two": ("two", "def test_it(:\n    pass\n"),
+}
+R105_HONEST = {
+    "a returned dict whose claim is computed": ("one", "def run(x):\n    d = {'holds': x > 0}\n    return d\n"),
+    "a division that is computed": ("one", "def run(a, b):\n    return {'defect': a / b - 2}\n"),
+    "a list handed to a call that fills it": ("one", "def fill(xs):\n    xs.append(1)\ndef run():\n    xs = []\n    fill(xs)\n    return {'holds': len(xs) == 1}\n"),
+    "ok on a guard and at the end, both returned": ("one", "def run(xs):\n    if not xs:\n        return dict(ok=False)\n    return dict(ok=True)\n"),
+    "a test that runs nothing of frontier/": ("two", "import subprocess, sys\ndef test_it():\n    subprocess.run([sys.executable, '-c', 'print(1)'], check=True)\n    assert 2 * 3 == 6\n"),
+}
+
+
+def test_r105_3_the_seven_ways_round_are_refused():
+    for name, (which, src) in R105_WAYS_ROUND.items():
+        fn = M.check_one_source if which == "one" else M.check_two_source
+        assert fn(src), name
+
+
+def test_r105_3_their_honest_neighbours_pass():
+    for name, (which, src) in R105_HONEST.items():
+        fn = M.check_one_source if which == "one" else M.check_two_source
+        assert fn(src) == [], (name, fn(src))

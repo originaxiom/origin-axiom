@@ -95,9 +95,9 @@
   "s_max": null
  },
  "verdicts": {
-  "no": "abs(residual) > k * S, with S <= s_max",
-  "yes": "abs(residual) <= k * S, with S <= s_max",
-  "neither": "a blank on this form at the seal; or S > s_max; or a value the program needs is not in the file of values"
+  "no": "abs(residual) > k * S, with S <= s_max; and nothing between two steps of a walk could turn it, by the form's rate bound; and the form is a question by luck (NO in at least two of three made-up cases)",
+  "yes": "abs(residual) <= k * S, with S <= s_max; and the form is a question by luck (NO in at least two of three made-up cases)",
+  "neither": "a blank on this form at the seal; or S > s_max, or S could pass it between two steps; or a value the program needs is not in the file of values; or the form is no question by luck; or a rate bound that is missing, false, or leaves room between two steps; or the error at its two ends and by its slope disagree"
  },
  "ties": {
   "said": null,
@@ -113,7 +113,7 @@
    "sha256": null,
    "checker_sha256": null
   },
-  "once": "a run that does not end is no look; one that ends is the look, whatever is found afterwards",
+  "once": "a run that is begun is the look, whether it ends or not: its record is written before the values are opened, and it is never run again, whatever is found afterwards",
   "records": null
  },
  "what_is_not_on_this_form_when_it_is_sealed_counts_as_not_there": true,

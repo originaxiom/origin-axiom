@@ -5,12 +5,12 @@ found. **They may only shrink:** a file leaves when it is mended, and none enter
 
 LITERAL_PROOF_AS_FOUND: files in which check one finds a claim that is typed and not computed, or an assert of a
 value that is only literals (most are asserts of arithmetic written out, such as a product of two literal numbers).
-163 files. CHANGED 2026-12-30 (M238): seven files that the check could not follow to their end are read now and are
+169 files. CHANGED 2026-12-31 (Review 105, R105-3): six enter, asserts of arithmetic written out, seen now that / // % and ** fold and that a literal handed to a call is no longer taken as changed. CHANGED 2026-12-30 (M238): seven files that the check could not follow to their end are read now and are
 clean, and leave; six enter, by M238's recorded act, since the check now folds all() and any() over literals.
 
 PRODUCER_IN_LOCK_AS_FOUND: locks in which check two finds the producer run instead of checked: a path into frontier/
 on sys.path and an import after it, a dynamic load of a frontier/ file, a frontier/ script run as the lock, or a lock
-that reads frontier/ files and computes nothing of its own. 806 files: most of the record's locks.
+that reads frontier/ files and computes nothing of its own. 812 files: most of the record's locks. CHANGED 2026-12-31 (Review 105, R105-3): six enter, locks that load or run a producer by a path made inside a test function, which the check now follows.
 """
 
 LITERAL_PROOF_AS_FOUND = frozenset((
@@ -18,6 +18,7 @@ LITERAL_PROOF_AS_FOUND = frozenset((
     'frontier/B1140_the_64_organized/verification/verify_memo27.py',
     'frontier/B1141_spin_payment/verification/verify_spin_payment.py',
     'frontier/B1147_clane_harvest/verification/certificates/a4_pin.py',
+    'frontier/B1215_codex_transcript_harvest/verification/tail_selection.py',
     'frontier/B1217_seat_integration/verification/verify_integration.py',
     'frontier/B1255_generation_type/verification/generation_type.py',
     'frontier/B1260_where_chirality_can_live/verification/where_chirality_can_live.py',
@@ -35,8 +36,10 @@ LITERAL_PROOF_AS_FOUND = frozenset((
     'frontier/B1853_the_departures_depth_premises_verified/verification/test_b1853_the_departures_depth_premises_verified.py',
     'frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/test_b1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised.py',
     'frontier/B1869_the_principle_as_a_selection_rule_verified/verification/test_b1869_the_principle_as_a_selection_rule_verified.py',
+    'frontier/B1871_one_tick_or_two_acts_verified/verification/test_b1871_one_tick_or_two_acts_verified.py',
     'frontier/B1872_all_histories_together_the_exact_facts_verified/verification/test_b1872_all_histories_together_the_exact_facts_verified.py',
     'frontier/B1881_the_whole_and_the_value_verified/verification/test_b1881_the_whole_and_the_value_verified.py',
+    'frontier/B1893_the_second_enforcement_series_verified_and_landed/verification/test_b1893_the_second_enforcement_series_verified_and_landed.py',
     'frontier/B1896_the_third_enforcement_series_verified_and_landed/verification/test_b1896_the_third_enforcement_series_verified_and_landed.py',
     'frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py',
     'frontier/B1974_the_frames_higgs_triplet_is_the_only_one_of_its_kind/verification/test_b1974_unique_triplet.py',
@@ -108,6 +111,7 @@ LITERAL_PROOF_AS_FOUND = frozenset((
     'tests/test_b545.py',
     'tests/test_b553.py',
     'tests/test_b556_campaign.py',
+    'tests/test_b556_three_half_law.py',
     'tests/test_b561_klein_four.py',
     'tests/test_b561_l50_crux.py',
     'tests/test_b565_campaign.py',
@@ -134,6 +138,7 @@ LITERAL_PROOF_AS_FOUND = frozenset((
     'tests/test_b705_audibility.py',
     'tests/test_b709_turok.py',
     'tests/test_b710_thimbles.py',
+    'tests/test_b713_chirality.py',
     'tests/test_b714_spine.py',
     'tests/test_b715_native_gauge.py',
     'tests/test_b716_time_gap.py',
@@ -177,6 +182,7 @@ LITERAL_PROOF_AS_FOUND = frozenset((
     'tests/test_stale_open_verdicts_third_part.py',
     'tests/test_sweep2_facts.py',
     'tests/test_w3_support_stop.py',
+    'tests/test_wave_b931_b933.py',
 ))
 
 PRODUCER_IN_LOCK_AS_FOUND = frozenset((
@@ -370,6 +376,8 @@ PRODUCER_IN_LOCK_AS_FOUND = frozenset((
     'tests/test_b138_s031_principal_lemma.py',
     'tests/test_b1405_word_anchor.py',
     'tests/test_b1406_riddles.py',
+    'tests/test_b1407_l209.py',
+    'tests/test_b1408_precision.py',
     'tests/test_b1409_tower_budget.py',
     'tests/test_b1411_sm_harvest.py',
     'tests/test_b1413_audit_harvest.py',
@@ -499,6 +507,7 @@ PRODUCER_IN_LOCK_AS_FOUND = frozenset((
     'tests/test_b1704_what_holds_tau.py',
     'tests/test_b1705_b186_band_dimension_regraded.py',
     'tests/test_b1706_genesis_v1_52.py',
+    'tests/test_b1707_w111_on_main.py',
     'tests/test_b1711_the_order9_lines.py',
     'tests/test_b1712_the_weave_census_of_lines.py',
     'tests/test_b1713_the_complement_and_the_mixing.py',
@@ -806,6 +815,7 @@ PRODUCER_IN_LOCK_AS_FOUND = frozenset((
     'tests/test_b496_tm_endomorphism.py',
     'tests/test_b497_monoid.py',
     'tests/test_b498_mixed.py',
+    'tests/test_b511_d5.py',
     'tests/test_b519.py',
     'tests/test_b530.py',
     'tests/test_b532.py',
@@ -821,6 +831,7 @@ PRODUCER_IN_LOCK_AS_FOUND = frozenset((
     'tests/test_b575_bridge_obstruction.py',
     'tests/test_b576_deformed_closure.py',
     'tests/test_b578_e3.py',
+    'tests/test_b578_massey.py',
     'tests/test_b578_v3_reframe.py',
     'tests/test_b582_chiral_play.py',
     'tests/test_b585_listener_law.py',
@@ -905,6 +916,7 @@ PRODUCER_IN_LOCK_AS_FOUND = frozenset((
     'tests/test_b74_higher_spin_grading.py',
     'tests/test_b75_metallic_degree_rank.py',
     'tests/test_b76_cusp_quantum_group.py',
+    'tests/test_b775_phase2.py',
     'tests/test_b77_degree_rank_mechanism.py',
     'tests/test_b78_degree_rank_n5.py',
     'tests/test_b799_doors.py',

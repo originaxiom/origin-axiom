@@ -154,16 +154,22 @@ def view_coverage(arcs, kills):
               f"| `kill_graph` coverage | **{c['coverage_pct']:.0f} %** | "
               f"{c['kill_graph']/c['ci_total'][1]*100:.0f} %–{c['kill_graph']/c['ci_total'][0]*100:.0f} % |",
               "", "Ambiguous arcs were counted as NON-negative, so the true count is likely **at or "
-              "above** this estimate. So the map above projects about **two-thirds** of the "
-              "programme's negatives, not all of them.\n"]
+              f"above** this estimate. So the map above projects about **{c['coverage_pct']:.0f} %** of the "
+              "programme's negatives, not all of them.\n"]                # R105-5: it said two-thirds, typed
     strata = Counter("A_verdict_block" if a["has_verdict_block"]
                      else ("C_neither" if len(a["title"]) < 22
                            or a["title"].lower().startswith("findings") else "B_informative_title")
                      for a in arcs)
+    # CHANGED 2026-12-31 (Review 105, R105-5): 83 % and 19 % were typed, the pilot's numbers, beside a table that is
+    # counted now; they are counted now as well, on the arcs as they are
+    poor = [a for a in arcs if len(a["title"]) < 22 or a["title"].lower().startswith("findings")]
+    rich = [a for a in arcs if a not in poor]
+    share = lambda xs: 100.0 * sum(1 for a in xs if a["has_verdict_block"]) / len(xs) if xs else 0.0
     L += ["## Classifiability strata\n",
           "Measured, not assumed. The W1 pilot's original premise — that malformed titles mark the\n"
-          "hard arcs — was **refuted**: 83 % of uninformative-title arcs carry an explicit `## Verdict`\n"
-          "block against 19 % of the rest, so the title heuristic *anti*-correlates with difficulty.\n",
+          f"hard arcs — was **refuted**: {share(poor):.0f} % of uninformative-title arcs carry an explicit `## Verdict`\n"
+          f"block against {share(rich):.0f} % of the rest (counted now, over {len(poor)} and {len(rich)} arcs), so the title heuristic\n"
+          "*anti*-correlates with difficulty.\n",
           "| stratum | meaning | count | share |", "|---|---|---|---|"]
     for k, lab in (("A_verdict_block", "explicit `## Verdict` block — directly extractable"),
                    ("B_informative_title", "no block, but the title carries the verdict"),
@@ -308,13 +314,28 @@ def view_reviewer(arcs, kills):
                   f"{quoted(a['verdict_record']['claim_one_line'])}  ",
                   f"`{a['dir']}/{a.get('findings_doc', 'FINDINGS.md')}`\n"]
     L += ["## How to falsify any of this\n",
-          "1. Every closure names an **escape hatch** -- the computation that would reopen it. Pick a\n"
-          "   door in `CLOSED_DOORS.md`, run its hatch; the door holds or it does not.\n"
+          f"1. **{sum(1 for r in kills if r.get('hatch') not in (None, '', []))} of the {len(kills)} closures** name an **escape hatch** -- the computation that would reopen it\n"
+          "   (R105-5: it said every closure). Pick such a door in `CLOSED_DOORS.md`, run its hatch; the door holds or it does not.\n"
           "2. An arc names its **test locks**, where it has some; many of the older PROVED arcs name none. Run them, and ask about those.\n"
           "3. The gates (`python3 scripts/gates/gates.py`) enforce the governance invariants, and each\n"
           "   was verified by deliberate breakage -- a gate never observed to fail is not a gate.\n",
           "You do not need to read the record to check the programme. That is the point of this page.\n"]
     return "\n".join(L) + "\n"
+
+
+_KEPT = None
+
+
+def kept(d):
+    """the files of a folder that a commit holds or would hold: tracked, or new and not ignored. ADDED 2026-12-31 (main, at the
+    landing of R105-5): os.listdir also sees what git ignores (run logs), so that the count below was 825 in a working tree and
+    826 in a clean copy of the same commit, and the push gate refused the view. Without git, every file."""
+    global _KEPT
+    if _KEPT is None:
+        r = subprocess.run(["git", "ls-files", "--cached", "--others", "--exclude-standard", "--", "frontier"], cwd=ROOT, capture_output=True, text=True)
+        _KEPT = set(r.stdout.splitlines()) if r.returncode == 0 and r.stdout.strip() else False
+    names = os.listdir(d)
+    return names if _KEPT is False else [f for f in names if os.path.relpath(os.path.join(d, f), ROOT).replace(os.sep, "/") in _KEPT]
 
 
 def view_context_recovery(arcs, kills):
@@ -403,8 +424,12 @@ def view_context_recovery(arcs, kills):
     scripts = sorted(glob.glob(os.path.join(ROOT, "frontier", "B*", "verification", "*.py")))
     lone = []
     for s_ in scripts:
-        d = os.path.dirname(s_)
-        if not any(not f.endswith(".py") and not f.startswith("__") for f in os.listdir(d)):
+        # CHANGED 2026-12-31 (Review 105, R105-5): a script counted as having an output if any file in its folder was not
+        # Python, so that one output beside one script stood for all of them. It is its own output now: a file beside it
+        # whose name begins with the script's own. The line as it stood:
+        #     if not any(not f.endswith(".py") and not f.startswith("__") for f in os.listdir(d)):
+        d, stem = os.path.dirname(s_), os.path.splitext(os.path.basename(s_))[0]
+        if not any(f.startswith(stem) and not f.endswith((".py", ".pyc")) for f in kept(d)):
             lone.append(os.path.relpath(s_, ROOT))
     out.append("## Completeness (nothing skipped silently)\n")
     out.append("| check | count | first items |\n|---|---|---|")

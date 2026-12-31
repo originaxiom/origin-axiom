@@ -1,5 +1,13 @@
 # Changelog
 
+## S315f THE TOOLS MENDED, AND A SKELETON ASKED FOR (R105-1 to R105-5; P-992, P-1017) (2026-12-31)
+
+- **The builder's four patches of M246 are in** (row 2787): `scripts/look/compare_one_look.py` compares every pair of neighbours of its walk; `scripts/look/form.py`, the template and the list of what is measured refuse what they still let through; `scripts/checks/math_checks.py` has seven ways round it shut; tests that hold what they name; `scripts/views/generate.py` and `scripts/queue/land.py` say what they do.
+- **docs/THE_PLAN.md, 5b:** a run that is begun is the look (the stricter of two readings; still a draft).
+- **One mend by main:** `scripts/views/generate.py` counts what a commit holds, and no longer what lies in a folder; `tests/test_views_see_what_a_commit_holds.py`.
+- **B2152 answered by sm3 (row 2790):** the sign that is left over is real and makes no silent thing; the history has no field of its own that mends what is left over.
+- **P-1017, new:** the author's direction, a skeleton of the whole record.
+
 ## S315e WHAT STANDS BESIDE THE KNOWN THINGS (B2152; P-1014, P-1015, P-1016) (2026-12-31)
 
 - **B2152, new:** by kind and with no number. The closed list of 25 December, read again; the 248 kinds where matter is the force's own, and a sign that is left over; the ledger of August joined to the work.

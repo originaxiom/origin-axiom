@@ -82,6 +82,13 @@ def test_fault_1_a_root_between_two_steps_of_the_walk_is_found(tmp_path, monkeyp
     far = values(tmp_path, 0.1 * math.exp(1.3), 0.2, x=0.01 / 3, ea=0, eb=0, name="far.json")   # no root in [0, 1]
     f = with_y(0, 1, F.COMBINE_ANY); f["error"]["measurement_error"] = "not in S"
     assert answer(tmp_path, f, far)["answer"] == "NO"
+    # Review 105, R105-1: a root in a pair of steps that the old walk never compared (0.10 to 0.15 on [0, 1]), with the
+    # smallest values of the grid far from it, near 0.9, so that nothing but the comparison of that pair can find it
+    v0 = values(tmp_path, 0.1, 0.2, x=0.0001 / 3, ea=0, eb=0, name="root_in_a_missed_pair.json")
+    for how in (F.COMBINE_LARGEST, F.COMBINE_ANY):
+        f = with_y(0, 1, how, residual="ln(A) - ln(c) - ln(B) + 2 * (y - 0.125) * ((y - 0.9)**2 + 0.001)", rate=2.5)
+        f["error"]["measurement_error"] = "not in S"
+        assert answer(tmp_path, f, v0)["answer"] == "YES", how
 
 
 def test_fault_2_a_power_that_is_no_real_number_is_neither(tmp_path, monkeypatch):
@@ -94,9 +101,25 @@ def test_fault_2_a_power_that_is_no_real_number_is_neither(tmp_path, monkeypatch
 
 def test_fault_3_a_look_is_begun_before_the_values_are_opened(tmp_path, monkeypatch):
     """No file of values is made: the look's values path does not exist, so the run fails after it has begun.
-    The record says begun and then ended, and a second run is refused."""
+    The record says begun and then ended, and a second run is refused.
+    CHANGED 2026-12-31 (Review 105, R105-4): the test did not show what it is named for, that the record is begun
+    *before* the values are opened. It looks now at the moment the file of values is read."""
     monkeypatch.setattr(F, "measured_keys", lambda: KEYS)
     p, s = sealed(tmp_path, form())
+    seen = []
+    real_read = pathlib.Path.read_bytes
+    def watching(self):
+        if self.name == "made_up_for_a_look.json":
+            rec = tmp_path / "records" / f"look_{s}.json"
+            seen.append(rec.exists() and json.loads(rec.read_text())["state"])
+        return real_read(self)
+    monkeypatch.setattr(pathlib.Path, "read_bytes", watching)
+    v = values(tmp_path, 0.1, 0.2, made_up=False, name="made_up_for_a_look.json")
+    C.run(p, v, s, rehearsal=False, root=tmp_path)
+    assert seen == ["begun"], seen                                            # begun, before the values were read
+    monkeypatch.setattr(pathlib.Path, "read_bytes", real_read)
+    g = form(); g["history"]["chosen_because"] = "made up, a second form"        # another form, so another seal
+    p, s = sealed(tmp_path, g, name="form2.json")
     out = C.run(p, tmp_path / "there_is_no_such_file.json", s, rehearsal=False, root=tmp_path)
     assert out["answer"] == "NEITHER" and "the program failed" in out["reason"]
     rec = json.loads((tmp_path / "records" / f"look_{s}.json").read_text())
@@ -179,9 +202,27 @@ def test_a_rehearsal_leaves_no_record(tmp_path, monkeypatch):
     assert not (tmp_path / "records").exists()
 
 
-def test_the_program_reads_the_form_and_nothing_else():
+def test_the_program_reads_the_form_the_values_and_its_own_two_files_and_nothing_else():
+    """CHANGED 2026-12-31 (Review 105, R105-4): the test was named *reads the form and nothing else* and looked for four
+    strings. It reads the program's syntax now: every read is of the form, of the file of values, or of a file whose
+    hash it takes (this program and form.py); it opens nothing else, runs nothing, and writes only its record."""
+    import ast
     src = (ROOT / "scripts" / "look" / "compare_one_look.py").read_text(encoding="utf-8")
-    assert "eval(" not in src.replace("ev(", "") and "exec(" not in src and "import os" not in src
+    tree = ast.parse(src)
+    reads = sorted({ast.unparse(n.func.value) for n in ast.walk(tree) if isinstance(n, ast.Call)
+                    and isinstance(n.func, ast.Attribute) and n.func.attr in ("read_bytes", "read_text")})
+    assert reads == ["pathlib.Path(form_path)", "pathlib.Path(path)", "pathlib.Path(values_path)"], reads
+    sha_reads = [n for f in ast.walk(tree) if isinstance(f, ast.FunctionDef) and f.name == "sha" for n in ast.walk(f)
+                 if isinstance(n, ast.Attribute) and n.attr == "read_bytes"]
+    assert len(sha_reads) == 1                                                # pathlib.Path(path) is the hash's, in sha()
+    calls = {n.func.id for n in ast.walk(tree) if isinstance(n, ast.Call) and isinstance(n.func, ast.Name)}
+    assert not calls & {"open", "eval", "exec", "compile", "__import__"}, calls & {"open", "eval", "exec", "compile", "__import__"}
+    imports = {a.name.split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names} | \
+              {(n.module or "").split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
+    assert not imports & {"os", "subprocess", "socket", "urllib", "requests", "shutil"}, imports
+    writes = sorted({ast.unparse(n.func.value) for n in ast.walk(tree) if isinstance(n, ast.Call)
+                     and isinstance(n.func, ast.Attribute) and n.func.attr in ("write_text", "write_bytes")})
+    assert writes == ["record"], writes
     assert "measured.json" not in src
 
 

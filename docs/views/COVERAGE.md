@@ -27,13 +27,14 @@ A seeded random sample of **60** of the **557** arcs with findings and no kill r
 | **true negative count** | **≈ 328** | 272–385 |
 | `kill_graph` coverage | **66 %** | 56 %–80 % |
 
-Ambiguous arcs were counted as NON-negative, so the true count is likely **at or above** this estimate. So the map above projects about **two-thirds** of the programme's negatives, not all of them.
+Ambiguous arcs were counted as NON-negative, so the true count is likely **at or above** this estimate. So the map above projects about **66 %** of the programme's negatives, not all of them.
 
 ## Classifiability strata
 
 Measured, not assumed. The W1 pilot's original premise — that malformed titles mark the
-hard arcs — was **refuted**: 83 % of uninformative-title arcs carry an explicit `## Verdict`
-block against 19 % of the rest, so the title heuristic *anti*-correlates with difficulty.
+hard arcs — was **refuted**: 74 % of uninformative-title arcs carry an explicit `## Verdict`
+block against 9 % of the rest (counted now, over 90 and 1759 arcs), so the title heuristic
+*anti*-correlates with difficulty.
 
 | stratum | meaning | count | share |
 |---|---|---|---|

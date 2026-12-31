@@ -121,20 +121,20 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1016 |
-| … “QUEUED” | 299 |
+| register points | 1017 |
+| … “QUEUED” | 300 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2786 |
+| harvest rows (the last number) | 2790 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
-| B2152 | PROVED | “WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main alone, read by nobody yet): on the closed list of all that can stand nothing that is unseen would have to be l…” |
+| B2152 | PROVED | “WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main's; attacked by sm3, M142, row 2790: the sign holds, and the lightest thing with a minus is never a silent one…” |
 | B2151 | PROVED | “REVIEW 105 ENTERED: FOURTEEN OF THE EIGHTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL OF THE CODE AND OF THE NEWEST ARCS AND NONE OF THREE ON THE PAGES OF THE PLAN; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND AS…” |
 | B2150 | PROVED | “IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM sea…” |
 | B2149 | PROVED | “ON A CLOSED HISTORY THAT IS EVENLY CURVED LIKE A SADDLE NOTHING LIGHT STANDS BESIDE THE THREE, WITH NO PHASE ALWAYS, AND WITH A PHASE ON ALL SIXTY-FIVE UP TO A TRACE OF SIXTY, BUT BY NO LAW (P-1008; data-free; no run ch…” |
@@ -151,8 +151,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 151)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 152)
 
+- **P-1017** (LEAD, 2026-12-31) — “THE SKELETON OF THE WHOLE (the author's direction, 2026-12-31, in the evening): put all the parts of our mathematics into one body, see what unites them, let the mathematics say what the whole is wit…”
 - **P-1016** (LEAD, 2026-12-31) — “SINCE WHEN IS SPACE FLAT AND STILL? (the author, on a page of the web seat's and on main's own: *the whole history of this record speaks against it.*) **It is ours, and of December:** the four came i…”
 - **P-1014** (LEAD, 2026-12-31) — “WE LISTEN, AND DO NOT FORBID (the author's word on a sentence of main's). Main had written that three families of the force's own are a contradiction *because we also insist that nothing else exists.…”
 - **P-1013** (LEAD, 2026-12-31) — “DO WE KNOW WHAT OTHERS HAVE DONE? (a question of the author's.) Not well enough. Of the 99 arcs from B2053 on, 35 have their literature from memory alone, 41 give a link or a number, and none says th…”
@@ -192,10 +193,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-947** (LEAD, 2026-12-26) — “ARE THE QUESTIONS THE WRONG ONES? (the author's, in the pause, in plain words.) Of the 48 entries from P-893 to P-942 that are questions about 38 name something of the textbook's, a family, a force,…”
 - **P-946** (LEAD, 2026-12-26) — “WHAT CANCELS WITH WHAT? (the closed line, notes for the pause, 4 and 7.) This record holds what remains and has never written down the pairs that cancel; *that would be the law.* And a nought is forc…”
 - **P-945** (LEAD, 2026-12-26) — “WHAT DOES A HISTORY DO WHILE IT GOES ON? (sm3, stepping back, section 5; agy, its second door; agy-002; each alone.) Everything that stands has been counted on closed histories, on which in the end n…”
-- **P-944** (LEAD, 2026-12-26) — “THE DOUBLET AS A REMAINDER (sm2, sitting back, section 6.) Let the force turn six letters into one another, let the turn tell the sixth from the five, and let the sign on the records sit on two of th…”
 
 ## The last landings (CHANGELOG)
 
+- “S315f THE TOOLS MENDED, AND A SKELETON ASKED FOR (R105-1 to R105-5; P-992, P-1017) (2026-12-31)”
 - “S315e WHAT STANDS BESIDE THE KNOWN THINGS (B2152; P-1014, P-1015, P-1016) (2026-12-31)”
 - “S315d WHAT OTHERS HAVE, AND WHAT WE MAKE OURSELVES (B2059, B2134, B2147, B2150; P-954, P-965, P-1005, P-1010, P-1012 to P-1015) (2026-12-31)”
 - “S315c REVIEW 105 IS ENTERED (B2151; B2134, B2059; P-954, P-965) (2026-12-31)”
@@ -203,17 +204,16 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)”
 - “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
 - “S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)”
-- “S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S315e).** **What stands beside the known things, by kind** (B2152, of two questions of the author's; main alone, asked hostile of sm3). On the closed list of all that can stand nothing unseen would have to be light. On the run where the force's own matter gives three families a sign is left over that parts twelve kinds that hear no known force from them; *whether it stays, and which is the lightest, nobody knows.* Four further dimensions are the number that needs nothing more, and not the only one that can be. For what drives the large space apart we have nothing. **That our four are flat and everything stands still is ours, of December, and against the record's own grou…”
+“LATEST (2026-12-31, S315f).** **The author has asked for another way of working: a skeleton of the whole record first** (P-1017): all parts in one body, the listening work heard first, nothing forced to physics; no new reckoning on the two walls until it stands. *The record has two pictures of what a history is, and December had forgotten the older one:* the history's own space as space itself, growing (B1708). **The comparing program's fault is mended** (the builder, row 2787; R105-1 to R105-5 closed). **The sign that is left over (B2152) is real and makes no silent thing** (sm3, row 2790): main's question has a plain no. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
 | check | count | first items |
 |---|---|---|
 | arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 41 | B1840_the_principled_ends, B1842_the_closure_instruments, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program, B501_universe_word |
-| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 173 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
+| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 826 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
 | register rows not in the 7-cell form | 0 | — |
 

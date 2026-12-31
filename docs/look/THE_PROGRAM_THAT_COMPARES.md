@@ -50,6 +50,16 @@
 17. **An input that is not measured says how its cases combine,** as an assumption does (way 4).
 18. **What the form says of the plain theory and of the answer known goes with the answer** (way 9): *a YES, and the plain theory says it too.*
 
+19. **Review 105 (R105-1, R105-2):**
+    - the walk compares every pair of neighbouring steps, counted in whole numbers;
+    - a function takes one thing, so `ln(x, 10)` is refused;
+    - with nothing carried the factor is 1;
+    - the folder of records lies inside the repository;
+    - a range for luck holds the measured value;
+    - the measured errors are summed as the form says;
+    - two names for one measured thing (v and G_F) count as one key;
+    - the fixed words of a look and of the three answers say what the program does.
+
 ## How the cases combine, and whose risk each way carries
 
 *A word that names a risk says whose risk it is* (M232, M233). The form says one of three:
