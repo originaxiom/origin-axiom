@@ -1,0 +1,6 @@
+(1) to first order in the motion: R_tx = 0, R_ty = 0
+(2) twelve histories by lot: the bend against 80 X - 33 r - 8 t, worst part by which they differ: 4.0e-08
+exit 0
+(1) to first order in the motion: R_tx = 0, R_ty = 5*Derivative(A(y), y)*Derivative(u(t, x), t)
+(2) twelve histories by lot: the bend against 80 X - 33 r - 8 t, worst part by which they differ: 1.2e+03
+exit 1

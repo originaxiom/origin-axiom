@@ -1,0 +1,7 @@
+"""M207: what weights and lengths of one volume-like wave answer to an uneven push r of what goes round, to second order, and what that does to the bend. Units: the curving 1, R = - 6; at rest the mean of what goes round is - 12/7.
+Fields that know no length and hear only e^(-2A) g; their own answer to the change is left out (m = 0).   python3 second_order.py"""
+import sympy as sp
+L, lam, r, psi, al, rb, La = sp.symbols("L lambda r psi alpha rhobar Lambda")
+V0 = 6 * L + La * L ** 3 + rb / L ** 4; V2 = L * (3 * (psi + 4 * al) ** 2 - lam * (2 * psi ** 2 + 16 * psi * al + 12 * al ** 2)) + La * L ** 3 * (3 * psi + 4 * al) ** 2 / 2 + 4 * r * (al - psi) / L ** 4
+U2 = (V2 - V0 * (3 * psi + 2 * al) ** 2) / L ** 6; s = sp.solve([sp.diff(U2, psi), sp.diff(U2, al)], [psi, al], dict=True)[0]; w = sp.simplify(U2.subs(s)); at = lambda e: sp.factor(sp.simplify(e.subs(L, 1).subs(La, -6 - rb).subs(rb, sp.Rational(-12, 7))))
+B = at(sp.diff(w, L, 2) + 14 * sp.diff(w, L) + 30 * w); print("energy:", at(w)); print("change of the bend:", B); f = sp.lambdify((lam, r), B); print("with the push as large as the mean:", ", ".join("level %g: %.0f" % (l, f(l, 12 / 7)) for l in (1, 4, 9, 20)), "(the even bend: -60); below nought for every level above", round(float(sp.nroots(sp.numer(sp.together(B / r ** 2)))[-1] if False else max(sp.re(z) for z in sp.Poly(sp.numer(sp.together(B / r ** 2)), lam).nroots() if abs(sp.im(z)) < 1e-9)), 2))

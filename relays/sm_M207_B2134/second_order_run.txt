@@ -1,0 +1,3 @@
+energy: -21*r**2*(lambda + 1)/(7*lambda**2 + 9*lambda + 72)
+change of the bend: -1470*r**2*(42*lambda**5 + 79*lambda**4 + 1287*lambda**3 + 1188*lambda**2 + 8370*lambda - 3888)/(7*lambda**2 + 9*lambda + 72)**3
+with the push as large as the mean: level 1: -45, level 4: -79, level 9: -48, level 20: -24 (the even bend: -60); below nought for every level above 0.43
