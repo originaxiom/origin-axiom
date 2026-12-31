@@ -98,3 +98,11 @@ g = 8    light to 5.1e-01 (the next one 2.69), parity +0.99; Q and the u that la
      8      the doublet over the best of any other kind 1.1467   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))
      nearest the doublet over the best of any other kind 1.1269   (doublet of families (1, 1); the other carries 2 of the three and 2 of the two, families (1, 1))  (143 s)
 with a cube root the doublet is ahead at every distance and strength tried: yes
+== L2_most
+pieces 67584, corners 11280, edges 78864 on the closed room; volume 9.1036 (3 s)
+M: the lowest waves that are odd under the turn: 2 alike; the turn's parities of the first waves: +1 -1 -1 -1 +1 +1 +0 +1 +1 +1 +1 +1 +1 -1 (5 s)
+shape of M: of the two, where the first family is most
+g = 8    light to 3.6e-01 (the next one 2.36), parity +1.00; Q and the u that lay alike differ now in 0.213 of their cloud; the exchange between them is 0.653 of what it can be (204 s)
+     8      the doublet over the best of any other kind 1.0935   (doublet of families (2, 3); the other carries 2 of the three and 2 of the two, families (2, 2))
+     nearest the doublet over the best of any other kind 1.0882   (doublet of families (2, 3); the other carries 2 of the three and 2 of the two, families (2, 2))  (210 s)
+with a cube root the doublet is ahead at every distance and strength tried: yes

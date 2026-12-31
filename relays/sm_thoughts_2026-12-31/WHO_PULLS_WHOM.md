@@ -98,7 +98,7 @@ Right: the two formulas, the order, and that no other pair is tighter. Wrong: at
 |---|---|---|---|
 | cube root, g = 0 (exact in section 7: 1.018, 1.114, 1.188) | 1.015 | 1.102 | 1.198 |
 | cube root, g = 4, the two lowest shapes | 1.022, 1.027 | 1.104, 1.135 | 1.115, 1.125 |
-| cube root, g = 8, one of the two, finer pieces | | 1.147 | 1.127 |
+| cube root, g = 8, the two lowest shapes, finer pieces | | 1.094, 1.147 | 1.088, 1.127 |
 | cube root, g = 8, the shape that the ring keeps, finer pieces | | 1.054 | **0.998** |
 | sign, g = 4, the two lowest shapes | 1.001, 1.038 | 1.010, 1.078 | 1.026, 1.031 |
 
@@ -106,5 +106,5 @@ Right: the two formulas, the order, and that no other pair is tighter. Wrong: at
 
 **What I had laid:** three light halves stay, right. With a sign ahead everywhere, right as far as I tried. *With a cube root ahead everywhere, at 3 to 2: so for the two shapes that come first, and a tie for the third.* **What I had not seen:** that the shape comes as two and breaks the ring. For half an hour I had only looked at the first family, and there the coloured partner won at g = 8; with all three it does not, since the other two find each other.
 
-**What stands against this section.** The pieces are coarse for g = 8: between the two cuts one lead went from 1.01 to 1.13. The true shape of M for a strong pull is not its lowest wave. Whether the neutral pair comes at all in a small room I have not asked. And as before nobody knows whether the pull is strong enough; *what can be said is that by the pulls alone there is no strength at which the doublet comes and the neutral pair does not.*
+**What stands against this section.** The pieces are coarse for g = 8: between the two cuts one lead went from 1.01 to 1.13, and another from 1.06 to 1.09. The true shape of M for a strong pull is not its lowest wave. Whether the neutral pair comes at all in a small room I have not asked. And as before nobody knows whether the pull is strong enough; *what can be said is that by the pulls alone there is no strength at which the doublet comes and the neutral pair does not.*
 
