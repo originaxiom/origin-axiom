@@ -1,0 +1,10 @@
+# M109, who pulls whom: expectations, from the card alone
+
+*sm2, 2026-12-31. The page is not opened. I am of the seat's own kind.*
+
+1. **It is old.** A pair that is held together by a force and does the work of what gives weight: technicolour, *the most attractive channel* (Raby, Dimopoulos, Susskind, 1980), and the pair of the heaviest quark (Nambu; Bardeen, Hill and Lindner, about 1990). I expect the page to name them. If it does not, that is the first thing to say.
+2. **The table.** With one exchange the pull goes as C(a) + C(b) - C(pair). For one force of 24 on the ten and the five-bar: ten with ten into a five 24/5; ten with five-bar into a five-bar 18/5; five-bar with five-bar 6/5. So the most pulled is a five *whole,* its coloured part with it. Only when the force is parted does colour pull a quark and its partner into a pair with no colour (8/3) twice as strongly as two quarks into one with colour (4/3). *So "without its coloured partner" needs the parting to be there first, and the strengths to have run apart, or something else than the pull.*
+3. **The theorem of section 3:** I guess, that the pair without colour is pulled at least as much as any other for all strengths of the three. It will use silently: one exchange; the same size of the carrier for all; the signs of the charges; that only pairs of one spin are asked.
+4. *True even if the first go is wrong:* what the charges are that a pair can have. That is counting and needs no force. Hardly more.
+5. **Neutral pair in each family:** if all families feel the same, all that is pulled in one is pulled in the others alike, so nothing tells them apart; all nine pairs are pulled alike, and the light things that come of it are too many. I expect that this is the hard objection and not the first go.
+6. **Strong enough:** that without the pair the state of nothing is not the lowest; to be checked by the sign of one second change. *It can be said,* I expect, as a number of the history alone if the size of the force at the size of the history is given; and that is a free number, so that "strong enough" is put in again, as one inequality.
