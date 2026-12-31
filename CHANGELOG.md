@@ -1,5 +1,11 @@
 # Changelog
 
+## S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)
+
+- **B2132 and THE_PLAN, section 5b:** the charge on which the one sentence for nature is built is kept only if the law is alike in all seven directions (sm2, M112, row 2771). An assumption more, on its face; R does not move, its error does, and by how much is not reckoned.
+- **B2150:** the proof that nothing counted leans on one measure for all degrees has a second hand, made alone in the same hour. Five halves is clean on 376 rooms more with no phase (the SM seat, row 2772).
+- Rows 2771 and 2772. Note M114.
+
 ## S314w IT WAS IN OUR OWN BOOK (B2150, P-1005) (2026-12-31)
 
 - **Correction:** S314v said that the choice on which the last thing without weight hangs had been seen by nobody. It is *the law is alike in all seven directions*, on the record since 2026-12-28 (rows 2547, 2548, 2624; B2126, section 5). In ERROR_LEDGER.

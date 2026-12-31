@@ -125,7 +125,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2770 |
+| harvest rows (the last number) | 2772 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)”
 - “S314w IT WAS IN OUR OWN BOOK (B2150, P-1005) (2026-12-31)”
 - “S314v TWO SENTENCES THAT WERE TOO WIDE (B2150, P-1005) (2026-12-31)”
 - “S314u WHAT IS LEFT WITHOUT WEIGHT (B2150, P-1005) (2026-12-31)”
@@ -201,7 +202,6 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314s A PAIR, AND ITS PRICE (B2150; P-1005) (2026-12-31)”
 - “S314r CURVED AND CLEAN, COUNTED TWICE (B2149; P-1008 closed, P-1011 new) (2026-12-31)”
 - “S314q A DOOR FOR EVERYBODY (B2147; P-1006 closed) (2026-12-31)”
-- “S314p CURVED AND CLEAN (P-1008, P-1009, new; P-1007 closed; B2148, B2147, B2144, B2124 mended) (2026-12-31)”
 
 ## The latest campaign line
 

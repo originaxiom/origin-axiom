@@ -24253,3 +24253,9 @@ We said that something is always left standing by. Somebody asked who had told u
 We had said that nobody had seen it. Then we asked what else stands on it, and found the line in our own book, three days old, in three hands. It had another name there.
 
 0 of 19.
+
+## 2026-12-31 — Two in one hour (S314x)
+
+Two of us wrote the same three lines within the hour and did not know of each other. One had looked a step further: the sentence that we keep for nature stands on the same old choice.
+
+0 of 19.

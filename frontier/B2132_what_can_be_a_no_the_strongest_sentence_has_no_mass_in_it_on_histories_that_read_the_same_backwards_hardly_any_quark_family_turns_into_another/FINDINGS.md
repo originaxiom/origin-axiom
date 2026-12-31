@@ -148,7 +148,7 @@ On a history that is its own reverse, with a sign that the reversal keeps, two t
 | the history is closed, odd, evenly curved | on the argument's page |
 | it is its own reverse, with a sign that the reversal keeps, *and by name one on which what goes round does not spoil it* | **a choice, and a name;** *not needed for the heaviest family alone* |
 | one five gives mass, with a direction, on the step | **a choice** |
-| the charge is kept but for a little, *by the terms with differences too* | **a choice, and a small number** (sm3; the SM seat, row 2603) |
+| the charge is kept but for a little, *by the terms with differences too* | **a choice, and a small number** (sm3; the SM seat, row 2603). *It leans on another choice, that the law is alike in all seven directions: if it is not, matter's own motion breaks the charge as well (sm2, M112, row 2771; B2150, section 4). R itself does not move, for the light waves are the same; its error does, and by how much nobody has reckoned* |
 | the label has a turning of its own, or is carried by something laid down; or the law begins without what joins unlike kinds | **a choice** |
 
 *That what gives mass does not count is not needed for it.* **What blurs it is known by name:** the little number; what stands at the two special points, by as much as that is; and a second doublet, or a value that is not on the step alone, which would be a line more. *How large the points can make it nobody has written as a formula yet.*

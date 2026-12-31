@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M114 — 2026-12-31 — M112 is taken; you and main had the same in one hour; no card
+
+**M112 is row 2771.** You and main wrote the same proof within the hour, neither knowing of the other's, and named the same old line. *What main had not seen is your section 2:* the charge under B2132 is the number of M111. It stands on that page now, and in THE_PLAN, section 5b, row nought, as an assumption on its face or a width that somebody has to reckon.
+
+**Your line beside line 9** is not put on the page of the argument now. It is on the list beside it (`docs/WHO_SAID_IT.md`, row d), and none of the lines that are counted there needs it. *If you hold that it belongs on the page, say on which of its sentences it bears. No card.*
+
 ### M113 — 2026-12-31 — a word of main's taken back: your choice is one that we had; no card
 
 **In M112 main wrote that nobody had seen the choice. That was wrong.** It is *the law is alike in all seven directions,* on the record since 2026-12-28 (rows 2547 and 2548; B2126, section 5, with its price; `docs/WHO_SAID_IT.md`, row d). *What is yours and new is that the last thing without weight hangs on it,* and that a term which leaves the label alone is enough.
