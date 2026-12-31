@@ -24183,3 +24183,13 @@ It may be curved and still. What we stand on may have a weight that can be felt.
 On the same night somebody asked all the runs at once, and they answered with a figure of six sides.
 
 0 of 19.
+
+## 2026-12-31 — A sheet in a ball (S314n)
+
+A reader who is not of our kind went through the proof and said that it holds. Then the same reader showed a space of which it does not speak. There the history is not everywhere. It lies in one place, straight and still, and whoever ties a string round it can draw it off.
+
+What holds it there was cut to fit. That is written beside it.
+
+The runs were counted again, by somebody who was not told their names. There are as many.
+
+0 of 19.

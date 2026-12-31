@@ -1,0 +1,8 @@
+planes in the history: {-1}  one way in, one out: {1}  both out: {0}
+Ricci along the history: {2}  out of it: {3}  mixed all nothing: True
+the history is a straight sheet (no second form): True
+area, twice the second order, less (slopes^2 - 3 V^2): 0
+N = 13  out: 10  steepest way back allowed: 0.750  half of it leaves 4.5  a sudden way back (-1) leaves -3
+N = 27  out: 24  steepest way back allowed: 0.885  half of it leaves 11.5  a sudden way back (-1) leaves -3
+N = 33  out: 30  steepest way back allowed: 0.906  half of it leaves 14.5  a sudden way back (-1) leaves -3
+as the seat has it

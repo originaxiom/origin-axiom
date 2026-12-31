@@ -1,0 +1,10 @@
+step 1, flat beside: P'/D - 2/f^2 - ray along the history = 0
+step 2, flat beside: th' + squares + ray along the line = 0
+step 1, round beside: P'/D - 2/f^2 - ray along the history = 0
+step 2, round beside: th' + squares + ray along the line = 0
+example, f = sqrt2 cos z, e^A = 1/cos z, beside cos^(5/2) z, z from -pi/2 to pi/2
+  ray along the history: 0   ray along the line: -15*tan(z)**2/2
+  content for each step of z: 2*sqrt(2)   true size of the history: sqrt(2)
+  true length to the end: oo
+  ray along the line at four places: ['-0.7177', '-7.9512', '-97.3136', '-7.9512']
+all as stated

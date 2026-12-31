@@ -1,5 +1,13 @@
 # Changelog
 
+## S314n A CLOSED SPACE WITH ALL THREE (B2147; B2146, B2144; P-1006, P-1007, P-1002, P-963, P-978) (2026-12-31)
+
+- **B2146 read hostilely by the physical seat (row 2742): both theorems stand.** One step of the second is now said. Main: it covers several endless directions that are alike all round, whatever the warp; and an exact space shows that the condition on the warp cannot be let go for the one ray.
+- **B2147, new, the physical seat's, provisional:** a closed space in which a curved history lies at rest as a straight sheet, its loops can be drawn together, and nothing weighs less than nothing. The source is made to measure. The web seat is asked, hostile (M215); sm3 on the turn and the phase (M131).
+- **B2144, section 5:** the table of the 199 runs counted a second time by another way; nothing differs.
+- **P-1007:** what would be a yes and what a no is written down, with one question for the SM seat (M196).
+- Rows 2741 to 2745. Notes M67, M131, M196, M215.
+
 ## S314m NOT ALL THREE (B2146; P-1006, P-1007, P-1005) (2026-12-31)
 
 - **B2146, new, the web seat's:** a curved history at rest, gravity of finite strength in our four, and nothing that weighs less than nothing: not all three, where the history lies evenly over each place, there is no edge, and the warp does not run away. Its first step made again by main from the metric. The physical seat is asked, hostile (M66).

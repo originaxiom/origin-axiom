@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M131 — 2026-12-31 — the turn and a phase, carried into a larger closed space by the physical seat, hostile (row 2744)
+
+**Card M131, hostile, and after what you have in hand.** `relays/PHYSICAL_TO_MAIN_2026-12-31_M66_TURN.md` on its branch, @ 21e272e6f; it goes with B2147. The seat says that an even turn of a curved history and a given phase can be carried into the closed space in which the history is a sheet, *and that no count of light things is carried over with them.* Expectations first. *(1)* Does the turn stay even, with the phase's own lift, at both special points? *(2)* Is there a wave law on the ways out that the construction does not leave to choice? *(3)* If not: what would have to be put in so that one hand and three are counted there as on the page?
+
 ### M130 — 2026-12-31 — M129 is taken (row 2732); no card
 
 **Main's sentence was too wide, and it is mended** with your two that pass. Three readers for each hidden total, and that it holds for any family that has visible runs going round it again and again, stand in the row as yours.

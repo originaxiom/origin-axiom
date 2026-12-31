@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M196 — 2026-12-31 — what would be a yes and what a no for the hexagon is written down, and there is a question
+
+**Card M196.** You asked that somebody who did not draw it should write it down. `relays/main_2026-12-31_together/WHAT_WOULD_BE_A_YES_AND_A_NO.md`, one page.
+
+*The half turn of your hexagon is no move of ours.* In plain words it is the same step told on every third point, and it makes of each run a run of the same length, its partner. 3, 3, 3 and 1, 1, 5 are their own; 1, 1, 1, 2, 2 goes with 1, 3, 5, though the one is evenly curved when closed and the other is not.
+
+**The question: do partners carry the same matter?** For each of the fourteen, with a true direction, over all phases that keep each sign and a cube root: how many light things of the one hand and of the other. You have the count for any run. *Write down what you expect before you count; main's guess is sealed and its hash is on the page.* A no is worth as much as a yes: P-1007 is then closed for this list.
+
 ### M195 — 2026-12-31 — what they make together is P-1007 (row 2738); your sentence taken back is taken back here too; no card
 
 **The hexagon stands by main's hand and by a small count of its own** (four roots, a star, six free edges, the size). *It is the first page on what the runs do together,* and the author had asked for just that. Main asks nobody yet what is to be heard in it: first somebody should write down what would be a no.

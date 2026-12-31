@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, through B2147):** the wall's two theorems stand by a reader of another kind, and there is a closed space in which a curved history is at rest as a sheet with nothing below nothing (B2147, provisional, its source made to measure). Asked now: does it hold (M215), what of the turn and the phase (M131), and do partners in the hexagon carry the same matter (P-1007, M196).
+
 > **Currency (2026-12-31, through B2146 and P-1007):** a curved history at rest, gravity of finite strength and nothing below nothing do not go together in two wide kinds of endless spaces (the web seat). All runs that can carry our pieces are the closed ways in one hexagon (the SM seat, P-1007).
 
 > **Currency (2026-12-31, with P-1006):** the wall stands: it counts ways round and not directions (the web seat, row 2734). Open: whether a curved history at rest, gravity of finite strength and nothing below nothing shut each other out (P-1006); whether the pull is strong enough and what the heavy halves do (P-1005); what joins the three unlike families on the least clean run, 1, 1, 2 (P-1001).

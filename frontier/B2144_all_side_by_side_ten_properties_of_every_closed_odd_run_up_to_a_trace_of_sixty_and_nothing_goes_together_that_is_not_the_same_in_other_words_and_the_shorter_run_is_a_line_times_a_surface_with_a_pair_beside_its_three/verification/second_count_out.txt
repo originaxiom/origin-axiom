@@ -1,0 +1,3 @@
+trace up to 60 : by forms 199 runs; in the table 199
+the same list of (trace, signs, cube root, backwards, repeated), with multiplicity: True
+ring 70  each kept 32  sign 129  cube root 88  each and cube 14  back 136  back and cube 47  repeated 5

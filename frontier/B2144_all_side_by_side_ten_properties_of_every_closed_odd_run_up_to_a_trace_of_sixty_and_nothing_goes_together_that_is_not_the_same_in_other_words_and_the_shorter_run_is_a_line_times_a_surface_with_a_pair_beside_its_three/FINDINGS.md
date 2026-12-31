@@ -1,6 +1,6 @@
 # B2144 — All side by side: ten properties of every closed odd run up to a trace of sixty, and nothing goes together that is not the same in other words or plain arithmetic; and the shorter run with every piece is a line times a surface, with a pair beside its three
 
-**Verdict: NEGATIVE, PROVISIONAL until a second hand has counted it,** for the question as it was put (sections 1 to 3: an exact table, with the shapes by number), **and one count that is PROVED** (section 4, by hand from B2080 and Riemann and Roch, exact). *Expected beforehand:* `verification/EXPECT_FIRST.md` (SHA-256 `d114b542a9f80aaf66e35259a43a5f1425d11507ecd82d05825b310daf2f6bba`, in P-1002 before any count) *and `verification/EXPECT.md`* (`66d6f5c8cdef72af91c7064b109caf7ebcde5e02443d6e981d45c8ebfeaa8b5c`, with the whole list and the three questions, before the table was made). **Section 4 read hostilely by the SM seat (M191, row 2733): it stands, by another way.** *The table of sections 1 to 3 has been counted by nobody else.* Data-free. **0 of 19.**
+**Verdict: NEGATIVE, PROVISIONAL until a second hand has counted it,** for the question as it was put (sections 1 to 3: an exact table, with the shapes by number), **and one count that is PROVED** (section 4, by hand from B2080 and Riemann and Roch, exact). *Expected beforehand:* `verification/EXPECT_FIRST.md` (SHA-256 `d114b542a9f80aaf66e35259a43a5f1425d11507ecd82d05825b310daf2f6bba`, in P-1002 before any count) *and `verification/EXPECT.md`* (`66d6f5c8cdef72af91c7064b109caf7ebcde5e02443d6e981d45c8ebfeaa8b5c`, with the whole list and the three questions, before the table was made). **Section 4 read hostilely by the SM seat (M191, row 2733): it stands, by another way.** **The table of sections 1 and 2 has been counted a second time by main, by another way, and nothing differs** (section 5). *No other seat has counted the whole of it.* Data-free. **0 of 19.**
 
 ## The question
 
@@ -89,3 +89,15 @@ A run does not become ours by what it has. All that we have asked of runs so far
 2. Up to a trace of 60 there are few long runs. The shapes are by number and not proved.
 3. *(Here stood that the phases with a sign more are not counted. The SM seat has counted them, below.)*
 4. *Main had said that it expected no news, at three to one, and none came.* That is agreeable too, and no reason to believe it more.
+
+## 5. Counted a second time, by another way (2026-12-31)
+
+*The first count writes down words of adds and exchanges. The second writes down none.*
+
+- **Which runs there are, and what each keeps:** a closed odd run of trace t is a table of whole numbers with determinant minus one, up to a change of the two records and up to reading backwards; and such tables are quadratic forms of discriminant t^2 + 4, which Gauss put into rings. *There are 199,* and the list of trace, signs, cube root, reading backwards and how often a step is repeated is the same, run for run (`second_count.py`). How often a step is repeated comes there from the units of the number field and not from the word.
+- **The open sizes:** the greatest size over all ways to give angles to the layers (Casson and Rivin, with the angles of Gueritaud), without the first count's library. *All 199 agree to the last digit that the table keeps* (`second_sizes.py`).
+- **How often a run meets itself and the company:** with the physical seat's own counter, `density.py` of its branch, copied here untouched. The same for all 199; *itself* for all with up to 24 adds (`second_meetings.py`).
+- **Plain numbers:** not from a list in books but from the shapes, to 60 digits: just the six runs of the table have all their shapes in one field of the simplest kind (`second_plain_numbers.py`).
+- *Which runs are evenly curved when closed* had two ways already, the number and the rule of B2080.
+
+**Not counted again:** section 3, the way along which a run is closed and the size of the end. *And the same hand has done both counts.*

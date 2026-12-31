@@ -1,0 +1,37 @@
+{
+ "id": "B2147",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2146",
+  "B2145",
+  "B2134"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "the physical seat's M66, part 3 (row 2743)"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "Einstein's law in all directions, our four flat, everything at rest; the history as a sheet in a larger closed space, without a weight of its own",
+  "object": "any closed evenly curved history that keeps left and right apart, in a ball-shaped closed space of enough directions",
+  "reach": "class",
+  "hypotheses": "a source of positive kinetic energy whose own space of values is given the curving that the space needs; as many further directions as the laying in without stretching asks for"
+ },
+ "claim_one_line": "PROVISIONAL, until another seat has attacked it: A CLOSED SPACE WITH ALL THREE (P-1006; data-free; no run chosen; the physical seat's): in enough directions there is a closed ball-shaped space in which any given closed evenly curved history lies as a straight sheet, at rest and firm against bending, in which every loop of the history can be drawn together, whose content is finite, beside four flat directions, and in which nothing weighs less than nothing along any ray; it is no bundle, so B2146 stands beside it; the stuff that holds it is made to measure, the size is free, nothing is shown to live on the sheet, and no reason in the two moves asks for it; every step gone through by main by hand and the near neighbourhood of the sheet made again from the metric; 0 of 19.",
+ "weave_or_thread": "weave (every closed evenly curved history)",
+ "labels": [
+  {
+   "label": "OTHER",
+   "of": "all three together, with the history as a sheet whose loops can be drawn together",
+   "scope": "closed spaces of enough directions, with a source made to measure",
+   "by": "a construction in four steps",
+   "why": "it is an existence proof with a source that is put in, and says nothing on what nature or the two moves ask for"
+  }
+ ]
+}

@@ -21174,10 +21174,24 @@
     "wrt_quantum"
    ],
    "refs": [],
-   "obstacle": null,
-   "obstacle_conf": 0,
+   "obstacle": "measure",
+   "obstacle_conf": 1,
    "status": "banked",
    "domain": "quantum"
+  },
+  "B2147": {
+   "slug": "a closed space in which a curved history lies at rest as a straight sheet its loops can be drawn together and nothing weighs less than nothing the stuff that holds it is made to measure",
+   "motifs": [
+    "naming",
+    "metallic"
+   ],
+   "refs": [
+    "B605"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 3,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B214": {
    "slug": "general word period law",
