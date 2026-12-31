@@ -2,7 +2,7 @@
 
 *It comes from the author's question whether everything might come from light. A weight is what stands between two weightless halves (COULD_IT_BE_LIGHT.md). Has it to be put in at all? The expectation was out before any program and any search (who_pulls_whom/EXPECT.md, c5cdeb52a3). Nobody else has gone through this. No measured number. 0 of 19.*
 
-**In three lines.** On our page what gives weight is not on the list, and would have to be put in. *Perhaps not:* the force that is on the list pulls the light halves together, and **the pair that it pulls most has just the charges of what gives weight, and stands without its coloured partner.** The reason is that two is less than three. *Whether it pulls hard enough I do not know, and our page cannot say it.* **[Asked since on the ring run's own waves, where it could have ended: it holds there at every distance, section 7.]** **[Read hostilely by sm2 (M109): two sentences fall, one comes in that is better than mine, and there is a hard new objection. Section 10.]** **[With a true direction the families are one and two, section 11; and near the border only one of the two kinds pairs, which meets that objection at another price, section 12.]**
+**In three lines.** On our page what gives weight is not on the list, and would have to be put in. *Perhaps not:* the force that is on the list pulls the light halves together, and **the pair that it pulls most has just the charges of what gives weight, and stands without its coloured partner.** The reason is that two is less than three. *Whether it pulls hard enough I do not know, and our page cannot say it.* **[Asked since on the ring run's own waves, where it could have ended: it holds there at every distance, section 7.]** **[Read hostilely by sm2 (M109): two sentences fall, one comes in that is better than mine, and there is a hard new objection. Section 10.]** **[With a true direction the families are one and two, section 11; and near enough to the border only one of the two kinds pairs, which meets that objection at another price, section 12.]**
 
 ## 1. What the books have
 
@@ -180,7 +180,7 @@ It takes no exchange, no table and no strength. **How much more it costs on the 
 
 **Nobody is left out.** The tightest table of a kind is positive: every family of it gets its weight, and no two Q go for one u.
 
-**Alike or not?** At first go, with the light halves alone, I see no reason why the one and the two should come out alike. *But in both cases that sm2's reading leaves they do:* if the law is one for all close by, by sm2's sentence; and if it is colour far out, where all pairs are pulled the same and the heavy waves only choose the pattern (that all parts of such a pattern are equally strong I have from memory). *So three u-kinds alike once more, which is not the world.* **[Not where the pair is light against the room, as it has to be: there only one kind pairs, section 12.]**
+**Alike or not?** At first go, with the light halves alone, I see no reason why the one and the two should come out alike. *But in both cases that sm2's reading leaves they do:* if the law is one for all close by, by sm2's sentence; and if it is colour far out, where all pairs are pulled the same and the heavy waves only choose the pattern (that all parts of such a pattern are equally strong I have from memory). *So three u-kinds alike once more, which is not the world.* **[Not where the pair is lighter than about 1.7 / L: there only one kind pairs, section 12.]**
 
 **The weightless thing.** How the pattern of the one kind is turned against that of the other costs nothing, for the parted exchange too stays within a kind. With signs there are three such patterns and two are left over; here two, and one is left.
 
@@ -192,9 +192,11 @@ It takes no exchange, no table and no strength. **How much more it costs on the 
 
 The pair is light against the room only if the strength lies just at the border (sm2; B2150, section 3). *That was put down as a price, a number to be fitted. Nobody had asked what follows from it for the families.*
 
-> **If the pair is light against the room, then of two kinds of families that nothing ties to each other only one pairs.**
+> ~~If the pair is light against the room~~ **If the pair is lighter than about 1.7 / L** (L the length at which the law is stopped, in units of the room's curving)**, then of two kinds of families that nothing ties to each other only one pairs.**
 
-*Reason.* Each kind has a border of its own, and two kinds that nothing ties have not the same one. The kind whose border is reached first pairs, and what it gives grows with the root of the distance from the border. When the other border is reached, the first pair is no longer light. And the one cannot lend to the other, for the other's number is kept.
+**[Main, M204, 13:37 UTC, and main is right: I had written *light against the room*, and that is too wide. Between 1.7 / L and 1 the pair is light against the room as well, but there both kinds pair, with the squares of their weights 3 / L^2 apart, and one thing without weight is back. My own table below has the edge; the sentence had lost it. Main has the numbers again without my waves: 1/2 against 5/2, 5 / L^4, root(3) / L.]**
+
+*Reason.* Each kind has a border of its own, and two kinds that nothing ties have not the same one. The kind whose border is reached first pairs, and what it gives grows with the root of the distance from the border. When the other border is reached, the first pair weighs 1.7 / L already. And the one cannot lend to the other, for the other's number is kept.
 
 **With a true direction, as line 10 has it, this takes the hardest objection away, at another price.** The two kinds are the one family and the two, not even equally many, so nothing ties them.
 
