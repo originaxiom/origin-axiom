@@ -1,0 +1,17 @@
+1 E with 0 times L: whole odd, w2 = 1 x^2, half spins: mirror twice nothing False, mirror twice minus one True
+1 E with 1 times L: whole keeps left and right, w2 = 0 x^2, half spins: mirror twice nothing True, mirror twice minus one True
+1 E with 2 times L: whole odd, w2 = 0 x^2, half spins: mirror twice nothing True, mirror twice minus one False
+1 E with 3 times L: whole keeps left and right, w2 = 1 x^2, half spins: mirror twice nothing False, mirror twice minus one False
+1 E with 4 times L: whole odd, w2 = 1 x^2, half spins: mirror twice nothing False, mirror twice minus one True
+2 fold with the charge turned over: the square is the same for every phase: True ; it is other one; so the phase can run to pi and take the sign
+2 fold with the charge turned over: the square is the same for every phase: True ; it is other one; so the phase can run to pi and take the sign
+3 N = 2: directions across left alone by T g^j, two of the four over: [np.int64(2), np.int64(2)]; one mirror in each plane: [2, 2]
+3 N = 3: directions across left alone by T g^j, two of the four over: [np.int64(2), np.int64(0), np.int64(0)]; one mirror in each plane: [2, 2, 2]
+3 N = 4: directions across left alone by T g^j, two of the four over: [np.int64(2), np.int64(0), np.int64(2), np.int64(0)]; one mirror in each plane: [2, 2, 2, 2]
+3 N = 5: directions across left alone by T g^j, two of the four over: [np.int64(2), np.int64(0), np.int64(0), np.int64(0), np.int64(0)]; one mirror in each plane: [2, 2, 2, 2, 2]
+3 N = 6: directions across left alone by T g^j, two of the four over: [np.int64(2), np.int64(0), np.int64(0), np.int64(2), np.int64(0), np.int64(0)]; one mirror in each plane: [2, 2, 2, 2, 2, 2]
+3 N = 7: directions across left alone by T g^j, two of the four over: [np.int64(2), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0)]; one mirror in each plane: [2, 2, 2, 2, 2, 2, 2]
+  number of special points: edges are odd planes RP^2 with count 1 each, and the counts of an edge add up to an even number: so even
+4 sources of the handle: along r and round the circle 0 , along the sphere 0 ; slope of b h at the middle: 1
+  largest circle that a tube of size R (sphere of size one) takes, d = 5: [(0.05, 0.0056), (0.1, 0.0157), (0.3, 0.0767), (0.5, 0.1457), (0.7, 0.1977), (1.2, 0.163)]
+5 level sphere reached, d = 5, share .6 / .9 / .97: {0.3: [False, True, True], 0.5: [False, True, True], 0.7: [True, True, True], 0.9: [True, True, True], 1.2: [True, True, True]}
