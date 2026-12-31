@@ -114,24 +114,25 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1845 |
-| … PROVED | 1374 |
+| arcs with a verdict file | 1846 |
+| … PROVED | 1375 |
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1010 |
+| register points | 1011 |
 | … “QUEUED” | 294 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 670 |
+| … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2755 |
+| harvest rows (the last number) | 2756 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2149 | PROVED | “ON AN EVENLY CURVED CLOSED HISTORY NOTHING LIGHT STANDS BESIDE THE THREE, WITH NO PHASE ALWAYS, AND WITH A PHASE ON ALL SIXTY-FIVE UP TO A TRACE OF SIXTY, BUT BY NO LAW (P-1008; data-free; no run chosen; the SM seat's):…” |
 | B2148 | PROVED | “WHERE NOTHING IS THERE, A LARGER SPACE WITHOUT AN EDGE HOLDS NO SADDLE WHOSE PLACES ARE ALL ALIKE TOGETHER WITH WHAT IS AROUND THEM (P-1006; data-free; no run chosen; the web seat's, at a question of the author's): said…” |
 | B2147 | PROVED | “A CLOSED SPACE WITH ALL THREE, AND IT HEARS NOTHING OF A HISTORY (P-1006; data-free; no run chosen; the physical seat's): in enough directions there is a closed ball-shaped space in which any given closed evenly curved…” |
 | B2146 | PROVED | “A CURVED HISTORY AT REST, GRAVITY OF FINITE STRENGTH, AND NOTHING THAT WEIGHS LESS THAN NOTHING: NOT ALL THREE (P-1006; data-free; no run chosen; the web seat's): in any complete larger space, closed or endless, of any…” |
@@ -143,7 +144,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2140 | PROVED | “REVIEW 104 ENTERED: ELEVEN OF THE FIFTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL FIVE OF THE CODE AND SIX OF TEN ON THE PAGES, WHAT PASSED BEING COUNTS AND A SCOPE WITH NOTHING BESIDE THEM; SOME TWENTY FAULTS I…” |
 | B2139 | PROVED | “WHILE LIGHT RULES FLAT FURTHER DIRECTIONS COME TO REST BY THEMSELVES AND NOTHING HAS TO HOLD THEM; DUST SETS THEM GOING AGAIN, AND WHAT GOES ROUND IS WHAT IS LEFT OF THE WALL (P-998; data-free; the first two sections ma…” |
 | B2138 | PROVED | “IF A FORCE CAN POINT ONLY ALONG OURS, THEN FROM THE BEGINNING ALL THREE OF OURS GROW AND AT LEAST ONE FURTHER DIRECTION SHRINKS; AND THE COUNTS OF MATTER DO NOT HEAR IT (P-993, P-998; data-free; attacked by agy-002, M21…” |
-| B2137 | PROVED | “ON A RHYTHM THAT COMES BACK A SPIN HEARS EVERY TURN AND THE TWO HANDS GO OPPOSITE WAYS; A PLAIN SCALAR ENDS THE RHYTHM AND A PART OF A FORCE DOES NOT (P-993, P-998; data-free; main alone, read by nobody of another kind…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -151,7 +151,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 147)
 
-- **P-1008** (LEAD, 2026-12-31) — “DOES AN EVENLY CURVED HISTORY EVER HAVE A LIGHT PAIR BESIDE ITS THREE? (the SM seat, row 2749; B2144, section 6.) Of fourteen runs that keep each sign and a cube root the four evenly curved ones are…”
+- **P-1011** (LEAD, 2026-12-31) — “WHY IS A NUMBER JUST NOUGHT ON NINE RUNS? (B2149, section 4; the SM seat, row 2756, and main.) On rows 1, 1, 1, 2, k (k from 1 to 6) one single bending stands at some phases that the run neither keep…”
 - **P-1005** (LEAD, 2026-12-31) — “WHAT GIVES WEIGHT, AS TWO HALVES THAT PAIR (the SM seat, of a question of the author's on light; rows 2729, 2730). *On the page what gives weight is not on the list, and would be put in.* The force t…”
 - **P-1004** (LEAD, 2026-12-31) — “ONE HISTORY AMONG ELEVEN DIRECTIONS (B2145; the author's question of 28 October, P-415, and of 31 December: do the pieces give each other what they lack when alone?) With four more directions over ea…”
 - **P-1003** (LEAD, 2026-12-31) — “WHAT DOES A HISTORY PAY FOR BEING CLOSED? (the closed line's second and third sittings, row 2718.) Whoever closes a circle that does not quite close puts the misfit into one place or a little into al…”
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S314r CURVED AND CLEAN, COUNTED TWICE (B2149; P-1008 closed, P-1011 new) (2026-12-31)”
 - “S314q A DOOR FOR EVERYBODY (B2147; P-1006 closed) (2026-12-31)”
 - “S314p CURVED AND CLEAN (P-1008, P-1009, new; P-1007 closed; B2148, B2147, B2144, B2124 mended) (2026-12-31)”
 - “S314o ALIKE, AND AN EDGE (B2148; P-1006, P-1000) (2026-12-31)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314m NOT ALL THREE (B2146; P-1006, P-1007, P-1005) (2026-12-31)”
 - “S314l THE PROGRAM THAT COMPARES (P-992, P-1005; R104-1 to R104-6) (2026-12-31)”
 - “S314k FOUR ATTACKS (B2145, B2144; P-1006, P-1004, P-1001, P-978, P-963) (2026-12-31)”
-- “S314j TWO HALVES THAT PAIR (P-1005, P-1004; B2145) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314q).** **The closed space in which a curved history may rest holds under attack, and it is open to every closed space alike** (the web seat, row 2753; B2147): it chooses nothing, and no matter stays on it by the geometry. On an odd history a fold there has two letters and never more. *So P-1006 is closed: the question has its answer both ways, and neither gives the argument a room for five letters at rest.* Out: does an evenly curved history ever have a light pair beside its three (P-1008, M197); what gives weight, hostile (P-1005, M68). 0 of 19.”
+“LATEST (2026-12-31, S314r).** **On an evenly curved closed history nothing light stands beside the three** (B2149, new; the SM seat, row 2756, and main by a way that shares nothing with it): with no phase it is a theorem; with a phase it is so on all 65 runs up to a trace of 60, and by no law. *It chooses nothing among the evenly curved runs.* P-1008 is closed. Why a number is just nought on nine of these runs nobody knows (P-1011, new). Out: what gives weight, hostile (P-1005; M36, M68, M109). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

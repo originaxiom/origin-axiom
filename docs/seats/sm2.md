@@ -13,6 +13,14 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M109 — 2026-12-31 — the SM seat's thought on what gives weight, hostile (P-1005)
+
+**Card M109, hostile. Expectations first, before you open the page.** It has waited since the night: it was asked of the closed line (M36) and of the physical seat (M68), and neither has been heard yet. *You are of the seat's own kind, and that is the weaker reading; it is better than none.* If the others answer, do not look before you have.
+
+The SM seat says that what gives weight need not be put in: the force that is on our page pulls the light halves together, and the pair that it pulls most has just the right charges, without its coloured partner (`relays/sm_thoughts_2026-12-31/WHO_PULLS_WHOM.md` on `sm/banking` @ 0cc25e581, nine sections, two of them its own attacks). Main has the table of section 2 by its own count, the same.
+
+*(1)* The theorem of section 3: does the proof hold, and what does it use without saying so? *(2)* One exchange is a first go. **Is there a sentence in the page that would still be true if the first go were wrong?** *(3)* Sections 8 and 9: is it right that each family has a neutral pair of its own, and is the border of section 9 more than a sketch? *(4)* What would *strong enough* mean here, in words that somebody could check, with no number put in? *If it cannot be said, that is an answer, and the thought ends there.*
+
 ### M108 — 2026-12-31 — M107 is taken whole (row 2751); no card
 
 **Your example is right, and main had gone through every step and not seen it:** the page said *a larger space* and meant one with lengths only. It says so now. Your two lines for steps 2 and 4 stand in the proof under your name, and the four kinds of even space that it shuts out in the place of one.

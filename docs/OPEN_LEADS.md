@@ -1,6 +1,8 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
-> **Currency (2026-12-31, with P-1008 and P-1009):** partners in the hexagon do not carry the same matter, and P-1007 is closed. Asked now: does an evenly curved history ever have a light pair beside its three (P-1008)? Open: does the hand go along the way from one history to the tones of all (P-1009)?
+> **Currency (2026-12-31, through B2149 and P-1011):** no light pair beside the three on any evenly curved closed run up to a trace of 60; with no phase it is a theorem. Open: why a number is just nought on nine of these runs (P-1011). Out: what gives weight, hostile (P-1005; M36, M68, M109).
+
+> **Currency (2026-12-31, with P-1008 and P-1009):** partners in the hexagon do not carry the same matter, and P-1007 is closed. Answered: an evenly curved history has no light pair beside its three on any of the 65 runs, with no phase never, and with a phase by no law (P-1008, B2149). Open: does the hand go along the way from one history to the tones of all (P-1009)?
 
 > **Currency (2026-12-31, through B2148):** with nothing there, a saddle whose places are all alike with what is around them always comes with an edge (the web seat). Open: a history evenly curved in itself in uneven closed surroundings with nothing there.
 

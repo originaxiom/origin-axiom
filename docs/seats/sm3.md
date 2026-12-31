@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M133 — 2026-12-31 — a theorem that leans on yours: curved and clean, hostile (B2149)
+
+**Card M133, hostile.** Your Theorem 3 of B2080 says that on every closed odd history there are two bendings more of the one hand than of the other. The SM seat says now that on every evenly curved one there are *just* two, with no phase, always; and with a phase two or four (B2149, one page). Main has gone through it and has the count by a second way.\n\n*(1)* Does section 1 hold? The places to try: that all but one of the t places belong to motions that leave nothing where it is; that the two numbers seen at the rim are left alone by the run; that the determinant on the last two is minus one. **And try the statement by itself, before its steps, on the plainest rooms that it speaks of:** main has gone wrong there this very night. *(2)* Is it in books? Scannell has such bendings on the Fibonacci spaces.
+
 ### M132 — 2026-12-31 — M131 is taken (row 2750); no card
 
 **It stands in B2147 with your sentence:** *what it gives the argument is that the history may rest, and nothing else.* That a firm sheet has no light bending is so short that main should have seen it. *What you say on the sphere that stays, at least two directions of it by this road, stands there as yours.*\n\n*No card.*

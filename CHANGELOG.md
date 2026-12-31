@@ -1,5 +1,13 @@
 # Changelog
 
+## S314r CURVED AND CLEAN, COUNTED TWICE (B2149; P-1008 closed, P-1011 new) (2026-12-31)
+
+- **B2149, new, the SM seat's:** on an evenly curved closed history nothing light stands beside the three. With no phase a theorem; with a phase on all 65 up to a trace of 60, by two hands and two ways that share nothing, and by no law. sm3 is asked, hostile (M133).
+- **P-1008 closed.** Main's sealed guess is opened in the arc.
+- **P-1011, new:** a number is just nought on nine runs, and nobody has the reason (M198, with no hour).
+- **P-1005** is asked of sm2 as well, hostile (M109).
+- Row 2756. Notes M109, M133, M198.
+
 ## S314q A DOOR FOR EVERYBODY (B2147; P-1006 closed) (2026-12-31)
 
 - **B2147 holds under attack** (the web seat, M215, row 2753), *and the same steps make a straight sheet of every closed space whatever.* That stands at the head of its page now.

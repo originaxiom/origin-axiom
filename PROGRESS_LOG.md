@@ -24215,3 +24215,11 @@ A sentence had a word too few. In an empty world with a clock in it, it was not 
 The door is there and it holds. We had asked whether it lets ours through. Nobody had asked whom it keeps out, and it keeps out nobody.
 
 0 of 19.
+
+## 2026-12-31 — Counted twice (S314r)
+
+Two counted the same sixty-five, each without looking at the other, one with sixty digits and few questions, one with sixteen digits and all of them. They have the same.
+
+And then the one who had proved half of it said that the other half is luck.
+
+0 of 19.

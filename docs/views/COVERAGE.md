@@ -10,9 +10,9 @@ view can quietly imply completeness it does not have.
 
 | layer | count | of | share |
 |---|---|---|---|
-| arcs with `FINDINGS.md` | **1844** | 1845 | — |
-| arcs with only a `VERDICT.md` | **1** | 1845 | — |
-| arcs with an authored verdict (W1) | **1845** | 1845 | 100.0 % |
+| arcs with `FINDINGS.md` | **1845** | 1846 | — |
+| arcs with only a `VERDICT.md` | **1** | 1846 | — |
+| arcs with an authored verdict (W1) | **1846** | 1846 | 100.0 % |
 | recorded in `kill_graph` | **881** (692 classified, 189 routed only) | — | — |
 | kill records resolving to an arc | **834** | 881 | 95 % |
 | kill records with no arc directory | **47** | 881 | 5 % |
@@ -38,5 +38,5 @@ block against 19 % of the rest, so the title heuristic *anti*-correlates with di
 | stratum | meaning | count | share |
 |---|---|---|---|
 | **A** | explicit `## Verdict` block — directly extractable | 221 | 12.0 % |
-| **B** | no block, but the title carries the verdict | 1601 | 86.8 % |
+| **B** | no block, but the title carries the verdict | 1602 | 86.8 % |
 | **C** | neither — genuinely hard, needs a full read | 23 | 1.2 % |

@@ -1,0 +1,3 @@
+1 determinant 1 on the eight, for an add and for an exchange, 40 by lot: good
+2 trace of the run with the turn = the sum over the places, and there are t of them: good
+3 four thousand odd motions by lot: 1901 leave a place where it is, and have a trace from -2 to 2; 2099 leave none, and have 2 cosh l, the least met 2.00: good

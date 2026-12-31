@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1845** |
-| words of findings prose | **1,856,657** |
+| research arcs with findings | **1846** |
+| words of findings prose | **1,858,153** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1845** (100.0 %) |
+| arcs carrying an authored verdict | **1846** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and routed alike, and those are a lower bound on the corpus's negatives, not a c
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1374 |
+| PROVED | 1375 |
 | NEGATIVE | 408 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -64,11 +64,11 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2148`** (1590 words, 0 locks)  
-“WHERE NOTHING IS THERE, A LARGER SPACE WITHOUT AN EDGE HOLDS NO SADDLE WHOSE PLACES ARE ALL ALIKE TOGETHER WITH WHAT IS AROUND THEM (P-1006; data-free; no run chosen; the web seat's, at a question of the author's): said of a larger space that has lengths only, the time standing beside it, closed or endless, in any number of directions, and the weight of our four may run as it likes; for every connected set of motions of a saddle that reaches every place has a stretch in it, so that content would grow faster than any power, and where nothing is there it cannot; so the edge of B2145 is no accident of its shape; near any closed history three further directions are enough; open is whether a history that is evenly curved in itself can be at rest in uneven closed surroundings with nothing there; gone through by main by hand, the example made again by another way; attacked by sm2, who found the word lengths missing and two lines of the proof, and that it shuts out Sol and the two kinds of the plane saddle as well; a corollary of what books have; 0 of 19.”  
-`B2148_where_nothing_is_there_a_larger_space_without_an_edge_holds_no_saddle_whose_places_are_all_alike_together_with_what_is_around_them_and_near_the_history_three_further_directions_are_enough/FINDINGS.md`
+**PROVED — `B2149`** (1478 words, 0 locks)  
+“ON AN EVENLY CURVED CLOSED HISTORY NOTHING LIGHT STANDS BESIDE THE THREE, WITH NO PHASE ALWAYS, AND WITH A PHASE ON ALL SIXTY-FIVE UP TO A TRACE OF SIXTY, BUT BY NO LAW (P-1008; data-free; no run chosen; the SM seat's): with no phase it is a theorem, since one number, minus two and a sum of t minus one numbers above two, would have to be nought; with a phase that the run keeps there are two bendings or four and nothing else, four only if that number weighed with the phase is nought, and it takes both signs and steps over nought along a family of runs; counted by two hands and two ways that share nothing, 3,883 phases by the seat and all 129,586 phases of the 65 rooms by main, no pair on any; so clean chooses nothing among the evenly curved runs; why the number is just nought at some phases of nine runs nobody knows; 0 of 19.”  
+`B2149_on_an_evenly_curved_closed_history_nothing_light_stands_beside_the_three_with_no_phase_always_and_with_a_phase_on_all_sixty_five_up_to_a_trace_of_sixty_but_by_no_law/FINDINGS.md`
 
-**NEGATIVE — `B2144`** (2610 words, 0 locks)  
+**NEGATIVE — `B2144`** (2628 words, 0 locks)  
 “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argument uses is common, a ring on 70, room for a sign on 129, for a cube root on 88, each sign and a cube root on 14, four of them evenly curved; no two properties go together or shut each other out that are not the same in other words or plain arithmetic by threes; three ticks stand at the edge as every run does whose rows are all one, and the run 3, 3, 3 at none; two in three lose all their curving when closed; and the shorter run 1, 1, 5 is a line times a surface, known since B2080, on which a thing with a true direction and a cube root has four light things of the one hand and one of the other, so a pair beside its three, while on 1, 1, 2, with a trace of six, every phase has three and none (both counts by the SM seat as well, by another way); ten properties, one run at a time; the table counted by nobody else yet, and 0 of 19.”  
 `B2144_all_side_by_side_ten_properties_of_every_closed_odd_run_up_to_a_trace_of_sixty_and_nothing_goes_together_that_is_not_the_same_in_other_words_and_the_shorter_run_is_a_line_times_a_surface_with_a_pair_beside_its_three/FINDINGS.md`
 
