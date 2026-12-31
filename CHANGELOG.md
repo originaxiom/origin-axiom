@@ -1,5 +1,12 @@
 # Changelog
 
+## S315h ONE MOVE UNDER FIVE NAMES (B2153, section 5; P-1017) (2027-01-01)
+
+- **B2153, section 5, new:** the hidden sign is the half-turn (B2074) and the web seat's opposite (A202); a correction of main's own page of an hour before. `verification/six_finite_steps.py`: the finite steps of the physical seat's page on six kinds of history, made again.
+- **Row 2792:** the web seat's A217. **docs/THE_OPPOSITE.md:** one bracket. **P-1017, P-994, P-963.**
+- **sm3's hostile reading of B2153 (row 2793):** the tables stand; *past them the moves act through no level* is false and is marked so at the head of the page, in its verdict and where it stands; `verification/through_a_level_or_through_none.py` has three groups more. **docs/ERROR_LEDGER.md:** one entry.
+- **Cards:** sm2 M117 (hostile, the physical seat's estimates).
+
 ## S315g THE BOTTOM OF TWO LADDERS (B2153; P-1017) (2027-01-01)
 
 - **B2153, new:** the listening seats' three things and four things are our three moves read by parity and the four ways the tick turns the state that no move disturbs; the hidden sign is both records inverted; pairs of records are moved through level 2, through level 3, or through none. Three programs, each with a plant.

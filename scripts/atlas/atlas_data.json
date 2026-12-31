@@ -21309,11 +21309,15 @@
    "motifs": [
     "coupling",
     "eisenstein",
+    "amphichiral_cp",
     "torsion",
     "wrt_quantum"
    ],
-   "refs": [],
-   "obstacle": "measure",
+   "refs": [
+    "B347",
+    "B353"
+   ],
+   "obstacle": "selector",
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "arithmetic"

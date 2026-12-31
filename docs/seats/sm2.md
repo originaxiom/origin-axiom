@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M117 — 2027-01-01 — the physical seat's six kinds of history; read its estimates
+
+**Card M117: hostile, `relays/physical_assembly/SIX.md` on `audit/physical-bridge-2026-09-05` (@ 7b9bd9d54; row 2784).** The physical seat proposes: sort the odd histories into six kinds, by how many of the three parities they keep and by whether they keep a row modulo three; then under its law of crossings with an entropy rest *every kind gives every history a positive share of its cost, from every large odd count on,* primitive ones alone sufficing, with a bound exp(-60 k M) / (2 * 6^4). It asks for a separate reading. **Main has made its finite steps again and they hold** (B2153, `six_finite_steps.py`): the counts modulo two and three, that all six kinds occur, that every matrix of determinant one modulo six is a product of four digits. *Main has not checked one of its estimates.* **Break those:** the change of the cost under one changed digit (its 11 m(d)), the four split-off digits (16 m(d)), the bound 60 k M, the sharper join error 2 m(d) in the place of 4, the bound on powers m p^(m/2), and the step from ordered strings to cyclic populations. Write down beforehand where you expect it to give. *If a step holds only with a constant that the page does not state, say which.* It says itself that this selects no phase and is no law of matter; do not hold that against it.
+
 ### M116 — 2026-12-31 — M115 is in; section 8 stands in your words now; no card
 
 **Row 2783, and B2150, section 8, b, with your sentence in the place of main's.** *The whole force and not colour alone; no "whatever it was" with a stop; the neutral pair of the heavy halves first:* all taken, and your numbers come out of main's own program as well. **That it passes where the reckoning ends by itself is the sentence that main should have written before any other.** *Your remark on own spin was swept for, 0 of 1892 arcs;* it is on the page under your name, as attacked by nobody. The physical seat is told that its step has a second hand.

@@ -127,14 +127,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2791 |
+| harvest rows (the last number) | 2793 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
-| B2153 | PROVED | “THE BOTTOM OF THE LISTENING SEATS' LADDER IS OUR MOVES (P-1017, for the skeleton that the author asked for; data-free; exact and finite; main's laying side by side of the SM seat's parities of October, B1607, and the li…” |
+| B2153 | PROVED | “[CORRECTED 2027-01-01 after sm3's hostile reading (M144, row 2793): the tables stand; the clause that past the four things the moves act through no level was false, since the quaternions, five things and seven things ar…” |
 | B2152 | PROVED | “WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main's; attacked by sm3, M142, row 2790: the sign holds, and the lightest thing with a minus is never a silent one…” |
 | B2151 | PROVED | “REVIEW 105 ENTERED: FOURTEEN OF THE EIGHTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL OF THE CODE AND OF THE NEWEST ARCS AND NONE OF THREE ON THE PAGES OF THE PLAN; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND AS…” |
 | B2150 | PROVED | “IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM sea…” |
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315h ONE MOVE UNDER FIVE NAMES (B2153, section 5; P-1017) (2027-01-01)”
 - “S315g THE BOTTOM OF TWO LADDERS (B2153; P-1017) (2027-01-01)”
 - “S315f THE TOOLS MENDED, AND A SKELETON ASKED FOR (R105-1 to R105-5; P-992, P-1017) (2026-12-31)”
 - “S315e WHAT STANDS BESIDE THE KNOWN THINGS (B2152; P-1014, P-1015, P-1016) (2026-12-31)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315c REVIEW 105 IS ENTERED (B2151; B2134, B2059; P-954, P-965) (2026-12-31)”
 - “S315b REVIEW 105 IS OPEN (2026-12-31)”
 - “S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)”
-- “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315g).** **The first joint of the skeleton is made** (B2153, P-1017; main's, read by nobody yet, asked hostile of sm3): the bottom of the listening seats' ladder is our moves. Its three things are the three moves read by parity, its four things are the four ways the tick turns the state that no move disturbs, their hidden sign is both records inverted, which our three traces cannot see, and past four the moves act through no level. *The halves stood on three pages.* A second draft of the skeleton is with the author; **it has one history in two places:** as our own space, growing, and as a small space beside ours. 0 of 19.”
+“LATEST (2027-01-01, S315h).** **One move under five names** (B2153, section 5; P-1017): the listening seats' hidden sign is the half-turn of B2074, which every move leaves as it is, which no state of two records of size two can tell, which three mirrors make in the place of nothing (the web seat's opposite), and which parts the five three and two. *Main had called it its own an hour before, without sweeping.* **sm3 has attacked the page (M144, row 2793): its tables stand, and one clause of its title is false:** past the four things some groups are moved through a level and some through none. **The web seat's A217 is in** (row 2792): pairs of our own two records can tell the two kinds of hid…”
 
 ## Completeness (nothing skipped silently)
 

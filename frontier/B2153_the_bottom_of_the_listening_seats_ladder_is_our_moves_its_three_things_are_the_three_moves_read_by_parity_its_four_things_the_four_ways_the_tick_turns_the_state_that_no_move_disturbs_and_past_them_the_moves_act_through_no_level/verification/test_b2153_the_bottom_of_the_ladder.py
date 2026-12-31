@@ -1,7 +1,7 @@
 """B2153: the three tables and their plants; the page carries the numbers that the programs print, and says what it does not say."""
 import pathlib, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent; PAGE = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")
-NAMES = ("the_three_things_are_the_moves_by_parity", "the_tick_at_the_state_no_move_disturbs", "through_a_level_or_through_none")
+NAMES = ("the_three_things_are_the_moves_by_parity", "the_tick_at_the_state_no_move_disturbs", "through_a_level_or_through_none", "six_finite_steps")
 run = lambda n, *a: subprocess.run([sys.executable, "-B", n + ".py", *a], cwd=HERE, capture_output=True, text=True, timeout=300)
 
 
@@ -21,4 +21,16 @@ def test_the_page_has_the_numbers_of_the_third_table():
 def test_the_page_says_which_carrier_it_does_not_know():
     out = (HERE / "the_tick_at_the_state_no_move_disturbs_out.txt").read_text(encoding="utf-8")
     assert "order 6, real part 1/2, its cube is -1" in out and "order 3, real part -1/2, its cube is 1" in out
-    for s in ("**which of the two carriers is the tick.**", "a convention of continuity and not a finding", "**Not said here:**", "That was wrong, and it was found by sweeping under the older names."): assert s in PAGE, s
+    for s in ("**which of the two carriers is the tick.**", "Attacked by sm3 within the hour", "a convention of continuity and not a finding", "**Not said here:**", "That was wrong, and it was found by sweeping under the older names."): assert s in PAGE, s
+
+
+def test_the_page_names_who_had_the_sign_first():
+    for s in ("**The hidden sign is the half-turn.**", "It had not swept for it under the older names.", "B2074 (25 December)", "A202 (the web seat, 30 December)", "**Its estimates are not read by a second reader;**"): assert s in PAGE, s
+    out = (HERE / "six_finite_steps_out.txt").read_text(encoding="utf-8"); assert "products of 4 digits modulo 6: 144 different matrices; the matrices of determinant one: 144; all of them are met: True" in out and "[0, 0, 1, 1, 1, 3]" in out
+
+
+def test_the_page_carries_what_its_hostile_reader_broke():
+    out = (HERE / "through_a_level_or_through_none_out.txt").read_text(encoding="utf-8")
+    for pairs, size, name, row in ((6, 6, "the quaternions, 8", "| *the quaternions, 8* | 6 | 6 | **level 2** |"), (12, 48, "five things, 20", "| *five things, 20* | 12 | 48 | **level 4** |"), (16, 24, "seven things, 21", "| *seven things, 21* | 16 | 24 | **level 3** |")):
+        assert any(l.startswith(name) and "%d pairs; the moves make a group of %d on them" % (pairs, size) in l for l in out.splitlines()) and row in PAGE, name
+    for s in ("the last clause of the title is false.", "**The tables stand.", "*It is no statement about the tick:*", "**If a minus one is to be told, it is that one.**", "**The sign is what one sees from inside the twelve and not from outside.]**", "That is the hidden sign, exactly."): assert s in PAGE, s

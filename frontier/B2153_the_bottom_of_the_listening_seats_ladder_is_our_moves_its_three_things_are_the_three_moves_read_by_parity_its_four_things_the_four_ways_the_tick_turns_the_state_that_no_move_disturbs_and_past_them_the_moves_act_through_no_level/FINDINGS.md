@@ -1,6 +1,8 @@
 # B2153 — The bottom of the listening seats' ladder is our moves: its three things are the three moves read by parity, its four things are the four ways the tick turns the state that no move disturbs, their hidden sign is both records inverted, and past them the moves act through no level
 
-**Verdict: PROVED** for its three tables, which are finite and exact. *That the two ladders are one at the bottom is a laying side by side of things that were known; what it means is not said here.* Main, for the skeleton that the author asked for (P-1017), 2027-01-01. **Read by nobody yet;** asked hostile of sm3 (M144). Data-free: no measured number is on this page. **0 of 19.**
+> **[2027-01-01, CORRECTED after sm3's hostile reading (M144, row 2793): the last clause of the title is false.** Past the six and the twelve some groups are moved through a level (the quaternions through 2, the twenty moves of five things through 4, the 21 of seven things through 3) and some through none (the cube's turns, the sixty). **The tables stand. In sm3's words: sections 1 and 3 are three facts from books under our names, and section 2 is section 1 again with the records' own turns added.** Three more sentences said more than the tables and are marked where they stand. *What sm3 leaves standing, and says holds better than the page said it, is the hidden sign.* Section 6.
+
+**Verdict: PROVED** for its three tables, which are finite and exact. *That the two ladders are one at the bottom is a laying side by side of things that were known; what it means is not said here.* Main, for the skeleton that the author asked for (P-1017), 2027-01-01. **Attacked by sm3 within the hour (M144; in, row 2793): the tables stand, the title does not** (section 6). *And corrected by main itself before that: the sign of section 3 has a name on our pages since 25 December, the half-turn (section 5).* Data-free: no measured number is on this page. **0 of 19.**
 
 ## The question
 
@@ -10,12 +12,12 @@ The author asked for all parts of our mathematics in one body, with the listenin
 
 - **Swept** (2027-01-01): `VERDICT topic-sweep /R_3|dihedral quandle|three (parities|involutions)|transposition.{0,60}(parit|GL\(2, ?F_?2\))/: 10 of 1893 arcs on main match (NEGATIVE 2, PROVED 8); 9 register rows match (DONE 8, QUEUED 1)`; `VERDICT topic-sweep /binary tetrahedral|\b2T\b|SL\(2, ?(F_?)?3\)|Hurwitz (unit|quaternion)/: 87 of 1893 arcs on main match (NEGATIVE 13, OPEN 3, PROVED 71); 15 register rows match (DONE 9, LEAD 1, QUEUED 5)`; `VERDICT topic-sweep /(tick|L ?P|add then exchange).{0,100}(order (six|6)|sixth root|cube is minus|done three times)/: 3 of 1893 arcs on main match (PROVED 3); 1 register rows match (QUEUED 1)`; `VERDICT topic-sweep /non-?congruence|T-system|Nielsen (class|equivalence)|through (a|no) level/: 5 of 1893 arcs on main match (NEGATIVE 1, PROVED 3, RETRACTED 1); 2 register rows match (DONE 1, QUEUED 1)`.
 - **Who had what first.** *The three:* the SM seat, 7 October (its W1: each move exchanges two of the three parities of the two records), made again by main in B1600. *The four:* main's B1607 of 8 October has the tick at the quaternion state with its two carriers of order six and three; B1687 has the add and the exchange there as the turns of a cube. *That the listening seats' four things lead to the same group:* a note of main's to them of 22 December (M47), for the four only. *Through a level or through none:* **the listening seats' third wave of 7 December,** `relays/AGY_W3_2026-12-07_FINDINGS.md` on their branch, registered by name while main was away and never made again here until tonight. *The four things and their sign from bare rules:* the listening seats' second and fourth campaigns of December.
-- **So nothing in sections 1 to 3 is new but two lines:** that the three things are the moves themselves, and that the hidden sign is both records inverted. *A first draft of the skeleton had marked this joint as never asked. That was wrong, and it was found by sweeping under the older names.*
+- **So nothing in sections 1 to 3 is new but two lines:** that the three things are the moves themselves, and that the hidden sign is both records inverted. **[2027-01-01, an hour after this page went out: the second line is not new either. *Both records inverted* is the half-turn of B2074 (25 December; the SM seat's rule, found blind by agy-exp too), and the web seat's opposite (A202, row 2682). What is left as main's is one sentence: that the listening seats' hidden sign is that half-turn. Section 5.]** *A first draft of the skeleton had marked this joint as never asked. That was wrong, and it was found by sweeping under the older names.*
 - **Literature,** *from memory, and nothing read for this page:* that the invertible 2 x 2 matrices modulo two are the six orderings of three things, that those of determinant one modulo three are the group of 24 that covers the twelve turns of a tetrahedron twice, and that the moves on pairs of generators of a finite group act through a level only for the smallest groups, is all old (B. H. and H. Neumann 1951 for the pairs; the books on the modular group for the rest). The four-thing with its sign is in the tables of small quandles.
 
 ## 1. Three things: our three moves, read by parity
 
-On the pair of exponents of the two records each move is a 2 x 2 matrix of whole numbers. **Read modulo two there are six invertible matrices, and just three of them are undone by themselves: add one way, add the other way, exchange.** Acting on one another by *x after y after x undone*, each keeps itself and swaps the two others. That is the one three-thing in which order matters. The tick is the ring of three among them.
+On the pair of exponents of the two records each move is a 2 x 2 matrix of whole numbers. **Read modulo two there are six invertible matrices, and just three of them are undone by themselves: add one way, add the other way, exchange.** Acting on one another by *x after y after x undone*, each keeps itself and swaps the two others. That is the one three-thing in which order matters *[2027-01-01: in one piece; there is another, in which one thing swaps two idle ones (sm3)]*. The tick is the ring of three among them.
 
 *Modulo three the same three matrices are not each undone by itself, and there are 48 matrices:* the control (`the_three_things_are_the_moves_by_parity.py`).
 
@@ -29,7 +31,9 @@ At the one state that no move disturbs the two records are the quaternions *i* a
 | exchange | (j, i) | **not among the 24;** in the group of 48 |
 | **tick** | (k, i) | **among the 24:** (1 - i - j - k)/2, of order six, and minus it, of order three |
 
-**The tick's carrier has four turned copies, on the four diagonals of a cube, and each of them keeps itself and turns the three others in a ring.** That is the one four-thing with a hidden sign. The turn is a third of a turn about a diagonal. Three ticks bring the state itself back exactly; the carrier of order six, three times, is minus one: *three thirds are a full turn, and a full turn is minus one on anything with a half spin.* Six restore it.
+**The tick's carrier has four turned copies, on the four diagonals of a cube, and each of them keeps itself and turns the three others in a ring.** That is the one four-thing with a hidden sign *[2027-01-01: in one piece; there is another with a sign, two pairs that turn each other over (sm3)]*. The turn is a third of a turn about a diagonal. Three ticks bring the state itself back exactly; the carrier of order six, three times, is minus one: *three thirds are a full turn, and a full turn is minus one on anything with a half spin.* Six restore it.
+
+> **[2027-01-01, sm3 (M144): two things that this section says too strongly.** *It is no statement about the tick:* every run of moves whose parity goes round in a ring of three has carriers of order three and six and meets the same four turns, one add after the other as well. Of the tick there is only its parity in it, and that is section 1. *And the full turn is weaker than it looks:* the exchange done twice is nothing, and both its carriers squared are minus one, so that no choice of signs makes the carriers follow the moves. **If a minus one is to be told, it is that one.**
 
 *What this does not say:* **which of the two carriers is the tick.** The turn of the state fixes the carrier up to its sign and no further. Taking the short way round gives the one of order six; that is a convention of continuity and not a finding (`the_tick_at_the_state_no_move_disturbs.py`).
 
@@ -42,15 +46,46 @@ Take all pairs of records that together make a small group, counting pairs once 
 | the group of six (three things) | 3 | 6 | **level 2** | every pair stays |
 | the group of twelve (four things) | 8 | 24 | **level 3** | **no pair stays;** it is the matrix minus one |
 | the 24 turns of a cube | 9 | 648 | **none** of 2, 3, 4, 6, 8, 12, 24 | every pair stays |
+| *the quaternions, 8* | 6 | 6 | **level 2** | every pair stays |
+| *five things, 20* | 12 | 48 | **level 4** | no pair stays |
+| *seven things, 21* | 16 | 24 | **level 3** | no pair stays |
+
+*The three rows in slanted letters were added on 2027-01-01 after sm3's reading; they are sm3's, made again here. sm3 has more, not made again: the square's eight, the pentagon's ten and the heptagon's fourteen through level 2, seven things with 42 through level 6, and none at all for the double of the twelve, the sixty and its double. For the cube's turns* none *holds of every level and not only of those tried (from a book, by sm3's memory).*
 
 *The first three columns are the listening seats' of 7 December, number for number.* **The last column is main's, and it says what the hidden sign is in our own words: the eight pairs are four, each twice, and the two differ by inverting both records.** The three things do not feel it.
 
-**Our own coordinates cannot see it.** Most of the record works with the three traces of a pair of 2 x 2 matrices, and inverting both records leaves all three as they are. *So the sign that the listening seats found by listening is just what our way of writing a state down forgets.*
+**Our own coordinates cannot see it.** Most of the record works with the three traces of a pair of 2 x 2 matrices, and inverting both records leaves all three as they are. *So the sign that the listening seats found by listening is just what our way of writing a state down forgets.* **[2027-01-01, sm3: this last sentence should go.** That the traces stay is true of every pair of 2 x 2 matrices of determinant one, and only of those. *But there nothing is forgotten:* ab - ba is a half turn that takes both records to their inverses, so that both records inverted is the same state seen from another side. The eight pairs are eight only for one who counts turns from inside the twelve. **The sign is what one sees from inside the twelve and not from outside.]**
 
 (`through_a_level_or_through_none.py`; the plant asks level 2 of the four things and fails.)
 
 ## 4. What is laid side by side, and what is not said
 
 > **At the bottom the listening seats' ladder and our levels are one thing: three is level 2, four is level 3. Above it they part:** the levels go on to 5, where the known forces' group stands (B1951, B1955), and the ladder goes on to larger things, on which our moves act through no level at all.
+>
+> **[2027-01-01: the second half is false as a general sentence (sm3, M144).** Five things and seven things are moved through the levels 4 and 3; the cube's turns and the sixty through none. *And the level 5 gives the known forces' group with one assumption that is counted (B1951).*]
 
-**Not said here:** that this picks anything. That the 24 is the 24 of anything in nature. That the half spin of section 2 is the spin of matter. Why the levels and the ladder part where they do. *Whether the state's forgotten sign matters anywhere else in the record has not been looked for.*
+## 5. Added an hour later: the sign has a name, and two more strands meet here
+
+*Main had called the last column of section 3 its own. It had not swept for it under the older names. It was on our pages three times over.*
+
+**The hidden sign is the half-turn.** B2074 (25 December): the half-turn undoes both records, *a* to 1/*a* and *b* to 1/*b*; every move leaves it as it is; **no state of two records of size two can tell it** (the SM seat's reason), which is why the three traces cannot see it; and it parts the five letters three and two on every closed odd history. A202 (the web seat, 30 December): all moves can be made of three mirrors, no two of them fit, **and what stands in the place of nothing when two of them take turns is both records turned into their opposites.** B347 and B353 (June): on the simplest space it grades the six lines and is the turning-over of the diagram.
+
+> **So one move is all of these: the listening seats' hidden sign, what every move leaves as it is, what our coordinates cannot see, what the mirrors make in place of nothing, and what parts the five three and two.** *The first is this page's; the others stood on our pages, each under a name of its own.*
+
+*How the four things can feel what no state of size two can tell:* in the group of twelve there is nothing that carries a pair to its inverse; in the cube's 24 turns there is. Section 3's last column says just that.
+
+**The physical seat sorts all odd histories by the same two levels** (its page `relays/physical_assembly/SIX.md`, row 2784): by how many of the three parities a history keeps, which is its kind modulo two, and by whether it keeps a row modulo three. It proposes that none of the six kinds ever drops out of the whole. *Its finite steps are made again here* (`six_finite_steps.py`: the six matrices modulo two keep 3, 1, 1, 1, 0, 0 rows; of the 24 of determinant minus one modulo three, twelve keep just two rows and twelve none; all six kinds occur; every matrix of determinant one modulo six is a product of four digits, and two digits do not suffice). **Its estimates are not read by a second reader;** asked of sm2 (M117).
+
+**And the pairs that can tell the two kinds of hidden runs apart stand beside the state that no move disturbs,** where *beside* means equal to it modulo two (the web seat, A217, row 2792; *drawn, not proved*). Its map lives on the two records read up to the half-turn.
+
+## 6. sm3's hostile reading (M144, row 2793): the tables stand, the title does not
+
+**In its words: sections 1 and 3 are three facts from books under our names, and section 2 is section 1 again with the records' own turns added. Four sentences said more than the tables, and one of them was false.** They are marked where they stand: the last clause of the title; *the one* three-thing and *the one* four-thing; that section 2 is about the tick; and what our coordinates forget.
+
+**Why two and three, by sm3:** the group of six has a parity and the group of twelve has a third, and a pair is known, up to a common turn, by the parities or the thirds of its two records, not both nought: 4 - 1 = 3 and 9 - 1 = 8. *The moves act on those as on exponents, so that the level comes in with the group.* Five things and seven things go the same way.
+
+**What it leaves standing, and says holds better than this page said it:** *the eight pairs of thirds, each moving the others, are themselves a thing in one piece, and minus one folds them two to one onto the four things. That is the hidden sign, exactly.*
+
+*Its worst objection to itself:* the listening seats may mean by their ladder only things whose group is a group of turns of a room. Then the title's clause may stand for the cube's turns and the sixty, and should say so. *Its one lost bet:* it had expected the double of the twelve to go through a level.
+
+**Not said here:** that this picks anything. That the 24 is the 24 of anything in nature. That the half spin of section 2 is the spin of matter. Why the levels and the ladder part where they do. *[2027-01-01: it has been looked for, and it does: section 5.]*

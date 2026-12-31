@@ -4,4 +4,10 @@ the group of twelve (four things)  8 pairs; the moves make a group of 24 on them
    both records inverted: 0 of 8 pairs stay where they are; that is what the matrix minus one does: True
 the 24 turns of a cube             9 pairs; the moves make a group of 648 on them; through a level: none of (2, 3, 4, 6, 8, 12, 24)
    both records inverted: 9 of 9 pairs stay where they are
-as the listening seats have it, and: the hidden sign of the four things is BOTH RECORDS INVERTED, which the three things do not feel
+the quaternions, 8                 6 pairs; the moves make a group of 6 on them; through a level: the least is 2
+   both records inverted: 6 of 6 pairs stay where they are; that is what the matrix minus one does: True
+five things, 20                    12 pairs; the moves make a group of 48 on them; through a level: the least is 4
+   both records inverted: 0 of 12 pairs stay where they are; that is what the matrix minus one does: True
+seven things, 21                   16 pairs; the moves make a group of 24 on them; through a level: the least is 3
+   both records inverted: 0 of 16 pairs stay where they are; that is what the matrix minus one does: True
+the first three as the listening seats have them; the hidden sign of the four things is BOTH RECORDS INVERTED; and past the twelve some go through a level and some through none (sm3)

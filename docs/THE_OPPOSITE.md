@@ -52,7 +52,7 @@ Main had told the author within the hour that the argument has never used the op
 
 ## What comes before the opposite
 
-**The opposite is what is left when things do not fit** (the web seat, hostile, A202, row 2682). All our moves can be made of three mirrors, and a tick is all three, each once. *No two of them fit:* take two in turn: one pair makes an add, which never comes back, and of the two other pairs, after two rounds or after three, there stands not nothing but *both records turned into their opposites.* So nobody has put the opposite in, and nobody has missed it. **But it is made, and so it is not the first.** What comes before it is that three things do not fit two by two. *It is no new line; it is lines 6 and 8 seen from below.*
+**The opposite is what is left when things do not fit** (the web seat, hostile, A202, row 2682). All our moves can be made of three mirrors, and a tick is all three, each once. *No two of them fit:* take two in turn: one pair makes an add, which never comes back, and of the two other pairs, after two rounds or after three, there stands not nothing but *both records turned into their opposites.* So nobody has put the opposite in, and nobody has missed it. **But it is made, and so it is not the first.** *[2027-01-01: and it is the hidden sign that the listening seats found by listening, at their step of four things (B2153, section 5). They came to it from bare rules of comparison, the web seat from three mirrors, the SM seat from what the forces cannot tell.]* What comes before it is that three things do not fit two by two. *It is no new line; it is lines 6 and 8 seen from below.*
 
 ## The first answers, on the same day *(attacked by nobody yet)*
 

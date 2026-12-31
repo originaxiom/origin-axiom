@@ -24331,3 +24331,13 @@ Laid side by side, the three are the three moves, and the four are the four ways
 The sign that hides is what our own way of writing things down leaves out.
 
 0 of 19.
+
+## 2027-01-01 — It already had a name (S315h)
+
+An hour after writing that the hidden sign was ours to name, we found it on our own pages three times. One room had called it the half-turn, another the opposite, a third had met it in June on a diagram.
+
+Nobody had said that they were talking about the same move.
+
+And the page's title said one thing too many. A reader took thirty minutes to find three small groups that it had not tried.
+
+0 of 19.
