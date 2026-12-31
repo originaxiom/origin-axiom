@@ -22,3 +22,11 @@ what do they leave?
    opposite gives nought.
 
 A search by random starts can show that something is there and never that nothing else is. I will say how often each was found. No data. 0 of 19.
+
+## Second expectation, after the first search and before the next
+
+*Seen:* for the axis two nothing; for the axis six four sorts of irreducible V up to mirror and exchange of the points, with (tens, fivebars) = (1, 0), (1, 2), (1, -1), (0, 0). None even
+and not nought. Two of them were found seldom, so more may be hidden; I search again only where equal numbers are possible at all.
+
+**Next: V of four and of three dimensions.** Irreducible V in SU(4) leaves Spin(10) alone, and N(V) sixteens; V in SU(3) leaves E6 alone, and N(V) of its 27. *Both are free of anomalies whatever N is:*
+nothing has to be balanced. I expect irreducible V of both sizes for the axis six (3 to 1), one with N not nought (even), one with N = 3: 1 in 8.
