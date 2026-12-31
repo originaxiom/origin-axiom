@@ -1,0 +1,6 @@
+E3 three directions with own curvings a, b, d, four ways out, planes c: along [a + b + 4*c, a + 4*c + d, b + 4*c + d] across [3*c, 3*c, 3*c, 3*c] mixed nothing: True
+   two directions, two ways out: [a + 2*c, a + 2*c, 2*c, 2*c]
+E1 change of scale, in units p/r: {'radial': 3*(2*b + 1), 'round': b - 5*p*r + 8, 'along': b - 5*p*r + 3} 
+   expected q-1+(N-1)b, q-1+b+N-2, q-1+b with q = 4, N = 7, less r p (N-2) but for radial
+E1 gap of the twist, t = 0, 1, 5, 20, 80: [np.float64(0.0), np.float64(0.469), np.float64(1.665), np.float64(4.095), np.float64(10.665)]
+E7 least sum of holes mod p that a closed space with a fold at the history needs, b1 = 0, 1, 2: [2, 4, 6] ; a sphere has 2

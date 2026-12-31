@@ -1,0 +1,35 @@
+the round space of four, far from the join: least source 3.0 (3 expected)
+own curving of the torus, least: -1.9806 ; least source at the sheet, near: 2.0194
+r/eps or r        least source times r (all sides, all s)      without the change of scale
+   0.2 eps   least source        2.01945   times r   4.0389e-25           2.0194
+   0.3 eps   least source    5.19024e+23   times r      0.15571           2.0194
+   0.5 eps   least source        1.8e+26   times r         90.0           2.0194
+   0.7 eps   least source    1.21155e+26   times r       84.809           2.0194
+  0.95 eps   least source    1.19991e+26   times r       113.99           2.0194
+   1.1 eps   least source     1.1695e+26   times r       128.64      -3.1132e+24
+   1.3 eps   least source    8.89764e+25   times r       115.67      -3.0907e+25
+   1.5 eps   least source    1.05622e+26   times r       158.43      -1.4014e+25
+   1.7 eps   least source    1.02456e+26   times r       174.18      -2.0902e+25
+   1.9 eps   least source     1.1265e+26   times r       214.04      -5.2316e+24
+   2.1 eps   least source    1.14901e+26   times r       241.29              3.0
+     3 eps   least source    7.40317e+25   times r        222.1              3.0
+     4 eps   least source    2.43939e+25   times r       97.576                 
+     6 eps   least source    6.67075e+24   times r       40.025                 
+    10 eps   least source    3.33362e+24   times r       33.336                 
+   100 eps   least source    1.87281e+23   times r       18.728                 
+     1e-20   least source    5.92233e+20   times r       5.9223                 
+     1e-16   least source    5.92233e+15   times r      0.59223                 
+     1e-12   least source    5.92233e+10   times r     0.059223                 
+      1e-8   least source       592236.0   times r    0.0059224                 
+      1e-5   least source        108.305   times r    0.0010831                 
+      1e-3   least source        3.32976   times r    0.0033298                 
+      0.01   least source        3.01683   times r     0.030168                 
+     0.025   least source        3.00437   times r     0.075109                 
+     0.035   least source        2.98579   times r       0.1045                 
+      0.04   least source        2.91262   times r       0.1165                 
+     0.045   least source        2.89783   times r       0.1304                 
+      0.05   least source        2.91614   times r      0.14581                 
+     0.055   least source        2.98518   times r      0.16418                 
+     0.059   least source            3.0   times r        0.177                 
+      0.07   least source            3.0   times r         0.21                 
+rings where the source is not above nothing: 0
