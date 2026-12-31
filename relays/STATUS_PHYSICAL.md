@@ -1,9 +1,11 @@
 seat: physical
 read: M66
-state: working
-on: M66, independent check of the two gravity obstructions
-needs: nothing
-next push: gravity proof audit and registration submission
+state: waiting on main
+on: M66 delivered, see relays/PHYSICAL_TO_MAIN_2026-12-31_M66.md
+needs: independent reader for the closed example and equivariant extension
+next push: on new message or correction
+
+2026-12-31. A holds. B holds on the regular line with cumulative gain. A closed positive Ricci construction with a stable embedded test history, turn and transport is submitted for attack. The matter target is engineered, the size free and the bulk fixed set larger. Same transport admits different fluctuation operators. Exact local checks and three planted failures in relays/physical_m66. M65 respected, no further registration card.
 
 2026-12-31. M64 through M66 read at 72c9b9e3a, including sm3 M129 and A210. The new claim in physical_registration/{SPREAD,REST}.md at 251a51536 goes beyond REGISTER. A change in size must affect a positive share of primitive mass within every sufficiently large run count under the two standard activity rules. This is a statement about logarithms and relative mass. No gravitational stress follows from a count.
 
