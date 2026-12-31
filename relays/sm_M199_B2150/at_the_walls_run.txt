@@ -1,0 +1,20 @@
+none, even under the turn, round waves up to 14, 48 walls, reach 1.71 (2 s); half a unit further on the misfit is 1.2e-02
+   level -0.00000   misfits 8.2e-09 1.5e-01 1.6e-01 2.2e-01   so many alike: 1
+none, odd under the turn, round waves up to 25, 48 walls, reach 1.71 (4 s); half a unit further on the misfit is 2.9e-03
+   level 3.90050   misfits 1.9e-06 2.0e-06 1.0e-02 2.0e-02   so many alike: 2
+sign, odd under the turn, round waves up to 25, 48 walls, reach 1.71 (4 s); half a unit further on the misfit is 2.0e-03
+   level 4.07576   misfits 1.8e-06 1.8e-02 2.3e-02 2.7e-02   so many alike: 1
+sign2, odd under the turn, round waves up to 25, 48 walls, reach 1.71 (5 s); half a unit further on the misfit is 2.0e-03
+   level 4.07562   misfits 1.7e-06 1.7e-02 2.1e-02 2.6e-02   so many alike: 1
+sign, even under the turn, round waves up to 26, 48 walls, reach 1.71 (5 s); half a unit further on the misfit is 2.8e-03
+   level 4.07579   misfits 9.4e-07 6.2e-03 1.6e-02 2.0e-02   so many alike: 1
+step, odd under the turn, round waves up to 22, 48 walls, reach 1.73 (13 s); half a unit further on the misfit is 6.5e-03
+   level 1.71319   misfits 5.7e-05 5.7e-05 2.0e-02 2.9e-02   so many alike: 2
+step with a sign, odd under the turn, round waves up to 22, 48 walls, reach 1.73 (13 s); half a unit further on the misfit is 8.4e-03
+   level 2.48219   misfits 6.5e-05 2.7e-02 2.9e-02 3.2e-02   so many alike: 1
+root, both under the turn, round waves up to 20, 48 walls, reach 1.71 (10 s); half a unit further on the misfit is 4.4e-03
+   level 4.81186   misfits 3.7e-05 1.5e-02 2.9e-02 3.3e-02   so many alike: 1
+step with the root and a sign, even under the turn, round waves up to 17, 48 walls, reach 1.72 (10 s); half a unit further on the misfit is 1.5e-02
+   level -0.00009   misfits 4.1e-04 5.2e-02 8.4e-02 1.2e-01   so many alike: 1
+step with the root, even under the turn, round waves up to 17, 48 walls, reach 1.72 (12 s); half a unit further on the misfit is 1.7e-02
+   level 0.00011   misfits 4.1e-04 4.7e-02 5.7e-02 1.1e-01   so many alike: 1

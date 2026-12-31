@@ -1,0 +1,12 @@
+three ticks, flat: 9 tables for a direction, which is there the same as the three signs; heard alone 1
+rooms 88, of them 11 keep all three signs. (tables with signs, with a direction, with a direction that hears the curving alone): rooms
+  ('-', 2, 1): 77
+  (3, 2, 1): 11
+left over at the least, if so many families get a weight from pairs; first: every pair stays within a label; then: any pattern
+  three signs                1 families: 0  2 families: 1  3 families: 2 | 1 families: 0  2 families: 0  3 families: 1
+  a direction: one and two   1 families: 0  2 families: 0  3 families: 1 | 1 families: 0  2 families: 0  3 families: 1
+  one number for all three   1 families: 0  2 families: 0  3 families: 0 | 1 families: 0  2 families: 0  3 families: 0
+  four families, four signs  1 families: 0  2 families: 1  3 families: 2  4 families: 3 | 1 families: 0  2 families: 0  3 families: 1  4 families: 1
+exit 0
+ways that only turn about one line keep: with signs 6, with a direction 10, heard alone 2
+exit 1

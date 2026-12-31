@@ -1,0 +1,6 @@
+halved 0, no phase       steps without source, curl of curl: 1.588 1.592 1.728 1.729 2.721 2.797 6.451 6.741 6.914 7.379 | slopes of a wave: 4.327 4.357 7.269 8.020
+halved 0, a sign         steps without source, curl of curl: 0.000 2.356 2.424 4.882 5.165 5.252 5.303 5.579 5.866 8.379 8.496 | slopes of a wave: 3.855 4.736 6.607
+halved 0, a second sign  steps without source, curl of curl: -0.000 2.357 2.422 4.881 5.200 5.246 5.281 5.578 5.869 8.412 8.484 | slopes of a wave: 3.856 4.734 6.607
+halved 1, no phase       steps without source, curl of curl: 1.651 1.654 1.703 1.704 2.779 2.793 6.854 6.985 7.094 7.330 | slopes of a wave: 4.165 4.179 8.579 8.887
+halved 1, a sign         steps without source, curl of curl: -0.000 2.406 2.440 5.186 5.366 5.389 5.517 5.574 5.817 8.561 8.621 | slopes of a wave: 4.103 4.415 7.734
+halved 1, a second sign  steps without source, curl of curl: 0.000 2.406 2.439 5.189 5.360 5.390 5.517 5.572 5.820 8.573 8.617 | slopes of a wave: 4.104 4.416 7.735
