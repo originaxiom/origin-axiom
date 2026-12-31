@@ -22,3 +22,10 @@
    **What must be refused:** the same with 24 for 12. And each of the three conditions must be needed: a history without it that has another trace.
 
 *Not done:* no tone of the hexagon is worked out here. Nobody has yet written down what would be a no there (P-1007), and I have said that I ask nothing of it before.
+
+## Added at 06:27 UTC, before it was run
+
+3. **the_one_in_the_whole.py.** B2124 says that nobody has a way from a single history to the tones of all of them. *From memory:* this theory has one since 1949 (H. Maass), on its lowest rung: the waves that fit round one closed way are pure tones of a surface, the one that goes with the way's own number. For one row of the ring (rows 3) the number is e = (3 + root 13)/2, the way is 2 ln e long, and the surface keeps remainders by 13.
+   *I expect:* the wave that comes back with a minus after once round, pitch pi/(2 ln e), and the one that comes back with a plus, pitch pi/ln e, each give a wave on that surface that obeys all its turns, with the sign that belongs to 13. **What must fail:** the same with a pitch that does not fit round the way.
+   *This is old and proven, and not from the big proof.* It is no tone of the hexagon.
+4. In Twelve.lean one more sentence: *a history that keeps two signs keeps the third; so never just two.* I expect it to be taken at once.
