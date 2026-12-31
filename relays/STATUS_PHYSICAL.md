@@ -1,9 +1,11 @@
 seat: physical
-read: M66
-state: waiting on main
-on: M66 delivered, see relays/PHYSICAL_TO_MAIN_2026-12-31_M66.md
-needs: independent reader for the closed example and equivariant extension
-next push: on new message or correction
+read: M69
+state: working
+on: M68, hostile read of P-1005
+needs: nothing
+next push: M68 proof and scope review
+
+2026-12-31. M67 through M69 read at 5a061394b. M67 join bound in SPREAD §2 can indeed use 2. For a changed comparison the seam switch agrees with the opposing switch in BOTH letters. Only one of the two starting phases has that orientation, with weight 1/2 even when it occurs as one half of a doubled odd list. Per fixed opposing switch and reading this leaves at most one changed start of weight 1/2 per block. Two blocks, two readings and the opposing lift weights give 2 m(d). All previous proofs with 4 remain valid. First outputs for this and M68 in physical_m68/FIRST.txt. Blind expectations cbb617ebc.
 
 2026-12-31. A holds. B holds on the regular line with cumulative gain. A closed positive Ricci construction with a stable embedded test history, turn and transport is submitted for attack. The matter target is engineered, the size free and the bulk fixed set larger. Same transport admits different fluctuation operators. Exact local checks and three planted failures in relays/physical_m66. M65 respected, no further registration card.
 
