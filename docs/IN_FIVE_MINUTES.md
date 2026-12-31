@@ -38,7 +38,7 @@ There is an older theory that also begins with one force; it is the simplest of 
 
 **Such a small space does not stay as it is.** Everybody who has built one has met this, and we met it late, at the end of 2026. If gravity works there as it does here, a curved one shrinks or grows without end. A flat one could stay as far as gravity goes, but other forces pull it together. To hold it one has to add something, and we have no reason for anything that could be added.
 
-So at least one of these is wrong: that the small space is there beside ours; that it is closed and curved; that gravity works in it as here; that there is nothing else.
+So at least one of these is wrong: that the small space is there beside ours; that it is closed and curved; that gravity works in it as here; that there is nothing else. *And a fifth, which we had not listed because we had not seen that it was ours: that everything stands still, our own space with it. It does not; ours grows.*
 
 ## Has nature been asked?
 

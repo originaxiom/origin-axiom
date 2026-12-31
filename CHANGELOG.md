@@ -1,5 +1,14 @@
 # Changelog
 
+## S315e WHAT STANDS BESIDE THE KNOWN THINGS (B2152; P-1014, P-1015, P-1016) (2026-12-31)
+
+- **B2152, new:** by kind and with no number. The closed list of 25 December, read again; the 248 kinds where matter is the force's own, and a sign that is left over; the ledger of August joined to the work.
+- **Four further dimensions** are the number that needs nothing more, and no longer the only one (B2075); what holds the number of families rested on a ban (B2129). Marks at B2076 and B2128.
+- **Flat and still is ours, of December** (the author, P-1016): marked at B2134, premise (c), at line 7 of docs/THE_ARGUMENT.md, and on docs/IN_FIVE_MINUTES.md, docs/WHO_SAID_IT.md and docs/THE_PATH.md.
+- **Correction, B2150, section 8, b (sm2, row 2783):** the strength was reckoned for colour alone; with the whole force the sign stands, and the rest says less: one inequality between two free numbers, and the neutral pair of the heavy halves passes first.
+- **The web seat, A215 (row 2782):** ours neither flat nor still, reckoned whole.
+- Notes M142 (sm3, hostile), M209, M222, M116, M71.
+
 ## S315d WHAT OTHERS HAVE, AND WHAT WE MAKE OURSELVES (B2059, B2134, B2147, B2150; P-954, P-965, P-1005, P-1010, P-1012 to P-1015) (2026-12-31)
 
 - **Correction, B2059:** on the run with three families of the force's own the known forces balance; what does not is left over beside them.

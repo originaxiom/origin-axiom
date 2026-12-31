@@ -1,0 +1,43 @@
+{
+ "id": "B2152",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2059",
+  "B2088",
+  "B2089",
+  "B2135"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "the closed list of B2088; and E8 on the closed run L L P with an axis of six (B2059)",
+  "object": "all kinds of the two lists, by what they hear, by what keeps them light and by a sign that is left over",
+  "reach": "single",
+  "hypotheses": "the closed list as B2088 has it; the axis, the run and the five phases put in; that nothing with a minus takes a value, for the lasting"
+ },
+ "claim_one_line": "WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main alone, read by nobody yet): on the closed list of all that can stand nothing that is unseen would have to be light, for of 184 kinds just 57 can have no weight and all 57 are known; and where matter is the force's own and three whole families stand, on the least run with a quarter turn closed with an axis of six, a sign is left over that is plus on every kind that stands of one hand and minus on 112 others, twelve of which hear none of the known forces, so that the lightest with a minus lasts as long as nothing with a minus takes a value; which is the lightest is not reckoned, and the sums of what is left over do not vanish; the number four of further dimensions is the one that needs nothing more and not the only one that can be, once nothing is forbidden; for what drives the large space apart there is nothing but a constant that is fitted; 0 of 19.",
+ "weave_or_thread": "weave (every evenly curved closed odd run)",
+ "labels": [
+  {
+   "label": "FORCED",
+   "of": "that every kind of one hand is plus under the sign",
+   "scope": "the one example of section 2",
+   "by": "the phases of the turn at the two points",
+   "for": "this object"
+  },
+  {
+   "label": "OTHER",
+   "of": "that something with a minus is dark matter",
+   "scope": "section 3",
+   "by": "its kind alone",
+   "why": "a question: neither which is the lightest nor whether the sign stays is known"
+  }
+ ]
+}

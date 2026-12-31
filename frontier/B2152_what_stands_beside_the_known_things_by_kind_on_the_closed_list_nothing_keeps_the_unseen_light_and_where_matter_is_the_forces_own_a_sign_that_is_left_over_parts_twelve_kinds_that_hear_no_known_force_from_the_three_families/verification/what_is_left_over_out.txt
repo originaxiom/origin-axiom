@@ -1,0 +1,18 @@
+force                   24 kinds | hears known forces            | sign +1 | of one hand, net: 0
+ten                a    30 kinds | hears known forces            | sign +1 | of one hand, net: 3
+ten                b    20 kinds | hears known forces            | sign -1 | of one hand, net: 0
+ten, opposite      a    30 kinds | hears known forces            | sign +1 | of one hand, net: -3
+ten, opposite      b    20 kinds | hears known forces            | sign -1 | of one hand, net: 0
+fivebar            aa   15 kinds | hears known forces            | sign +1 | of one hand, net: 3
+fivebar            ab   30 kinds | hears known forces            | sign -1 | of one hand, net: 0
+fivebar            bb    5 kinds | hears known forces            | sign +1 | of one hand, net: 0
+fivebar, opposite  aa   15 kinds | hears known forces            | sign +1 | of one hand, net: -3
+fivebar, opposite  ab   30 kinds | hears known forces            | sign -1 | of one hand, net: 0
+fivebar, opposite  bb    5 kinds | hears known forces            | sign +1 | of one hand, net: 0
+beside             -     4 kinds | hears ONLY what is left over  | sign +1 | of one hand, net: 0
+beside             aa    6 kinds | hears ONLY what is left over  | sign +1 | of one hand, net: 0
+beside             ab    6 kinds | hears ONLY what is left over  | sign -1 | of one hand, net: 0
+beside             ba    6 kinds | hears ONLY what is left over  | sign -1 | of one hand, net: 0
+beside             bb    2 kinds | hears ONLY what is left over  | sign +1 | of one hand, net: 0
+all together 248 | of one hand: ten a: 3, ten, opposite a: -3, fivebar aa: 3, fivebar, opposite aa: -3
+every kind that stands of one hand is plus: True | kinds with minus that hear no known force: 12

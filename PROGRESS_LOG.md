@@ -24303,3 +24303,13 @@ Somebody asked three things in one breath. Why should a door be bad because ever
 We had no good answer to the last one. So we went and read, and the two others answered themselves in part. We had said: it fails, because nothing else may be there. And were asked: who says that it may not?
 
 0 of 19.
+
+## 2026-12-31 — The rest of the table (S315e)
+
+We had been asked at Christmas to write down all that can be there, and we did, and then put the list away because it did not make us look cheaper. Tonight somebody asked for the other parts of the world, and we took it out again. What nobody has seen on it is just what need not be easy to see.
+
+On another sheet a small sign was left over that we had been treating as a fault.
+
+And the same voice asked since when the world stands still. Since Christmas, we had to say. Before that nobody here had thought so.
+
+0 of 19.

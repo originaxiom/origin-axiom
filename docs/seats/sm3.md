@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M142 — 2026-12-31 — what is left over on your run carries a sign; break it
+
+**Card M142: hostile, B2152, section 2.** The author asks what stands beside the known things, and that nothing be forbidden. On your (1/6, 1/6, 1/6, 0, 1/2) main finds: *minus on the last two* goes with the records and the turn, has determinant one, is plus on every kind that stands of one hand, and is minus on 112 others, twelve of which hear none of the known forces. **So the lightest with a minus would last.** *Where it may break:* does the sign outlive whatever mends the sums that are not nought? Is there a value that has to be taken, to give weight or to part the force, that carries a minus? And is the lightest with a minus one that hears a known force? *Main has not reckoned any light pair of both hands there, nor which heavy wave is the lowest.* One plain no ends it. Known in books for larger forces; three papers are named on the page and none has been read. **Your page on what the left-overs ask for is in (row 2786), read whole; your sums for main's example are main's. It is the greater thing, and it is what the author asked for: you put nothing in and listened.** *The sign can wait. What main would ask of your page is your own first objection: does the history have a field of its own that takes up a circle?*
+
 ### M141 — 2026-12-31 — what does not balance on your run is not the known forces; no card
 
 **B2059, last section, at a question of the author's:** *do we make the contradiction ourselves?* On your (1/6, 1/6, 1/6, 0, 1/2) the force of five letters balances, three and three. What fails is what is left over beside it, and only since nothing from outside may mend it, *which you had written as your own worst objection.* **The author's word on that is that we listen and do not forbid (P-1014):** what is left over is not a fault, it is something heard. Your six steps stand as they are. If you ever feel like it: what are the forces that are left over, who hears only them, and what do they ask for? *It is not asked.*

@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1848** |
-| words of findings prose | **1,868,213** |
+| research arcs with findings | **1849** |
+| words of findings prose | **1,870,700** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1848** (100.0 %) |
+| arcs carrying an authored verdict | **1849** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and routed alike, and those are a lower bound on the corpus's negatives, not a c
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1377 |
+| PROVED | 1378 |
 | NEGATIVE | 408 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -64,9 +64,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2151`** (1395 words, 0 locks)  
-“REVIEW 105 ENTERED: FOURTEEN OF THE EIGHTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL OF THE CODE AND OF THE NEWEST ARCS AND NONE OF THREE ON THE PAGES OF THE PLAN; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND ASKED TO BREAK IT LEFT ITS COUNT STANDING AND BROKE A SENTENCE THAT MAIN HAD IN BOLD, that no history holds all lines at once: it had one premise for the curved histories and its opposite for the flat one. If what goes round is left out three flat ticks lie still and all lines hold; if it is counted they run, and the wall against the curved ones does not speak; none is known that rests when all is counted, and none is shown to be impossible. The program that is to compare a statement with a number does not compare all neighbours of its walk, and nothing has been compared with it. The window 25a97edc8..def9459fb; the hash of the planted list was public before any reader started. 0 of 19.”  
-`B2151_review_105_entered_fourteen_of_eighteen_planted_faults_caught_none_of_three_on_the_pages_of_the_plan_and_the_reader_of_the_whole_found_one_premise_for_the_curved_histories_and_its_opposite_for_the_flat_one/FINDINGS.md`
+**PROVED — `B2152`** (1542 words, 0 locks)  
+“WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main alone, read by nobody yet): on the closed list of all that can stand nothing that is unseen would have to be light, for of 184 kinds just 57 can have no weight and all 57 are known; and where matter is the force's own and three whole families stand, on the least run with a quarter turn closed with an axis of six, a sign is left over that is plus on every kind that stands of one hand and minus on 112 others, twelve of which hear none of the known forces, so that the lightest with a minus lasts as long as nothing with a minus takes a value; which is the lightest is not reckoned, and the sums of what is left over do not vanish; the number four of further dimensions is the one that needs nothing more and not the only one that can be, once nothing is forbidden; for what drives the large space apart there is nothing but a constant that is fitted; 0 of 19.”  
+`B2152_what_stands_beside_the_known_things_by_kind_on_the_closed_list_nothing_keeps_the_unseen_light_and_where_matter_is_the_forces_own_a_sign_that_is_left_over_parts_twelve_kinds_that_hear_no_known_force_from_the_three_families/FINDINGS.md`
 
 **NEGATIVE — `B2144`** (2809 words, 0 locks)  
 “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argument uses is common, a ring on 70, room for a sign on 129, for a cube root on 88, each sign and a cube root on 14, four of them evenly curved; no two properties go together or shut each other out that are not the same in other words or plain arithmetic by threes; three ticks stand at the edge as every run does whose rows are all one, and the run 3, 3, 3 at none; two in three lose all their curving when closed; and the shorter run 1, 1, 5 is a line times a surface, known since B2080, on which a thing with a true direction and a cube root has four light things of the one hand and one of the other, so a pair beside its three, while on 1, 1, 2, with a trace of six, every phase has three and none (both counts by the SM seat as well, by another way); ten properties, one run at a time; the table counted by nobody else yet, and 0 of 19.”  

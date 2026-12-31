@@ -37,7 +37,7 @@
 
 | | the words | who | when did it come out? |
 |---|---|---|---|
-| a | the four are flat, have no end, and are at rest | nature, nearly, of the four; *at rest:* ~~we~~ **nature is against it: they grow** (the SM seat). *Slowly, so that it does not help at the wall (B2134, section 8)* | today |
+| a | the four are flat, have no end, and are at rest | nature, nearly, of the four; *at rest:* ~~we~~ **nature is against it: they grow** (the SM seat). *Slowly, so that it does not help at the wall (B2134, section 8).* **And flat and at rest are ours, of December, against the record's own ground (the author, P-1016)** | today |
 | b | the further directions are *small* | nobody has seen them; so if they are there they are small. *Why they are: nobody has said* | not asked on our pages, as far as a sweep finds |
 | c | the history lies *inside,* beside our directions, and is not where we are | **we** | today, by the SM seat |
 | d | the law is alike in all seven directions, *gravity's too* | **we;** nature has said gravity of four. *Used where the label has to turn by itself (B2126), and for how light the last thing without weight is (B2150, section 4)* | 2026-12-28 |

@@ -20988,7 +20988,9 @@
     "metallic",
     "amphichiral_cp"
    ],
-   "refs": [],
+   "refs": [
+    "B716"
+   ],
    "obstacle": "cancellation",
    "obstacle_conf": 4,
    "status": "open",
@@ -21286,6 +21288,21 @@
    "obstacle_conf": 1,
    "status": "banked",
    "domain": "dynamics"
+  },
+  "B2152": {
+   "slug": "what stands beside the known things by kind on the closed list nothing keeps the unseen light and where matter is the forces own a sign that is left over parts twelve kinds that hear no known force from the three families",
+   "motifs": [
+    "metallic",
+    "eisenstein",
+    "golden"
+   ],
+   "refs": [
+    "B657"
+   ],
+   "obstacle": "measure",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "arithmetic"
   },
   "B215": {
    "slug": "class field period law",

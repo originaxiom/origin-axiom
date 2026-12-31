@@ -16,7 +16,7 @@ The author has said two things on 2026-12-29. *A choice between ways of which al
 
 ## 1. What line 12 does
 
-Line 12: *at the special points nothing tells one letter from another.* Let it go. So let the turn take k of the five letters over and leave the others, and let it have a sign of its own on each of the three multiplets that an even number of letters makes. By line 4 the sums have to vanish, and they are asked at the points; by line 5 nothing else is there that could make them good.
+Line 12: *at the special points nothing tells one letter from another.* Let it go. So let the turn take k of the five letters over and leave the others, and let it have a sign of its own on each of the three multiplets that an even number of letters makes. By line 4 the sums have to vanish, and they are asked at the points; by line 5 nothing else is there that could make them good. *[2026-12-31: line 5 is a way of counting and no ground for a no (P-1014). Whoever has something at the points that makes them good is not shut out by this theorem.]*
 
 > **Theorem.** *For matter in the products of an even number of five letters, in four further dimensions, the sums at the points vanish just if the turn takes all five letters over or none, with one sign for two letters and for four.* *(The state without letters has no charge, and no sum hears its sign; here stood, for all three. The program had it right and the sentence did not; sm3, M101, row 2566. And then sixteen states of one hand are left, a whole family. *[Review 104: fifteen of one hand for certain; the state without letters has no charge, and by a free sign it may stand with either.]*)*
 

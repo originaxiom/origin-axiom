@@ -3,6 +3,8 @@ From Hashimoto, Tanabashi and Yamawaki (hep-ph/0311165; Eqs. 15 to 18, 21, 42, 4
   how the force changes with the height, once many waves are there:  16 pi^2 m dg/dm = b' N g^3,  b' = - 11 + d/2 + (8/3) n w,  N the waves of one kind below m, w how many waves with a spin come for one of the force
   the pull:  k = (4/3) g^2 N/(16 pi^2 (1 + d/2));   if b' is below nothing it never passes  (4/3)/(- (1 + 2/d) b')
   what is needed:  in one approximation (D - 2)/(8 (D - 1)), in another D (D - 2)/(32 (D - 1)), and by number 0.122, 0.146, 0.163 for D = 6, 8, 10
+CORRECTED AFTER sm2's ATTACK (M115, row 2783): above the first waves the whole force of five letters is there, and not colour alone; so b' = - 5 (22 - d)/6 + (8/3) n w.
+The pull of a pair is its own number times g^2 N/(16 pi^2 (1 + d/2)): 12/5 for ten with ten into what gives weight, 18/5 for ten with ten-bar into a neutral thing.
 No measured number.   python3 how_strong.py [plant]     the plant leaves out the force's own further directions, and the published limits do not come"""
 import math, sys
 PLANT = "plant" in sys.argv
@@ -11,6 +13,8 @@ WAVES = {2: 1, 3: 2, 4: 2, 6: 4}                                         # a fie
 
 def b(d, n): return -11 + (0 if PLANT else d / 2) + 8 / 3 * n * WAVES[d]
 def limit(d, n): return 4 / 3 / (-(1 + 2 / d) * b(d, n)) if b(d, n) < 0 else math.inf
+def whole(n, own): return -5 * (22 - 3) / 6 + 8 / 3 * n * (4 if own else 2)                 # seven directions, the whole force; with own spin beside, twice the waves of matter
+def most(n, own, pair): return pair / (-(1 + 2 / 3) * whole(n, own)) if whole(n, own) < 0 else math.inf
 def needed(d): D = 4 + d; return (D - 2) / (8 * (D - 1)), D * (D - 2) / (32 * (D - 1))
 
 
@@ -34,4 +38,7 @@ if __name__ == "__main__":
     for n, what in ((1, "one family"), (2, "two"), (3, "three"), (6, "three with an own spin beside, as on the argument's page")): print("  %-58s b' = %+6.2f, the pull at most %s" % (what, b(3, n), "%.3f" % limit(3, n) if b(3, n) < 0 else "without limit"))
     print("without a limit it passes what is needed whatever it was at the beginning; waves of one kind below that height, for g^2/(16 pi^2) = 1/1000, 1/300, 1/100 at the beginning:")
     for n in (3, 6): r = [passes(3, n, a, needed(3)[1]) for a in (1e-3, 1 / 300, 1e-2)]; print("  matter %d: " % n, ", ".join("%.0f" % x for x in r)); ok &= r[0] > r[1] > r[2] > 0 and r[0] < math.inf
+    print("THE WHOLE FORCE OF FIVE LETTERS (sm2): one family with own spin %+.2f, the pull at most %.3f (ten with ten) and %.3f (ten with ten-bar); three without own spin %+.2f; three with own spin %+.2f" % (whole(1, True), most(1, True, 12 / 5), most(1, True, 18 / 5), whole(3, False), whole(3, True)))
+    ok &= abs(whole(3, True) - 16.17) < .01 and abs(whole(3, False) - .17) < .01 and abs(most(1, True, 12 / 5) - .279) < 1e-3 and abs(most(1, True, 18 / 5) - .418) < 1e-3 and 18 / 5 > 12 / 5
+    print("   the neutral pair is pulled by 18/5 and what gives weight by 12/5: the neutral one passes first")
     print("as published" if ok else "NOT AS PUBLISHED"); sys.exit(0 if ok else 1)

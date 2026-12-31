@@ -110,29 +110,31 @@ and the five close together; and there three versions have a hand. Room for thre
    their own.]
 **A wall, and a road in time (2026-12-30, B2134, B2136, B2140):** a closed curved history cannot rest beside four flat directions by Einstein's law in all seven, unless something there weighs less than nothing; any small curved space meets this, whatever its steps. *So what the argument has is a count on a space that is held still by hand.* Near a beginning gravity writes the two moves by itself, and nothing has to rest there; but no kind of matter of one hand comes of it, no three that was not carried in, no parting of the force, and nothing of the word is kept (`docs/THE_RHYTHM.md`; attacked, and it stands). **Left:** whether a history has to be a room at all, since the counts are there without one (B2090; P-999), and what that would be for. *By 31 January 2027 there is one sentence that is ready to be compared with nature, or it is said openly that there is none (P-992). Today there is none.*
 **Two fronts (2026-12-31, B2145 to B2151):** *What holds the small space still?* With nothing that weighs less than nothing no curved history rests beside us in seven directions, nor with more of them where it lies evenly over each place and the warp does not run away (B2146; uneven ones and several endless directions are left open there); as a sheet in a closed whole it can, as every closed space can (B2147). *When what goes round is counted, it is not alike at all places of a curved history:* on six of 65 there is no rest, on the others nobody knows (B2134). Three flat ticks lie still as long as what goes round is left out, and run when it is counted; none is known that rests when all is counted. *What gives mass?* A pair of what is there already could, for one sort of each family; how light it comes out is a fine balance that nobody explains, and it does not hold the space (B2150). Matter as a part of the force would leave no number of its own, and gives no three on the shortest history where it had seemed to (B2059).
+**The frame itself (2026-12-31, P-1016):** that our own space is flat and that everything stands still came in with the wall, in December, and it is against the ground of this work, in which the tick is an act and nothing is frozen. *The question is put again without it: what does a history do when nothing is held, and what is seen from inside it?*
 
 ## The record's counts
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1848 |
-| … PROVED | 1377 |
+| arcs with a verdict file | 1849 |
+| … PROVED | 1378 |
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1015 |
-| … “QUEUED” | 298 |
+| register points | 1016 |
+| … “QUEUED” | 299 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2781 |
+| harvest rows (the last number) | 2786 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2152 | PROVED | “WHAT STANDS BESIDE THE KNOWN THINGS, BY KIND (P-1014, P-1015; two questions of the author's; data-free; main alone, read by nobody yet): on the closed list of all that can stand nothing that is unseen would have to be l…” |
 | B2151 | PROVED | “REVIEW 105 ENTERED: FOURTEEN OF THE EIGHTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL OF THE CODE AND OF THE NEWEST ARCS AND NONE OF THREE ON THE PAGES OF THE PLAN; AND ONE WHO WAS GIVEN THE ARGUMENT WHOLE AND AS…” |
 | B2150 | PROVED | “IF WHAT GIVES WEIGHT IS TWO HALVES THAT PAIR, THE CUBE ROOT MAKES IT THE DOUBLET WITHOUT ITS PARTNER BY NO FIRST GO, AND IT BRINGS TWO THINGS WITHOUT WEIGHT THAT NOBODY ORDERED (P-1005; data-free; the thought the SM sea…” |
 | B2149 | PROVED | “ON A CLOSED HISTORY THAT IS EVENLY CURVED LIKE A SADDLE NOTHING LIGHT STANDS BESIDE THE THREE, WITH NO PHASE ALWAYS, AND WITH A PHASE ON ALL SIXTY-FIVE UP TO A TRACE OF SIXTY, BUT BY NO LAW (P-1008; data-free; no run ch…” |
@@ -144,14 +146,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2143 | PROVED | “WHERE THE THREE ARE ONE RING ONLY PHASES OF ODD ORDER CAN PART THE FORCE, AND IF FIVE LETTERS THEN FALL INTO TWO GROUPS, ONE OF WHICH HEARS NOTHING, THEY ARE THREE AND TWO (P-1000; data-free; no run chosen; the author's…” |
 | B2142 | PROVED | “ON ONE CLOSED RUN THE SOLID PIECES STAND TOGETHER (P-1000; data-free; sm3's, found against B2141; the light things counted again by main by another road): on add add add exchange done three times one hand, three whole f…” |
 | B2141 | PROVED | “THE PIECES THAT WE HAD SEPARATELY, LAID SIDE BY SIDE (the author's question, P-1000; data-free; no run chosen; nearly every piece on record before, most of them the SM seat's and the builder's): what stands on a step do…” |
-| B2140 | PROVED | “REVIEW 104 ENTERED: ELEVEN OF THE FIFTEEN PLANTED FAULTS CAUGHT BY FIVE COLD READERS, ALL FIVE OF THE CODE AND SIX OF TEN ON THE PAGES, WHAT PASSED BEING COUNTS AND A SCOPE WITH NOTHING BESIDE THEM; SOME TWENTY FAULTS I…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 150)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 151)
 
+- **P-1016** (LEAD, 2026-12-31) — “SINCE WHEN IS SPACE FLAT AND STILL? (the author, on a page of the web seat's and on main's own: *the whole history of this record speaks against it.*) **It is ours, and of December:** the four came i…”
 - **P-1014** (LEAD, 2026-12-31) — “WE LISTEN, AND DO NOT FORBID (the author's word on a sentence of main's). Main had written that three families of the force's own are a contradiction *because we also insist that nothing else exists.…”
 - **P-1013** (LEAD, 2026-12-31) — “DO WE KNOW WHAT OTHERS HAVE DONE? (a question of the author's.) Not well enough. Of the 99 arcs from B2053 on, 35 have their literature from memory alone, 41 give a link or a number, and none says th…”
 - **P-1012** (LEAD, 2026-12-31) — “WHAT NEEDS A PICK, AND WHAT DOES NOT? (a question of the author's: do we make our usual mistake in how we expect picking to work?) Main had told a door as a bad one since it is open to every closed s…”
@@ -191,10 +193,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-946** (LEAD, 2026-12-26) — “WHAT CANCELS WITH WHAT? (the closed line, notes for the pause, 4 and 7.) This record holds what remains and has never written down the pairs that cancel; *that would be the law.* And a nought is forc…”
 - **P-945** (LEAD, 2026-12-26) — “WHAT DOES A HISTORY DO WHILE IT GOES ON? (sm3, stepping back, section 5; agy, its second door; agy-002; each alone.) Everything that stands has been counted on closed histories, on which in the end n…”
 - **P-944** (LEAD, 2026-12-26) — “THE DOUBLET AS A REMAINDER (sm2, sitting back, section 6.) Let the force turn six letters into one another, let the turn tell the sixth from the five, and let the sign on the records sit on two of th…”
-- **P-943** (LEAD, 2026-12-26) — “A WORLD THAT IS NOT OURS (sm2, sitting back, section 4.) One field with an own spin of 1/2, 3/2, 5/2 or 7/2 gives one, two, three or four families, each by one word; so the page could have been writt…”
 
 ## The last landings (CHANGELOG)
 
+- “S315e WHAT STANDS BESIDE THE KNOWN THINGS (B2152; P-1014, P-1015, P-1016) (2026-12-31)”
 - “S315d WHAT OTHERS HAVE, AND WHAT WE MAKE OURSELVES (B2059, B2134, B2147, B2150; P-954, P-965, P-1005, P-1010, P-1012 to P-1015) (2026-12-31)”
 - “S315c REVIEW 105 IS ENTERED (B2151; B2134, B2059; P-954, P-965) (2026-12-31)”
 - “S315b REVIEW 105 IS OPEN (2026-12-31)”
@@ -202,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
 - “S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)”
 - “S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)”
-- “S314w IT WAS IN OUR OWN BOOK (B2150, P-1005) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S315d).** **Three questions of the author's, and three corrections.** *That a door is open to every closed space is no mark against it* (P-1012, B2147). *Three families of the force's own are no contradiction by themselves:* the known forces balance, and what is left over beside them does not (B2059); **we listen and do not forbid, so what is left over is asked what it is (P-1014),** and dark matter and dark energy, which stand nowhere on our main pages, are on the list now (P-1015). *How strong the pull is that makes pairs is reckoned by others and not fitted* (B2150, section 8), and what we know of others' work was too little (P-1013). **The physical seat has a proof f…”
+“LATEST (2026-12-31, S315e).** **What stands beside the known things, by kind** (B2152, of two questions of the author's; main alone, asked hostile of sm3). On the closed list of all that can stand nothing unseen would have to be light. On the run where the force's own matter gives three families a sign is left over that parts twelve kinds that hear no known force from them; *whether it stays, and which is the lightest, nobody knows.* Four further dimensions are the number that needs nothing more, and not the only one that can be. For what drives the large space apart we have nothing. **That our four are flat and everything stands still is ours, of December, and against the record's own grou…”
 
 ## Completeness (nothing skipped silently)
 

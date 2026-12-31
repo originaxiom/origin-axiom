@@ -192,6 +192,8 @@ history: this is the scale wall relocating into cosmology, not dissolving.
 
 ## ROW 4 — DARK MATTER
 
+*[2026-12-31, B2152: this row is joined to the work since December. By kind, and as a question: where matter is the force's own, a sign that is left over parts twelve kinds that hear no known force from the three families. Read by nobody yet; no number. What was written below in August stands.]*
+
 **MISSING, but with one computed negative already on the books and one first probe named.**
 
 **The one existing arc (X3's "1 arc"): B657 THE INVARIANT LINE — a specific dark-matter-candidate

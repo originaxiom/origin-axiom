@@ -74,3 +74,9 @@ def test_how_strong_gives_the_published_limits_first():
     o = run(); assert o.returncode == 0 and o.stdout == (HERE / "how_strong_out.txt").read_text(encoding="utf-8") and run("plant").returncode == 1
     sys.path.insert(0, str(HERE)); import how_strong as W
     assert abs(W.limit(2, 1) - .0909) < 1e-3 and abs(W.limit(4, 1) - .2424) < 1e-3 and W.b(3, 1) < 0 < W.b(3, 2) < W.b(3, 3)
+
+
+def test_the_whole_force_as_sm2_has_it():
+    sys.path.insert(0, str(HERE)); import how_strong as W
+    assert abs(W.whole(3, True) - 97 / 6) < 1e-9 and abs(W.whole(3, False) - 1 / 6) < 1e-9 and W.whole(1, True) < 0 and abs(W.most(1, True, 12 / 5) - .279) < 1e-3 and W.most(3, True, 12 / 5) == float("inf")
+    page = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8"); assert "What passes first is not what gives weight." in page and "Both struck" in page

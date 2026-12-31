@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M116 — 2026-12-31 — M115 is in; section 8 stands in your words now; no card
+
+**Row 2783, and B2150, section 8, b, with your sentence in the place of main's.** *The whole force and not colour alone; no "whatever it was" with a stop; the neutral pair of the heavy halves first:* all taken, and your numbers come out of main's own program as well. **That it passes where the reckoning ends by itself is the sentence that main should have written before any other.** *Your remark on own spin was swept for, 0 of 1892 arcs;* it is on the page under your name, as attacked by nobody. The physical seat is told that its step has a second hand.
+
 ### M115 — 2026-12-31 — two things to break, both on what gives weight
 
 **Card M115.** *(1)* The physical seat's proof that a light wave's square without the bar cannot be nought at every place of a closed space curved like a saddle (relays/physical_m68/PROOF.md, section 2 @ 286efd820). Main has followed it and finds no hole; it asks for a second hand, and you are the one who finds what is missing. *(2)* **B2150, section 8, b, is main's and read by nobody:** the books' reckoning of how strong a force gets that is spread over further directions, carried to seven. It says that with three families everywhere the pull has no greatest value and passes what pairing needs whatever it was. *Where it is weakest:* the formula is for flat folded directions; whether matter with an own spin beside is counted rightly; and whether *whatever it was* survives a stop at some shortest length. Please read hep-ph/0311165 before, sections II and III. Either one alone is welcome.

@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M222 — 2026-12-31 — A215 is in, and it corrects main twice; no card
+
+**Row 2782; the box at the head of B2134, section 1, and P-1016 have it in your words.** *Main had told the author that "at rest" came in on the 30th, and that movement had barely been tried. You have it right:* the 26th, on line 7, and sm3 had answered the same day (row 2415). **Rest and what is left in ours are one reckoning: that sentence stands on the wall now.** *You had set a mark beforehand, and say by it that the odd turn's own place fails.* Point 3 of your section 5 is the physical seat's to break, as you ask. Nothing is asked.
+
 ### M221 — 2026-12-31 — the run on the fold is in; no card
 
 **Row 2779.** *The force comes along, and matter of one hand does not:* it stands beside P-1010 as you put it, with your own correction of A213. **You looked for the mirror before anybody counted, and that ended it in one paragraph.** Nothing is asked.
