@@ -1,0 +1,35 @@
+traces 61 to 125, part 0: 99 rooms, 9694 phases (no shape found for 0)
+  least change, over all phases: +0.2887 on 1,2,1,7,3 at (0, 60) of 120; +0.6539 on 1,2,1,5,3 at (0, 45) of 90
+  N at the signs: 43 above nought, 40 below, nearest +0.0450 on 1,2,1,7,3 at (0, 60) of 120; +0.1078 on 1,2,1,5,3 at (0, 45) of 90; -0.2399 on 1,1,5,2,4 at (60, 60) of 120 | N just nought: at a sign 0, at other phases 14
+  (a third number of the change, which should be none: 2e-07 of the first; N real to 3e-09)
+exit 0
+traces 61 to 125, part 1: 98 rooms, 9582 phases (no shape found for 0)
+  least change, over all phases: +0.4125 on 1,1,9,2,2 at (60, 60) of 120; +1.1964 on 1,1,1,2,1,2,3 at (60, 0) of 120
+  N at the signs: 46 above nought, 44 below, nearest +0.0618 on 1,1,9,2,2 at (0, 60) of 120; -0.0618 on 1,1,9,2,2 at (60, 60) of 120; +0.2215 on 1,1,1,2,1,2,3 at (60, 0) of 120 | N just nought: at a sign 0, at other phases 22
+  (a third number of the change, which should be none: 1e-07 of the first; N real to 2e-09)
+exit 0
+traces 61 to 125, part 2: 98 rooms, 9595 phases (no shape found for 0)
+  least change, over all phases: +2.0584 on 1,1,5,2,2 at (36, 36) of 72; +2.2010 on 1,1,2,2,8 at (3, 48) of 108
+  N at the signs: 53 above nought, 46 below, nearest -0.1231 on 1,1,2,2,7 at (0, 48) of 96; +0.1231 on 1,1,2,2,7 at (48, 48) of 96; +0.3037 on 1,1,5,2,2 at (0, 36) of 72 | N just nought: at a sign 0, at other phases 28
+  (a third number of the change, which should be none: 6e-07 of the first; N real to 2e-09)
+exit 0
+traces 61 to 125, part 3: 98 rooms, 9617 phases (no shape found for 0)
+  least change, over all phases: +0.3872 on 1,2,1,3,7 at (0, 60) of 120; +0.8047 on 1,2,1,3,5 at (0, 45) of 90
+  N at the signs: 53 above nought, 36 below, nearest +0.0450 on 1,2,1,3,7 at (0, 60) of 120; +0.0618 on 1,1,2,2,9 at (60, 60) of 120; -0.0618 on 1,1,2,2,9 at (0, 60) of 120 | N just nought: at a sign 0, at other phases 32
+  (a third number of the change, which should be none: 6e-07 of the first; N real to 1e-09)
+exit 0
+traces 126 to 150, part 0: 77 rooms, 10687 phases (no shape found for 0)
+  least change, over all phases: +0.1040 on 1,1,1,2,1,2,4 at (75, 0) of 150; +0.7819 on 1,1,2,2,11 at (0, 72) of 144
+  N at the signs: 39 above nought, 31 below, nearest +0.0165 on 1,1,1,2,1,2,4 at (75, 0) of 150; +0.0354 on 1,1,2,2,11 at (72, 72) of 144; -0.0354 on 1,1,2,2,11 at (0, 72) of 144 | N just nought: at a sign 0, at other phases 28
+  (a third number of the change, which should be none: 3e-06 of the first; N real to 7e-09)
+exit 0
+traces 126 to 150, part 1: 76 rooms, 10546 phases (no shape found for 0)
+  least change, over all phases: +0.2101 on 1,2,1,3,9 at (0, 75) of 150; +0.2363 on 1,1,11,2,2 at (72, 72) of 144
+  N at the signs: 42 above nought, 34 below, nearest +0.0165 on 1,1,1,4,2,1,2 at (0, 75) of 150; +0.0229 on 1,2,1,3,9 at (0, 75) of 150; -0.0354 on 1,1,11,2,2 at (72, 72) of 144 | N just nought: at a sign 0, at other phases 42
+  (a third number of the change, which should be none: 9e-06 of the first; N real to 6e-09)
+exit 0
+traces 126 to 150, part 2: 76 rooms, 10553 phases (no shape found for 0)
+  least change, over all phases: +0.1504 on 1,2,1,9,3 at (0, 75) of 150; +1.3023 on 1,2,2,3,5 at (0, 72) of 144
+  N at the signs: 41 above nought, 30 below, nearest +0.0229 on 1,2,1,9,3 at (0, 75) of 150; +0.0818 on 1,2,2,3,5 at (0, 72) of 144; +0.0902 on 1,2,2,5,3 at (0, 74) of 148 | N just nought: at a sign 0, at other phases 18
+  (a third number of the change, which should be none: 3e-06 of the first; N real to 3e-09)
+exit 0

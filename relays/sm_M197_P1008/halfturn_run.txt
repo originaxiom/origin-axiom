@@ -1,0 +1,5 @@
+on all 88 rooms: J is found to 9e-16; J J = 1 to 3e-15; its traces are nought to 5e-15; made to keep the rim it is, done twice, the rim or its way back, to 7e-12; and across the line it does nothing, to 9e-13
+rows 1,1,1,2,2 at (0, 6) of 24, N on the way to the whole round: +88.3-153.8i  +43.8-50.3i  +18.3-6.8i  +5.6+2.7i, and there 0
+rows 1,1,1,1,2 at (8, 4) of 16, N on the way to the whole round: +179.0-399.2i  +102.4-244.2i  +49.5-126.9i  +18.4-50.3i, and there 0
+AS SAID
+exit 0

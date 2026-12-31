@@ -1,0 +1,22 @@
+part 0 of 4: 22 rooms, 989 phases; bendings: {2: 989}
+  tests: N real to 1e-52; the same as the trace of the run on the eight to 2e-52; the trace of the square N^2 + 8 to 6e-53; just one place with - 2 and none else below 2: True; the classes all unlike: True; rooms where the rank gainsays: 0; greatest nought 3e-16, least other 4e-08
+  no phase: N at least 148.3, and at least 114.3 above 2 t - 4 | signs: 27, above nought 15, below 12, nearest +1.1309 on 1,1,3,2,2 at (0, 24) of 48; -1.1309 on 1,1,3,2,2 at (24, 24) of 48; +1.2648 on 1,1,1,1,2,1,2 at (0, 30) of 60
+  other phases: 940, above 446, below 482, just nought 12 on 3 rooms (1,1,1,2,2, 1,1,1,2,5, 1,1,1,3,2); nearest that is not nought +0.0553 on 1,1,1,2,6 at (16, 24) of 56; +0.0553 on 1,1,1,2,6 at (40, 32) of 56; +0.0638 on 1,1,1,2,6 at (20, 16) of 56
+exit 0
+part 1 of 4: 22 rooms, 978 phases; bendings: {2: 978}
+  tests: N real to 7e-53; the same as the trace of the run on the eight to 2e-52; the trace of the square N^2 + 8 to 1e-52; just one place with - 2 and none else below 2: True; the classes all unlike: True; rooms where the rank gainsays: 0; greatest nought 2e-16, least other 5e-08
+  no phase: N at least 104.5, and at least 76.5 above 2 t - 4 | signs: 18, above nought 11, below 7, nearest +3.2137 on 1,1,2,1,7 at (29, 29) of 58; +3.3178 on 1,1,5,1,2 at (0, 22) of 44; +3.5934 on 1,1,4,1,3 at (24, 24) of 48
+  other phases: 938, above 462, below 452, just nought 24 on 6 rooms (1,1,1,1,2, 1,1,1,4,2, 1,1,1,5,2, 1,1,1,6,2, 1,1,2,2,2, 1,1,2,2,4); nearest that is not nought -0.0163 on 1,1,1,6,2 at (16, 20) of 56; -0.0163 on 1,1,1,6,2 at (40, 36) of 56; +0.0186 on 1,1,1,6,2 at (12, 22) of 56
+exit 0
+part 2 of 4: 22 rooms, 963 phases; bendings: {2: 963}
+  tests: N real to 8e-53; the same as the trace of the run on the eight to 2e-52; the trace of the square N^2 + 8 to 2e-53; just one place with - 2 and none else below 2: True; the classes all unlike: True; rooms where the rank gainsays: 0; greatest nought 2e-16, least other 5e-08
+  no phase: N at least 67.6, and at least 43.6 above 2 t - 4 | signs: 19, above nought 9, below 10, nearest -1.1309 on 1,1,2,2,3 at (0, 24) of 48; +1.1309 on 1,1,2,2,3 at (24, 24) of 48; -3.1726 on 2,3,7 at (0, 27) of 54
+  other phases: 922, above 460, below 456, just nought 6 on 2 rooms (1,1,2,2,3, 1,1,4,2,2); nearest that is not nought -0.0019 on 1,1,2,2,3 at (18, 44) of 48; -0.0019 on 1,1,2,2,3 at (30, 4) of 48; -0.1007 on 1,1,2,1,2 at (6, 9) of 23
+exit 0
+part 3 of 4: 22 rooms, 953 phases; bendings: {2: 953}
+  tests: N real to 1e-52; the same as the trace of the run on the eight to 2e-52; the trace of the square N^2 + 8 to 4e-53; just one place with - 2 and none else below 2: True; the classes all unlike: True; rooms where the rank gainsays: 0; greatest nought 2e-16, least other 3e-08
+  no phase: N at least 40.4, and at least 22.4 above 2 t - 4 | signs: 13, above nought 7, below 6, nearest +0.3755 on 1,2,1,3,3 at (0, 30) of 60; -3.1726 on 2,7,3 at (0, 27) of 54; -3.2146 on 2,5,3 at (0, 20) of 40
+  other phases: 918, above 436, below 480, just nought 2 on 1 rooms (1,1,1,2,3); nearest that is not nought +0.0867 on 1,2,1,4,2 at (21, 21) of 56; +0.0867 on 1,2,1,4,2 at (35, 35) of 56; +0.1773 on 1,1,1,4,3 at (19, 14) of 54
+exit 0
+control: at a phase that the run does not keep N is -27.03+96.97i, no real number, as it must be
+exit 1
