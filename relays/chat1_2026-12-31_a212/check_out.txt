@@ -1,0 +1,5 @@
+1 sources: along K [a + b + 2*c - 2*e, a + 2*c + d - 2*e, b + 2*c + d - 2*e]  P 3*c + 3*kappa  B -3*e + 3*kappa  mixed nothing True
+2 closed curve: largest gap over all twists 0.25
+3 odd, b1 = 1: counts (1, 1, 0, 0)  circle (1, 1, 0, 0)  three-sphere (1, 0, 0, 1)  mod 2 with b1 = 1: (1, 1, 1, 1) sum 4
+4 order 2: allowed angles 1, among them real (a mirror) 1; 4 order 3: allowed angles 2, among them real (a mirror) 0; 4 order 4: allowed angles 2, among them real (a mirror) 0; 4 order 5: allowed angles 4, among them real (a mirror) 0; 4 order 6: allowed angles 2, among them real (a mirror) 0; 4 order 7: allowed angles 6, among them real (a mirror) 0; 4 order 8: allowed angles 4, among them real (a mirror) 0; 4 order 9: allowed angles 6, among them real (a mirror) 0; 4 order 10: allowed angles 4, among them real (a mirror) 0; 4 order 11: allowed angles 10, among them real (a mirror) 0; 4 order 12: allowed angles 4, among them real (a mirror) 0; 
+5 energy at size l: 0
