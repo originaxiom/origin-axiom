@@ -21,7 +21,7 @@ I have read the 29 last sentences of the file that says what is claimed, and in 
 | **the room of the ring, and of every run of the hexagon with a trace up to 60** | **no** | nothing | |
 | forces, weights, why three, why five | no | nothing. *The n in it is not our five* | |
 
-The fourth line is from `rooms.py`: for the ring by algebra (the square of a trace is a root of an equation of degree eight, and for a room of that kind it would be two), and for all fourteen runs by a program of others. One tick, L L R and L L R R come out as yes, as they must.
+The fourth line is from `rooms.py`: for the ring by algebra (the square of a trace is a root of an equation of degree eight, and for a room of that kind it would be two), and for all fourteen runs by a program of others. One tick, L L R and L L R R come out as yes, as they must. *(Put right at once: this was on main already. B2144, section 2 and section 5, has it for all 199 runs, six of them of that kind and none of the fourteen. I had read past it. So it is a second count, and not news.)*
 
 3. It is not confirmed. *Nothing of ours may stand on it before people have read its words.*
 
