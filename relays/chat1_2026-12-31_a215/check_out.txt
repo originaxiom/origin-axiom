@@ -1,0 +1,12 @@
+1 R 1 d 0.02: own field 41650.208319; R^2/(3 d^3) - 1/(3 d) + 5/(24 R) = 41650.208333; without the first two 0.2083 against 0.2083
+1 R 1 d 0.01: own field 333300.208330; R^2/(3 d^3) - 1/(3 d) + 5/(24 R) = 333300.208333; without the first two 0.2083 against 0.2083
+1 R 2 d 0.01: own field 1333300.104166; R^2/(3 d^3) - 1/(3 d) + 5/(24 R) = 1333300.104167; without the first two 0.1042 against 0.1042
+1 R 3 d 0.02: own field 374983.402777; R^2/(3 d^3) - 1/(3 d) + 5/(24 R) = 374983.402778; without the first two 0.0694 against 0.0694
+  the square needs R^3 = 0.625 q, R = 0.855 q^(1/3); there 1 - q/R^3 = -0.6 : below nothing
+  R / q^(1/3) if the flux had more energy than the own one, times 1, 10, 1000: [0.85, 1.84, 8.55]
+2 A = 0.0 [('valley', 'left over', np.float64(-2.6214))]
+2 A = -0.1 [('valley', 'left over', np.float64(-3.0454))]
+2 A = -1.0 [('valley', 'left over', np.float64(-8.1659))]
+3 K beside a small round sphere of three: curving above nothing for s < L
+4 constant 12*x + 3 , places that fill two -9*x - 6 , bend 6 - 36*x , valley for x < [1/6]
+5 growth while ours speed up, n = 3, share of ours' own curving at the turn 0, .5, .9, .99, .999: [2.3, 4.0, 61.6, 370.1, 1740.6]
