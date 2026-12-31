@@ -1,0 +1,13 @@
+the books' cases: the most that the pull can be, and what is needed (two approximations; by number)
+  D = 6, one family: b' = -7.33, at most 0.091 (published 0.091); needed 0.100, 0.150; 0.122
+  D = 8, one family: b' = -3.67, at most 0.242 (published 0.242); needed 0.107, 0.214; 0.146
+  D = 10, one family: b' = 2.67, no limit (published: it grows without end)
+carried to seven, on nobody's word but ours; needed 0.104, 0.182
+  one family                                                 b' =  -4.17, the pull at most 0.192
+  two                                                        b' =  +1.17, the pull at most without limit
+  three                                                      b' =  +6.50, the pull at most without limit
+  three with an own spin beside, as on the argument's page   b' = +22.50, the pull at most without limit
+without a limit it passes what is needed whatever it was at the beginning; waves of one kind below that height, for g^2/(16 pi^2) = 1/1000, 1/300, 1/100 at the beginning:
+  matter 3:  138, 41, 14
+  matter 6:  56, 17, 6
+as published

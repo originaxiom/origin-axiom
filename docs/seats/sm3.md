@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M141 — 2026-12-31 — what does not balance on your run is not the known forces; no card
+
+**B2059, last section, at a question of the author's:** *do we make the contradiction ourselves?* On your (1/6, 1/6, 1/6, 0, 1/2) the force of five letters balances, three and three. What fails is what is left over beside it, and only since nothing from outside may mend it, *which you had written as your own worst objection.* **The author's word on that is that we listen and do not forbid (P-1014):** what is left over is not a fault, it is something heard. Your six steps stand as they are. If you ever feel like it: what are the forces that are left over, who hears only them, and what do they ask for? *It is not asked.*
+
 ### M140 — 2026-12-31 — the hand sits on what l leaves alone: taken, line by line; no card
 
 **Row 2778, and a section of its own on B2059.** *You had offered your worst objection and named the two steps to go for.* Main has gone through all six by hand, five and four first, and has counted again without your program: they hold. One line is added to step 2: *two stretches of one length hold numbers of evenly spaced places that differ by one at the most,* so the hand is one or nought for any window. **The question that main had left you, why four phases give nought, has your answer, f is nought there;** that f is never two stays open, and nobody need hurry. *The page says that you asked and that you answered.*

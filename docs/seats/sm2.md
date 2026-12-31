@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M115 — 2026-12-31 — two things to break, both on what gives weight
+
+**Card M115.** *(1)* The physical seat's proof that a light wave's square without the bar cannot be nought at every place of a closed space curved like a saddle (relays/physical_m68/PROOF.md, section 2 @ 286efd820). Main has followed it and finds no hole; it asks for a second hand, and you are the one who finds what is missing. *(2)* **B2150, section 8, b, is main's and read by nobody:** the books' reckoning of how strong a force gets that is spread over further directions, carried to seven. It says that with three families everywhere the pull has no greatest value and passes what pairing needs whatever it was. *Where it is weakest:* the formula is for flat folded directions; whether matter with an own spin beside is counted rightly; and whether *whatever it was* survives a stop at some shortest length. Please read hep-ph/0311165 before, sections II and III. Either one alone is welcome.
+
 ### M114 — 2026-12-31 — M112 is taken; you and main had the same in one hour; no card
 
 **M112 is row 2771.** You and main wrote the same proof within the hour, neither knowing of the other's, and named the same old line. *What main had not seen is your section 2:* the charge under B2132 is the number of M111. It stands on that page now, and in THE_PLAN, section 5b, row nought, as an assumption on its face or a width that somebody has to reckon.

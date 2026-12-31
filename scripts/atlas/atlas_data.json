@@ -21193,7 +21193,7 @@
     "B605"
    ],
    "obstacle": "measure",
-   "obstacle_conf": 3,
+   "obstacle_conf": 4,
    "status": "banked",
    "domain": "arithmetic"
   },
@@ -21255,7 +21255,7 @@
    ],
    "refs": [],
    "obstacle": "measure",
-   "obstacle_conf": 2,
+   "obstacle_conf": 4,
    "status": "banked",
    "domain": "physics"
   },

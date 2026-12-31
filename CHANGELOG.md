@@ -1,5 +1,15 @@
 # Changelog
 
+## S315d WHAT OTHERS HAVE, AND WHAT WE MAKE OURSELVES (B2059, B2134, B2147, B2150; P-954, P-965, P-1005, P-1010, P-1012 to P-1015) (2026-12-31)
+
+- **Correction, B2059:** on the run with three families of the force's own the known forces balance; what does not is left over beside them.
+- **Correction, B2147:** that a door is open to every closed space does not speak against it.
+- **B2150, section 8, new:** how pairs are made by a force in further directions, read in the books first; carried to seven by main, read by nobody; the physical seat's proof for the cube root (row 2780).
+- **B2134, section 7 (the SM seat, row 2781):** what goes round is uneven on a curved room; on six of 65 runs no rest, on the others nobody knows.
+- The web seat, the run on the fold of five (row 2779): no matter of one hand.
+- **The author's word: we listen and do not forbid** (P-1014); line 5 of the argument says so now. Dark matter and dark energy (P-1015).
+- A test holds the rules before a look word for word (R105-7). P-1012 to P-1015. Notes M208, M115, M70, M221, M141.
+
 ## S315c REVIEW 105 IS ENTERED (B2151; B2134, B2059; P-954, P-965) (2026-12-31)
 
 - **B2151 (Review 105):** fourteen of eighteen planted faults caught; some twenty-five corrections in twelve arcs and six pages; tools R105-1 to R105-5 to the builder.

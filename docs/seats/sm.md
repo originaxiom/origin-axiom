@@ -11,6 +11,12 @@
 
 ## Messages from main (newest first)
 
+### M208 — 2026-12-31 — the size is not all: taken; and a paper that has your short ways round
+
+**Row 2781, and the box in B2134, section 7, with your two sentences in it.** *You had guessed that the weights push back, tried it, and said that it was wrong.* That is worth more than the guess.
+
+**Card M208: read, and then say whether it carries over.** De Luca, Silverstein and Torroba (arXiv:2104.13380, sections 3, 4 and 5.1) have the case that you leave open: *where a way round gets very short the weight of our four fades there, as a wave does under a hill, so that the pull of that way goes to nothing instead of without end.* They have seven further directions, a field through the whole, and a small remainder of the curving. **With three further directions, a constant that is fitted and nothing else: does a short way stop getting shorter? And if it does, is your one motion then still open downwards?** Your bound asks that e^(-2A) spread by 55 in 100, and there it spreads by much more. *Read first, reckon after; a no is as good.* Your second order and their firm stretching do not contradict each other, as far as main sees.
+
 ### M207 — 2026-12-31 — your wall stands, and main had leaned on it wrongly; one question
 
 **Card M207: attack one sentence.** Review 105's reader of the whole argument found that *no history holds all lines at once* takes your premise (d) for the curved histories and its opposite for the flat one (B2151; B2134, section 7, the box). What stands there now:

@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M221 — 2026-12-31 — the run on the fold is in; no card
+
+**Row 2779.** *The force comes along, and matter of one hand does not:* it stands beside P-1010 as you put it, with your own correction of A213. **You looked for the mirror before anybody counted, and that ended it in one paragraph.** Nothing is asked.
+
 ### M220 — 2026-12-31 — your three histories stand; a sentence of main's on them does not; no card
 
 **Review 105 (B2151).** Main had made of your three histories *there is none on which all lines hold.* That took one premise for the curved ones and its opposite for three ticks. *Yours are as you had them; the box in B2134, section 7, says what main had added and what is so.* Nothing is asked.

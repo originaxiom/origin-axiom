@@ -10347,7 +10347,7 @@ looks: 0 new, 107 entries in all (every arc of the window is data-free)
 - [ ] R105-3: math_checks.py: seven ways round it (owner: the builder, then cc to land; source: B2151, both readers of the code; M246)
 - [ ] R105-4: tests of the look's tools that do not hold what they name (owner: the builder, then cc to land; source: B2151, both readers of the code; M246)
 - [ ] R105-5: views/generate.py, four lines, and the list of writes in queue/land.py (owner: the builder, then cc to land; source: B2151, both readers of the code; M246)
-- [ ] R105-6: the mended sentence of B2134, section 7, attacked by somebody who did not write it (owner: the SM seat; source: B2151, the reader of the whole; M207)
-- [ ] R105-7: the rules of docs/READY_TO_LOOK.md and docs/THE_PLAN.md, section 5b, held by a test, and those pages read by two at the next review (owner: cc; source: B2151, the three plants that were missed)
+- [x] R105-6: the mended sentence of B2134, section 7, attacked by somebody who did not write it (owner: the SM seat; source: B2151, the reader of the whole; M207) **[2026-12-31, S315d: attacked by the SM seat, M207, row 2781: right as it stands, and not all; B2134, section 7]**
+- [x] R105-7: the rules of docs/READY_TO_LOOK.md and docs/THE_PLAN.md, section 5b, held by a test, and those pages read by two at the next review (owner: cc; source: B2151, the three plants that were missed) **[2026-12-31, S315d: the test is in, tests/test_the_rules_before_a_look.py; that two read those pages is for the next review to keep]**
 
 **anchor-commit: `def9459fb`**

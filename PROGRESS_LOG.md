@@ -24295,3 +24295,11 @@ Twenty-eight landings, most of them in two days, and three sentences of ours tha
 We had said that nothing does all we ask. Somebody who had never seen us read it once and wrote: you shut the one door because there are no ghosts, and the other because there is one.
 
 0 of 19.
+
+## 2026-12-31 — What do you mean by ours? (S315d)
+
+Somebody asked three things in one breath. Why should a door be bad because everybody may go through it? Did they contradict each other, or did we make them? And has anybody read what the neighbours wrote?
+
+We had no good answer to the last one. So we went and read, and the two others answered themselves in part. We had said: it fails, because nothing else may be there. And were asked: who says that it may not?
+
+0 of 19.

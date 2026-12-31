@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, S315d):** *does a short way round stop getting shorter, with three further directions?* (P-965, M208; a paper has it for seven.) *Is the pull strong enough on a curved closed space of three directions?* (P-1005, B2150, section 8, M115.) *What are the forces that are left over beside three families of the force's own, and who hears only them?* (P-954, P-1014, P-1015.) *What needs a pick?* (P-1012.)
+
 > **Currency (2026-12-31, Review 105, B2151):** *what holds the space when all is counted* is open for curved histories as well: the wall of B2134 does not speak there, and for the size alone, by one power, there is a top and no valley (P-965; M207). The force's own matter: one shape with the axis ten, and larger axes (row 2778).
 
 > **Currency (2026-12-31, with row 2776):** the force's own matter when no circle is left beside the force (B2059, last section; P-954): any number of families would be free there, and two searches on the least run find none. *Open: why V of three and four dimensions has no hand.*

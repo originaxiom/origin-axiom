@@ -24,7 +24,7 @@ On the page of the argument what gives weight is not on the list; it would have 
 
 *Proof (sm2).* Close by the five parts of the pair have one law, a cost for changing from place to place and some V, whatever it is. The least value of such a law with a phase round some way is never below the one without (Kato), and above it if the phase cannot be taken away. QED *(Main: exact least values in forty rooms by lot.)*
 
-**So "without its coloured partner" needs no table and no strength.** *It does not say that two tens pair into a five.* It is what B2142 has of a plain scalar; new is only that a pair must be one like that. **For a sign in the place of the cube root there is no such sentence:** there the coloured pair of a family with itself hears nothing either.
+**So "without its coloured partner" needs no table and no strength.** *It does not say that two tens pair into a five, nor that either of the two costs is below nothing; it is an order of two costs, for one law close by, with one cost for changing and one V (the physical seat, row 2780).* It is what B2142 has of a plain scalar; new is only that a pair must be one like that. **For a sign in the place of the cube root there is no such sentence:** there the coloured pair of a family with itself hears nothing either.
 
 ## 2. What comes with it, and nobody ordered
 
@@ -121,8 +121,26 @@ Main had asked for an own spin of five halves with nothing beside. *Who leads th
 
 *It has no reason of its own, no more than a direction has.* What we have of the weights was made with a direction and would have to be made anew. **And d and e have nothing from this thought under any word:** near the border only what is pulled most pairs, and they are pulled less.
 
+## 8. How does it work, and what is "strong enough"? *(at the author's word that we may not have understood it; 2026-12-31)*
+
+**a. Read before it was reckoned, this time.** *That halves pair by a force which is spread over further directions is well known.* Cheng, Dobrescu and Hill ([hep-ph/9912343](https://arxiv.org/abs/hep-ph/9912343); read to its section 3.2): the force's own heavy waves, which are there because the space is small, are what pulls the halves together. Hashimoto, Tanabashi and Yamawaki ([hep-ph/0311165](https://arxiv.org/abs/hep-ph/0311165); read but for the end of its appendix B): how strong the pull gets is *reckoned* and not fitted. With b' above nothing the force grows without end as one goes to smaller lengths; with b' below nothing it stops at a greatest value, and that is laid beside what pairing needs. **In six directions it is too weak, in eight strong enough, in ten it grows without end. Seven are in none of the papers that we have found,** since they want a hand in the whole and an odd number of directions has none; ours comes from the fold.
+
+**b. Carried to seven by main** (`verification/how_strong.py`, which gives the published 0.091 and 0.242 first). With one family the pull stops at 0.19, where 0.10 or 0.18 is needed, by two reckonings of the books. **With three families everywhere in the seven b' is above nothing: the pull has no greatest value, and passes what is needed whatever it was at the size of the history.** *So on that reckoning whether halves pair is not left to a number. What is left is how light the pair comes out:* it comes at the height at which the pull passes, a few waves above the room's own, *and to be light against the room it has to be balanced finely, here as in the books* (section 3; the physical seat, below). **It is nobody's result yet:** the formula is for flat folded directions; ours are curved, their waves are to be counted; and it has been read by nobody.
+
+**c. A law that pairs more easily on a curved space.** On an *endless* space curved like a saddle any pull, however weak, pairs halves (Gorbar, [hep-th/9904180](https://arxiv.org/abs/hep-th/9904180), read in part). *A closed one has a lowest wave, so that this does not carry over by itself; nobody seems to have looked.*
+
+**d. The physical seat has read the thought hostilely** (M68, row 2780), *the first of another kind to do so.*
+
+> **What the numbers had said has a proof for the cube root.** *On a closed history that is evenly curved like a saddle, for a pair that is far apart, the doublet is pulled strictly more than its coloured partner,* for one light wave to each sign and an exchange that has a gap.
+
+*The step that was missing:* a light wave W, a one-form with a phase, could have W times W, without the bar, nought at every place, and then the lost forces would give nothing. **It cannot.** Else its two halves are two slopes of one length, square to one another; the way across both goes straight ahead and keeps a finite measure; two neighbours on it draw apart as e to the way, by the curving; so W would fade along every such way, and what a finite measure keeps does not fade. *(Followed by main step by step, by hand; it is five lines and it holds.)* For signs the proof does not do it, since two unlike waves meet there; and that all three families take part does not follow from what the SM seat has tried (its section 11).
+
+**What "strong enough" is** (the same): fix one law, one space, one rule for small lengths, and one state at rest; *lay what the pull gives over what the pair costs, at its largest over all pairs.* **Above one the state falls into pairs. One is where a cost is nought, and no number that anybody chooses.** *An order among pairs says nothing on it:* the same order stands on either side of one.
+
+**e. The light thing that is left over is known in books as well,** wherever weights come of pairs alone, and it is taken away there by a term that is put in for it, by hand (Cvetic's review, [hep-ph/9702381](https://arxiv.org/abs/hep-ph/9702381), read in part). *So section 5 has no reason of ours to be sorry, and none to be proud.*
+
 ## What speaks against it
 
-1. All readers of it are of one kind. *Section 5 is main's; its numbers have stood one attack, and its widest sentence has not.*
+1. *(Here stood that all readers of it are of one kind. The physical seat has read it since, row 2780; section 8, b, has been read by nobody.)* *Section 5 is main's; its numbers have stood one attack, and its widest sentence has not.*
 2. Section 1 stands on *the pair is small against the room.* Where it is not, nothing is shown.
 3. Section 2 stands on three families that are told apart by signs, and on nothing else being there. *It is the sharpest thing on this page, and it speaks against the thought.*

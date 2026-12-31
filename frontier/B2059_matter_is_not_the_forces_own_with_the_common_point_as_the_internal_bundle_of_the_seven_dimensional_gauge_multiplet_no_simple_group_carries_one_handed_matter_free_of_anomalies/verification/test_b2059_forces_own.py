@@ -88,3 +88,9 @@ def test_why_none_leaves_three():
     assert W.first(8, 2, 20) and W.first(12, 3, 20) and not W.bad and max(W.second().values()) == 1
     assert W.third(4) == [] and W.third(12) == [(2, 2, 2)] and W.third(20) == [(3, 3, 3), (3, 3, 4)] and all(W.fourth(2 * n)[1:] == (e, []) for n, e in ((2, 6), (6, 140)))
     kept = (HERE / "no_circle_never_three_out.txt").read_text(encoding="utf-8"); assert kept.rstrip().endswith("all as sm3 has it") and "{(0, 0.0): " in kept.splitlines()[2] and "dimensions 4" in kept.splitlines()[2]
+
+
+def test_which_sum_fails():
+    run = lambda *a: subprocess.run([sys.executable, "-B", "which_sum_fails.py", *a], cwd=HERE, capture_output=True, text=True, timeout=120)
+    import subprocess, sys
+    o = run(); assert o.returncode == 0 and o.stdout == (HERE / "which_sum_fails_out.txt").read_text(encoding="utf-8") and "the known forces balance" in o.stdout and run("plant").returncode == 1

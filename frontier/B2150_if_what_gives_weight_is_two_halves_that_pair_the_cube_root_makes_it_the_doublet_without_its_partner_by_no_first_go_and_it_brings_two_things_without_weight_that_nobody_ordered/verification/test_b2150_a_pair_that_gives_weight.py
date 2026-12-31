@@ -67,3 +67,10 @@ def test_the_pair_makes_no_valley():
     x, k, l, a, L, C, Y = sp.symbols("x k l a L C Y"); P = -k * (l * sp.exp(-3 * x) - 1) ** 2 * sp.exp(-4 * x); W = L * sp.exp(3 * x) + a * sp.exp(x) + C * sp.exp(-4 * x) + P
     s = sp.solve([W, sp.diff(W, x)], [L, C], dict=True)[0]; bend = sp.expand((sp.diff(W, x, 2).subs(s) * sp.exp(4 * x)).subs(l, Y * sp.exp(3 * x)))
     assert sp.simplify(bend - (-10 * a * sp.exp(5 * x) - 6 * k * Y * (13 * Y - 10))) == 0
+
+
+def test_how_strong_gives_the_published_limits_first():
+    run = lambda *a: subprocess.run([sys.executable, "-B", "how_strong.py", *a], cwd=HERE, capture_output=True, text=True, timeout=120)
+    o = run(); assert o.returncode == 0 and o.stdout == (HERE / "how_strong_out.txt").read_text(encoding="utf-8") and run("plant").returncode == 1
+    sys.path.insert(0, str(HERE)); import how_strong as W
+    assert abs(W.limit(2, 1) - .0909) < 1e-3 and abs(W.limit(4, 1) - .2424) < 1e-3 and W.b(3, 1) < 0 < W.b(3, 2) < W.b(3, 3)

@@ -70,6 +70,8 @@ In a second page (row 2744, `..._M66_TURN.md`) the seat carries an even turn of 
 
 > **"What B2147 gives the argument is that the history may rest, and nothing else."** (sm3)
 
+> **That it is open to every closed space is no mark against it** *(a question of the author's, 2026-12-31; P-1012).* A law that picked one space and shut out the rest would be the strange one. *What does speak against this door as a home for the argument is something else, and stands above:* the stuff that holds the sheet is made to measure; no light matter stays on it by the geometry; and a fold there has two letters and never five.
+
 ## What it does not say
 
 - *Nothing lives on the sheet yet.* It is a place, without a weight of its own. That matter or a force stays on it is not shown, and it is another picture than the page's: there the further space **is** the history.

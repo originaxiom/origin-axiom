@@ -26,7 +26,7 @@ So how many there are of each can be counted, *the three being in the word* dire
 | 2 | Charges are written in letters that anticommute, with complex numbers. *(That they anticommute follows if any mixture of letters is as good a letter, the rule speaks of two at a time, there are products, and the kinds have an end; the web seat, A187, row 2575. The second is a choice.)* | no charges |
 | 3 | One force turns the letters into one another, everywhere, and does not count them. | no force; or one more without mass, that counts the letters and has no anomaly |
 | 4 | **There are five letters.** And matter has a hand in the further dimensions, and its sums vanish. *(A hand, net: one that is not made good by its opposite. With five letters that is so in four dimensions and in no other number *(by line 12, row 2565),* B2116; for N letters the most is 2 N - 6, for every N from four on if matter is its own opposite, and for every odd N from five on if it is one of the two halves; B2119.)* | another number of letters, and with it others of dimensions: four and two, six and six, seven and four or eight |
-| 5 | Nothing else is there. | everything, without end |
+| 5 | Nothing else is there. *(A way of counting what is put in, and no ban: we listen, and what the mathematics leaves over beside the known things is asked what it is. No* no *rests on this line alone; the author, 2026-12-31, P-1014.)* | everything, without end |
 | 11 | **Matter holds the products of an even number of letters.** *(Or of an odd number, which gives the same: it holds* one of the two halves *(sm2).)* | six families. *(Said with all products and a field that is its own opposite it is the same line, for five letters in four dimensions.)* |
 
 **Six that only the history puts in**
