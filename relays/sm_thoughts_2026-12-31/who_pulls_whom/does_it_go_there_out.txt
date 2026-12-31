@@ -1,0 +1,9 @@
+at rest and with the four flat the bend is -6*k*y*(13*y - 10) - 10 a
+200000 by lot: valleys where the pair is there: 0
+exit 0
+200000 by lot with a push by a higher power: valleys where the pair is there: 79437
+  strength above the border by 0.0001 to 0.001: 0.412 of the cases are valleys
+  strength above the border by 0.001 to 0.01: 0.411 of the cases are valleys
+  strength above the border by 0.01 to 0.1: 0.405 of the cases are valleys
+  strength above the border by 0.1 to 1: 0.361 of the cases are valleys
+exit 0

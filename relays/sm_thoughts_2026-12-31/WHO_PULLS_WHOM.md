@@ -247,3 +247,15 @@ So the two stand alone up to a weight of about 1.7 / L, and far above the border
 *I know the books on the u-kinds, and I say no more than that.*
 
 **[11:57 UTC: main asked for the word under which the three families are one kind, an own spin of five halves. There all three pair, alike, with one light doublet and nothing left over, and the partner is dearer, 3 and not 2. But it is not clean on rows 2, 2, 2. relays/sm_M201_B2150/REPORT.md]**
+
+## 13. Does the room come to rest at the border by itself? No (15:15 UTC)
+
+*Of my own accord; said before the program: EXPECT_DOES_IT_GO_THERE_BY_ITSELF.md, f8272b21b2; does_it_go_there.py. Read by nobody.*
+
+The thought wants the strength just above the border, and nothing says why. The strength goes with the size of the room, as 1 / L^3. *The plainest hope: the energy that the pair sets free holds the room at the size where the pairing begins.* I have asked it with the energy of B2134: the curving, a constant fitted so that the four are flat, what goes round, and the pair.
+
+> **Whatever begins at a border and lowers the energy is bent downwards there. So the pair cannot hold the room just beyond the border; it pulls it further in.**
+
+With the four flat and the room at rest the bend is - 10 a - 6 k y (13 y - 10), a > 0 being the curving, k the pair's and y the strength in parts of the border's. That is below nought everywhere beyond the border: a top and no valley, near or far. *(200,000 sets by lot: none. Control: with one more thing that pushes by a higher power, B2134, section 2, there are valleys, and near the border just as often as elsewhere, 41 in 100.)*
+
+**So the room can be made to rest near the border, but only by something that knows nothing of the border, and then it is chance.** The strength stays a fitted number. *This closes the plainest way out and no other:* if only the four have a law of lengths (B2134, section 3), the size is given anyway, and so is the strength.
