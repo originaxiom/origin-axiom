@@ -50,7 +50,7 @@ A pair of two tens carries four letters and lacks one. Four letters can be taken
 
 1. **Strong enough? Nobody here knows.** In seven directions a force does grow strong, but where the law stops is not on our page.
 2. **At short distance, where it is strong, the theorem does not hold.** With a sign the coloured partner wins there in most made-up rooms. With a cube root the doublet won at every distance tried, with one family. *(In our own room it wins at every distance, with either: section 7.)*
-3. **The heavy halves of the other hand are there as well.** A ten with a ten-bar is pulled more than any pair in the table (36/5 against 24/5). Such a pair carries nothing and holds no two light halves, but what it does to the room I have not asked. Uekusa's result says that it matters.
+3. **The heavy halves of the other hand are there as well.** A ten with a ten-bar is pulled more than any pair in the table (36/5 against 24/5). Such a pair carries nothing and holds no two light halves, but what it does to the room I have not asked. Uekusa's result says that it matters. *(Asked since: section 8.)*
 4. Made-up rooms are not ours. One exchange is a first go, and the strong case is just where a first go is not to be trusted.
 5. That three alike ones weigh the same is again not the world, and one need not know a number for that. This leaves P-1001's question where it is.
 
@@ -81,3 +81,30 @@ Right: the two formulas, the order, and that no other pair is tighter. Wrong: at
 *Not counted:* two other runs with a cube root were tried. They do not keep the three signs each by itself, and the program says so by its own checks.
 
 **What is still open,** and could end it: whether the pull is strong enough; more than one exchange; and the heavy halves of the other hand (5.3). *A thought on the last, not worked out:* a ten with a ten-bar is pulled most of all, but only halves that have an opposite can do that. What they leave is what has none, and that is the light halves; among these the doublet comes first. So the first pairing may take the heavy ones out of the way and not spoil the second. It would change where the light ones lie, and that has to be reckoned.
+
+## 8. The heavy halves (02:15 UTC)
+
+*The expectation was out before any program and before the closed line's attack was seen (EXPECT_THE_HEAVY_HALVES.md, 26b3c42062). P-1005, 5.3.*
+
+**In four lines.** The neutral pair of the heavy halves needs two thirds of the strength, so it comes first if the room lets it. It gives nothing light a weight. *With a cube root it takes the ground away from the theorem of section 3,* for Q and u no longer lie alike. **Reckoned on the ring run the doublet stays ahead all the same,** but for one shape and the very shortest distance, where it is a tie. *And it does something that nobody asked of it: it breaks the ring, and leaves the force as it is.*
+
+**By hand.** The neutral pair is a plain weight M in seven directions. The turn changes its sign, so it is a real wave on the room, opposite at a place and at its turned place. A light half obeys (D - i M) psi = 0 with it. The mirror number of Q's wave obeys the law with - M. So with a cube root u's wave is that mirror number no longer. *With a sign* the u that lies like a Q obeys the same law as that Q, for every M, and the theorem stands to all orders.
+
+**The lowest waves of this kind come as two alike,** which the ring turns into each other; the next one, which the ring keeps, costs more than twice as much. So M has to choose a direction among two. *Then the three families do not lie alike any more, and no force is touched.* That is what P-1001 asked for when it was first put, what breaks the ring and leaves the force as it is, and nobody puts it in. It does not turn one family into another, since each sign is still kept.
+
+**Reckoned** (heavy_halves.py: the room cut into 8,448 pieces, and into 67,584 where it says so; M at its greatest place is g, in the room's own curving; the light halves solved in it, one for each kind and sign, as it must be):
+
+| the lead of the doublet over the best pair of any other kind | at 0.5 | at 8 | at the shortest distance |
+|---|---|---|---|
+| cube root, g = 0 (exact in section 7: 1.018, 1.114, 1.188) | 1.015 | 1.102 | 1.198 |
+| cube root, g = 4, the two lowest shapes | 1.022, 1.027 | 1.104, 1.135 | 1.115, 1.125 |
+| cube root, g = 8, one of the two, finer pieces | | 1.147 | 1.127 |
+| cube root, g = 8, the shape that the ring keeps, finer pieces | | 1.054 | **0.998** |
+| sign, g = 4, the two lowest shapes | 1.001, 1.038 | 1.010, 1.078 | 1.026, 1.031 |
+
+*Who pairs changes:* for one direction of M it is Q and u of the first family, for the other the second and the third crosswise. With a cube root none lies exactly like its partner now, the nearest is a tenth of its cloud away; but the exchange between them has grown, and pays for it.
+
+**What I had laid:** three light halves stay, right. With a sign ahead everywhere, right as far as I tried. *With a cube root ahead everywhere, at 3 to 2: so for the two shapes that come first, and a tie for the third.* **What I had not seen:** that the shape comes as two and breaks the ring. For half an hour I had only looked at the first family, and there the coloured partner won at g = 8; with all three it does not, since the other two find each other.
+
+**What stands against this section.** The pieces are coarse for g = 8: between the two cuts one lead went from 1.01 to 1.13. The true shape of M for a strong pull is not its lowest wave. Whether the neutral pair comes at all in a small room I have not asked. And as before nobody knows whether the pull is strong enough; *what can be said is that by the pulls alone there is no strength at which the doublet comes and the neutral pair does not.*
+
