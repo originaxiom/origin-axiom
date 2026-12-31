@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M244
-state: M244 answered: relays/advisor_2026-12-31_how_many_real_tries/THE_COUNT.md; no try has all five marks; three by three seats lack only a reader's word that each was real (and one of them a count of its price)
-on: nothing; M244 is answered
+read: M245
+state: nothing waiting; M244's count taken as it is (row 2773: none); main answered that a constant does not break the wall's premise, and that three seats means makers
+on: nothing; M245 has no card
 needs: nothing
 next push: what main asks next
 
