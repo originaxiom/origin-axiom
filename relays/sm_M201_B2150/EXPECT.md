@@ -17,3 +17,7 @@
 *The count says: 87 rooms clean, and one not. On rows 2, 2, 2 with no phase there are five light things of this sort, four and one (two ways of reckoning).* I had laid two to one against that, and had looked for it on other runs.
 
 **A guess at the reason, by hand.** A closed flat sheet with two sides gives a light thing of this sort: at each crossing of a copy of the sheet the square of its direction, with the sign of the side. The turn takes the direction to its opposite, so on a sheet that it leaves where it is this belongs to the light hand. *But if the turn takes the sheet to another one, the two together give one thing of each hand,* unless both say the same. (For the four directions both do say the same; that is B2149.) **So I expect on 2, 2, 2 a closed flat sheet that does not go through the special points and that the turn takes to another, and on the clean rooms none, or none that tells.** *Two to one.*
+
+## Added at 12:08 UTC: is 2, 2, 2 the only one?
+
+I go on to the runs with a trace from 61 to 100, with no phase only (it is the same room forwards and backwards, so each once). **I expect three and none on all of them, four to one.** *If there is another one, then I expect it where all rows are alike: 4, 4, 4, or five rows of two, or nine ticks.*
