@@ -1,0 +1,336 @@
+From ba921d31d5a34f9e1e32ecf789d3701a2ba423c3 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Thu, 31 Dec 2026 19:40:25 +0000
+Subject: [PATCH 2/4] Review 105, R105-2: what the form still let through (ln
+ with two things, a factor with nothing carried, records outside the
+ repository, a luck range without the value, errors by squares where linear is
+ said, v and G_F as two), and the fixed words of a look and of the three
+ answers
+
+---
+ CHANGELOG.md                           | 13 +++++++
+ PROGRESS_LOG.md                        |  4 ++
+ docs/look/THE_EMPTY_FORM.md            |  2 +-
+ docs/look/THE_PROGRAM_THAT_COMPARES.md | 10 +++++
+ docs/views/CONTEXT_RECOVERY.md         |  2 +-
+ scripts/look/compare_one_look.py       | 15 +++++++-
+ scripts/look/form.py                   | 18 +++++++++
+ scripts/look/form_template.json        |  8 ++--
+ scripts/look/measured.json             |  3 +-
+ tests/test_look_m240.py                | 52 +++++++++++++++++++++++---
+ tests/test_look_measured.py            |  2 +-
+ 11 files changed, 113 insertions(+), 16 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 8e56e784b..ec8bf7df0 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,18 @@
+ # Changelog
+ 
++## S315e WHAT THE FORM STILL LET THROUGH, AND TWO OF ITS FIXED WORDS (Review 105, R105-2; M246) (2026-12-31)
++
++- **`ln(x, 10)` passed and was reckoned as the natural one.** A function takes one thing now, and form.py refuses two.
++- **With *nothing* carried, any factor was taken.** The factor is 1 then, and no other.
++- **The folder of records could lie outside the repository.** form.py refuses an absolute path, `..`, `~` or a drive, and the program resolves the folder and refuses one outside.
++- **A range for luck need not hold the measured value.** Now it must, or the answer is NEITHER. *tests/test_look_m240.py's way 15 took a range of [1, 10] for a measured 0.4, and passed only because of this* (R105-4); its range is [0.3, 10] now, and the old one is shown to be refused.
++- **The measured errors were added by squares where the form said linear.** They are summed as the form says the pieces are; a test of two entries known to 0.2 gives YES linear and NO by squares.
++- **Two names for one measured thing (v and G_F).** measured.json marks v as `same_as: G_F`, and one key, one name counts them as one.
++- **Two fixed words of the template:**
++  - *a run that does not end is no look,* while the program counts it as one. The words now say what the program does: a run that is begun is the look, and is never run again. **If main would rather the program follow the old words, that is one line the other way;** the program's way is M232's fault 3.
++  - *the fixed words of a NO, a YES and a NEITHER* now name what can make the answer NEITHER: luck, a rate bound that is missing, false or leaves room, S that could pass s_max, and an error whose ends and slope disagree.
++- Each has its test (`test_r105_2_...`), red on the code as it stood.
++
+ ## S315d THE WALK COMPARES EVERY PAIR OF NEIGHBOURS (Review 105, R105-1; M246) (2026-12-31)
+ 
+ - **The fault, found by both readers of the code:** `roots` and `walk_keeps_its_rate` in scripts/look/compare_one_look.py looked for the next step of the walk as p[i] + step. That sum of broken numbers differs in its last digit from the point of the grid. *So 6 of the 20 pairs on [0, 1] were never compared, 14 on [-1, 1], and 16 on [-0.5, 0.9]:* a root or a false rate between them went unseen, and a NO could be said that was none.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index ec92ec4f2..9fd3d3983 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -24299,3 +24299,7 @@
+ ## 2026-12-31 — S315d: the walk compares every pair of neighbours (the builder)
+ 
+ The program that compares looked for the next step of its walk by adding a step, and the sum missed in its last digit, so that up to sixteen of twenty pairs were never looked at. It counts the steps in whole numbers now, and a test knows how many pairs there must be.
++
++## 2026-12-31 — S315e: six more holes in the form, and two of its fixed sentences (the builder)
++
++The readers found six more things that the form let through, from a logarithm with two arguments to a range for luck that did not hold the value being tested. Each is refused now. Two of the form's fixed sentences said something other than what the program does; they say what it does now.
+diff --git a/docs/look/THE_EMPTY_FORM.md b/docs/look/THE_EMPTY_FORM.md
+index a02bc51e5..5b695af54 100644
+--- a/docs/look/THE_EMPTY_FORM.md
++++ b/docs/look/THE_EMPTY_FORM.md
+@@ -40,7 +40,7 @@
+ 6. **At what size, as a number, and carried there by what?** *(observables: at_size, carried_there_by)*
+ 7. **What do the ties change in the band?** *Nothing, or how much* (ties).
+ 8. **How many hands has each piece?** *Each piece's hands, by name* (error: pieces[].hands; prediction: parameters[].hand).
+-9. **What is a look?** *Fixed: a run that does not end is no look; one that ends is the look, whatever is found afterwards* (look: once).
++9. **What is a look?** *Fixed: a run that is begun is the look, whether it ends or not: its record is written before the values are opened, and it is never run again, whatever is found afterwards* (look: once). *Changed in Review 105 (R105-2): the words said that a run that does not end is no look, while the program counted it as one.*
+ 
+ *And one that the plan added since:* **what has the history's standing still cost** (history: price_of_standing_still)?
+ 
+diff --git a/docs/look/THE_PROGRAM_THAT_COMPARES.md b/docs/look/THE_PROGRAM_THAT_COMPARES.md
+index e2aa3df40..eb80af95b 100644
+--- a/docs/look/THE_PROGRAM_THAT_COMPARES.md
++++ b/docs/look/THE_PROGRAM_THAT_COMPARES.md
+@@ -50,6 +50,16 @@
+ 17. **An input that is not measured says how its cases combine,** as an assumption does (way 4).
+ 18. **What the form says of the plain theory and of the answer known goes with the answer** (way 9): *a YES, and the plain theory says it too.*
+ 
++19. **Review 105 (R105-1, R105-2):**
++    - the walk compares every pair of neighbouring steps, counted in whole numbers;
++    - a function takes one thing, so `ln(x, 10)` is refused;
++    - with nothing carried the factor is 1;
++    - the folder of records lies inside the repository;
++    - a range for luck holds the measured value;
++    - the measured errors are summed as the form says;
++    - two names for one measured thing (v and G_F) count as one key;
++    - the fixed words of a look and of the three answers say what the program does.
++
+ ## How the cases combine, and whose risk each way carries
+ 
+ *A word that names a risk says whose risk it is* (M232, M233). The form says one of three:
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 540ef11a9..6b577a0e4 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -195,6 +195,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S315e WHAT THE FORM STILL LET THROUGH, AND TWO OF ITS FIXED WORDS (Review 105, R105-2; M246) (2026-12-31)”
+ - “S315d THE WALK COMPARES EVERY PAIR OF NEIGHBOURS (Review 105, R105-1; M246) (2026-12-31)”
+ - “S315c REVIEW 105 IS ENTERED (B2151; B2134, B2059; P-954, P-965) (2026-12-31)”
+ - “S315b REVIEW 105 IS OPEN (2026-12-31)”
+@@ -202,7 +203,6 @@
+ - “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
+ - “S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)”
+ - “S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)”
+-- “S314w IT WAS IN OUR OWN BOOK (B2150, P-1005) (2026-12-31)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/look/compare_one_look.py b/scripts/look/compare_one_look.py
+index b5f280f65..1ed65fead 100644
+--- a/scripts/look/compare_one_look.py
++++ b/scripts/look/compare_one_look.py
+@@ -153,7 +153,10 @@
+                     raise Neither(f"the error of {name} at its two ends ({ends:.3g}) and by the slope ({slope:.3g}) disagree; "
+                                   "the residual is not straight enough over the error to say")
+                 dev.append(ends)
+-            pieces.append(math.sqrt(sum(d * d for d in dev)))
++            # CHANGED 2026-12-31 (Review 105, R105-2): the measured errors were added by squares whatever the form said;
++            # they are summed as the form says the pieces are. The line as it stood:
++            #     pieces.append(math.sqrt(sum(d * d for d in dev)))
++            pieces.append(combine(dev, form["error"]["summed"]))
+         if form["error"]["spread_between_hands"] == "in S":
+             spread = 0.0
+             for p in form["prediction"]["parameters"]:
+@@ -269,6 +272,9 @@
+     for r in form["luck"]["ranges"]:
+         lo, hi = float(r["range"][0]), float(r["range"][1])
+         logs = r["spaced"] == "evenly in its logarithm"
++        held = values["values"][r["key"]]["value"]
++        if not lo <= held <= hi:                  # Review 105, R105-2: a range that does not hold the value asks nothing of it
++            raise Neither(f"the range for luck of {r['key']} does not hold its measured value")
+         c = {"YES": 0, "NO": 0, "NEITHER": 0}
+         for j in range(LUCK_POINTS):
+             t = (j + 0.5) / LUCK_POINTS
+@@ -401,7 +407,12 @@
+ 
+ 
+ def records_dir(form, root):
+-    return pathlib.Path(root) / form["look"]["records"]
++    """the form's one folder of records, which must lie inside the repository (Review 105, R105-2)"""
++    root = pathlib.Path(root).resolve()
++    rec = (root / form["look"]["records"]).resolve()
++    if rec != root and root not in rec.parents:
++        raise Neither("the form's folder of records lies outside the repository")
++    return rec
+ 
+ 
+ def already_looked(records, seal):
+diff --git a/scripts/look/form.py b/scripts/look/form.py
+index 98bf155de..0743cdc5f 100644
+--- a/scripts/look/form.py
++++ b/scripts/look/form.py
+@@ -124,6 +124,17 @@
+            [x.get("key") for x in listed(form, "inputs") if x.get("measured") is True]
+     for k in sorted({k for k in keys if keys.count(k) > 1}):
+         out.append(f"the measured name {k!r} is taken twice; one key, one name")
++    alias = same_as()                             # R105-2: two names for one measured thing are one key
++    for k in sorted({k for k in keys if k in alias and alias[k] in keys}):
++        out.append(f"the measured names {k!r} and {alias[k]!r} are one thing; one key, one name")
++    # R105-2: with nothing carried, the factor is one, and no other
++    for i, o in enumerate(obs):
++        if o.get("carried_there_by") == NOT_CARRIED and o.get("carry_factor") not in (None, "") and str(o.get("carry_factor")).strip() != "1":
++            out.append(f"observables[{i}].carry_factor: it is carried by nothing, so its factor is 1")
++    # R105-2: the one folder of records lies inside the repository
++    rec = form.get("look", {}).get("records") if isinstance(form.get("look"), dict) else None
++    if isinstance(rec, str) and rec and (rec.startswith(("/", "\\", "~")) or ".." in rec.replace("\\", "/").split("/") or ":" in rec):
++        out.append("look.records: a folder inside the repository, named from its root, with no .. in it")
+     # way 4: an input that is not measured says how its cases combine
+     for i, x in enumerate(listed(form, "inputs")):
+         c = x.get("combined_by")
+@@ -226,6 +237,8 @@
+         if isinstance(n, ast.Call):
+             if not (isinstance(n.func, ast.Name) and n.func.id in FUNCS) or n.keywords:
+                 raise ValueError("only abs, ln, exp and sqrt may be called")
++            if len(n.args) != 1:                  # Review 105, R105-2: ln(x, 10) passed, and was reckoned as ln(x)
++                raise ValueError(f"{n.func.id} takes one thing, and is given {len(n.args)}")
+         elif isinstance(n, ast.Name):
+             if n.id not in FUNCS:
+                 names.add(n.id)
+@@ -338,6 +351,11 @@
+     return out
+ 
+ 
++def same_as():
++    """{key: the key that it is another name for} (Review 105, R105-2: v is G_F said otherwise)"""
++    return {e["key"]: e["same_as"] for e in json.loads(MEASURED.read_text(encoding="utf-8"))["entries"] if e.get("same_as")}
++
++
+ def measured_keys():
+     return {e["key"] for e in json.loads(MEASURED.read_text(encoding="utf-8"))["entries"]}
+ 
+diff --git a/scripts/look/form_template.json b/scripts/look/form_template.json
+index 943de152e..d1d5b4682 100644
+--- a/scripts/look/form_template.json
++++ b/scripts/look/form_template.json
+@@ -95,9 +95,9 @@
+   "s_max": null
+  },
+  "verdicts": {
+-  "no": "abs(residual) > k * S, with S <= s_max",
+-  "yes": "abs(residual) <= k * S, with S <= s_max",
+-  "neither": "a blank on this form at the seal; or S > s_max; or a value the program needs is not in the file of values"
++  "no": "abs(residual) > k * S, with S <= s_max; and nothing between two steps of a walk could turn it, by the form's rate bound; and the form is a question by luck (NO in at least two of three made-up cases)",
++  "yes": "abs(residual) <= k * S, with S <= s_max; and the form is a question by luck (NO in at least two of three made-up cases)",
++  "neither": "a blank on this form at the seal; or S > s_max, or S could pass it between two steps; or a value the program needs is not in the file of values; or the form is no question by luck; or a rate bound that is missing, false, or leaves room between two steps; or the error at its two ends and by its slope disagree"
+  },
+  "ties": {
+   "said": null,
+@@ -113,7 +113,7 @@
+    "sha256": null,
+    "checker_sha256": null
+   },
+-  "once": "a run that does not end is no look; one that ends is the look, whatever is found afterwards",
++  "once": "a run that is begun is the look, whether it ends or not: its record is written before the values are opened, and it is never run again, whatever is found afterwards",
+   "records": null
+  },
+  "what_is_not_on_this_form_when_it_is_sealed_counts_as_not_there": true,
+diff --git a/scripts/look/measured.json b/scripts/look/measured.json
+index 909751dc4..5cef10ce1 100644
+--- a/scripts/look/measured.json
++++ b/scripts/look/measured.json
+@@ -283,7 +283,8 @@
+    "source": "Particle Data Group, Review of Particle Physics",
+    "edition_on_record": "2024, and its 2025 update (both named on the record)",
+    "at_size": "at no energy",
+-   "scheme": "no; it is G_F said otherwise, and not a separate measurement"
++   "scheme": "no; it is G_F said otherwise, and not a separate measurement",
++   "same_as": "G_F"
+   },
+   {
+    "key": "dm2_21",
+diff --git a/tests/test_look_m240.py b/tests/test_look_m240.py
+index e6410df7d..8e39fc4fc 100644
+--- a/tests/test_look_m240.py
++++ b/tests/test_look_m240.py
+@@ -38,8 +38,9 @@
+     monkeypatch.setattr(F, "measured_keys", lambda: KEYS)
+     for f, a in ((piece(form(), "abs(ln(A) - ln(c) - ln(B))"), off(0.4)),       # 1: S is the miss itself
+                  (resid(form(), "ln(A) - ln(A)"), off(3)),                         # 2: nothing measured in the residual
+-                 (with_y(-50, 50, F.COMBINE_ANY), off(7)),                         # 3: a bound so wide that all passes
+-                 (dict(form(), band=dict(form()["band"], k=1e6)), off(9))):       # 10: k = 1,000,000
++                 (with_y(-50, 50, F.COMBINE_ANY), off(4)),                         # 3: a bound so wide that all passes
++                 (dict(form(), band=dict(form()["band"], k=1e6)), off(4.5))):     # 10: k = 1,000,000
++        # (R105-2: inside the range said for luck, which must hold the measured value; sm2 had off(7) and off(9))
+         out = say(tmp_path, f, a)
+         assert out["answer"] == "NEITHER" and "no question" in out["reason"], out["reason"]
+ 
+@@ -49,9 +50,9 @@
+     f = resid(form(), "ln(A) - ln(c) - ln(B) - z"); i = copy.deepcopy(f["inputs"][0])
+     i.update(symbol="z", measured=False, key="none", used_for="the prediction", bound_if_not_measured=[-50, 50], rate_bound=1)
+     f["inputs"].append(i)                                                # combined_by copied: n/a, it is measured
+-    out = say(tmp_path, f, off(7)); assert out["answer"] == "NEITHER" and "not READY" in out["reason"]
++    out = say(tmp_path, f, off(4)); assert out["answer"] == "NEITHER" and "not READY" in out["reason"]
+     f["inputs"][-1]["combined_by"] = F.COMBINE_ANY                         # said openly: then it is luck that stops it
+-    out = say(tmp_path, f, off(7)); assert out["answer"] == "NEITHER" and "no question" in out["reason"]
++    out = say(tmp_path, f, off(4)); assert out["answer"] == "NEITHER" and "no question" in out["reason"]
+ 
+ 
+ def test_ways_5_6_7_what_the_reader_sees_is_what_the_program_takes(tmp_path, monkeypatch):
+@@ -116,11 +117,15 @@
+     f = resid(form(), "A - c"); piece(f, "0*x"); f["prediction"]["parameters"][0]["value"] = 0.1; f["band"]["k"] = 1
+     f["observables"] = f["observables"][:1]; f["luck"]["ranges"] = f["luck"]["ranges"][:1]     # B is not in the residual
+     out = say(tmp_path, f, 0.4, ea=0.3); assert out["answer"] == "NEITHER" and "no question" in out["reason"]
+-    f["luck"]["ranges"][0] = {"key": "made_up_a", "range": [1.0, 10.0], "spaced": "evenly"}       # a range said for it
++    # a range said for it, which holds the measured 0.4 (R105-4: it was [1, 10], which did not, and passed only because
++    # the range was not asked to hold the value)
++    f["luck"]["ranges"][0] = {"key": "made_up_a", "range": [0.3, 10.0], "spaced": "evenly"}
+     assert say(tmp_path, f, 0.4, ea=0.3)["answer"] == "YES"
++    f["luck"]["ranges"][0] = {"key": "made_up_a", "range": [1.0, 10.0], "spaced": "evenly"}       # the old range
++    out = say(tmp_path, f, 0.4, ea=0.3); assert out["answer"] == "NEITHER" and "does not hold its measured value" in out["reason"]
+     # and an observable on the form that the residual does not use is caught by luck too: moving it never says no
+     g = resid(form(), "A - c"); piece(g, "0*x"); g["prediction"]["parameters"][0]["value"] = 0.1; g["band"]["k"] = 1
+-    g["luck"]["ranges"][0] = {"key": "made_up_a", "range": [1.0, 10.0], "spaced": "evenly"}
++    g["luck"]["ranges"][0] = {"key": "made_up_a", "range": [0.3, 10.0], "spaced": "evenly"}
+     out = say(tmp_path, g, 0.4, ea=0.3); assert out["answer"] == "NEITHER" and "made_up_b" in out["reason"]
+ 
+ 
+@@ -175,3 +180,38 @@
+         f = with_y(0, 1, F.COMBINE_LARGEST, residual="ln(A) - ln(c) - ln(B) + " + step.format(c=c), rate=1e-9)
+         out = say(tmp_path, f, off(0.5))
+         assert out["answer"] == "NEITHER" and "rate bound for y is false" in out["reason"], (pair, out)
++
++
++def test_r105_2_what_the_form_still_let_through(tmp_path, monkeypatch):
++    """Review 105, R105-2, each red on the code as it stood"""
++    from test_look_form import made_up
++    monkeypatch.setattr(F, "measured_keys", lambda: KEYS)
++    f = made_up(); f["prediction"]["residual"] = "ln(A, 10) - ln(c) - ln(B)"                 # ln(x, 10) was ln(x)
++    assert any("takes one thing" in w for w in F.wrong_kinds(f))
++    f = made_up(); f["observables"][0]["carry_factor"] = "1000"                              # nothing carries it
++    assert any("carried by nothing, so its factor is 1" in w for w in F.wrong_kinds(f))
++    for bad in ("/srv/elsewhere", "../outside", "records/../../outside"):                  # records outside the repository
++        f = made_up(); f["look"]["records"] = bad
++        assert any("look.records" in w for w in F.wrong_kinds(f)), bad
++    f = made_up(); f["observables"][0]["entries"] = ["v"]; f["observables"][1]["entries"] = ["G_F"]
++    f["observables"][0]["from_entries"] = "v"; f["observables"][1]["from_entries"] = "G_F"
++    assert any("are one thing" in w for w in F.wrong_kinds(f))                               # v is G_F said otherwise
++    # measured errors summed as the form says: linear gives 0.2 + 0.2 for two entries known to 0.2, squares 0.28
++    g = resid(form(), "A + B - c"); piece(g, "0*x"); g["prediction"]["parameters"][0]["value"] = 0.3
++    g["band"]["k"] = 1; g["luck"]["ranges"] = [{"key": "made_up_a", "range": [0.01, 10], "spaced": "evenly"},
++                                               {"key": "made_up_b", "range": [0.01, 10], "spaced": "evenly"}]
++    out = say(tmp_path, g, 0.25, 0.4, ea=0.2, eb=0.2)                                       # miss 0.35: inside 0.4, outside 0.28
++    assert out["answer"] == "YES", out
++    g["error"]["summed"] = "in quadrature"
++    assert say(tmp_path, g, 0.25, 0.4, ea=0.2, eb=0.2)["answer"] == "NO"
++
++
++def test_r105_2_the_folder_of_records_lies_inside_the_repository(tmp_path):
++    f = form(); f["look"]["records"] = "records"
++    assert C.records_dir(f, tmp_path) == (tmp_path / "records").resolve()
++    f["look"]["records"] = "../outside"
++    try:
++        C.records_dir(f, tmp_path)
++        assert False, "a folder outside the repository was taken"
++    except C.Neither as e:
++        assert "outside the repository" in str(e)
+diff --git a/tests/test_look_measured.py b/tests/test_look_measured.py
+index cfc999abb..ff8ffd585 100644
+--- a/tests/test_look_measured.py
++++ b/tests/test_look_measured.py
+@@ -5,7 +5,7 @@
+ LIST = json.loads((ROOT / "scripts" / "look" / "measured.json").read_text(encoding="utf-8"))
+ PAGE = (ROOT / "docs" / "look" / "WHAT_IS_MEASURED.md").read_text(encoding="utf-8")
+ NAMED_DIGITS = re.compile(r"\b(2024|2025|6\.0|6\.1|B1066|2 GeV)\b|\(M2\d\d(, item \d)?\)")   # the only digits an entry may hold
+-FIELDS = {"key", "words", "kind", "source", "edition_on_record", "at_size", "scheme", "note"}
++FIELDS = {"key", "words", "kind", "source", "edition_on_record", "at_size", "scheme", "note", "same_as"}
+ 
+ 
+ def test_every_entry_has_its_fields_and_no_value():
+-- 
+2.43.0
+

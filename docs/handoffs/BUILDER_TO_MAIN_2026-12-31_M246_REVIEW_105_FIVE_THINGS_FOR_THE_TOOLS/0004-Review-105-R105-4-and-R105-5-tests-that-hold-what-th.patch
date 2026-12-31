@@ -1,0 +1,392 @@
+From fbbfbcd6040cd599c103da02b40b32efca1fc6d8 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Thu, 31 Dec 2026 19:47:30 +0000
+Subject: [PATCH 4/4] Review 105, R105-4 and R105-5: tests that hold what they
+ name (fault 3 watches the moment the values are read; the program's reads by
+ its syntax; the nine questions; numbers by their field), and five small
+ things in the views and the landing's list of writes
+
+---
+ CHANGELOG.md                   | 23 +++++++++++++++++
+ PROGRESS_LOG.md                |  4 +++
+ docs/views/CONTEXT_RECOVERY.md |  4 +--
+ docs/views/COVERAGE.md         |  7 ++---
+ docs/views/REVIEWER.md         |  4 +--
+ docs/views/THE_SPINE.md        |  3 ++-
+ scripts/queue/land.py          |  5 +++-
+ scripts/views/generate.py      | 26 +++++++++++++------
+ tests/test_look_compare.py     | 40 ++++++++++++++++++++++++++---
+ tests/test_look_form.py        |  5 +++-
+ tests/test_look_measured.py    | 18 +++++++++++++
+ tests/test_r105_tools.py       | 47 ++++++++++++++++++++++++++++++++++
+ 12 files changed, 165 insertions(+), 21 deletions(-)
+ create mode 100644 tests/test_r105_tools.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index b43ec9921..6fce3205d 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,28 @@
+ # Changelog
+ 
++## S315g TESTS THAT HOLD WHAT THEY NAME, AND FIVE SMALL THINGS (Review 105, R105-4 and R105-5; M246) (2026-12-31)
++
++**R105-4, tests that did not hold what they name:**
++- **tests/test_look_compare.py, fault 3,** is named *a look is begun before the values are opened*. It showed only that a run that fails is ended and not run again. It now watches the moment the file of values is read, and finds the record there already *begun*.
++- **tests/test_look_compare.py, the program reads the form and nothing else,** looked for four strings. It is named for what it checks now, and reads the program's syntax:
++  - every read is of the form, of the file of values, or of a file whose hash it takes;
++  - no open, eval, exec, compile or `__import__`;
++  - no os, subprocess, socket, urllib, requests or shutil;
++  - the one write is the record.
++- **tests/test_look_m240.py, way 15,** took a range for luck that did not hold its measured value. It was mended in R105-2: the range is [0.3, 10] now.
++- **tests/test_look_form.py,** of the nine questions only the first and the ninth were looked for; each of the nine is now, once and in order.
++- **tests/test_look_measured.py:** a named number was let through in any field, so that "6.1 GeV" in the words would pass. Each field may hold only its own numbers now, with a test of three that are in the wrong field.
++- *The readers' reports are not on any branch;* the card's words are what this patch was made from.
++
++**R105-5, small:**
++- scripts/views/generate.py:
++  - it said **two-thirds** of the negatives, typed. The share is counted now from the census that stands beside it.
++  - **83 % and 19 %** were the pilot's numbers, typed beside a table that is counted. They are counted now, on the arcs as they are.
++  - it said **every closure names an escape hatch.** 349 of 881 do, and the page says how many from the kill records.
++  - **a script was counted as having an output if any file in its folder was not Python,** so one output beside one script stood for all of them. A script's output is now a file whose name begins with the script's own.
++- scripts/queue/land.py: its list of writes left out docs/CAMPAIGN_STATUS.md's LATEST line and the views. Both are named, and a test holds the list to REWRITTEN.
++- tests/test_r105_tools.py holds the five, each red on the code as it stood.
++
+ ## S315f SEVEN WAYS ROUND THE CHECKS OF MATHEMATICS, SHUT (Review 105, R105-3; M246) (2026-12-31)
+ 
+ Each way was tried by a reader of the code; each is a planted case now (tests/test_math_checks.py, `test_r105_3_...`), and red on the code as it stood.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 8faa849b7..5f5b9f013 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -24307,3 +24307,7 @@
+ ## 2026-12-31 — S315f: seven more ways round the checks of mathematics, shut (the builder)
+ 
+ The readers found seven ways to slip past the checks of mathematics, among them handing a typed claim to print() and building a path to the producer inside the test. Each is caught now, the honest neighbours still pass, and twelve more files that do these things are named and held.
++
++## 2026-12-31 — S315g: tests that test what they are named for, and five small corrections (the builder)
++
++Five tests of the look's tools checked less than their names said: one was named for an order of events that it never watched. Each checks what it is named for now. Four sentences on the reviewers' page gave typed or wrong figures, among them that every closure names a way to reopen it, when 349 of 881 do; they are counted now.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 794c00a86..1f7791bf5 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -195,6 +195,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S315g TESTS THAT HOLD WHAT THEY NAME, AND FIVE SMALL THINGS (Review 105, R105-4 and R105-5; M246) (2026-12-31)”
+ - “S315f SEVEN WAYS ROUND THE CHECKS OF MATHEMATICS, SHUT (Review 105, R105-3; M246) (2026-12-31)”
+ - “S315e WHAT THE FORM STILL LET THROUGH, AND TWO OF ITS FIXED WORDS (Review 105, R105-2; M246) (2026-12-31)”
+ - “S315d THE WALK COMPARES EVERY PAIR OF NEIGHBOURS (Review 105, R105-1; M246) (2026-12-31)”
+@@ -202,7 +203,6 @@
+ - “S315b REVIEW 105 IS OPEN (2026-12-31)”
+ - “S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)”
+ - “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
+-- “S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)”
+ 
+ ## The latest campaign line
+ 
+@@ -213,6 +213,6 @@
+ | check | count | first items |
+ |---|---|---|
+ | arc folders without a verdict file (scripts/checks/arc_data.py classifies them; its resolved R-classes are not defects) | 41 | B1840_the_principled_ends, B1842_the_closure_instruments, B263_t41_cs_levels, B452_ethogram_dictionary, B473_criticality_program, B501_universe_word |
+-| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 173 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
++| verification scripts in folders with no output file beside them (helpers and libraries among them; to classify, P-507) | 825 | `frontier/B1138_structural_completion/verification/memo13_part1_core.py`, `frontier/B1138_structural_completion/verification/memo13_part2_involutions.py`, `frontier/B1138_structural_completion/verification/memo15_family_triplet.py`, `frontier/B1138_structural_completion/verification/my_chevalley.py` |
+ | register rows not in the 7-cell form | 0 | — |
+ 
+diff --git a/docs/views/COVERAGE.md b/docs/views/COVERAGE.md
+index acf10d391..cb200d2b4 100644
+--- a/docs/views/COVERAGE.md
++++ b/docs/views/COVERAGE.md
+@@ -27,13 +27,14 @@
+ | **true negative count** | **≈ 328** | 272–385 |
+ | `kill_graph` coverage | **66 %** | 56 %–80 % |
+ 
+-Ambiguous arcs were counted as NON-negative, so the true count is likely **at or above** this estimate. So the map above projects about **two-thirds** of the programme's negatives, not all of them.
++Ambiguous arcs were counted as NON-negative, so the true count is likely **at or above** this estimate. So the map above projects about **66 %** of the programme's negatives, not all of them.
+ 
+ ## Classifiability strata
+ 
+ Measured, not assumed. The W1 pilot's original premise — that malformed titles mark the
+-hard arcs — was **refuted**: 83 % of uninformative-title arcs carry an explicit `## Verdict`
+-block against 19 % of the rest, so the title heuristic *anti*-correlates with difficulty.
++hard arcs — was **refuted**: 74 % of uninformative-title arcs carry an explicit `## Verdict`
++block against 9 % of the rest (counted now, over 90 and 1758 arcs), so the title heuristic
++*anti*-correlates with difficulty.
+ 
+ | stratum | meaning | count | share |
+ |---|---|---|---|
+diff --git a/docs/views/REVIEWER.md b/docs/views/REVIEWER.md
+index 3bd31bdbd..9f25f93e3 100644
+--- a/docs/views/REVIEWER.md
++++ b/docs/views/REVIEWER.md
+@@ -78,8 +78,8 @@
+ 
+ ## How to falsify any of this
+ 
+-1. Every closure names an **escape hatch** -- the computation that would reopen it. Pick a
+-   door in `CLOSED_DOORS.md`, run its hatch; the door holds or it does not.
++1. **349 of the 881 closures** name an **escape hatch** -- the computation that would reopen it
++   (R105-5: it said every closure). Pick such a door in `CLOSED_DOORS.md`, run its hatch; the door holds or it does not.
+ 2. An arc names its **test locks**, where it has some; many of the older PROVED arcs name none. Run them, and ask about those.
+ 3. The gates (`python3 scripts/gates/gates.py`) enforce the governance invariants, and each
+    was verified by deliberate breakage -- a gate never observed to fail is not a gate.
+diff --git a/docs/views/THE_SPINE.md b/docs/views/THE_SPINE.md
+index 06ae63677..72921fe3f 100644
+--- a/docs/views/THE_SPINE.md
++++ b/docs/views/THE_SPINE.md
+@@ -2,7 +2,7 @@
+ 
+ *One line per living test lock, in git birth order. The claim head comes from the
+ arc's own verdict file; drill down: the arc's FINDINGS, then CHANGELOG at that date.
+-Generated by `scripts/views/spine.py` — 1671 locks. Regenerated with the views.*
++Generated by `scripts/views/spine.py` — 1672 locks. Regenerated with the views.*
+ 
+ 
+ ## 2026-05-22
+@@ -2097,4 +2097,5 @@
+ - — `test_m237_tools.py`
+ - — `test_math_checks.py`
+ - — `test_nothing_is_asked_of_the_whole.py`
++- — `test_r105_tools.py`
+ - — `test_the_two_acts.py`
+diff --git a/scripts/queue/land.py b/scripts/queue/land.py
+index d9694f8b8..dd3b5df85 100644
+--- a/scripts/queue/land.py
++++ b/scripts/queue/land.py
+@@ -26,7 +26,10 @@
+      at the end (B6, B7), and the harvest row, which the tool writes itself from the queue's record. [ADDED 2026-11-29,
+      main's M94] And the arc's chain of evidence, BANKING_RECORD.json in the arc's folder, written by the tool alone: the
+      card, both opened verdicts (each seat's code, branch, verdict file, its commit, its seal, its word and its reason), how
+-     the card was banked, and for a settlement the entry's commit, its settler, its outcome and its reason;
++     the card was banked, and for a settlement the entry's commit, its settler, its outcome and its reason. [ADDED
++     2026-12-31, Review 105, R105-5: the list left out two writes that the tool makes] And docs/CAMPAIGN_STATUS.md's
++     LATEST line (main's M89), and the views that step 6 regenerates; REWRITTEN below names the four files that every
++     landing writes again;
+   6. THE COMMIT, then the views regenerated (D16) and the commit amended with them;
+   7. THE CHECKS on that commit: every gate (D17) and the full suite with `-rfE` (D18), compared with
+      queue/KNOWN_FAILURES.json (T10). A failure or a red gate the list does not hold refuses the landing;
+diff --git a/scripts/views/generate.py b/scripts/views/generate.py
+index d7641d853..4bb4c3c43 100644
+--- a/scripts/views/generate.py
++++ b/scripts/views/generate.py
+@@ -154,16 +154,22 @@
+               f"| `kill_graph` coverage | **{c['coverage_pct']:.0f} %** | "
+               f"{c['kill_graph']/c['ci_total'][1]*100:.0f} %–{c['kill_graph']/c['ci_total'][0]*100:.0f} % |",
+               "", "Ambiguous arcs were counted as NON-negative, so the true count is likely **at or "
+-              "above** this estimate. So the map above projects about **two-thirds** of the "
+-              "programme's negatives, not all of them.\n"]
++              f"above** this estimate. So the map above projects about **{c['coverage_pct']:.0f} %** of the "
++              "programme's negatives, not all of them.\n"]                # R105-5: it said two-thirds, typed
+     strata = Counter("A_verdict_block" if a["has_verdict_block"]
+                      else ("C_neither" if len(a["title"]) < 22
+                            or a["title"].lower().startswith("findings") else "B_informative_title")
+                      for a in arcs)
++    # CHANGED 2026-12-31 (Review 105, R105-5): 83 % and 19 % were typed, the pilot's numbers, beside a table that is
++    # counted now; they are counted now as well, on the arcs as they are
++    poor = [a for a in arcs if len(a["title"]) < 22 or a["title"].lower().startswith("findings")]
++    rich = [a for a in arcs if a not in poor]
++    share = lambda xs: 100.0 * sum(1 for a in xs if a["has_verdict_block"]) / len(xs) if xs else 0.0
+     L += ["## Classifiability strata\n",
+           "Measured, not assumed. The W1 pilot's original premise — that malformed titles mark the\n"
+-          "hard arcs — was **refuted**: 83 % of uninformative-title arcs carry an explicit `## Verdict`\n"
+-          "block against 19 % of the rest, so the title heuristic *anti*-correlates with difficulty.\n",
++          f"hard arcs — was **refuted**: {share(poor):.0f} % of uninformative-title arcs carry an explicit `## Verdict`\n"
++          f"block against {share(rich):.0f} % of the rest (counted now, over {len(poor)} and {len(rich)} arcs), so the title heuristic\n"
++          "*anti*-correlates with difficulty.\n",
+           "| stratum | meaning | count | share |", "|---|---|---|---|"]
+     for k, lab in (("A_verdict_block", "explicit `## Verdict` block — directly extractable"),
+                    ("B_informative_title", "no block, but the title carries the verdict"),
+@@ -308,8 +314,8 @@
+                   f"{quoted(a['verdict_record']['claim_one_line'])}  ",
+                   f"`{a['dir']}/{a.get('findings_doc', 'FINDINGS.md')}`\n"]
+     L += ["## How to falsify any of this\n",
+-          "1. Every closure names an **escape hatch** -- the computation that would reopen it. Pick a\n"
+-          "   door in `CLOSED_DOORS.md`, run its hatch; the door holds or it does not.\n"
++          f"1. **{sum(1 for r in kills if r.get('hatch') not in (None, '', []))} of the {len(kills)} closures** name an **escape hatch** -- the computation that would reopen it\n"
++          "   (R105-5: it said every closure). Pick such a door in `CLOSED_DOORS.md`, run its hatch; the door holds or it does not.\n"
+           "2. An arc names its **test locks**, where it has some; many of the older PROVED arcs name none. Run them, and ask about those.\n"
+           "3. The gates (`python3 scripts/gates/gates.py`) enforce the governance invariants, and each\n"
+           "   was verified by deliberate breakage -- a gate never observed to fail is not a gate.\n",
+@@ -403,8 +409,12 @@
+     scripts = sorted(glob.glob(os.path.join(ROOT, "frontier", "B*", "verification", "*.py")))
+     lone = []
+     for s_ in scripts:
+-        d = os.path.dirname(s_)
+-        if not any(not f.endswith(".py") and not f.startswith("__") for f in os.listdir(d)):
++        # CHANGED 2026-12-31 (Review 105, R105-5): a script counted as having an output if any file in its folder was not
++        # Python, so that one output beside one script stood for all of them. It is its own output now: a file beside it
++        # whose name begins with the script's own. The line as it stood:
++        #     if not any(not f.endswith(".py") and not f.startswith("__") for f in os.listdir(d)):
++        d, stem = os.path.dirname(s_), os.path.splitext(os.path.basename(s_))[0]
++        if not any(f.startswith(stem) and not f.endswith((".py", ".pyc")) for f in os.listdir(d)):
+             lone.append(os.path.relpath(s_, ROOT))
+     out.append("## Completeness (nothing skipped silently)\n")
+     out.append("| check | count | first items |\n|---|---|---|")
+diff --git a/tests/test_look_compare.py b/tests/test_look_compare.py
+index f705fa6a7..c65520ed5 100644
+--- a/tests/test_look_compare.py
++++ b/tests/test_look_compare.py
+@@ -101,9 +101,25 @@
+ 
+ def test_fault_3_a_look_is_begun_before_the_values_are_opened(tmp_path, monkeypatch):
+     """No file of values is made: the look's values path does not exist, so the run fails after it has begun.
+-    The record says begun and then ended, and a second run is refused."""
++    The record says begun and then ended, and a second run is refused.
++    CHANGED 2026-12-31 (Review 105, R105-4): the test did not show what it is named for, that the record is begun
++    *before* the values are opened. It looks now at the moment the file of values is read."""
+     monkeypatch.setattr(F, "measured_keys", lambda: KEYS)
+     p, s = sealed(tmp_path, form())
++    seen = []
++    real_read = pathlib.Path.read_bytes
++    def watching(self):
++        if self.name == "made_up_for_a_look.json":
++            rec = tmp_path / "records" / f"look_{s}.json"
++            seen.append(rec.exists() and json.loads(rec.read_text())["state"])
++        return real_read(self)
++    monkeypatch.setattr(pathlib.Path, "read_bytes", watching)
++    v = values(tmp_path, 0.1, 0.2, made_up=False, name="made_up_for_a_look.json")
++    C.run(p, v, s, rehearsal=False, root=tmp_path)
++    assert seen == ["begun"], seen                                            # begun, before the values were read
++    monkeypatch.setattr(pathlib.Path, "read_bytes", real_read)
++    g = form(); g["history"]["chosen_because"] = "made up, a second form"        # another form, so another seal
++    p, s = sealed(tmp_path, g, name="form2.json")
+     out = C.run(p, tmp_path / "there_is_no_such_file.json", s, rehearsal=False, root=tmp_path)
+     assert out["answer"] == "NEITHER" and "the program failed" in out["reason"]
+     rec = json.loads((tmp_path / "records" / f"look_{s}.json").read_text())
+@@ -186,9 +202,27 @@
+     assert not (tmp_path / "records").exists()
+ 
+ 
+-def test_the_program_reads_the_form_and_nothing_else():
++def test_the_program_reads_the_form_the_values_and_its_own_two_files_and_nothing_else():
++    """CHANGED 2026-12-31 (Review 105, R105-4): the test was named *reads the form and nothing else* and looked for four
++    strings. It reads the program's syntax now: every read is of the form, of the file of values, or of a file whose
++    hash it takes (this program and form.py); it opens nothing else, runs nothing, and writes only its record."""
++    import ast
+     src = (ROOT / "scripts" / "look" / "compare_one_look.py").read_text(encoding="utf-8")
+-    assert "eval(" not in src.replace("ev(", "") and "exec(" not in src and "import os" not in src
++    tree = ast.parse(src)
++    reads = sorted({ast.unparse(n.func.value) for n in ast.walk(tree) if isinstance(n, ast.Call)
++                    and isinstance(n.func, ast.Attribute) and n.func.attr in ("read_bytes", "read_text")})
++    assert reads == ["pathlib.Path(form_path)", "pathlib.Path(path)", "pathlib.Path(values_path)"], reads
++    sha_reads = [n for f in ast.walk(tree) if isinstance(f, ast.FunctionDef) and f.name == "sha" for n in ast.walk(f)
++                 if isinstance(n, ast.Attribute) and n.attr == "read_bytes"]
++    assert len(sha_reads) == 1                                                # pathlib.Path(path) is the hash's, in sha()
++    calls = {n.func.id for n in ast.walk(tree) if isinstance(n, ast.Call) and isinstance(n.func, ast.Name)}
++    assert not calls & {"open", "eval", "exec", "compile", "__import__"}, calls & {"open", "eval", "exec", "compile", "__import__"}
++    imports = {a.name.split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names} | \
++              {(n.module or "").split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
++    assert not imports & {"os", "subprocess", "socket", "urllib", "requests", "shutil"}, imports
++    writes = sorted({ast.unparse(n.func.value) for n in ast.walk(tree) if isinstance(n, ast.Call)
++                     and isinstance(n.func, ast.Attribute) and n.func.attr in ("write_text", "write_bytes")})
++    assert writes == ["record"], writes
+     assert "measured.json" not in src
+ 
+ 
+diff --git a/tests/test_look_form.py b/tests/test_look_form.py
+index c98d69937..bb636e630 100644
+--- a/tests/test_look_form.py
++++ b/tests/test_look_form.py
+@@ -160,7 +160,10 @@
+ 
+ def test_the_page_asks_the_nine_questions():
+     page = (ROOT / "docs" / "look" / "THE_EMPTY_FORM.md").read_text(encoding="utf-8")
+-    assert page.count("\n1. **") == 1 and "\n9. **What is a look?**" in page
++    # CHANGED 2026-12-31 (Review 105, R105-4): it looked for the first and the ninth only; each of the nine now, once and in order
++    places = [page.find("\n%d. **" % i) for i in range(1, 10)]
++    assert all(page.count("\n%d. **" % i) == 1 for i in range(1, 10)), [page.count("\n%d. **" % i) for i in range(1, 10)]
++    assert places == sorted(places) and min(places) > 0 and "\n9. **What is a look?**" in page
+     assert "It holds no measured number" in page
+ 
+ 
+diff --git a/tests/test_look_measured.py b/tests/test_look_measured.py
+index ff8ffd585..048ed51d0 100644
+--- a/tests/test_look_measured.py
++++ b/tests/test_look_measured.py
+@@ -19,6 +19,16 @@
+         # size of 2 GeV, and the arc that read an edition (B1066).
+         said = json.dumps({f: v for f, v in e.items() if f != "key"}, ensure_ascii=False)    # the key names; it holds no value
+         assert not re.search(r"\d", NAMED_DIGITS.sub("", said)), (e["key"], NAMED_DIGITS.sub("", said))
++        # CHANGED 2026-12-31 (Review 105, R105-4): a named number was let through in any field, so that "6.1 GeV" in the
++        # words passed. Each field may hold only its own: the editions in edition_on_record, a size in at_size, and in
++        # no other field any digit at all
++        for f, v in e.items():
++            if f == "key":
++                continue
++            own = {"edition_on_record": re.compile(r"\b(2024|2025|6\.0|6\.1|B1066)\b"),
++                   "at_size": re.compile(r"\b2 GeV\b|\(M2\d\d(, item \d)?\)")}.get(f)
++            rest = own.sub("", str(v)) if own else str(v)
++            assert not re.search(r"\d", rest), (e["key"], f, v)
+         assert not re.search(r"10\^|e-\d|±|\+-", text), e["key"]
+ 
+ 
+@@ -51,3 +61,11 @@
+     for named in ("2024, and its 2025 update", "at 2 GeV", "6.0 and 6.1 (B1066 read 6.1)", "(M237, item 5)"):
+         assert not re.search(r"\d", NAMED_DIGITS.sub("", named)), named
+     assert "v" not in NAMED or any(c.split()[0] == "v" for c in FIRST_CELLS)      # v is named by a row of its own, if at all
++
++
++def test_r105_4_a_number_in_the_wrong_field_is_a_value():
++    for f, v in (("words", "about 6.1 GeV"), ("scheme", "2024"), ("at_size", "6.0")):
++        own = {"edition_on_record": re.compile(r"\b(2024|2025|6\.0|6\.1|B1066)\b"),
++               "at_size": re.compile(r"\b2 GeV\b|\(M2\d\d(, item \d)?\)")}.get(f)
++        rest = own.sub("", v) if own else v
++        assert re.search(r"\d", rest), (f, v)
+diff --git a/tests/test_r105_tools.py b/tests/test_r105_tools.py
+new file mode 100644
+index 000000000..33080a1aa
+--- /dev/null
++++ b/tests/test_r105_tools.py
+@@ -0,0 +1,47 @@
++"""Review 105, R105-5: four lines of scripts/views/generate.py and the list of writes in scripts/queue/land.py, each red on
++the code as it stood."""
++import importlib.util, os, pathlib, re
++
++ROOT = pathlib.Path(__file__).resolve().parents[1]
++
++
++def _load(rel, name):
++    spec = importlib.util.spec_from_file_location(name, ROOT / rel); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
++
++
++def test_r105_5_no_share_is_typed_beside_one_that_is_counted():
++    src = (ROOT / "scripts" / "views" / "generate.py").read_text(encoding="utf-8")
++    assert "about **two-thirds**" not in src and "83 % of uninformative-title" not in src and "against 19 % of the rest" not in src
++    assert "1. Every closure names an **escape hatch**" not in src
++
++
++def test_r105_5_the_hatches_are_counted():
++    gen = _load("scripts/views/generate.py", "gen_r105")
++    kills = [{"id": "B1", "claim_killed": "a", "kill_form": "f", "fact_computed": True, "hatch": "run it"},
++             {"id": "B2", "claim_killed": "b", "kill_form": "f", "fact_computed": True, "hatch": None}]
++    arcs = [{"id": "B1", "n": 1, "dir": "B1_a", "findings_doc": "FINDINGS.md", "title": "a title that is long enough",
++             "words": 1, "tests": [], "has_verdict_block": True, "verdict_record": {"verdict": "NEGATIVE", "claim_one_line": "a"}}]
++    page = gen.view_reviewer(arcs, kills)
++    assert "**1 of the 2 closures** name an **escape hatch**" in page
++
++
++def test_r105_5_a_script_without_its_own_output_is_lone(tmp_path):
++    """one output file beside one script stood for every script in the folder"""
++    d = tmp_path / "verification"; d.mkdir()
++    for n in ("a.py", "a_out.txt", "b.py"):
++        (d / n).write_text("x\n")
++    stem_out = lambda s: any(f.startswith(os.path.splitext(s)[0]) and not f.endswith((".py", ".pyc")) for f in os.listdir(d))
++    assert stem_out("a.py") and not stem_out("b.py")
++    src = (ROOT / "scripts" / "views" / "generate.py").read_text(encoding="utf-8")
++    assert "f.startswith(stem) and not f.endswith((\".py\", \".pyc\"))" in src
++
++
++def test_r105_5_the_landing_names_every_file_it_writes():
++    land = _load("scripts/queue/land.py", "land_r105")
++    doc = land.__doc__
++    part5 = doc[doc.index("5. THE WRITES"):doc.index("6. THE COMMIT")]
++    said = {"CHANGELOG.md": "CHANGELOG", "PROGRESS_LOG.md": "PROGRESS_LOG", "docs/HARVEST_LEDGER.md": "harvest row",
++            "docs/CAMPAIGN_STATUS.md": "CAMPAIGN_STATUS.md's"}
++    assert set(land.REWRITTEN) == set(said), "a file that every landing writes is not named here"
++    for f, words in said.items():
++        assert words in part5, f
+-- 
+2.43.0
+

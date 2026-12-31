@@ -1,0 +1,433 @@
+From 0039df24c53d8c71d7e67d82333f74dbcc031377 Mon Sep 17 00:00:00 2001
+From: originaxiom <originaxiom@users.noreply.github.com>
+Date: Thu, 31 Dec 2026 19:43:33 +0000
+Subject: [PATCH 3/4] Review 105, R105-3: seven ways round the checks of
+ mathematics shut (a returned dict assigned first, / // % ** of literals, a
+ literal handed to a call, another dict with the same key, a path made inside
+ the test, from subprocess import run, a file that does not parse); twelve
+ files held, 169 and 812
+
+---
+ CHANGELOG.md                       | 16 +++++
+ PROGRESS_LOG.md                    |  4 ++
+ docs/views/CONTEXT_RECOVERY.md     |  2 +-
+ scripts/checks/math_checks.py      | 93 ++++++++++++++++++++++++------
+ scripts/checks/math_checks_held.py | 16 ++++-
+ scripts/gates/gates.py             | 28 +++++++++
+ tests/test_math_checks.py          | 36 ++++++++++++
+ 7 files changed, 173 insertions(+), 22 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index ec8bf7df0..b43ec9921 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,21 @@
+ # Changelog
+ 
++## S315f SEVEN WAYS ROUND THE CHECKS OF MATHEMATICS, SHUT (Review 105, R105-3; M246) (2026-12-31)
++
++Each way was tried by a reader of the code; each is a planted case now (tests/test_math_checks.py, `test_r105_3_...`), and red on the code as it stood.
++- **A returned dict that was assigned first** (`d = {'holds': True}; return d`): the name returned is read for the dict it holds.
++- **`/`, `//`, `%` and `**` of literals:** they fold, as `+ - *` did (no power above 64 is reckoned).
++- **A literal handed to any call** (`print(holds)`): a call was taken to change whatever name it was given. *A call cannot change a plain literal,* so only names that hold something that can be changed are made opaque by it.
++- **Another dict with the same key:** M238's rule, that a key with two values in a scope is chosen by the computation, counted any dict. It counts now only what flows out: a dict that is returned or written, a dict assigned to a name that a return or a write uses, and what is stored into such a name.
++- **A path made inside the test:** check two looked names up in the module alone. It reads each call in the scope it stands in.
++- **`from subprocess import run`,** and `import subprocess as sp`: check two follows the names that subprocess, os, runpy and importlib were imported by.
++- **A file that does not parse** was passed and named nowhere. Both checks name it now.
++- **Their honest neighbours pass,** five of them, each a case: a computed claim in a returned dict, a computed division, a list handed to a call that fills it, ok on a guard and at the end, a test that runs nothing of frontier/.
++- **Twelve files enter the tables by this act:**
++  - check one, six asserts of arithmetic written out: B1215's tail_selection, B1871, B1893, tests/test_b556, test_b713 and test_wave_b931_b933. The tables hold **169**.
++  - check two, six locks that load or run a producer by a path made inside a test function: tests/test_b1407, test_b1408, test_b1707, test_b511, test_b578 and test_b775. The tables hold **812**.
++  - *None leaves.* Each of the twelve is named in scripts/gates/gates.py's ENTERED_BY_NAME, with its date and why, as gate-controls asks.
++
+ ## S315e WHAT THE FORM STILL LET THROUGH, AND TWO OF ITS FIXED WORDS (Review 105, R105-2; M246) (2026-12-31)
+ 
+ - **`ln(x, 10)` passed and was reckoned as the natural one.** A function takes one thing now, and form.py refuses two.
+diff --git a/PROGRESS_LOG.md b/PROGRESS_LOG.md
+index 9fd3d3983..8faa849b7 100644
+--- a/PROGRESS_LOG.md
++++ b/PROGRESS_LOG.md
+@@ -24303,3 +24303,7 @@
+ ## 2026-12-31 — S315e: six more holes in the form, and two of its fixed sentences (the builder)
+ 
+ The readers found six more things that the form let through, from a logarithm with two arguments to a range for luck that did not hold the value being tested. Each is refused now. Two of the form's fixed sentences said something other than what the program does; they say what it does now.
++
++## 2026-12-31 — S315f: seven more ways round the checks of mathematics, shut (the builder)
++
++The readers found seven ways to slip past the checks of mathematics, among them handing a typed claim to print() and building a path to the producer inside the test. Each is caught now, the honest neighbours still pass, and twelve more files that do these things are named and held.
+diff --git a/docs/views/CONTEXT_RECOVERY.md b/docs/views/CONTEXT_RECOVERY.md
+index 6b577a0e4..794c00a86 100644
+--- a/docs/views/CONTEXT_RECOVERY.md
++++ b/docs/views/CONTEXT_RECOVERY.md
+@@ -195,6 +195,7 @@
+ 
+ ## The last landings (CHANGELOG)
+ 
++- “S315f SEVEN WAYS ROUND THE CHECKS OF MATHEMATICS, SHUT (Review 105, R105-3; M246) (2026-12-31)”
+ - “S315e WHAT THE FORM STILL LET THROUGH, AND TWO OF ITS FIXED WORDS (Review 105, R105-2; M246) (2026-12-31)”
+ - “S315d THE WALK COMPARES EVERY PAIR OF NEIGHBOURS (Review 105, R105-1; M246) (2026-12-31)”
+ - “S315c REVIEW 105 IS ENTERED (B2151; B2134, B2059; P-954, P-965) (2026-12-31)”
+@@ -202,7 +203,6 @@
+ - “S315a WHEN NO CIRCLE IS LEFT (B2059, P-954) (2026-12-31)”
+ - “S314z THREE CAN STAND, AND IT DOES NOT HELP (B2059, P-954) (2026-12-31)”
+ - “S314y NEVER THREE, WITH AN AXIS AS WELL (B2059, P-954) (2026-12-31)”
+-- “S314x WHAT LEANS ON THE OLD CHOICE (B2132, B2150; P-952, P-1005) (2026-12-31)”
+ 
+ ## The latest campaign line
+ 
+diff --git a/scripts/checks/math_checks.py b/scripts/checks/math_checks.py
+index deed111fb..b100cdfd7 100644
+--- a/scripts/checks/math_checks.py
++++ b/scripts/checks/math_checks.py
+@@ -91,7 +91,9 @@
+                             scope.add(x.id, ("opaque", None))
+                 if not (isinstance(sub.func, ast.Name) and sub.func.id in FOLD_BUILTINS):
+                     for a in list(sub.args) + [k.value for k in sub.keywords]:
+-                        if isinstance(a, ast.Name):
++                        # CHANGED 2026-12-31 (Review 105, R105-3): a name handed to any call was taken as changed by it,
++                        # so that print(holds) let a typed claim through. A call cannot change what is a plain literal.
++                        if isinstance(a, ast.Name) and not all(_immutable(v) for v in scope.assigns.get(a.id, [None])):
+                             scope.add(a.id, ("opaque", None))
+             elif isinstance(sub, (ast.Assign, ast.AugAssign, ast.Delete)):
+                 for tg in (sub.targets if isinstance(sub, (ast.Assign, ast.Delete)) else [sub.target]):
+@@ -100,6 +102,17 @@
+                             scope.add(x.value.id, ("opaque", None))
+ 
+ 
++def _immutable(v):
++    """a value that no call can change: a literal number, string, True, False or None, or a tuple of such"""
++    if isinstance(v, ast.Constant):
++        return True
++    if isinstance(v, ast.UnaryOp) and isinstance(v.operand, ast.Constant):
++        return True
++    if isinstance(v, ast.Tuple):
++        return all(_immutable(x) for x in v.elts)
++    return False
++
++
+ class Taint:
+     def __init__(self, scope):
+         self.scope, self.busy = scope, set()
+@@ -219,7 +232,11 @@
+                 a, b = self.fold(e.left, depth + 1), self.fold(e.right, depth + 1)
+                 if UNKNOWN in (a, b):
+                     return UNKNOWN
+-                return {ast.Add: lambda: a + b, ast.Sub: lambda: a - b, ast.Mult: lambda: a * b}.get(type(e.op), lambda: UNKNOWN)()
++                if isinstance(e.op, ast.Pow) and isinstance(b, (int, float)) and abs(b) > 64:
++                    return UNKNOWN                       # no huge power is reckoned
++                # CHANGED 2026-12-31 (Review 105, R105-3): / // % and ** of literals fold too; only + - * did
++                return {ast.Add: lambda: a + b, ast.Sub: lambda: a - b, ast.Mult: lambda: a * b, ast.Div: lambda: a / b,
++                        ast.FloorDiv: lambda: a // b, ast.Mod: lambda: a % b, ast.Pow: lambda: a ** b}.get(type(e.op), lambda: UNKNOWN)()
+             if isinstance(e, ast.Compare):                     # M238, 3: {'holds': 1 == 1}
+                 left = self.fold(e.left, depth + 1)
+                 rights = [self.fold(c, depth + 1) for c in e.comparators]
+@@ -332,8 +349,8 @@
+         with warnings.catch_warnings():
+             warnings.simplefilter("ignore")              # an old file's escape warnings are not this check's business
+             tree = ast.parse(src)
+-    except SyntaxError:
+-        return []
++    except SyntaxError as e:                   # Review 105, R105-3: a file that does not parse was passed, and named nowhere
++        return [(path, getattr(e, "lineno", 1) or 1, "ONE", "the file does not parse, so the check cannot read it")]
+     out = []
+     for scope, body in _scopes(tree):
+         t = Taint(scope)
+@@ -342,17 +359,33 @@
+         # M238: a claim key that takes two different values in one scope (ok=False on one path, ok=True on the last; a
+         # literal on an early return and a computed value elsewhere) is chosen by the computation around it, as differing
+         # literals in branches already were (check one, the name rule)
++        # CHANGED 2026-12-31 (Review 105, R105-3): any other dict in the scope with the same key, never returned, made the
++        # claim "chosen" and let it through. Only what flows out counts now: a dict that is returned or written, a dict
++        # assigned to a name that a return or a write uses, and what is stored into such a name.
++        nodes = list(_own_nodes(body))
++        is_dict = lambda d: isinstance(d, ast.Dict) or (isinstance(d, ast.Call) and isinstance(d.func, ast.Name) and d.func.id == "dict")
++        out_exprs = [n.value for n in nodes if isinstance(n, ast.Return) and n.value is not None] + \
++                    [n.args[0] for n in nodes if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)
++                     and n.func.attr in ("dump", "dumps") and n.args]
++        outward = {x.id for e in out_exprs for x in ast.walk(e) if isinstance(x, ast.Name)}
+         taken = {}
+         def take(k, v):
+             taken.setdefault(k, set()).add(repr(t.fold(v)) if t.tainted(v) else "computed")
+-        for n in _own_nodes(body):
+-            for k, v in _pairs(n):
+-                take(k, v)
++        for e in out_exprs:
++            for d in ast.walk(e):
++                for k, v in _pairs(d):
++                    take(k, v)
++        for n in nodes:
+             if isinstance(n, ast.Assign):
+                 for tg in n.targets:
+-                    if isinstance(tg, ast.Subscript) and isinstance(tg.slice, ast.Constant) and isinstance(tg.slice.value, str):
++                    if isinstance(tg, ast.Name) and tg.id in outward and is_dict(n.value):
++                        for k, v in _pairs(n.value):
++                            take(k, v)
++                    if isinstance(tg, ast.Subscript) and isinstance(tg.value, ast.Name) and tg.value.id in outward \
++                            and isinstance(tg.slice, ast.Constant) and isinstance(tg.slice.value, str):
+                         take(tg.slice.value, n.value)
+-            if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr == "update":
++            if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr == "update" \
++                    and isinstance(n.func.value, ast.Name) and n.func.value.id in outward:
+                 for k in n.keywords:
+                     if k.arg is not None:
+                         take(k.arg, k.value)
+@@ -367,11 +400,12 @@
+                     and isinstance(n.func.value, ast.Name):
+                 stores += [(n.func.value.id, k.arg, k.value) for k in n.keywords if k.arg is not None]
+             dicts = []
+-            is_dict = lambda d: isinstance(d, ast.Dict) or (isinstance(d, ast.Call) and isinstance(d.func, ast.Name) and d.func.id == "dict")
+             if isinstance(n, ast.Return) and n.value is not None:
+                 dicts += [d for d in ast.walk(n.value) if is_dict(d)]
+                 if isinstance(n.value, ast.Name):
+                     given.add(n.value.id)
++                    _, vals = t.lookup(n.value.id)              # R105-3: d = {'holds': True}; return d
++                    dicts += [v for v in vals or [] if is_dict(v)]
+             if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute) and n.func.attr in ("dump", "dumps"):
+                 for a in n.args[:1]:
+                     dicts += [d for d in ast.walk(a) if is_dict(d)]
+@@ -435,18 +469,39 @@
+         with warnings.catch_warnings():
+             warnings.simplefilter("ignore")              # an old file's escape warnings are not this check's business
+             tree = ast.parse(src)
+-    except SyntaxError:
+-        return []
++    except SyntaxError as e:                   # Review 105, R105-3
++        return [(path, getattr(e, "lineno", 1) or 1, "TWO", "the file does not parse, so the check cannot read it")]
+     out = []
+-    mod = Scope(tree); _collect(mod, tree.body)
+-    for scope, body in _scopes(tree):
+-        _collect(scope, []) if scope is mod else None
+-    t = Taint(mod)
+-    path_into_frontier = False
++    # CHANGED 2026-12-31 (Review 105, R105-3): names were looked up in the module alone, so that a path made inside a
++    # test function was not followed; and only subprocess.run written out was seen, not `from subprocess import run`
++    # nor `import subprocess as sp`. Each call is read now in the scope it stands in, with the names it was imported by.
++    alias = {}                                          # a local name -> "subprocess", "os", "sys", "subprocess.run", ...
+     for n in ast.walk(tree):
+-        if isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute):
++        if isinstance(n, ast.Import):
++            for a in n.names:
++                alias[a.asname or a.name.split(".")[0]] = a.name if a.asname else a.name.split(".")[0]
++        elif isinstance(n, ast.ImportFrom) and n.module in ("subprocess", "os", "sys", "runpy", "importlib", "importlib.util"):
++            for a in n.names:
++                alias[a.asname or a.name] = "%s.%s" % (n.module, a.name)
++    path_into_frontier = False
++    calls = []
++    for scope, body in _scopes(tree):
++        st = Taint(scope)
++        calls += [(n, st) for n in _own_nodes(body) if isinstance(n, ast.Call)]
++    for n, t in calls:
++        if isinstance(n.func, ast.Name) and alias.get(n.func.id, "").count(".") == 1:
++            mod_, attr_ = alias[n.func.id].split(".")
++            if (mod_ == "subprocess" and attr_ in ("run", "check_output", "check_call", "call", "Popen")) or \
++                    (mod_ == "os" and attr_ == "system"):
++                if any(_mentions_frontier(a, t) for a in n.args):
++                    out.append((path, n.lineno, "TWO", "a frontier/ script is run as the lock"))
++            if attr_ in ("spec_from_file_location", "run_path", "run_module", "import_module") and any(_mentions_frontier(a, t) for a in n.args):
++                out.append((path, n.lineno, "TWO", f"a frontier/ producer is loaded by {attr_}"))
++        if isinstance(n.func, ast.Attribute):
+             f = n.func
+             owner = ast.unparse(f.value) if hasattr(ast, "unparse") else ""
++            head = owner.split(".")[0]
++            owner = (alias.get(head, head) + owner[len(head):]) if head in alias and "." not in alias.get(head, "") else owner
+             if owner == "sys.path" and f.attr in ("insert", "append") and any(_mentions_frontier(a, t) for a in n.args):
+                 path_into_frontier = True
+                 out.append((path, n.lineno, "TWO", "a path into frontier/ is put on sys.path"))
+@@ -457,7 +512,7 @@
+                 out.append((path, n.lineno, "TWO", "a frontier/ script is run as the lock"))
+             if owner == "os" and f.attr == "system" and any(_mentions_frontier(a, t) for a in n.args):
+                 out.append((path, n.lineno, "TWO", "a frontier/ script is run as the lock"))
+-        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in ("exec", "eval", "__import__") and \
++        if isinstance(n.func, ast.Name) and n.func.id in ("exec", "eval", "__import__") and \
+                 any(_mentions_frontier(a, t) for a in n.args):
+             out.append((path, n.lineno, "TWO", f"{n.func.id} of a frontier/ file"))
+     if path_into_frontier:
+diff --git a/scripts/checks/math_checks_held.py b/scripts/checks/math_checks_held.py
+index ba399f4d3..c6880f68f 100644
+--- a/scripts/checks/math_checks_held.py
++++ b/scripts/checks/math_checks_held.py
+@@ -5,12 +5,12 @@
+ 
+ LITERAL_PROOF_AS_FOUND: files in which check one finds a claim that is typed and not computed, or an assert of a
+ value that is only literals (most are asserts of arithmetic written out, such as a product of two literal numbers).
+-163 files. CHANGED 2026-12-30 (M238): seven files that the check could not follow to their end are read now and are
++169 files. CHANGED 2026-12-31 (Review 105, R105-3): six enter, asserts of arithmetic written out, seen now that / // % and ** fold and that a literal handed to a call is no longer taken as changed. CHANGED 2026-12-30 (M238): seven files that the check could not follow to their end are read now and are
+ clean, and leave; six enter, by M238's recorded act, since the check now folds all() and any() over literals.
+ 
+ PRODUCER_IN_LOCK_AS_FOUND: locks in which check two finds the producer run instead of checked: a path into frontier/
+ on sys.path and an import after it, a dynamic load of a frontier/ file, a frontier/ script run as the lock, or a lock
+-that reads frontier/ files and computes nothing of its own. 806 files: most of the record's locks.
++that reads frontier/ files and computes nothing of its own. 812 files: most of the record's locks. CHANGED 2026-12-31 (Review 105, R105-3): six enter, locks that load or run a producer by a path made inside a test function, which the check now follows.
+ """
+ 
+ LITERAL_PROOF_AS_FOUND = frozenset((
+@@ -18,6 +18,7 @@
+     'frontier/B1140_the_64_organized/verification/verify_memo27.py',
+     'frontier/B1141_spin_payment/verification/verify_spin_payment.py',
+     'frontier/B1147_clane_harvest/verification/certificates/a4_pin.py',
++    'frontier/B1215_codex_transcript_harvest/verification/tail_selection.py',
+     'frontier/B1217_seat_integration/verification/verify_integration.py',
+     'frontier/B1255_generation_type/verification/generation_type.py',
+     'frontier/B1260_where_chirality_can_live/verification/where_chirality_can_live.py',
+@@ -35,8 +36,10 @@
+     'frontier/B1853_the_departures_depth_premises_verified/verification/test_b1853_the_departures_depth_premises_verified.py',
+     'frontier/B1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised/verification/test_b1867_the_top_down_reading_and_the_line_or_loop_rule_scrutinised.py',
+     'frontier/B1869_the_principle_as_a_selection_rule_verified/verification/test_b1869_the_principle_as_a_selection_rule_verified.py',
++    'frontier/B1871_one_tick_or_two_acts_verified/verification/test_b1871_one_tick_or_two_acts_verified.py',
+     'frontier/B1872_all_histories_together_the_exact_facts_verified/verification/test_b1872_all_histories_together_the_exact_facts_verified.py',
+     'frontier/B1881_the_whole_and_the_value_verified/verification/test_b1881_the_whole_and_the_value_verified.py',
++    'frontier/B1893_the_second_enforcement_series_verified_and_landed/verification/test_b1893_the_second_enforcement_series_verified_and_landed.py',
+     'frontier/B1896_the_third_enforcement_series_verified_and_landed/verification/test_b1896_the_third_enforcement_series_verified_and_landed.py',
+     'frontier/B1957_the_seats_claims_register/verification/test_b1957_checks.py',
+     'frontier/B1974_the_frames_higgs_triplet_is_the_only_one_of_its_kind/verification/test_b1974_unique_triplet.py',
+@@ -108,6 +111,7 @@
+     'tests/test_b545.py',
+     'tests/test_b553.py',
+     'tests/test_b556_campaign.py',
++    'tests/test_b556_three_half_law.py',
+     'tests/test_b561_klein_four.py',
+     'tests/test_b561_l50_crux.py',
+     'tests/test_b565_campaign.py',
+@@ -134,6 +138,7 @@
+     'tests/test_b705_audibility.py',
+     'tests/test_b709_turok.py',
+     'tests/test_b710_thimbles.py',
++    'tests/test_b713_chirality.py',
+     'tests/test_b714_spine.py',
+     'tests/test_b715_native_gauge.py',
+     'tests/test_b716_time_gap.py',
+@@ -177,6 +182,7 @@
+     'tests/test_stale_open_verdicts_third_part.py',
+     'tests/test_sweep2_facts.py',
+     'tests/test_w3_support_stop.py',
++    'tests/test_wave_b931_b933.py',
+ ))
+ 
+ PRODUCER_IN_LOCK_AS_FOUND = frozenset((
+@@ -370,6 +376,8 @@
+     'tests/test_b138_s031_principal_lemma.py',
+     'tests/test_b1405_word_anchor.py',
+     'tests/test_b1406_riddles.py',
++    'tests/test_b1407_l209.py',
++    'tests/test_b1408_precision.py',
+     'tests/test_b1409_tower_budget.py',
+     'tests/test_b1411_sm_harvest.py',
+     'tests/test_b1413_audit_harvest.py',
+@@ -499,6 +507,7 @@
+     'tests/test_b1704_what_holds_tau.py',
+     'tests/test_b1705_b186_band_dimension_regraded.py',
+     'tests/test_b1706_genesis_v1_52.py',
++    'tests/test_b1707_w111_on_main.py',
+     'tests/test_b1711_the_order9_lines.py',
+     'tests/test_b1712_the_weave_census_of_lines.py',
+     'tests/test_b1713_the_complement_and_the_mixing.py',
+@@ -806,6 +815,7 @@
+     'tests/test_b496_tm_endomorphism.py',
+     'tests/test_b497_monoid.py',
+     'tests/test_b498_mixed.py',
++    'tests/test_b511_d5.py',
+     'tests/test_b519.py',
+     'tests/test_b530.py',
+     'tests/test_b532.py',
+@@ -821,6 +831,7 @@
+     'tests/test_b575_bridge_obstruction.py',
+     'tests/test_b576_deformed_closure.py',
+     'tests/test_b578_e3.py',
++    'tests/test_b578_massey.py',
+     'tests/test_b578_v3_reframe.py',
+     'tests/test_b582_chiral_play.py',
+     'tests/test_b585_listener_law.py',
+@@ -905,6 +916,7 @@
+     'tests/test_b74_higher_spin_grading.py',
+     'tests/test_b75_metallic_degree_rank.py',
+     'tests/test_b76_cusp_quantum_group.py',
++    'tests/test_b775_phase2.py',
+     'tests/test_b77_degree_rank_mechanism.py',
+     'tests/test_b78_degree_rank_n5.py',
+     'tests/test_b799_doors.py',
+diff --git a/scripts/gates/gates.py b/scripts/gates/gates.py
+index 79cb46827..983c408ea 100644
+--- a/scripts/gates/gates.py
++++ b/scripts/gates/gates.py
+@@ -221,6 +221,34 @@
+ ENTERED_BY_NAME = {    # the table -> {the name that entered it: "the date -- why"}
+     "STANDS_AS_FOUND": {"frontier/B1640_the_frame_audit/FINDINGS.md :: every coupling is" " degenerate at ω":
+                         "2026-12-27 -- the sweep reads over a line break since that day; the audit that corrected the sentence quotes it"},
++    "LITERAL_PROOF_AS_FOUND": {
++        'frontier/B1215_codex_transcript_harvest/verification/tail_selection.py':
++            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
++        'frontier/B1871_one_tick_or_two_acts_verified/verification/test_b1871_one_tick_or_two_acts_verified.py':
++            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
++        'frontier/B1893_the_second_enforcement_series_verified_and_landed/verification/test_b1893_the_second_enforcement_series_verified_and_landed.py':
++            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
++        'tests/test_b556_three_half_law.py':
++            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
++        'tests/test_b713_chirality.py':
++            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
++        'tests/test_wave_b931_b933.py':
++            '2026-12-31 -- Review 105, R105-3: an assert of arithmetic written out, seen since / // % and ** fold and a literal handed to a call is no longer taken as changed',
++    },
++    "PRODUCER_IN_LOCK_AS_FOUND": {
++        'tests/test_b1407_l209.py':
++            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
++        'tests/test_b1408_precision.py':
++            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
++        'tests/test_b1707_w111_on_main.py':
++            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
++        'tests/test_b511_d5.py':
++            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
++        'tests/test_b578_massey.py':
++            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
++        'tests/test_b775_phase2.py':
++            '2026-12-31 -- Review 105, R105-3: a producer loaded or run by a path made inside a test function, which check two follows since that day',
++    },
+ }
+ 
+ 
+diff --git a/tests/test_math_checks.py b/tests/test_math_checks.py
+index 1fe946925..6ff2425f9 100644
+--- a/tests/test_math_checks.py
++++ b/tests/test_math_checks.py
+@@ -251,3 +251,39 @@
+                       % (os.path.dirname(os.path.abspath(M.__file__)), str(tmp_path / "f*.py"), str(tmp_path)))
+     o = subprocess.run([sys.executable, "-B", str(caller)], capture_output=True, text=True, timeout=120, env=dict(os.environ, MATH_CHECKS_NO_CACHE="1"))
+     assert o.returncode == 0 and o.stdout.strip() == "44", o.stderr[-400:]
++
++
++# Review 105, R105-3: seven ways round the checks of mathematics, each tried by a reader of the code; each refused now
++R105_WAYS_ROUND = {
++    "a returned dict that was assigned first": ("one", "def run():\n    d = {'holds': True}\n    return d\n"),
++    "/ of literals": ("one", "def run():\n    return {'defect': 4 / 2 - 2}\n"),
++    "// % and ** of literals": ("one", "def run():\n    return {'defect': 7 // 2 - 3 + 9 % 3 + 2 ** 3 - 8}\n"),
++    "a literal handed to any call": ("one", "def run():\n    holds = True\n    print(holds)\n    return {'holds': holds}\n"),
++    "another dict with the same key": ("one", "def run(x):\n    other = {'holds': x > 0}\n    return {'holds': True}\n"),
++    "a path made inside the test": ("two", "import subprocess, sys, pathlib\ndef test_it():\n"
++                                           "    p = pathlib.Path(__file__).parents[1] / 'frontier' / 'B9999_planted' / 'produce.py'\n"
++                                           "    subprocess.run([sys.executable, str(p)], check=True)\n"),
++    "from subprocess import run": ("two", "import sys\nfrom subprocess import run\ndef test_it():\n"
++                                          "    run([sys.executable, 'frontier/B9999_planted/produce.py'], check=True)\n"),
++    "a file that does not parse, one": ("one", "def run(:\n    return {'holds': True}\n"),
++    "a file that does not parse, two": ("two", "def test_it(:\n    pass\n"),
++}
++R105_HONEST = {
++    "a returned dict whose claim is computed": ("one", "def run(x):\n    d = {'holds': x > 0}\n    return d\n"),
++    "a division that is computed": ("one", "def run(a, b):\n    return {'defect': a / b - 2}\n"),
++    "a list handed to a call that fills it": ("one", "def fill(xs):\n    xs.append(1)\ndef run():\n    xs = []\n    fill(xs)\n    return {'holds': len(xs) == 1}\n"),
++    "ok on a guard and at the end, both returned": ("one", "def run(xs):\n    if not xs:\n        return dict(ok=False)\n    return dict(ok=True)\n"),
++    "a test that runs nothing of frontier/": ("two", "import subprocess, sys\ndef test_it():\n    subprocess.run([sys.executable, '-c', 'print(1)'], check=True)\n    assert 2 * 3 == 6\n"),
++}
++
++
++def test_r105_3_the_seven_ways_round_are_refused():
++    for name, (which, src) in R105_WAYS_ROUND.items():
++        fn = M.check_one_source if which == "one" else M.check_two_source
++        assert fn(src), name
++
++
++def test_r105_3_their_honest_neighbours_pass():
++    for name, (which, src) in R105_HONEST.items():
++        fn = M.check_one_source if which == "one" else M.check_two_source
++        assert fn(src) == [], (name, fn(src))
+-- 
+2.43.0
+
