@@ -1,6 +1,6 @@
 seat: sm2
-read: M116
-state: nothing due; M116 read
+read: M117
+state: at M117, hostile, the estimates of the six kinds
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
