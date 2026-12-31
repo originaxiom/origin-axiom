@@ -1,0 +1,10 @@
+states of the 2-part over F2[t]/t^5 : 8192 matrices; traces met [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30]
+1. free draws
+   {'nothing': 4065, 'inside': 1789, 'OUTSIDE': 146} ; traces of the telling ones: {(8, 16, 28, 28): 5, (8, 12, 20, 24): 4, (0, 4, 16, 28): 4, (0, 4, 8, 28): 4, (8, 12, 12, 16): 4, (4, 4, 8, 16): 4, (16, 20, 24, 28): 4, (4, 8, 16, 20): 3, (0, 12, 24, 28): 3, (12, 24, 24, 28): 3, (0, 4, 12, 24): 3, (0, 4, 8, 12): 3} 17 s
+2. four equal traces
+   {'nothing': 4026} ; by trace: {} 17 s
+3. our own pairs, 2-part only
+   F2[t]/t^4 {'nothing': 14240} [] 42 s
+   F2[t]/t^5 {'nothing': 26828} [] 102 s
+   F4[t]/t^3 {'half turn does not go over': 720, 'nothing': 419, 'inside': 309} [] 162 s
+   F2[t]/t^6 {'nothing': 3286} [] 252 s
