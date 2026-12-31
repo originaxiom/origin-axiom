@@ -24193,3 +24193,11 @@ What holds it there was cut to fit. That is written beside it.
 The runs were counted again, by somebody who was not told their names. There are as many.
 
 0 of 19.
+
+## 2026-12-31 — Alike, and an edge (S314o)
+
+If every place is like every other, and nothing is there, then somewhere it stops. It need not be near. But it is there, and it is no accident of the drawing.
+
+If the places are not alike nobody knows.
+
+0 of 19.

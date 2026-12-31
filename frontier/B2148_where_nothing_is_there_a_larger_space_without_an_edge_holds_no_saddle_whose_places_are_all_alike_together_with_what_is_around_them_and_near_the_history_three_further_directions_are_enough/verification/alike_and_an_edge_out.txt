@@ -1,0 +1,7 @@
+1 the number at three places: ['1.0', '1.0', '1.0']  the same: True
+2 stretch and two shears : closed True ; every place to every other True ; stretches by 1.0
+2 the same, turning by 2 on the way : closed True ; every place to every other True ; stretches by 1.0
+2 with the turning beside : closed True ; every place to every other True ; stretches by 1.0
+2 all motions of the saddle : closed True ; every place to every other True ; stretches by 1.0
+2 flat space and round space, all their motions: no stretch: True True
+3 content of a ball of the saddle over the twelfth power of its radius, at 10, 20, 40, 80: ['0.000762', '90.3', '5.19e+15', '7.02e+46']

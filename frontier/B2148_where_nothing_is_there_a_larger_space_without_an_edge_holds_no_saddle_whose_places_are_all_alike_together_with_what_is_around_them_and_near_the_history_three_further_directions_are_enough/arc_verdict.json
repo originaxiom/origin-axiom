@@ -1,0 +1,35 @@
+{
+ "id": "B2148",
+ "verdict": "PROVED",
+ "instrument": false,
+ "creates_law": false,
+ "opens_frame": false,
+ "identifications": [],
+ "depends_on": [
+  "B2146",
+  "B2145"
+ ],
+ "rests_on_seat": [],
+ "cites_seat": [
+  "chat1"
+ ],
+ "supersedes": null,
+ "superseded_by": null,
+ "authored_by": "cc",
+ "scope": {
+  "frame": "Einstein's law with nothing there, in any number of directions, everything at rest",
+  "object": "larger spaces without an edge, closed or endless, and pieces of a saddle in them whose places are alike together with what is around them",
+  "reach": "class",
+  "hypotheses": "the space is complete; nothing is there; four theorems of books, from memory; the weight of our four may run if the motions keep it"
+ },
+ "claim_one_line": "WHERE NOTHING IS THERE, A LARGER SPACE WITHOUT AN EDGE HOLDS NO SADDLE WHOSE PLACES ARE ALL ALIKE TOGETHER WITH WHAT IS AROUND THEM (P-1006; data-free; no run chosen; the web seat's, at a question of the author's): closed or endless, in any number of directions, and the weight of our four may run as it likes; for every connected set of motions of a saddle that reaches every place has a stretch in it, so that content would grow faster than any power, and where nothing is there it cannot; so the edge of B2145 is no accident of its shape; near any closed history three further directions are enough; open is whether a history that is evenly curved in itself can be at rest in uneven closed surroundings with nothing there; gone through by main by hand, the example made again by another way; 0 of 19.",
+ "weave_or_thread": "weave (every evenly curved history)",
+ "labels": [
+  {
+   "label": "EXCLUDED",
+   "of": "a saddle whose places are all alike together with what is around them",
+   "scope": "complete larger spaces with nothing there",
+   "by": "how fast content grows"
+  }
+ ]
+}

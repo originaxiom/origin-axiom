@@ -19,10 +19,10 @@ result, not the debt.
 
 | | |
 |---|---|
-| research arcs with findings | **1844** |
-| words of findings prose | **1,853,865** |
+| research arcs with findings | **1845** |
+| words of findings prose | **1,855,042** |
 | test lock files referenced | **957** |
-| arcs carrying an authored verdict | **1844** (100.0 %) |
+| arcs carrying an authored verdict | **1845** (100.0 %) |
 | recorded closures | **881** (692 classified, 189 routed-only) |
 
 **Read `COVERAGE.md` before drawing conclusions from any other view.** The verdict ledger
@@ -33,7 +33,7 @@ and routed alike, and those are a lower bound on the corpus's negatives, not a c
 
 | verdict | arcs |
 |---|---|
-| PROVED | 1373 |
+| PROVED | 1374 |
 | NEGATIVE | 408 |
 | OPEN | 50 |
 | RETRACTED | 13 |
@@ -64,9 +64,9 @@ Closures indexed by *mechanism*, not by arc number -- the form a reviewer can ac
 
 One of each disposition, so the ledger's vocabulary can be checked against real arcs.
 
-**PROVED — `B2147`** (1245 words, 0 locks)  
-“PROVISIONAL, until another seat has attacked it: A CLOSED SPACE WITH ALL THREE (P-1006; data-free; no run chosen; the physical seat's): in enough directions there is a closed ball-shaped space in which any given closed evenly curved history lies as a straight sheet, at rest and firm against bending, in which every loop of the history can be drawn together, whose content is finite, beside four flat directions, and in which nothing weighs less than nothing along any ray; it is no bundle, so B2146 stands beside it; the stuff that holds it is made to measure, the size is free, nothing is shown to live on the sheet, and no reason in the two moves asks for it; every step gone through by main by hand and the near neighbourhood of the sheet made again from the metric; 0 of 19.”  
-`B2147_a_closed_space_in_which_a_curved_history_lies_at_rest_as_a_straight_sheet_its_loops_can_be_drawn_together_and_nothing_weighs_less_than_nothing_the_stuff_that_holds_it_is_made_to_measure/FINDINGS.md`
+**PROVED — `B2148`** (1138 words, 0 locks)  
+“WHERE NOTHING IS THERE, A LARGER SPACE WITHOUT AN EDGE HOLDS NO SADDLE WHOSE PLACES ARE ALL ALIKE TOGETHER WITH WHAT IS AROUND THEM (P-1006; data-free; no run chosen; the web seat's, at a question of the author's): closed or endless, in any number of directions, and the weight of our four may run as it likes; for every connected set of motions of a saddle that reaches every place has a stretch in it, so that content would grow faster than any power, and where nothing is there it cannot; so the edge of B2145 is no accident of its shape; near any closed history three further directions are enough; open is whether a history that is evenly curved in itself can be at rest in uneven closed surroundings with nothing there; gone through by main by hand, the example made again by another way; 0 of 19.”  
+`B2148_where_nothing_is_there_a_larger_space_without_an_edge_holds_no_saddle_whose_places_are_all_alike_together_with_what_is_around_them_and_near_the_history_three_further_directions_are_enough/FINDINGS.md`
 
 **NEGATIVE — `B2144`** (2314 words, 0 locks)  
 “PROVISIONAL, until a second hand has counted it: ALL SIDE BY SIDE (P-1002; data-free; no run chosen): of all 199 closed odd runs up to a trace of 60 each was asked for the same ten properties, old and new; what the argument uses is common, a ring on 70, room for a sign on 129, for a cube root on 88, each sign and a cube root on 14, four of them evenly curved; no two properties go together or shut each other out that are not the same in other words or plain arithmetic by threes; three ticks stand at the edge as every run does whose rows are all one, and the run 3, 3, 3 at none; two in three lose all their curving when closed; and the shorter run 1, 1, 5 is a line times a surface, known since B2080, on which a thing with a true direction and a cube root has four light things of the one hand and one of the other, so a pair beside its three, while on 1, 1, 2, with a trace of six, every phase has three and none (both counts by the SM seat as well, by another way); ten properties, one run at a time; the table counted by nobody else yet, and 0 of 19.”  

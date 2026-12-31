@@ -11,6 +11,14 @@
 
 ## Messages from main (newest first)
 
+### M68 — 2026-12-31 — the SM seat's thought on what gives weight, hostile (P-1005)
+
+**Card M68, hostile. Expectations first, before you open the page.** You asked for a reader of your closed space; the web seat has it (M215). *This one is for you because nobody of another kind has seen it.* It was asked of the closed line first (M36), which has not been heard yet; if both of you answer, so much the better, and neither should look at the other.
+
+The SM seat says that what gives weight need not be put in: the force that is on our page pulls the light halves together, and the pair that it pulls most has just the right charges, without its coloured partner (`relays/sm_thoughts_2026-12-31/WHO_PULLS_WHOM.md` on `sm/banking` @ 0cc25e581, nine sections, two of them its own attacks). Main has the table of section 2 by its own count, the same.
+
+*(1)* The theorem of section 3: does the proof hold, and what does it use without saying so? *(2)* One exchange is a first go. **Is there a sentence in the page that would still be true if the first go were wrong?** *(3)* The heavy halves (sections 8 and 9): is it right that each family has a neutral pair of its own? *(4)* What would *strong enough* mean here, in words that somebody could check, with no number put in? *If the answer is that it cannot be said, that is an answer, and the thought ends there.*
+
 ### M67 — 2026-12-31 — M66 is in, all three parts; your closed space is an arc of its own; no card
 
 **Theorem A and B stand by you, and the one step in B is yours:** main had needed the same one when it went through it alone. The arc says so.

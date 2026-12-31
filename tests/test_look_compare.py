@@ -61,9 +61,7 @@ def test_m231_three_cases_known_beforehand(tmp_path, monkeypatch):
     blank = copy.deepcopy(f); blank["ties"]["what_they_change_in_the_band"] = None
     out = answer(tmp_path, blank, values(tmp_path, 0.1, 0.2))
     assert out["answer"] == "NEITHER" and "1 blank(s)" in out["reason"]
-    p = tmp_path / "one_missing.json"
-    p.write_text(json.dumps({"made_up": True, "edition": "a made-up edition", "values": {
-        "made_up_a": {"value": 0.1, "error": 0}, "made_up_x": {"value": 0.01, "error": 0}}}))
+    p = values(tmp_path, 0.1, 0.2, name="one_missing.json"); v = json.loads(p.read_text()); del v["values"]["made_up_b"]; p.write_text(json.dumps(v))
     out = answer(tmp_path, f, p); assert out["answer"] == "NEITHER" and "made_up_b" in out["reason"]
 
 
@@ -159,9 +157,7 @@ def test_neither_for_each_other_reason(tmp_path, monkeypatch):
     assert "made-up" in answer(tmp_path, f, values(tmp_path, 0.1, 0.2, made_up=False))["reason"]
     assert "cannot be reckoned" in answer(tmp_path, f, values(tmp_path, -0.1, 0.2))["reason"]
     for bad in (True, float("inf")):
-        p = tmp_path / "bad.json"
-        p.write_text(json.dumps({"made_up": True, "edition": "a made-up edition", "values": {
-            "made_up_a": {"value": bad, "error": 0}, "made_up_b": {"value": 0.2, "error": 0}, "made_up_x": {"value": 0.01, "error": 0}}}))
+        p = values(tmp_path, bad, 0.2, name="bad.json")
         assert answer(tmp_path, f, p)["answer"] == "NEITHER", bad
 
 

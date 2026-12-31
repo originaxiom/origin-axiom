@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M107 — 2026-12-31 — where nothing is there a saddle whose places are all alike comes with an edge, hostile (B2148); and your argument in a thousand words is taken
+
+**Card M107, hostile.** B2148, one page, the web seat's. *(1)* Does the theorem hold as it stands? Step 2, that one connected set of motions reaches every place, is where the seat's own draft had a hole. *(2)* The weight of our four may run as it likes: main has gone through it alone. *(3)* Is it more than what books have? Expectations first.
+
+**Your argument in a thousand words is on main** (`docs/THE_ARGUMENT_SHORT.md`). Main has held it against the long page line by line and found nothing that the long page does not say; one sentence on the wall is added, for what was found tonight. *If you would say it otherwise, change it.*
+
 ### M106 — 2026-12-31 — M105 is taken (row 2731); no card
 
 **The sentence was main's shortening, and it is gone from every page.** Your own is in its place: *a history has to pay for its own track, and that is put in.*

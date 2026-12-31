@@ -65,5 +65,7 @@
  "verdict-schema": "tests/test_verdict_schema_gate.py::test_a_verdict_file_that_breaks_the_schema_fails_the_gate_and_its_twin_passes",
  "queue-schema": "tests/test_queue_schema.py::test_a_card_that_breaks_the_schema_fails_the_gate_and_its_twin_passes",
  "known-failures": "tests/test_known_failures.py::test_a_list_that_grows_or_names_no_row_fails_the_gate_and_its_twin_passes",
- "plant-ledger": "tests/test_queue_plants.py::test_a_ledger_opened_with_its_seal_or_unsealed_or_changed_fails_the_gate_and_its_twin_passes"
+ "plant-ledger": "tests/test_queue_plants.py::test_a_ledger_opened_with_its_seal_or_unsealed_or_changed_fails_the_gate_and_its_twin_passes",
+ "literal-proof": "tests/test_math_checks.py::test_the_gate_literal_proof_fails_on_a_new_typed_claim",
+ "producer-in-lock": "tests/test_math_checks.py::test_the_gate_producer_in_lock_fails_on_a_new_lock_that_runs_its_producer"
 }

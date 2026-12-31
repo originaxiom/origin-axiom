@@ -216,7 +216,8 @@ def ceiling_rises(path, now, then, since="the anchor", named=None):
 HELD_FROM = "5e2e238dca3a9e4d7a9bc8dcae6277bc4d41d24b"
 HELD_TABLES = {"CITES_NO_LOCK_AS_FOUND": "scripts/gates/gates.py", "CANNOT_FAIL_AS_FOUND": "scripts/gates/gates.py", "READS_NOTHING_AS_FOUND": "scripts/gates/gates.py",
                "MEMBER_SCOPE_AS_FOUND": "scripts/gates/gates.py", "IGNORED_ON_PURPOSE": "scripts/gates/gates.py", "RULE_AFTER_RECORD_AS_FOUND": "scripts/gates/gates.py",
-               "NOT_SWEPT_BY_NAME": "scripts/checks/retraction_sweep.py", "STANDS_AS_FOUND": "scripts/checks/retraction_sweep.py"}
+               "NOT_SWEPT_BY_NAME": "scripts/checks/retraction_sweep.py", "STANDS_AS_FOUND": "scripts/checks/retraction_sweep.py",
+               "LITERAL_PROOF_AS_FOUND": "scripts/checks/math_checks_held.py", "PRODUCER_IN_LOCK_AS_FOUND": "scripts/checks/math_checks_held.py"}
 ENTERED_BY_NAME = {    # the table -> {the name that entered it: "the date -- why"}
     "STANDS_AS_FOUND": {"frontier/B1640_the_frame_audit/FINDINGS.md :: every coupling is" " degenerate at ω":
                         "2026-12-27 -- the sweep reads over a line break since that day; the audit that corrected the sentence quotes it"},
@@ -4565,6 +4566,46 @@ def gate_plant_ledger(_root=None):
         len(seals), opened)
 
 
+# ---------------------------------------------------------------------------------------------------------------------------
+# TWO CHECKS OF MATHEMATICS, NOT OF FORM (agy-exp's card X-C3, specified 2026-11-11 with twelve planted cases; built by the
+# builder on 2026-12-30, M234, harvest row 1719).  The agy lane's first fault with the record was that its gates test the
+# form of pages and not the mathematics.  These two read the syntax of the record's programs (scripts/checks/math_checks.py):
+# ONE, a claim that is typed and not computed; TWO, a lock that runs its producer instead of checking it.  What they found
+# when they came in is held by name in scripts/checks/math_checks_held.py, and may only shrink.
+
+def _math_check(which, held_name, root=None, held=None):
+    sys.path.insert(0, os.path.join(ROOT, "scripts", "checks"))
+    try:
+        import math_checks as _mc
+        import math_checks_held as _mh
+    finally:
+        sys.path.pop(0)
+    root = root or ROOT
+    held = getattr(_mh, held_name) if held is None else held
+    files = _mc.files_one(root) if which == "one" else _mc.files_two(root)
+    found = _mc.scan(which, files, root)
+    bad = sorted({v[0] for v in found})
+    new = [f for f in bad if f not in held]
+    if new:
+        first = [v for v in found if v[0] in new][:4]
+        return False, "%d file(s) not held by name: " % len(new) + "; ".join("%s:%d %s" % (a, b, d) for a, b, _, d in first)
+    gone = len(held) - len(set(bad) & set(held))
+    return True, "ok (%d file(s) held as found, %d now clean%s)" % (len(set(bad) & set(held)), gone,
+                                                                     ": shorten the table" if gone else "")
+
+
+def gate_literal_proof(root=None, held=None):
+    """X-C3, check one: no claim typed and not computed (a claim key whose value is only literals and is True or nought,
+    in a returned or a json-written dict), and no assert of a value that is only literals."""
+    return _math_check("one", "LITERAL_PROOF_AS_FOUND", root, held)
+
+
+def gate_producer_in_lock(root=None, held=None):
+    """X-C3, check two: a lock checks its claim; it does not run the producer (an import after a path into frontier/,
+    a dynamic load or a subprocess of a frontier/ script), nor read frontier/ files and compute nothing."""
+    return _math_check("two", "PRODUCER_IN_LOCK_AS_FOUND", root, held)
+
+
 GATES = {
     "identification-register": gate_identification_register,
     "framing": gate_framing,
@@ -4620,6 +4661,8 @@ GATES = {
     "seal-order-unshown": gate_seal_order_unshown,
     "pretense-phrases": gate_pretense_phrases,
     "member-scope": gate_member_scope,
+    "literal-proof": gate_literal_proof,
+    "producer-in-lock": gate_producer_in_lock,
     "seat-positive-verified": gate_seat_positive_verified,
     "negative-second-computation": gate_negative_second_computation,
     "verdict-schema": gate_verdict_schema,

@@ -1,5 +1,13 @@
 # Changelog
 
+## S314o ALIKE, AND AN EDGE (B2148; P-1006, P-1000) (2026-12-31)
+
+- **B2148, new, the web seat's:** where nothing is there, a larger space without an edge holds no saddle whose places are all alike together with what is around them. sm2 is asked, hostile (M107).
+- **Two gates more, literal-proof and producer-in-lock** (card X-C3, specified by agy-exp on 2026-11-11, built by the builder, M234 and M238): a claim that is typed and not computed, and a lock that runs its producer instead of checking it. What they found when they came in is held by name and may only shrink.
+- `docs/THE_ARGUMENT_SHORT.md`, new: the argument in a thousand words, by sm2, held against the long page.
+- **P-1005:** the physical seat is asked too, hostile (M68). **P-1004:** October's pages laid beside tonight's: nearly the same open question under another name.
+- Rows 2746 and 2747. Notes M68, M107, M216, M242.
+
 ## S314n A CLOSED SPACE WITH ALL THREE (B2147; B2146, B2144; P-1006, P-1007, P-1002, P-963, P-978) (2026-12-31)
 
 - **B2146 read hostilely by the physical seat (row 2742): both theorems stand.** One step of the second is now said. Main: it covers several endless directions that are alike all round, whatever the warp; and an exact space shows that the condition on the warp cannot be let go for the one ray.

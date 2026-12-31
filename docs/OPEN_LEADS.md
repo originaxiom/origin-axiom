@@ -1,5 +1,7 @@
 # Open leads — the live, unrun catalog (MATH tier)
 
+> **Currency (2026-12-31, through B2148):** with nothing there, a saddle whose places are all alike with what is around them always comes with an edge (the web seat). Open: a history evenly curved in itself in uneven closed surroundings with nothing there.
+
 > **Currency (2026-12-31, through B2147):** the wall's two theorems stand by a reader of another kind, and there is a closed space in which a curved history is at rest as a sheet with nothing below nothing (B2147, provisional, its source made to measure). Asked now: does it hold (M215), what of the turn and the phase (M131), and do partners in the hexagon carry the same matter (P-1007, M196).
 
 > **Currency (2026-12-31, through B2146 and P-1007):** a curved history at rest, gravity of finite strength and nothing below nothing do not go together in two wide kinds of endless spaces (the web seat). All runs that can carry our pieces are the closed ways in one hexagon (the SM seat, P-1007).

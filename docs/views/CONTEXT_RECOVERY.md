@@ -114,8 +114,8 @@ and the five close together; and there three versions have a hand. Room for thre
 
 | what | count |
 |---|---|
-| arcs with a verdict file | 1844 |
-| … PROVED | 1373 |
+| arcs with a verdict file | 1845 |
+| … PROVED | 1374 |
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
@@ -125,13 +125,14 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 668 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2745 |
+| harvest rows (the last number) | 2747 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
 
 | arc | verdict | claim |
 |---|---|---|
+| B2148 | PROVED | “WHERE NOTHING IS THERE, A LARGER SPACE WITHOUT AN EDGE HOLDS NO SADDLE WHOSE PLACES ARE ALL ALIKE TOGETHER WITH WHAT IS AROUND THEM (P-1006; data-free; no run chosen; the web seat's, at a question of the author's): clos…” |
 | B2147 | PROVED | “PROVISIONAL, until another seat has attacked it: A CLOSED SPACE WITH ALL THREE (P-1006; data-free; no run chosen; the physical seat's): in enough directions there is a closed ball-shaped space in which any given closed…” |
 | B2146 | PROVED | “A CURVED HISTORY AT REST, GRAVITY OF FINITE STRENGTH, AND NOTHING THAT WEIGHS LESS THAN NOTHING: NOT ALL THREE (P-1006; data-free; no run chosen; the web seat's): in any complete larger space, closed or endless, of any…” |
 | B2145 | PROVED | “WITH FOUR MORE DIRECTIONS OVER EACH OF ITS PLACES AN EVENLY CURVED HISTORY IS AT REST UP TO AN EDGE, AND THE WALL STANDS (P-1004, P-1006; data-free; no run chosen): beside four flat directions, by Einstein's law with no…” |
@@ -143,7 +144,6 @@ and the five close together; and there three versions have a hand. Room for thre
 | B2139 | PROVED | “WHILE LIGHT RULES FLAT FURTHER DIRECTIONS COME TO REST BY THEMSELVES AND NOTHING HAS TO HOLD THEM; DUST SETS THEM GOING AGAIN, AND WHAT GOES ROUND IS WHAT IS LEFT OF THE WALL (P-998; data-free; the first two sections ma…” |
 | B2138 | PROVED | “IF A FORCE CAN POINT ONLY ALONG OURS, THEN FROM THE BEGINNING ALL THREE OF OURS GROW AND AT LEAST ONE FURTHER DIRECTION SHRINKS; AND THE COUNTS OF MATTER DO NOT HEAR IT (P-993, P-998; data-free; attacked by agy-002, M21…” |
 | B2137 | PROVED | “ON A RHYTHM THAT COMES BACK A SPIN HEARS EVERY TURN AND THE TWO HANDS GO OPPOSITE WAYS; A PLAIN SCALAR ENDS THE RHYTHM AND A PART OF A FORCE DOES NOT (P-993, P-998; data-free; main alone, read by nobody of another kind…” |
-| B2136 | PROVED | “NEAR A BEGINNING GRAVITY ITSELF WRITES HISTORIES IN OUR TWO MOVES, AND THE RULE FOR THE NEXT LETTER NEED NOT BE CHOSEN THERE; AND WHAT OF MATTER LIVES THERE HAS NOT BEEN ASKED (P-973, P-995; data-free; the web seat had…” |
 
 ## Awaiting a decision (register rows whose disposition is “OWNER”)
 
@@ -194,6 +194,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S314o ALIKE, AND AN EDGE (B2148; P-1006, P-1000) (2026-12-31)”
 - “S314n A CLOSED SPACE WITH ALL THREE (B2147; B2146, B2144; P-1006, P-1007, P-1002, P-963, P-978) (2026-12-31)”
 - “S314m NOT ALL THREE (B2146; P-1006, P-1007, P-1005) (2026-12-31)”
 - “S314l THE PROGRAM THAT COMPARES (P-992, P-1005; R104-1 to R104-6) (2026-12-31)”
@@ -201,11 +202,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S314j TWO HALVES THAT PAIR (P-1005, P-1004; B2145) (2026-12-31)”
 - “S314i ALL SIDE BY SIDE (B2144, B2145; P-1001 to P-1004, P-978) (2026-12-31)”
 - “S314h TWO PAGES THAT SAID TOO MUCH (B2142, B2143; P-1000, P-1001) (2026-12-31)”
-- “S314g THREE SITTINGS (B2142, B2143; P-899, P-1000, P-1001) (2026-12-30)”
 
 ## The latest campaign line
 
-“LATEST (2026-12-31, S314n).** **The wall has been read by a seat of another kind, and stands** (B2146, both theorems; the physical seat, row 2742); it shuts out several endless directions that are alike all round as well. **And the same seat has built a closed space beside it in which all three go together** (B2147, new, provisional): the history lies in it as a sheet, its loops can be drawn together, and the stuff that holds it is made to measure. The table of the 199 runs is counted a second time by another way, and nothing differs (B2144, section 5). What would be a yes and what a no for the hexagon of all runs is written down (P-1007). 0 of 19.”
+“LATEST (2026-12-31, S314o).** **With nothing there, a larger space without an edge holds no saddle whose places are all alike together with what is around them** (B2148, new; the web seat, row 2746). The argument in a thousand words is on main (`docs/THE_ARGUMENT_SHORT.md`; sm2). Two checks of the mathematics in our programs, and not of the form of our pages, are gates now (X-C3, specified by agy-exp in November, built by the builder). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

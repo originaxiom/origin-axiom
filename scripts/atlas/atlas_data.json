@@ -21193,6 +21193,18 @@
    "status": "banked",
    "domain": "arithmetic"
   },
+  "B2148": {
+   "slug": "where nothing is there a larger space without an edge holds no saddle whose places are all alike together with what is around them and near the history three further directions are enough",
+   "motifs": [
+    "action",
+    "amphichiral_cp"
+   ],
+   "refs": [],
+   "obstacle": "measure",
+   "obstacle_conf": 2,
+   "status": "banked",
+   "domain": "dynamics"
+  },
   "B214": {
    "slug": "general word period law",
    "motifs": [

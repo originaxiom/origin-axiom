@@ -53,9 +53,9 @@ With a power of chi in the place of chi, and Hoelder: the sum of (chi u)^(q+2) i
 | closed, the history's loops kept | shut (B2134, B2145) |
 | the history evenly over each place, no edge, the warp not running away | **shut (A)** |
 | one endless direction, anything closed beside; or several that are alike all round | **shut (B),** whatever the warp |
-| several endless directions, *not alike all round,* and a warp that grows much faster than the distance | open |
+| several endless directions, *not alike all round,* and a warp that grows much faster than the distance | open; **with nothing there, and the places of the history alike with what is around them, shut** (B2148) |
 | a history that is uneven, or does not lie evenly over a base | open |
-| **closed, and the history's loops can be drawn together in it** | **there is one** (the physical seat, B2147): the history is a sheet in it and no longer lies over each place; the stuff that holds it is made to measure. *Not attacked yet (M215)* |
+| **closed, and the history's loops can be drawn together in it** | **there is one** (the physical seat, B2147): the history is a sheet in it and no longer lies over each place; the stuff that holds it is made to measure. *Not attacked yet (M215)*. **With nothing there: not if the places of the history are alike with what is around them** (B2148); in uneven surroundings open |
 | with an edge | as in B2145: the question is then what stands at the edge |
 
 ## What speaks against it

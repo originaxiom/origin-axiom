@@ -1757,3 +1757,20 @@ held by a spent stamp may only fall.
 **Why it exists.** On 2026-12-29 an idea was ended by a rule set beforehand and by a program that was right, and it was open again an hour later, at the author's question: it had lost to worlds that are not there. The rule of 2026-10-09 (run it again, make it again from its words, look at what goes in) asks whether an answer is right, and not whether the question was.
 
 **What it cannot see.** The some four hundred negatives of before, until each has been asked. They are gone through by how much rests on each.
+
+## Two checks of mathematics, not of form — GATED (`literal-proof`, `producer-in-lock`) (adopted 2026-12-30, M234; agy-exp's card X-C3 of 2026-11-11)
+
+**The rule.**
+- **No claim is typed** where it should be computed (`literal-proof`):
+  - a claim key whose value is only literals and is True or nought, in a returned or a json-written record;
+  - an assert of a value that is only literals.
+- **A lock checks its claim, and does not run the producer** (`producer-in-lock`). It may not:
+  - import after putting a path into frontier/ on sys.path;
+  - load, exec or run a frontier/ script;
+  - read frontier/ files and compute nothing of its own.
+
+**What is held.** The files the checks found when they came in are held by name in scripts/checks/math_checks_held.py, and may only shrink. That is 164 for the first and 806 for the second, *most of the record's locks.*
+
+**Why it exists.** The agy lane's first fault with the record (harvest row 1676) was that its gates test the form of pages and not the mathematics. agy-exp specified these two on 2026-11-11, with twelve planted cases whose results it wrote before any build (relays/AGY_EXP_TO_CC_2026-11-11_X_C3_SPECIFICATION.md, on origin/agy/self-consistent-loop-2026-11-11). They waited on the builder for seven weeks (row 1719; M233). *All twelve planted cases come out as agy-exp wrote:* tests/test_math_checks.py.
+
+**What it cannot see.** A typed claim written as a computation that only looks like one, and a lock that computes something beside the point. *These read syntax, not meaning.*
