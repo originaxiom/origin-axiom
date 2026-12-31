@@ -1,0 +1,13 @@
+left without weight, and in brackets with the one that the force spoils
+   one family alone                 u alone: 0 (0) | u, d, e: 0 (1) | neutrals too: 1 (2)
+   three signs                      u alone: 2 (2) or 1 (1) | u, d, e: 4 (5) or 3 (4) | neutrals too: 7 (8) or 6 (7)
+   a direction, one and two         u alone: 1 (1) | u, d, e: 2 (3) | neutrals too: 4 (5)
+   one kind that holds all three    u alone: 0 (0) | u, d, e: 0 (1) | neutrals too: 1 (2)
+
+does it go through with the parts a half and three halves?
+   yes the room's carrying, at rest or bent (own spin and direction turned together)
+   yes own spin with direction
+   yes the turn at a point (a number on each)
+   NO  true spin with direction
+   NO  a step along the direction, or a carrying of the label's own
+   NO  true spin with own spin (the forms' own degree)

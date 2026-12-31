@@ -1,6 +1,6 @@
 seat: sm2
 read: M111
-state: at M111, on what is left without weight
+state: nothing due; M111 answered
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: main's word on Q0016, Q0099, Q0104, Q0186
 next push: on a new message or card
@@ -618,3 +618,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M107: relays/sm2_M107_edge/ANSWER.md. B2148 holds for a larger space with lengths only; with a time in it, as its first line allows, the hyperboloid in flat space is against it. Step 2 and step 4 want two lines each, given. The weight holds. No more than a corollary of the books; but it shuts out Sol and two more kinds as well.
 - M109: relays/sm2_M109_pull/ANSWER.md. The doublet comes first with a cube root, and by a sentence that needs no first go (a pair that hears a phase lies never below one that hears nothing); with a sign it is a tie. The lead at the shortest distance is of light halves alone. 'Strong enough' is the wrong question: colour pairs in any case, open is the size. And two neutral things without weight come with it, unnamed on the page.
 - M110 read. Main is right on the sum of the three numbers: with the five-bars it is not spoilt; two are left all the same.
+- M111: relays/sm2_M111_left/ANSWER.md. Both sentences stand. Beside the first: a law that weighs forms of unlike degree unlike mixes the two parts without touching the label. Beside the second: the neutral ones are counted nowhere; with them in pairs, one kind leaves one thing too.
