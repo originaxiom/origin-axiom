@@ -1,0 +1,24 @@
+the two threes on the four commute: True
+the second three moves only one half of the half spins: [0.5, 0.0]
+A: one mirror twice is +1
+   q of order  1: T done  2 times is nothing on the directions; on the half spins it is then -1  does not go;  the turn done twice on the two halves: (-1-0j), (-1+0j)
+   q of order  2: T done  2 times is nothing on the directions; on the half spins it is then -1  does not go;  the turn done twice on the two halves: (-1-0j), (-1+0j)
+   q of order  3: T done  6 times is nothing on the directions; on the half spins it is then -1  does not go;  the turn done twice on the two halves: (0.5+0j), (-1+0j)
+   q of order  4: T done  4 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (1+0j), (-1+0j)
+   q of order  5: T done 10 times is nothing on the directions; on the half spins it is then -1  does not go;  the turn done twice on the two halves: (0.809+0j), (-1+0j)
+   q of order  6: T done  6 times is nothing on the directions; on the half spins it is then -1  does not go;  the turn done twice on the two halves: (0.5+0j), (-1+0j)
+   q of order  8: T done  8 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (-0+0j), (-1+0j)
+   q of order 10: T done 10 times is nothing on the directions; on the half spins it is then -1  does not go;  the turn done twice on the two halves: (-0.309+0j), (-1+0j)
+   q of order 12: T done 12 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (-0.5+0j), (-1+0j)
+   q of order 20: T done 20 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (-0.809+0j), (-1+0j)
+B: one mirror twice is -1
+   q of order  1: T done  2 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (1+0j), (1-0j)
+   q of order  2: T done  2 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (1+0j), (1-0j)
+   q of order  3: T done  6 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (-0.5-0j), (1-0j)
+   q of order  4: T done  4 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (-1-0j), (1-0j)
+   q of order  5: T done 10 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (-0.809-0j), (1-0j)
+   q of order  6: T done  6 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (-0.5-0j), (1-0j)
+   q of order  8: T done  8 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: -0j, (1-0j)
+   q of order 10: T done 10 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (0.309-0j), (1-0j)
+   q of order 12: T done 12 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (0.5-0j), (1-0j)
+   q of order 20: T done 20 times is nothing on the directions; on the half spins it is then +1  goes;  the turn done twice on the two halves: (0.809-0j), (1-0j)
