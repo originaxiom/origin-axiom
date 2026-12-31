@@ -133,7 +133,7 @@ Right: the two formulas, the order, and that no other pair is tighter. Wrong: at
 
 > **If the law stops below about twice the first heavy wave, the doublet comes first, there is no M, and section 7 holds as it stands. If it goes further up, the neutral pairs come first, one for each family, and the doublet is still the tightest of what is left.** *Either way it is the doublet.*
 
-Below that border there are only some eight heavy waves of each kind. *Checks:* the light half stays without weight to second order in M, as it must (0.862 against 0.836, 1.104 against 1.095); the waves found are as many as books say up to their level (153 of 153); the levels are freed of what the cut adds to them, as seen on the lowest odd wave at three cuts.
+Below that border there are only some eight heavy waves of each kind. *Checks:* the light half stays without weight to second order in M, as it must (0.862 against 0.836, 1.104 against 1.095); the waves found are as many as books say up to their level (153 of 153); the levels are freed of what the cut adds to them. *The lowest odd wave is 4.98, 4.33 and 4.05 at three cuts and is taken as 4.1, so the border is right to some five parts in a hundred and no better.*
 
 **My odds:** the border between 2.4 and 3.6, right, and near its lower end; by hand with two terms I had 3.3, and the third term is worth more than I had thought. That there is one, right.
 
