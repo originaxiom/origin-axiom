@@ -1,0 +1,8 @@
+brackets of degree four on three letters: rank 18
+what all four forgettings kill: rank 6
+made of each loop once: rank 6
+each lies in the first: True ; index of the second in the first: 2
+   control, forgetting only three of the loops: rank 9
+   [[x1,x2],[x3,x4]] hidden: True ; kind: even
+   [[x1,x2],[x1,x2x3]] hidden: True ; kind: odd
+shortest hidden walks: 84 ; kinds: {'odd': 56, 'even': 28} ; one of each: {'odd': (-3, -2, 1, 2, -1, 3, 1, -3, -2, -1, 2, 1, 3, -1), 'even': (1, 2, 3, -1, -2, 1, 2, -3, -2, -1, 3, 2, 1, -2, -1, -3)}

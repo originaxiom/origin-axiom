@@ -1,0 +1,48 @@
+arcs with findings 1844 with verdict 1845
+links 11845
+most leaned on, all time: [('B1656', 89), ('B1', 58), ('B1667', 56), ('B2', 51), ('B71', 46), ('B1691', 43), ('B1726', 42), ('B854', 41), ('B3', 40), ('B1297', 40), ('B67', 36), ('B685', 35), ('B285', 33), ('B892', 32), ('B85', 32), ('B266', 30), ('B1742', 29), ('B883', 28), ('B210', 28), ('B1724', 28), ('B713', 27), ('B124', 27), ('B2064', 27), ('B298', 26), ('B1720', 26), ('B204', 26), ('B727', 25), ('B1083', 25), ('B1660', 25), ('B716', 24), ('B997', 24), ('B89', 24), ('B1728', 24), ('B264', 24), ('B952', 23), ('B993', 23), ('B766', 23), ('B1012', 23), ('B915', 23), ('B62', 23), ('B358', 23), ('B862', 23), ('B58', 23), ('B723', 22), ('B593', 22)]
+leaned on by the newest hundred: [('B2064', 27), ('B2080', 20), ('B2087', 20), ('B2071', 18), ('B2134', 14), ('B2067', 13), ('B2082', 13), ('B2068', 12), ('B2085', 12), ('B2091', 12), ('B2107', 12), ('B2065', 11), ('B2066', 11), ('B2053', 10), ('B2073', 10), ('B2074', 10), ('B2086', 10), ('B2051', 9), ('B2076', 9), ('B2083', 9), ('B2056', 8), ('B2061', 8), ('B2075', 8), ('B2088', 8), ('B2118', 8), ('B2035', 7), ('B1', 7), ('B2', 7), ('B3', 7), ('B2084', 7), ('B2098', 7), ('B2123', 7), ('B2038', 6), ('B2036', 6), ('B2057', 6), ('B2058', 6), ('B2063', 6), ('B2059', 6), ('B2079', 6), ('B2090', 6)]
+verdict keys [('id', 1845), ('verdict', 1845), ('instrument', 1845), ('claim_one_line', 1845), ('superseded_by', 1662), ('depends_on', 1661), ('authored_by', 1653), ('supersedes', 1633), ('creates_law', 970), ('identifications', 713), ('scope', 565), ('rests_on_seat', 536)]
+verdicts [('PROVED', 1377), ('NEGATIVE', 406), ('OPEN', 50), ('RETRACTED', 12)]
+arcs by main part
+   records and moves 157
+   one history (knot, bundle) 457
+   space of states (characters) 72
+   common point (cube, quaternions) 77
+   all histories at once 176
+   quantum and waves 94
+   numbers (primes, modular forms) 243
+   letters and forces 266
+   masses and mixing 145
+   gravity, size, time 57
+links from (row) to earlier (column), over what chance would give:
+records and moves                 2.6   0.8   0.9   1.2   0.9   1.0   1.0   1.0   0.3   1.2
+one history (knot, bundle)        0.9   1.5   1.5   0.8   0.7   1.0   0.7   0.7   0.5   0.9
+space of states (characters)      1.4   1.1   4.3   0.2   0.6   1.7   0.7   0.5   0.3   1.2
+common point (cube, quaternion    0.8   1.0   1.9   4.8   0.6   0.7   0.8   0.8   0.3   0.6
+all histories at once             1.0   0.8   0.3   0.8   2.1   0.7   0.9   0.6   1.5   1.0
+quantum and waves                 1.2   1.0   1.4   0.6   0.6   3.5   1.1   0.6   0.6   0.7
+numbers (primes, modular forms    0.9   0.8   0.8   1.5   0.9   1.0   2.5   0.8   0.5   1.2
+letters and forces                0.7   0.8   0.4   0.8   0.7   0.8   1.0   2.4   0.5   0.8
+masses and mixing                 0.5   0.5   0.3   0.4   1.5   0.7   0.5   0.6   3.9   0.4
+gravity, size, time               1.3   0.9   0.6   0.5   1.0   0.7   0.6   1.1   0.9   3.3
+records and moves                 links to others 0.78; without it the rest that hangs together: 0.989
+one history (knot, bundle)        links to others 0.57; without it the rest that hangs together: 0.984
+space of states (characters)      links to others 0.84; without it the rest that hangs together: 0.989
+common point (cube, quaternions)  links to others 0.81; without it the rest that hangs together: 0.989
+all histories at once             links to others 0.78; without it the rest that hangs together: 0.988
+quantum and waves                 links to others 0.85; without it the rest that hangs together: 0.990
+numbers (primes, modular forms)   links to others 0.73; without it the rest that hangs together: 0.989
+letters and forces                links to others 0.64; without it the rest that hangs together: 0.986
+masses and mixing                 links to others 0.55; without it the rest that hangs together: 0.990
+gravity, size, time               links to others 0.89; without it the rest that hangs together: 0.990
+by age (300 arcs each):
+0 {'one history ': 0.4, 'space of sta': 0.13, 'letters and ': 0.12, 'quantum and ': 0.1}
+300 {'one history ': 0.24, 'numbers (pri': 0.15, 'letters and ': 0.12, 'all historie': 0.11}
+600 {'one history ': 0.26, 'numbers (pri': 0.19, 'letters and ': 0.16, 'records and ': 0.11}
+900 {'letters and ': 0.25, 'numbers (pri': 0.19, 'one history ': 0.17, 'records and ': 0.09}
+1200 {'one history ': 0.48, 'letters and ': 0.13, 'all historie': 0.1, 'common point': 0.07}
+1500 {'masses and m': 0.32, 'all historie': 0.27, 'one history ': 0.13, 'letters and ': 0.09}
+1800 {'numbers (pri': 0.25, 'one history ': 0.19, 'letters and ': 0.15, 'masses and m': 0.12}
+2100 {'letters and ': 0.26, 'gravity, siz': 0.24, 'records and ': 0.22, 'all historie': 0.2}
+withdrawn 12 later arcs that name one 57 of them from B2050 on 0
