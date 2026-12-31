@@ -44,7 +44,7 @@ def sign(rs):
     M = [[r[0]*1, *[-x for x in r[1:]]] for r in rs] or [[0]*5]
     N = sp.Matrix(M).nullspace(); G = sp.Matrix(len(N), len(N), lambda i, j: dot(tuple(N[i]), tuple(N[j])))
     c = sp.Poly(G.charpoly().as_expr()).all_coeffs(); s_ = [x for x in c if x != 0]          # all roots real: Descartes
-    plus = sum(u*v < 0 for u, v in zip(s_, s_[1:])); return plus, G.rank()-plus
+    plus = sum(bool(u*v < 0) for u, v in zip(s_, s_[1:])); return plus, G.rank()-plus
 seam = (1, -1, 0, 0, 0); four = [r for r in roots if dot(r, seam) == 0]
 print("   none exchanged", sign([]), "; four exchanged", sign(four), "(turnings left:", len(four), "of", len(roots), ") ; five exchanged", sign(roots))
 print("3. ARE THE SHORTEST HIDDEN RUNS BALANCED (reader: 8 of 84 have no balanced spelling of twelve steps)")
