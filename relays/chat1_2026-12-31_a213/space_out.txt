@@ -1,0 +1,20 @@
+E1 g = 0: sum of counts of S 4; K by surgery on g threads: b1 mod 2 at most 1, sum at most 4: Floyd kept; E1 g = 1: sum of counts of S 6; K by surgery on g threads: b1 mod 2 at most 2, sum at most 6: Floyd kept; E1 g = 2: sum of counts of S 8; K by surgery on g threads: b1 mod 2 at most 3, sum at most 8: Floyd kept; E1 g = 3: sum of counts of S 10; K by surgery on g threads: b1 mod 2 at most 4, sum at most 10: Floyd kept; E1 g = 4: sum of counts of S 12; K by surgery on g threads: b1 mod 2 at most 5, sum at most 12: Floyd kept; 
+   number that a fold must give (Lefschetz): 1 + t - t - 1 = 0, and an odd closed space of three counts 0
+E1 places by lot left alone: 0 of 20000; places (real up to a phase, y = 0) not left alone: 0 of 2000; their number of directions: 1 + 3 - 1 = 3
+   once round the real lines the sphere (v, x1, x2) comes back as diag(-1, 1, 1): turned over: True
+E5 N = 2: least distance of any turn from leaving a direction alone: 2.000; E5 N = 3: least distance of any turn from leaving a direction alone: 1.732; E5 N = 5: least distance of any turn from leaving a direction alone: 1.176; E5 N = 7: least distance of any turn from leaving a direction alone: 0.868; 
+E6 d = 8, tube 0.3: no
+E6 d = 8, tube 0.5: no
+E6 d = 8, tube 0.7: level sphere reached at s = 0.1724, circle still 0.329 of its size, slope over size 24.0; least of the three sources 1.76
+E6 d = 8, tube 0.9: level sphere reached at s = 0.1441, circle still 0.583 of its size, slope over size 10.1; least of the three sources 1.76
+E6 d = 8, tube 1.2: level sphere reached at s = 0.0857, circle still 0.865 of its size, slope over size 3.6; least of the three sources 1.76
+E6 d = 20, tube 0.3: no
+E6 d = 20, tube 0.5: level sphere reached at s = 0.0759, circle still 0.030 of its size, slope over size 788.0; least of the three sources 7.6
+E6 d = 20, tube 0.7: level sphere reached at s = 0.0658, circle still 0.370 of its size, slope over size 51.9; least of the three sources 7.6
+E6 d = 20, tube 0.9: level sphere reached at s = 0.0541, circle still 0.612 of its size, slope over size 23.7; least of the three sources 7.6
+E6 d = 20, tube 1.2: level sphere reached at s = 0.0317, circle still 0.876 of its size, slope over size 9.0; least of the three sources 7.6
+E6 d = 60, tube 0.3: no
+E6 d = 60, tube 0.5: level sphere reached at s = 0.0249, circle still 0.066 of its size, slope over size 1072.0; least of the three sources 23.6
+E6 d = 60, tube 0.7: level sphere reached at s = 0.0215, circle still 0.387 of its size, slope over size 147.5; least of the three sources 23.6
+E6 d = 60, tube 0.9: level sphere reached at s = 0.0175, circle still 0.623 of its size, slope over size 69.4; least of the three sources 23.6
+E6 d = 60, tube 1.2: level sphere reached at s = 0.0102, circle still 0.880 of its size, slope over size 26.7; least of the three sources 23.6

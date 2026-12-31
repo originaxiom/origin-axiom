@@ -15,3 +15,10 @@ space of three comes by surgery on a link from the odd bundle of spheres of two 
 | E7 with q = 4 and positive sources | open |
 
 **A no:** the lift in E2 coming back with the same sign; a fixed place besides K in E1 or E5. No comparison with data. **0 of 19.**
+
+## Added after the first run and before the next program
+
+| | expected, by hand |
+|---|---|
+| E8 **if the whole is odd too, every number of letters goes, in seven directions** | K odd and closed. It has the structure with mirror twice minus one (w2 = w1 w1 in three directions, Wu), and with it K is the edge of some W of four (that bordism is nothing: Kirby and Taylor). Kill all even ways round of W inside. E = (L, twice) + (two plain) over W, L the line that turns over along odd ways; S = edge of the balls of E; N turns act on E by (e, e^-1), L twice being the first plane. S has seven directions, one way round and that odd, done twice nothing; w2(S) = w2(W) + w1 w1 = 0, so half spins of the books' kind live there; the N turns go with them; place K and nothing else |
+| E9 against B2145 | there the odd turn may take none or all of the four across, since they go with the history's turnings. Here it takes two of the four. With the three of the history that is five mirrors, and five are allowed |

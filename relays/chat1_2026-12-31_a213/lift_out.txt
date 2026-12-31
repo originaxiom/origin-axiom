@@ -1,0 +1,9 @@
+q = 2, way odd : the lift comes back with sign -1; the turning of the sphere made of the disc and its picture closes on half spins with -1.00, on directions: True
+q = 2, way even: the lift comes back with sign +1; the turning of the sphere made of the disc and its picture closes on half spins with +1.00, on directions: True
+q = 4, way odd : the lift comes back with sign -1; the turning of the sphere made of the disc and its picture closes on half spins with -1.00, on directions: True
+q = 4, way even: the lift comes back with sign +1; the turning of the sphere made of the disc and its picture closes on half spins with +1.00, on directions: True
+q = 6, way odd : the lift comes back with sign -1; the turning of the sphere made of the disc and its picture closes on half spins with -1.00, on directions: True
+q = 6, way even: the lift comes back with sign +1; the turning of the sphere made of the disc and its picture closes on half spins with +1.00, on directions: True
+q = 8, way odd : the lift comes back with sign -1; the turning of the sphere made of the disc and its picture closes on half spins with -1.00, on directions: True
+q = 8, way even: the lift comes back with sign +1; the turning of the sphere made of the disc and its picture closes on half spins with +1.00, on directions: True
+phases with fixed square: two places apart, no path from g to -g; two letters: path [0.0, 0.0, 0.0, 0.0] from i sz to -i sz
