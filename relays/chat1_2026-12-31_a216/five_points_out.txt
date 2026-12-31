@@ -1,0 +1,27 @@
+1. THE MOVES ON TWO LETTERS ARE BRAIDS OF FOUR STRANDS
+   triples of shears with the braid relations of four strands: 8 [('a:ab', 'b:Ab', 'a:ba'), ('a:ab', 'b:bA', 'a:ba'), ('b:ab', 'a:aB', 'b:ba')]
+   taken: ('a:ab', 'b:Ab', 'a:ba')
+   (s1 s2 s3)^4 acts as nothing: True
+   all eight shears are among short products of the three: True
+2. INDEX IN THE MOVES OF FIVE POINTS
+   cosets of <x1,x2,x3>: 5
+   the count of the space, two ways: torus with place 1/12 ; five points over 24: 1/12
+3. TWO DIFFERENT GROUPS OF 24
+   the place walks round b : word (3, -1) exchanges the four points as (1, 0, 3, 2)
+   the place walks round ab : word (-2, 3, -1, 2) exchanges the four points as (2, 3, 0, 1)
+   the place walks round a : word (3, 2, 1, -2, -3, -2) exchanges the four points as (3, 2, 1, 0)
+   at the common point the two moves turn a cube: order of the group 24 ; each move has order [4, 4] ; on the four points each has order 2, and the walks of the place are not nothing
+4. THE CLOSED SPACE
+   edges 10 corners 15 families 5 roots 20
+   each edge meets this many families crosswise: Counter({2: 10}) ; the pairs are all different: True
+   corner = two pairs with nothing in common: True ; so each corner names 2+2+1 of the five; count 15
+   chain of the lattice: [[2, -1, 0, 0], [-1, 2, -1, 0], [0, -1, 2, -1], [0, 0, -1, 2]]
+   the lattice's turnings exchange the five families in 120 ways
+   K.K = 5 ; ways round: 1,5,1 -> count 7 ; plus minus 1 4 -> difference -3
+   chi of m times K: [1, 1, 6, 16, 31]
+   a run of the whole returns how many of the five points, over all 120: [(0, 44), (1, 45), (2, 20), (3, 10), (5, 1)] mean 1
+6. THE MEETING WITH THE MIRROR IMAGE
+   rooms (orders of five on a circle): 12 ; walls each 5, each wall shared by 2 at a corner of 4: faces 12 sides 30 corners 15 -> count -3
+   middle of a room: the five shadows' shapes, number j: [2048.0, 2048.0, 2048.0, 2048.0, 2048.0] ; with the golden number exactly: 2048
+   places where all five shadows have one shape: 12 ; whole curves of them: 0
+   by the common j: {(2048.0, 0.0): 12}
