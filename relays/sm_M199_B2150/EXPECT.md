@@ -1,0 +1,21 @@
+# M199: what I say before the programs (the SM seat, 2026-12-31, 10:21 UTC)
+
+*No measured number. 0 of 19. What was counted before M199 came, and what I had laid on it, is in relays/sm_thoughts_2026-12-31/who_pulls_whom/EXPECT_ACROSS_FAMILIES.md (09:30 UTC): the crosswise pair with a sign, 4.24 against 4.05, against my five to one. That count is not blind any more. What follows is new.*
+
+**1. Do I find the same two things without weight?** My own way to count: a number is kept, to every order of the force, for each table on the label that comes back to itself on every way round the room. The force does not see the label, so nothing else is needed. A pattern of pairs that gives weight to all of matter breaks every such number, and the weak force takes up one.
+
+| what tells the families apart | numbers kept | left over |
+|---|---|---|
+| a sign, on an evenly curved room | 3 | 2, as sm2 and main have it |
+| a direction (line 10), on an evenly curved room | 2 | 1 |
+| a direction, if the law has a term in which it hears the curving without the spin | 1 | 0 |
+
+*I lay twenty to one on this table, for every room of the list of B2149.* On three ticks I expect 9 for the sign and for the direction, since there spin and sign can be turned together; **so my line of 09:32, that a direction is on three ticks the same as signs, would be wrong.**
+
+**2. Is there anything that turns one family into another?** By hand, to be written out: on the page nothing. In the room its curving, if the label is a direction.
+
+**3. The crosswise neutral pair, by a second way:** waves put together from round ones and fitted at the walls, not small pieces. *I expect* within a family 3.95 and with a sign 4.10, each give or take 0.1; the crosswise one higher, nine to one.
+
+**And with a true direction** a crosswise table is no plain wave with a sign but a step on the room, or a bending. A step costs the square of its first level of curl, and 2 for the curving. *I expect that it comes out below the 4.05 of a plain wave, but only three to two.*
+
+**Controls.** For 1: a room whose ways only turn about one line must keep more. For 3: without a sign the lowest even wave must lie at nought, and the misfit between two levels must be a thousand times what it is on them.
