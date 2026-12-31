@@ -1,0 +1,10 @@
+E2/E3 A, two in one plane: N turns kept ; on half spins the same: True ; T done twice nothing: True ; T g^j done twice nothing: [True, False, False, False, False]
+   letters, the form of three being odd: come back as their opposites; directions left alone by g^j [3, 3, 3, 3] by T g^j [2, 0, 0, 0, 0] ; by all together: 0
+   E1 trace of the turn on what lives at the fold: 0j ; r done twice: -1 ; it keeps that half: True
+E2/E3 B, one in each plane: N turns turned round ; on half spins the same: True ; T done twice nothing: True ; T g^j done twice nothing: [True, True, True, True, True]
+   letters, the form of three being odd: as they are; directions left alone by g^j [3, 3, 3, 3] by T g^j [2, 2, 2, 2, 2] ; by all together: 0
+   E1 trace of the turn on what lives at the fold: 0j ; r done twice: -1 ; it keeps that half: True
+E2 of the 24, left with the letters turned to opposites: 10 ; (five letters: turns J with J J^* = one only, so always the turnings of five directions)
+E4 P = [[3, 1], [1, 0]] trace 3 det -1 ; run: trace 36 det -1
+   cube roots kept by the run as they are: [(0, 0), (1, 1), (2, 2)] ; turned to their opposites: [(0, 0), (1, 2), (2, 1)] ; by P: [(0, 0), (1, 1), (2, 2)] [(0, 0), (1, 2), (2, 1)]
+E6 sum of cubes: ten 1 , five-bar -1: a whole family asks nothing and is not asked for
