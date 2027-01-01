@@ -1,0 +1,14 @@
+python3 -B unfold.py
+PASS two directions and chart change, j=1..32, exact angle ratios
+PASS angle ratio squared 25/9, both reconstructions undefined at coincidence
+exit=0
+python3 -B unfold.py --plain
+FAIL unfolded partner
+exit=1
+python3 -B unfold.py --invert
+FAIL angle ratio
+exit=1
+python3 -B unfold.py --fill
+PASS two directions and chart change, j=1..32, exact angle ratios
+FAIL coincident marks
+exit=1
