@@ -1,0 +1,12 @@
+1. controls
+   no rule, in the loops: ({'odd': 672}, {'odd': 16}) 2 s
+   no rule, in K: ({'even': 453}, {'even': 32}) 5 s
+   a to ab, in K: ({'even': 480}, {'even': 28}) 9 s
+2. rules that go along with the half turn, in the loops
+   determinant 3 {'rules that make odd': 10, 'even': 639, 'odd': 246}
+   determinant 9 {'some side loses nothing short': 2}
+   even determinant {'does not act on the loops': 88}
+3. rules that do not, in K 19 s
+   determinant even {'rules where nothing was found': 218, 'rules that make even only': 50, 'even': 5708, 'some side loses nothing short': 148}
+   determinant odd {'some side loses nothing short': 8, 'rules that make even only': 116, 'even': 3097, 'rules where nothing was found': 4}
+294 s
