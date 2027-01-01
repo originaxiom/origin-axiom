@@ -1,0 +1,6 @@
+runs of 1 moves with an odd number of exchanges: 1; taken twice: 1 different histories; not a word in the two adds with both letters that is its own mirror image: 0; the least trace: 3
+runs of 2 moves with an odd number of exchanges: 2; taken twice: 2 different histories; not a word in the two adds with both letters that is its own mirror image: 0; the least trace: 6
+runs of 3 moves with an odd number of exchanges: 4; taken twice: 4 different histories; not a word in the two adds with both letters that is its own mirror image: 0; the least trace: 11
+runs of 10 moves with an odd number of exchanges: 512; taken twice: 512 different histories; not a word in the two adds with both letters that is its own mirror image: 0; the least trace: 102
+the tick taken twice is the word LR
+all 1023 runs of up to ten moves, taken twice, are histories without the opposite, each its own mirror image; and the run and its opposite give the same one

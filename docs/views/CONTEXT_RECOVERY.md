@@ -127,7 +127,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2804 |
+| harvest rows (the last number) | 2806 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315r THE TWO HANDS, FROM TWO SIDES (rows 2805, 2806; P-1017) (2027-01-01)”
 - “S315q THE FORK WAS NOT ONE (row 2804; row 2801 mended; P-1017) (2027-01-01)”
 - “S315p AFTER THE NEUTRAL PAIRS (row 2803; P-1005) (2027-01-01)”
 - “S315o NO ARROW IN HIDING, AND A FORK THAT WAS ALREADY NAMED (rows 2801, 2802; P-1017) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315m RULE 9 READS A PATH INTO THE ROOM (the builder's M249; row 2799; P-757) (2027-01-01)”
 - “S315l RULE 9 READS LETTERS (row 2798; P-757) (2027-01-01)”
 - “S315k WHAT IS NOT IN THE RECORD (P-757; row 2797) (2027-01-01)”
-- “S315j A LAW AND A BLIND CENTRE (row 2796; P-1017) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315q).** **The fork was not one** (the web seat's A222, row 2804; B2153, section 7; P-1017). *Main had written this morning that the opposite and the arrow are the two sides of one choice.* Two of main's own pages of October say otherwise: with one move more that negates both records the opposite is there and nothing can be undone (B1482); and where the moves may be undone the opposite is made by the moves and the arrow is a drift (B1662). Main's count agrees with the web seat's. **October has a hand that goes with that sign (B1481), and December never laid it beside the hand that comes with the exchange.** In the error ledger. 0 of 19.”
+“LATEST (2027-01-01, S315r).** **The joint of the two hands, from two sides** (rows 2805, 2806; B2153, sections 8 and 9; P-1017). *The web seat, on the walk that adds and takes back (A223, after a cold reader):* nearly every long state has a hand by its shape, with the opposite or without; a hand settles only as seen from a start, by chance; and no lasting hand can be read from the state alone. Its programs run by main, its first table made again by another road. *Main, by reading:* October's hand sits on histories that carry the opposite, December's on histories that never do. Attacked by nobody; sm3 is asked (M146). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

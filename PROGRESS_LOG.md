@@ -24409,3 +24409,13 @@ Add only, and allow one move more, which turns both records into their opposites
 Add and take back, all steps alike. Then the opposite is made by the moves themselves, and the walk still gets away and mostly does not come back. The arrow is no rule there. It is a drift, and it has two heads.
 
 0 of 19.
+
+## 2027-01-01 — A hand, and where it can be read (S315r)
+
+The web seat followed the walk that adds and takes back, and asked what it ends in. Nearly every long history differs from its own mirror image. So it has a hand by its shape, with the opposite or without. The histories that are their own mirror images, where October's finding lives, die out.
+
+Which hand? Seen from the start it settles, by chance, and even between the two. Read from the history alone, with no start, no lasting hand can be, on any walk whose steps are balanced and independent. Its reader proved that in a few lines.
+
+Beside it, by reading two of our own months: October's hand sits on histories that carry the opposite. December's sits on histories that never do. Nobody had laid them side by side. It is a reading, and sm3 is asked to break it.
+
+0 of 19.

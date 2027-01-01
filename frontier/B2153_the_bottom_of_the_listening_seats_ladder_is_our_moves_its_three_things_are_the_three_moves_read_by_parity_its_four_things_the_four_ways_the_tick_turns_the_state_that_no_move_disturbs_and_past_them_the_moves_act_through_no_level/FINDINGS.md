@@ -113,10 +113,47 @@ In their own words: "Adding the single central move −I to the grammar gives ev
 
 **Two things against the reading, and one against an older page.**
 
-- The web seat's *at most about 0.358* should read *at least about.* The chance to be back after two more steps, over the chance before, rises all the way (0.44, 0.54, .. 0.83), so that a remainder reckoned at the last rate is too small. *That the chance is less than one is the theorem's (Kesten) and no count's.*
+- The web seat's *at most about 0.358* should read *at least about.* *[2027-01-01, later: the seat has made it again and corrected its page (row 2805). The ratios can never fall, since the chances are moments of a measure that is nowhere negative; with the walk stopped further and further out the chance settles at 0.361.]* The chance to be back after two more steps, over the chance before, rises all the way (0.44, 0.54, .. 0.83), so that a remainder reckoned at the last rate is too small. *That the chance is less than one is the theorem's (Kesten) and no count's.*
 - **That a walk gets away does not by itself show that order matters.** Six steps in three directions in which order does not matter get away as well, and with nearly the same chance: 0.30 within 60 steps, 0.34 in all (Polya; made again here). What differs is the speed: ours goes away in proportion to the number of steps (B1662, W3), that one like its square root. *The web seat says itself that this drift is every such set of moves' and no finding about our two records.*
 - B1662's seeded figure for the mean number of returns, 0.477, is low: exactly, the mean within 26 steps is 0.5455 already. Six hundred walks put it about two of their own errors below. *What its W1 tests, that the returns stop growing, is untouched.*
 
-**What October has on the hand, and December never laid beside its own.** B1481: on every word state to length twelve that is its own mirror image and carries the sign, each way of putting spin on it carries a phase and its mirror partner the opposite one; on every such state without the sign at least two carry none (a census; one of its four predictions failed and is reported there). December's hand comes with the exchange, on closed runs with an odd number of them (B2053 to B2059). *No page of December names B1481.* **It is named here as a joint that nobody has tried, and it is not tried here.**
+**What October has on the hand, and December never laid beside its own.** B1481: on every word state to length twelve that is its own mirror image and carries the sign, each way of putting spin on it carries a phase and its mirror partner the opposite one; on every such state without the sign at least two carry none (a census; one of its four predictions failed and is reported there). December's hand comes with the exchange, on closed runs with an odd number of them (B2053 to B2059). *No page of December names B1481.* **It is named here as a joint that nobody has tried, and it is not tried here.** *[2027-01-01, later: laid side by side by reading in section 8; tried on the drift by the web seat, section 9.]*
 
 **Not said here:** which of the three settings is nature's. What a step is, how long it is, or why the four should be alike. That the drift is time. *The author ruled for the third setting on 16 October, and nothing here touches that ruling.*
+
+## 8. The two hands side by side: by reading, with one small count, and attacked by nobody
+
+*Section 7 named a joint that nobody has tried: October's hand and December's. Here the pages are laid side by side. It says on which histories each hand sits and what each is made of. It does not try the joint.*
+
+| | October (B1479, B1481) | December (B2053 to B2058) |
+|---|---|---|
+| the history | a word in the two adds that is its own mirror image, **with the opposite applied** | a closed run with **an odd number of exchanges, taken twice** |
+| does it carry the opposite? | yes | **never** |
+| a way of putting spin on it that a mirror keeps | **none** | **always one,** and the theorem starts from it |
+| what the hand is | a phase of each way of putting spin, never nought and never a quarter turn, which the mirror carries to the way with the opposite phase | the sign of the mirror on the waves that stay, in the bundle of the state that no move disturbs, with a free phase |
+| what is put in beside the history | nothing | that bundle and that phase |
+| what the opposite does | **it makes the hand:** without it at least two ways of putting spin have none | it is what the run does twice to its five letters, and parts them three and two (B2074) |
+
+*In the pages' own words.* December: "the net hand of the square-integrable Dirac zero modes on N's oriented double cover, in the common point's bundle"; and "a spin lift that T keeps, always exists" (B2053). "What it does twice is j to -j, and that is what the half-turn does. It leaves three combinations of the five as they are and turns two: 3 + 2." (B2074). October: "the orientation double cover — "act plus register" — is always a + state." (B1482); "no spin structure is fixed by any mirror" (B1479); "on the − states of the generated state space, choosing a spin structure is choosing a hand, and the mirror exchanges the two choices." and "a mirror-invariant s has θ_s ∈ {0, π/2}" (B1481).
+
+**The one count** (`an_odd_run_twice_never_carries_the_sign.py`): all 1023 runs of up to ten moves with an odd number of exchanges, in December's family, taken twice, have no entry below nought, are words in the two adds with both letters, and are their own mirror images; and a run and its opposite, taken twice, are one and the same history. *B1482 had it in one line.*
+
+**So, by reading:** the two hands sit on histories that never overlap, and the opposite is what parts them. Where December's theorem can start, October's instrument reads no hand on the very way of putting spin that December starts from, since a way that a mirror keeps has phase nought or a quarter turn. Where October's hand is on every way of putting spin, December's theorem has nothing to start from. *The one hand comes from the way of putting spin alone; the other from something put beside the history.*
+
+**Never asked, and not asked here:** whether a history with the opposite applied has a hand of December's kind at all; whether the two are one hand seen twice or two; and whether the opposite's two works, on the space in October and on the five letters in December, are one work.
+
+**Against it, main's own.** *Hand* may be one word for two things here: a phase of a torsion and a count of waves; agy-002's reading of B2053 (M115) names what must be put in before December's is the hand of matter. October's is a census to words of twelve letters, with one of its four predictions failed. And whether the way of putting spin that December's theorem keeps is one of the ways that October's instrument reads is taken here from the words of the two pages and is not checked. **sm3 is asked to break this section (M146).**
+
+## 9. The joint tried on the drift (the web seat's A223, row 2806), and what is made again here
+
+*The web seat took the joint from the other side: what does the walk of section 7's third setting end in?*
+
+- **Nearly every long state differs from its own mirror image.** It has a hand by its shape, with the opposite or without. The states that are their own mirror images die out: they are a third of those with a length after 20 steps and a fiftieth after 100. *So October's finding stands on a share that dies out along the drift. In the seat's words the joint is real and thin.*
+- **Which hand is not kept by the state.** Whether the closed word has more of the one add or of the other is the same at two times in 2 cases of 3, at every scale. As seen from the start a hand settles, by chance and even between the two; it belongs to that start.
+- **And no lasting hand can be read from the state alone,** by its reader's proof, which main has gone through line by line: a hand that is read off the closed history and settles is the same with the first step struck off, so it is touched by no beginning, so with independent steps it is one and the same for all histories; and where the steps are their own mirror images a hand that is the same for all would have to be its own opposite. *It holds on any group. It asks that the steps be independent and that the hand settle on almost every history; the seat says both.*
+
+**Made again here by another road** (`the_drift_ends_in_a_hand_by_another_road.py`): the seat tells a state from its mirror image by a closed word read off a free product; here it is told by Gauss's cycles of forms. *Every walk of up to ten steps is taken, and the rows for 2, 6, 8 and 10 steps are the seat's in every digit.* After two steps the states with a length are four matrices and one closed history, the record's own knot. After an odd number of steps no state is its own mirror image. Its four programs were run as well, and give its outputs to the last digit.
+
+**Where December's hands lie on this walk:** wholly in the share that dies out, by section 8's count, since each is its own mirror image. *The walk has no exchange among its steps. What a walk with the exchange among them ends in is not asked here.*
+
+**What the seat does not say, and this page does not either:** a hand here is a word or a shape that differs from its mirror image. It is not the hand of a particle. That the four steps are alike and independent is laid down.

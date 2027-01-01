@@ -1,5 +1,11 @@
 # Changelog
 
+## S315r THE TWO HANDS, FROM TWO SIDES (rows 2805, 2806; P-1017) (2027-01-01)
+
+- **Rows 2805, 2806:** the web seat's A222 corrected and its A223. **Rows 2797, 2800, 2804:** dated brackets, the seat's own corrections.
+- **B2153:** sections 8 and 9 with `an_odd_run_twice_never_carries_the_sign.py` and `the_drift_ends_in_a_hand_by_another_road.py` (each with a plant), an eighth test, two brackets in section 7; the verdict names B2053.
+- **Card M146 to sm3:** a hostile reading of section 8. **P-1017.**
+
 ## S315q THE FORK WAS NOT ONE (row 2804; row 2801 mended; P-1017) (2027-01-01)
 
 - **Row 2804:** the web seat's A222. **Row 2801:** a dated bracket, the seat's two corrections of its A221.

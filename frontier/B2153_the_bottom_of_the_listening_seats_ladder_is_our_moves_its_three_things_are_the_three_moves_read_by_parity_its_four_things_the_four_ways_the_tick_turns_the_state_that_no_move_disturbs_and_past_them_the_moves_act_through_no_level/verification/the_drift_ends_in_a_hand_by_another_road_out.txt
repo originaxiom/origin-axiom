@@ -1,0 +1,7 @@
+ 2 steps: no length 0.75000  not symmetric, no sign 0.00000  not symmetric, sign 0.00000  symmetric, no sign 0.25000  symmetric, sign 0.00000; the web seat's row: True
+   after two steps the states with a length are [(1, -1, -1, 2), (1, 1, 1, 2), (2, -1, -1, 1), (2, 1, 1, 1)]: 1 closed history, the same as L R: True
+ 6 steps: no length 0.59473  not symmetric, no sign 0.10840  not symmetric, sign 0.01758  symmetric, no sign 0.25293  symmetric, sign 0.02637; the web seat's row: True
+ 8 steps: no length 0.52191  not symmetric, no sign 0.14185  not symmetric, sign 0.04712  symmetric, no sign 0.23492  symmetric, sign 0.05420; the web seat's row: True
+10 steps: no length 0.45781  not symmetric, no sign 0.16771  not symmetric, sign 0.08087  symmetric, no sign 0.21660  symmetric, sign 0.07700; the web seat's row: True
+states met, to ten steps, that are their own image with the adds exchanged and not when read backwards: 0 (the shortest such word has twelve letters)
+after an odd number of steps no state is its own mirror image: True

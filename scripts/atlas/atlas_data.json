@@ -21341,7 +21341,7 @@
     "S4"
    ],
    "obstacle": "numerology",
-   "obstacle_conf": 7,
+   "obstacle_conf": 10,
    "status": "banked",
    "domain": "arithmetic"
   },
