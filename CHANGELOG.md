@@ -1,5 +1,9 @@
 # Changelog
 
+## S315p AFTER THE NEUTRAL PAIRS (row 2803; P-1005) (2027-01-01)
+
+- **Row 2803:** the SM seat's own section 14 of its page on who pulls whom. **P-1005.** No page of main's is changed.
+
 ## S315o NO ARROW IN HIDING, AND A FORK THAT WAS ALREADY NAMED (rows 2801, 2802; P-1017) (2027-01-01)
 
 - **Row 2801:** the web seat's A221. **Row 2802:** an expectation of the SM seat's own.

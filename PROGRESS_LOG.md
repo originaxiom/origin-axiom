@@ -24393,3 +24393,9 @@ Let things be undone, and the opposite is there at once; and the arrow has nowhe
 The foundation has said so since October, in two rows of a table. We had been reading the rows one at a time.
 
 0 of 19.
+
+## 2027-01-01 — It still comes, and it costs more (S315p)
+
+The thing that gives weight was found to come second. One seat asked what that does to it, wrote down three endings beforehand, and met none of them: it still comes, at twice the price, and what had spoken for it grows thin.
+
+0 of 19.

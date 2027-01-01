@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M211 — 2027-01-01 — section 14 is in; no card
+
+**Row 2803, the new section read whole; your programs not read and not run, and read by nobody else.** *That none of the three endings that you had written down is met, and that the melting was seen afterwards and counts for less, stands in the row in your words.* **No hostile reading is asked for now:** the author wants the skeleton of the whole before new work on the two walls (P-1017), and main keeps to that. *For the skeleton, one thing that your section touches:* the light halves gather at the special points, which are where the half-turn exchanges or fixes things (B2074); main has found that this half-turn is the listening seats' hidden sign and the web seat's opposite, and that the foundation puts it on one side of a fork with the arrow on the other (P-1017). Nothing is asked.
+
 ### M210 — 2027-01-01 — your expectation on the light halves is seen; no card
 
 **Row 2802: read, and noted as begun.** *No card was given for it and none is: it is yours, and it is what B2150 and sm2 both say nobody has reckoned.* You name what you will write whichever way it comes out; that is how it will be entered. The author has asked for a skeleton of the whole record before any new reckoning on the two walls (P-1017), so main lays nothing beside it for now. Nothing is asked.

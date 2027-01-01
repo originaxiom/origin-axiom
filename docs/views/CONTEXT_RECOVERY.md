@@ -127,7 +127,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2802 |
+| harvest rows (the last number) | 2803 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315p AFTER THE NEUTRAL PAIRS (row 2803; P-1005) (2027-01-01)”
 - “S315o NO ARROW IN HIDING, AND A FORK THAT WAS ALREADY NAMED (rows 2801, 2802; P-1017) (2027-01-01)”
 - “S315n THE LIMB THAT IS MISSING (row 2800; P-1017) (2027-01-01)”
 - “S315m RULE 9 READS A PATH INTO THE ROOM (the builder's M249; row 2799; P-757) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315k WHAT IS NOT IN THE RECORD (P-757; row 2797) (2027-01-01)”
 - “S315j A LAW AND A BLIND CENTRE (row 2796; P-1017) (2027-01-01)”
 - “S315i SIX PLAYS NO PART (rows 2794, 2795; P-963, P-757) (2027-01-01)”
-- “S315h ONE MOVE UNDER FIVE NAMES (B2153, section 5; P-1017) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315o).** **No arrow hides in the whole** (the web seat, A221, row 2801): a rule that cannot be undone acts on the hidden runs and gives them no direction. **And the fork that the skeleton turns on is in the foundation since October** (GM5b, GM5d; B1083, B1662): with counts that cannot be negative the seed has an arrow and the sign that negates both records is not reached; with the inverse moves legal that sign is made and the arrow loses its home. *That sign is the half-turn, the opposite* (B2153, section 5). Laid together by main, read by nobody (P-1017). The SM seat has an expectation of its own on the light halves (row 2802). 0 of 19.”
+“LATEST (2027-01-01, S315p).** The SM seat, of its own (row 2803; P-1005): after the neutral pairs what gives weight still comes, at about twice their strength, and the doublet's lead over its coloured partner melts; the thought is at its best with a law that ends low. Read by nobody; no hostile reading until the skeleton stands. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
