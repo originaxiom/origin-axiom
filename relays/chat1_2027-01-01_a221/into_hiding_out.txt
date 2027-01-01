@@ -1,0 +1,8 @@
+rules tried: 85 ; without short lost ways: 0 17 s
+   ('even determinant', 'hidden before', 'even after') 59
+   ('even determinant', 'seen before', 'even after') 234
+   ('odd determinant', 'hidden before', 'even after') 455
+   ('odd determinant', 'seen before', 'even after') 256
+shortest examples: {('odd determinant', 'hidden before', 'even after'): (((2,), (1, 2, 1, 1)), 82), ('odd determinant', 'seen before', 'even after'): (((2,), (1, 1, 2, 1)), 98), ('even determinant', 'hidden before', 'even after'): (((2, 1), (2, 2)), 76), ('even determinant', 'seen before', 'even after'): (((2,), (1, 1, 2)), 52)}
+rule a to a, b to bbb: what each side loses, shortest: [(-2, -2, 1, -2, -2, -1), (1, 2, 2, 1, 2, 2, -1, -1), (1, 2, 2, 1, 2, 2, -1, -1), (-2, -2, 1, -2, -2, -1)]
+longer hidden runs through these rules: {'comes to light': 2500} 17 s
