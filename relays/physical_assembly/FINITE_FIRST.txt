@@ -1,0 +1,10 @@
+([], 0)
+DECISIVE: distinct edited powers 1152
+DECISIVE: unimodular rows through modulus 60 61055
+(['--even'], 1)
+FAIL: distance
+(['--no-choice'], 1)
+DECISIVE: distinct edited powers 1152
+FAIL: nonunit
+(['--no-edit'], 1)
+FAIL: lost injection
