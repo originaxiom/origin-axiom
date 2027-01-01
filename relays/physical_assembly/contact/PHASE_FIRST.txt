@@ -1,0 +1,16 @@
+python3 -B phase.py
+rotation 0 raw 40 signs at p,q [((-1, -1), 1), ((-1, 1), 1), ((1, -1), 1), ((1, 1), 1)]
+rotation 1 raw 40 signs at p,q [((-1, -1), 1), ((-1, 1), 1), ((1, -1), 1), ((1, 1), 1)]
+rotation 2 raw 40 signs at p,q [((-1, -1), 1), ((-1, 1), 1), ((1, -1), 1), ((1, 1), 1)]
+PASS placements, start pairs, simultaneous half-period and chart changes
+exit=0
+python3 -B phase.py --prefix
+rotation 0 raw 40 signs at p,q [((-1, -1), 1), ((-1, 1), 1), ((1, -1), 1), ((1, 1), 1)]
+FAIL ('placement', 1, (False, 0, 1))
+exit=1
+python3 -B phase.py --erase
+FAIL ('placement', 0, (False, 0, 5))
+exit=1
+python3 -B phase.py --flip
+FAIL ('placement', 0, (False, 0, 1))
+exit=1
