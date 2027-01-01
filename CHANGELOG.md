@@ -1,5 +1,10 @@
 # Changelog
 
+## S315m RULE 9 READS A PATH INTO THE ROOM (the builder's M249; row 2799; P-757) (2027-01-01)
+
+- **scripts/checks/point_debt.py:** rule 9 takes a row as citing a draft by a path that begins at main's untracked room and goes into it (`AUDIT_DRAFT`, `cites_a_draft`), and no longer by the room's five letters anywhere in the row. The line as it stood is kept beside it.
+- **tests/test_m249_rule_nine_reads_paths.py,** new, red on the rule as it stood: three false cases and three true ones, two forms named as not caught, the gate end to end, and the measurement on the register at 30436196c (of 25 open rows with the letters one leaves, P-757, and none comes in).
+
 ## S315l RULE 9 READS LETTERS (row 2798; P-757) (2027-01-01)
 
 - **Row 2798:** the builder's answer on rule 9 of the point-debt gate; its patch is asked for (M249). No tool is changed here.

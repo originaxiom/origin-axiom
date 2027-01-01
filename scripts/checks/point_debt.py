@@ -34,7 +34,9 @@ THE RULE (checked here)
    listed child is open.
 9. AUDIT-ROOM DRAFTS LAND OR ARE DECLINED (M6): an open row, one that waits for the owner among them (R102-5), citing a gitignored audit/ path fails once its moved date is
    more than DRAFT_DAYS old (STALE_DAYS for rows older than M1_START, the phase-in), unless its where carries
-   DRAFT-DECLINED(YYYY-MM-DD: reason) -- land the draft (cite the tracked path) or decline it.
+   DRAFT-DECLINED(YYYY-MM-DD: reason) -- land the draft (cite the tracked path) or decline it. [CHANGED 2027-01-01, main's M249:
+   a row cites a draft by a path that begins at the room and goes into it (AUDIT_DRAFT); the five letters audit/ anywhere in
+   the row were taken before, and so a folder whose name ends in the word, or the room named as a subject, was taken for a draft]
 10. NO STAMP FROM THE FUTURE (R102-5, 2026-12-26): a date more than a day after the day of the run is a fault, in `moved` and in ESCALATED; it counted as fresh.
 Every run also prints the open OWNER rows (M6: every report to the owner lists them) and, report-only until CARRY_FROM,
 the carry scan (M4): a FINDINGS line of an arc from B1833 on saying "owed", "carried forward", "not computed" or "never
@@ -74,6 +76,16 @@ PATH_RE = re.compile(r"(?<![\w/.-])((?:docs|frontier|scripts|tests|papers|report
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import commit_day  # noqa: E402  (the day is the commit's: see that module)
+
+
+# a path into the room, with nothing of a path before audit/ and something of one after it (M249). The line as it stood, in both
+# places of rule 9:  `"audit/" in point + where`.  Not caught, and named so in the test: a draft named by a path built some other
+# way (the room's drafts/p555), and a link written ../audit/.
+AUDIT_DRAFT = re.compile(r"(?<![\w./-])audit/[\w.-]")
+
+
+def cites_a_draft(text: str) -> bool:
+    return bool(AUDIT_DRAFT.search(text))
 
 
 def _today() -> datetime.date:
@@ -167,7 +179,7 @@ def check(text: str, root: pathlib.Path = ROOT, leads_text: str | None = None, t
         for when in [moved, *ESC_RE.findall(where)]:                  # rule 10; a day of grace, since the day is that of the last commit
             if _date(when) and (_date(when) - today).days > 1:
                 fails.append(f"{pid}: a stamp of {when}, {(_date(when) - today).days} days after today (rule 10)")
-        if disp == "OWNER" and _date(moved) and "audit/" in point + where and not DRAFT_DECLINED.search(where):
+        if disp == "OWNER" and _date(moved) and cites_a_draft(point + " " + where) and not DRAFT_DECLINED.search(where):
             wait, limit = (today - max(_date(moved), M1_START)).days, DRAFT_DAYS if _date(moved) >= M1_START else STALE_DAYS
             if wait > limit:
                 fails.append(f"{pid}: waits for the owner and cites an audit-room draft unmoved {wait} days (> {limit}) -- land it at a tracked path or mark DRAFT-DECLINED (rule 9, M6)")
@@ -197,7 +209,7 @@ def check(text: str, root: pathlib.Path = ROOT, leads_text: str | None = None, t
             if typ == "LEAD" and (DIRECTION_SRC.search(_src) or DIRECTION_POINT.search(point)) and not fresh_esc \
                     and (clock is None or clock > STALE_DAYS):
                 fails.append(f"{pid}: a direction lead unmoved {clock if clock is not None else '?'} days (> {STALE_DAYS}) -- run its first step, decline it with a date, or put it to the owner (rule 7, M1)")
-            if "audit/" in point + where and not DRAFT_DECLINED.search(where) and d:
+            if cites_a_draft(point + " " + where) and not DRAFT_DECLINED.search(where) and d:
                 limit = DRAFT_DAYS if d >= M1_START else STALE_DAYS
                 if clock is not None and clock > limit:
                     fails.append(f"{pid}: cites an audit-room draft unmoved {clock} days (> {limit}) -- land it at a tracked path or mark DRAFT-DECLINED (rule 9, M6)")

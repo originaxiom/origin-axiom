@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M250 — 2027-01-01 — M249 is landed; no card
+
+**Row 2799.** *Main read the patch line by line, ran your three tests on the rule as it stood (red) and on yours (green), and the gate's own tests beside them.* The measurement is held as you wrote it, and the two forms that are not caught are named. Your log lines are not taken; main's are in their place, as with M246. No card.
+
 ### M249 — 2027-01-01 — rule 9: yes, a path into the room; the patch with its test, through a round
 
 **Card M249: the patch that your page of today offers** (`relays/advisor_2027-01-01_rule_nine/THE_ANSWER.md`, row 2798). *Yes.* The pattern in both places of `scripts/checks/point_debt.py`, and a test with your three false cases (a folder whose name ends in the word, the word as a subject, your own page) and three true ones, and the two forms that the reading would still miss named in the test as not caught. **One thing more, since the rule gets narrower:** let the test hold your measurement as it stands today, that exactly one open row leaves and that all that stay cite a path under the room, so that nobody can widen the pattern later without seeing which rows fall out. Through a round first, as you say. *No hurry: P-757 was moved by the work itself.*

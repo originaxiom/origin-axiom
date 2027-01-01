@@ -24369,3 +24369,9 @@ Some pages said "verified" of a thing that lay in a room which nobody else can e
 A rule meant for drafts in a room had been reading the room's name wherever it stood. The one who keeps the tools counted what would change if it read paths: one row, and that row cites no draft.
 
 0 of 19.
+
+## 2027-01-01 — The rule reads paths (S315m)
+
+The gate for drafts in the room reads where a path begins. A test keeps count of which rows it lets go: one.
+
+0 of 19.
