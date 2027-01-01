@@ -92,6 +92,8 @@ right in 0.5475 of the cases, and that falls towards a half.
   the other ones are.*
   *(Followed up the same day in A224: dependence on a fixed number of steps back is not enough either; something must
   never be forgotten.)*
+  *(And this is said of one history. Three that go on side by side have a lasting hand among them, told without a start:
+  A225.)*
 
 **What it does not say.** A hand here is a word that differs from its mirror word, or a shape that does. It is not the
 hand of a particle, and nothing here makes it one. That the four steps are alike and independent is laid down and not

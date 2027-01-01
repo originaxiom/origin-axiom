@@ -1,0 +1,11 @@
+1. controls, 2983 triples; faults: start moved 0 ; told from the second 0 ; two exchanged (sense turns, majority stays) 0 ; mirror (both turn) 0
+2. T 100 to 400: judged 3928, not judged 72; the sense the same 3928; the sense and the next five turns of each of the three the same 3900; the hand by majority, without labels, the same 3927, one way in 0.495
+3. one stays and one goes on: the first turn the same 3999 of 4000
+2. T 400 to 1600: judged 1500, not judged 0; the sense the same 1500; the sense and the next five turns of each of the three the same 1500; the hand by majority, without labels, the same 1500, one way in 0.515
+3. one stays and one goes on: the first turn the same 1500 of 1500
+4. with the exchange of the records among the steps, T 100 to 400: the sense of three the same later 0.507; told from the first and from the second it agrees 0.508
+4. with the exchange of the records among the steps, T 400 to 1600: the sense of three the same later 0.513; told from the first and from the second it agrees 0.505
+5. three starts, each 0 letters out from one place: the rarer way round 0.488 of 3000
+5. three starts, each 1 letters out from one place: the rarer way round 0.306 of 3000
+5. three starts, each 2 letters out from one place: the rarer way round 0.157 of 3000
+5. three starts, each 4 letters out from one place: the rarer way round 0.044 of 3000
