@@ -1,0 +1,7 @@
+   e = 2  others, e of the least alone or all equal {'inside': 12}
+   e = 2  (3, False) {'TELLS': 10}
+   e = 2  (4, False) {'inside': 8}
+   e = 2  (4, True) {'inside': 5}
+   e = 2  (5, False) {'inside': 6}
+   e = 2  (6, False) {'inside': 4}
+   differing from the law: [] 480 s
