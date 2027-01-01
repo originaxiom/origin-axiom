@@ -8,7 +8,7 @@
 
 1. **Why yes.** At one shape both act on the records of that one shape. So the pair (A, B) is given, up to one change of records done to both. Each meeting is one matching. Nothing else is kept: not the size of the records, not which is the first, not an order in time.
 2. **The exceptions.** Shapes that are their own mirror image let one history be turned over by itself. There two matchings fit one meeting, and at the square four. In the small case 2 of 18 meetings are such. In 77 pairs of short histories: 1268 meetings inside, with one matching each; 72 on the
-   edge, with two; 55 in the corner of the square, with four. *So "the meeting says it" holds for a meeting in general place only.*
+   edge, with two; 55 in the corner of the square, with four. *So "the meeting says it" holds for a meeting in general place only.* *[Mended by M149, point 2: where two or four fit, exactly one has both histories coming in through the same room. So a meeting of two histories in time says it everywhere.]*
 3. **The small case.** (3) and (1,3,2) have 18 meetings with 20 matchings. Of these, 6 keep two shared fixed rows modulo three and 14 keep none. So *shared rows* belongs to a meeting, and not to the two histories. That is so in 37 of the 77 pairs, modulo 2, 3 or 5.
 4. **Started at one, the two lines cross. Started at three, or at two, they do not.** Both pass the same triangle then, and part without crossing. *So the two starts that M148 lays side by side are a meeting and a near miss.* That none is shared at the second does not show that two meetings keep different things.
    The true meetings show it, by point 3.

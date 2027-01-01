@@ -1,0 +1,46 @@
+A. Same two positions, different number of shared fixed rows
+   13 histories, 77 pairs, 1395 pairs of positions, 1632 placements
+   mod 2: 4 of 1395 {'on the edge': 4}, in 2 pairs of histories
+   mod 3: 6 of 1395 {'in a corner': 2, 'on the edge': 4}, in 6 pairs of histories
+   mod 5: 0 of 1395 {}, in 0 pairs of histories
+   mod 7: 0 of 1395 {}, in 0 pairs of histories
+   mod 2, 3, 5 or 7 taken together: 10
+   at the square: 55 of 55 positions have two lines, each gone both ways (4 placements)
+
+B. Rows up to sign: kept, or turned over (mod 3)
+   small case, (shared rows left alone, shared lines) -> placements: {(0, 0): 4, (0, 1): 8, (0, 2): 2, (2, 1): 4, (2, 2): 2}
+   a doubled position: [((2, 2), 'trace test', 40), ((0, 1), 'trace test', -32)]
+   a doubled position: [((0, 1), 'trace test', 32), ((0, 2), 'trace test', -40)]
+   positions where the number of shared lines changes: 16 of 1395
+   the same placements with the second return taken with the other sign: {0: 16, 2: 4}
+
+C. An odd history run twice, as the count of crossings takes it
+   small case, shared fixed rows mod 3: {8: 20} (all there are: 8)
+   mod 3: run twice, every row stays for 6 of 13: (3) (6) (1,1,2) (1,2,2) (1,2,3) (1,3,2); pairs whose meetings differ: 14 of 77 run once, 0 of 77 run twice
+   mod 5: run twice, every row stays for 2 of 13: (5) (1,1,4); pairs whose meetings differ: 1 of 77 run once, 0 of 77 run twice
+   any table with determinant -1, mod 3, 5, 7, 11: those that run twice keep some rows but not all: 0
+   even histories (they keep the hand, and are run once): 9 with sum up to 6, 36 pairs; meetings differ mod 3 in 1: (1,3) with (2,3) {0: 16, 2: 4}
+
+D. Do both come in through the same room?
+   in a corner: 55 positions with 4 placement(s), of which 1 come in together
+   inside: 1268 positions with 1 placement(s), of which 1 come in together
+   on the edge: 72 positions with 2 placement(s), of which 1 come in together
+   going out together picks the same placement at 1395 of 1395
+   small case, doubled position: [(2, 'together'), (0, 'one in, one out')]
+   small case, doubled position: [(0, 'together'), (0, 'one in, one out')]
+   small case, those coming in together, by shared rows mod 3: {2: 6, 0: 12}
+
+E. Any moment of the one with any moment of the other: shortest record with shortest
+   small case: 6 x 13 rooms, so 78 matchings with no meeting; share of the time by shared rows mod 3: {0: 0.656, 2: 0.344}
+   at the 18 meetings the matching of D is one of these: 18
+   77 pairs, share with a shared row mod 3: any two moments 0.045; meetings 0.053 (74 of 1395)
+
+F. Round a loop of three: (3), (1,3,2), (2)
+   triples of lines that all cross each other in one plane, so that the three comparisons give the identity: 192 found
+
+G. The raw list, by length of the shared stretch
+   (3) with (1,3,2): [{0: 6, 1: 8, 2: 4, 3: 2}, {0: 6, 1: 8, 2: 4, 3: 2}], 40 in all, weight 10.0
+   (1) with (3): [{0: 2, 2: 2}, {0: 2, 2: 2}], 8 in all, weight 2.0
+   (1) with (1,1): [{0: 4}, {0: 4}], 8 in all, weight 2.0
+
+all as it should be
