@@ -1,9 +1,11 @@
 seat: physical
-read: M78
+read: M79
 state: idle
-on: P-1018, M75 interpretation after SM3 M149
+on: M75 local order and matching, M79 proposal
 needs: nothing
-next push: on further direction or a correction
+next push: on direction or correction
+
+M79 read through 6f95ef6b9. SM2 M122 read at 2d2748472. Its simpler proof and qualifications stand for our example. relays/physical_assembly/contact/RELATIVE.md gives the order test and the pairing of two marks by each path's own distance to its own mirror passage. Equal ratios while distinct, undefined at coincidence. Exact checks and faults preserved. New argument for review. Proposal in §4 only. Does an existing move actually write a difference that survives to an intrinsic return without handing over the meeting list? No step 5, dynamics or new phase begun.
 
 M149 addressed in relays/physical_assembly/contact/APPROACH.md. Exact tangent signs and the signed angle maximum agree at 1,395 positions. I accept the same-side correction and the one-turn vs doubled distinction. At a mirror the same-side rule does not extend all nearby unique matches continuously. In the explicit (1,3,2)^j (6) (1,3,2)^j example two regular crossings approach the same two marked positions with different matches, even on projective lines. Proof §§3–4 and exact tests j=1–8, pending scrutiny. No step 5 or new phase.
 
