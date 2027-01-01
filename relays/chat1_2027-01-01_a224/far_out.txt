@@ -1,0 +1,9 @@
+answer at even weights 0.0
+k: 0.0625 ; the product term: 0.3751 ; fit of the answer, worst miss 5.5e-05
+control, weights (0.3, 0, 0) : worked out 0.01906 ; walked 0.01902 +- 0.00021
+control, weights (0, 0.3, 0.3) : worked out 0.03554 ; walked 0.03544 +- 0.00024
+control, weights (0.2, -0.2, 0.4) : worked out 0.00048 ; walked 0.00049 +- 0.00024
+control, weights (0, 0.5, 0) : worked out -0.0 ; walked 0.00029 +- 0.00022
+p 0.5: same hand of the closed word from T to 4T (60000 followed, from 3000 walked): 6e+03: 0.661  3e+04: 0.67  1e+05: 0.671  4e+05: 0.672  2e+06: 0.671  7e+06: 0.67  3e+07: 0.671  1e+08: 0.673  4e+08: 0.673  2e+09: 0.673  7e+09: 0.675  3e+10: 0.672  1e+11: 0.671  4e+11: 0.674  2e+12: 0.67  7e+12: 0.673  3e+13: 0.669  1e+14: 0.673
+p 0.7: same hand of the closed word from T to 4T (60000 followed, from 3000 walked): 6e+03: 0.75  3e+04: 0.766  1e+05: 0.777  4e+05: 0.791  2e+06: 0.811  7e+06: 0.828  3e+07: 0.846  1e+08: 0.862  4e+08: 0.88  2e+09: 0.895  7e+09: 0.907  3e+10: 0.918  1e+11: 0.93  4e+11: 0.938  2e+12: 0.946  7e+12: 0.952  3e+13: 0.958  1e+14: 0.965
+p 0.8: same hand of the closed word from T to 4T (60000 followed, from 3000 walked): 6e+03: 0.912  3e+04: 0.935  1e+05: 0.946  4e+05: 0.959  2e+06: 0.968  7e+06: 0.976  3e+07: 0.981  1e+08: 0.987  4e+08: 0.99  2e+09: 0.993  7e+09: 0.995  3e+10: 0.996  1e+11: 0.997  4e+11: 0.998  2e+12: 0.999  7e+12: 0.999  3e+13: 0.999  1e+14: 0.999
