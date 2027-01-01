@@ -1,0 +1,5 @@
+words, pairs, time pairs, placements, varying pairs 13 77 1395 1632 37
+placements per time pair [(1, 1268), (2, 72), (4, 55)]
+time pairs with varying shared counts within the same pair of positions 10
+PASS full projective orbits, exact windows and counts
+exit=0
