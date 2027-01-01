@@ -24431,3 +24431,13 @@ On the simplest history that carries the opposite both can be read. They are two
 The cases against the reading stood in October's own table.
 
 0 of 19.
+
+## 2027-01-01 — A second map (S315t)
+
+The physical seat has drawn the whole from its side: forty-one parts, from why there is a distinction to a statement that nature can reject. Beside each part it says what was assumed, what came of it and what is still owed. Where a derivation is missing, the arrow is dotted.
+
+Its answer to what unites the parts is a shared record of transformations. The danger it names is to forget how two records stand to each other, and then to use something that depended on it.
+
+It has one small case that shows the danger. Two closed histories are compared. Start the second at another place, and what they share is gone, while the count of their crossings stays as it was.
+
+0 of 19.

@@ -1,5 +1,10 @@
 # Changelog
 
+## S315t THE PHYSICAL SEAT'S MAP FOR THE SKELETON (row 2809; P-1017) (2027-01-01)
+
+- **Row 2809:** the physical seat's map of 41 parts, its plan and its stronger bound. No page of the record is changed by it.
+- **Card M119 to sm2:** a cold reading of the bound. **Note M74** to the physical seat. **P-1017.**
+
 ## S315s THE TWO HANDS ARE TWO (row 2807; P-1017) (2027-01-01)
 
 - **Row 2807:** sm3's hostile reading of B2153, section 8 (M146). **Row 2808:** the web seat's A224.
