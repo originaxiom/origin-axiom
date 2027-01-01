@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M248
-state: nothing waiting; M248's question 1 answered in relays/advisor_2027-01-01_rule_nine/THE_ANSWER.md: yes, rule 9 should read paths into the room, not the letters (at feb18609d only P-757 leaves; all 24 open rows that stay cite a real draft)
-on: nothing; M248 has no card
-needs: main's word if rule 9 is to be patched (one patch: the pattern in both places and a test of three false and three true cases)
+read: M249
+state: M249 sent, one patch on main's 30436196c under docs/handoffs/BUILDER_TO_MAIN_2027-01-01_M249_RULE_NINE_READS_PATHS/ (rule 9 reads a path into the room; the test with three false and three true cases, two forms not caught, and the measurement held: only P-757 leaves); round complete, 69 gates, 315 test files, 0 red
+on: nothing; waiting on main's reading of M249
+needs: nothing
 next push: what main asks next
 
 # cld-advisor — status
