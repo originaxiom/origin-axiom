@@ -1,0 +1,17 @@
+opt=
+same times (2, -1, 1, 0) n -32 shared 0
+same times (3, 1, 1, 0) n 40 shared 2
+F3 independent signs: 1 odd solution; joint signs: 81; independent reflections alone: 3
+F3 point stabilizers: 81 solutions on symmetric squares; L,R commutant [(0, 0, 0, 0), (1, 0, 0, 1), (2, 0, 0, 2)]
+original and transported inverse Counter({0: 14, 2: 6}) positive reversed digits Counter({0: 16, 2: 4})
+empty (reverse,preceding left) Counter({(False, 1): 3, (False, 0): 3, (True, 1): 3, (True, 0): 3})
+raw lifts agree forward and oppose backward after relocation
+PASS loop (-1, 6, 0, 1)
+exit=0
+opt=--drop-minus
+same times (2, -1, 1, 0) n -32 shared 0
+same times (3, 1, 1, 0) n 40 shared 2
+F3 independent signs: 1 odd solution; joint signs: 81; independent reflections alone: 3
+F3 point stabilizers: 81 solutions on symmetric squares; L,R commutant [(0, 0, 0, 0), (1, 0, 0, 1), (2, 0, 0, 2)]
+FAIL reversed rows with lift
+exit=1
