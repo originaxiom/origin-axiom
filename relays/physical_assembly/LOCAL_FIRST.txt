@@ -1,0 +1,13 @@
+opt=
+mixed example (2, 2, 4) [0, 2, 0, 0, 0, 0]
+PASS comparisons, interior sums, edits [10920, 624, 780]
+exit=0
+opt=--spacing
+FAILED ('bonus', 1, (2, 1)) actual 2 expected 3
+exit=1
+opt=--fold
+FAILED ('bonus', 1, (1,)) actual 1/2 expected 1
+exit=1
+opt=--diagonal
+FAILED ('single', 1, (1,)) actual 1 expected 2
+exit=1
