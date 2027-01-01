@@ -1,0 +1,27 @@
+1. two, w 1.5: mean letters between 1203.208  ; at the end of 20000 steps 2187.1
+1. two, w 2: mean letters between 75.156  ; at the end of 20000 steps 107.5
+1. two, w 2.5: mean letters between 4.580 foretold 4.583 ; at the end of 20000 steps 4.7
+1. two, w 3: mean letters between 2.622 foretold 2.571 ; at the end of 20000 steps 3.2
+1. two, w 4: mean letters between 1.555 foretold 1.556 ; at the end of 20000 steps 1.5
+2. w 4, answering up to 2: lasts 72 steps 
+2. w 4, answering up to 3: lasts 130 steps ; 1.79 times the one before
+2. w 4, answering up to 4: lasts 233 steps ; 1.79 times the one before
+2. w 4, answering up to 5: lasts 433 steps ; 1.86 times the one before
+2. w 4, answering up to 6: lasts 929 steps ; 2.14 times the one before
+2. w 4, answering up to 7: lasts 1695 steps ; 1.82 times the one before
+3. a third behind a pair, w 2.5: gains +0.0098 +- 0.0061 letters per own step
+3. a third behind a pair, w 3: gains +0.0716 +- 0.0044 letters per own step
+3. a third behind a pair, w 3.5: gains +0.1265 +- 0.0047 letters per own step
+3. a third behind a pair, w 4: gains +0.1767 +- 0.0073 letters per own step
+3. a third behind a pair, w 4.5: gains +0.2218 +- 0.0045 letters per own step
+3. a third behind a pair, w 5: gains +0.2618 +- 0.0052 letters per own step
+3. a third behind a pair, w 6: gains +0.3237 +- 0.0071 letters per own step
+3. a third behind a pair, w 8: gains +0.4179 +- 0.0057 letters per own step
+4. w 2.5, 3 from one start, 4000 steps each: groups left {(3,): 60}
+4. w 2.5, 4 from one start, 4000 steps each: groups left {(2, 2): 60}
+4. w 2.5, 5 from one start, 4000 steps each: groups left {(2, 3): 60}
+4. w 8, 3 from one start, 4000 steps each: groups left {(3,): 60}
+4. w 8, 4 from one start, 4000 steps each: groups left {(2, 2): 60}
+4. w 8, 5 from one start, 4000 steps each: groups left {(2, 3): 60}
+4. w 8, 6 from one start, 4000 steps each: groups left {(2, 2, 2): 50, (3, 3): 10}
+4. w 8, 7 from one start, 4000 steps each: groups left {(2, 2, 3): 60}
