@@ -82,3 +82,9 @@ was. **So the two hands are two, and neither gives the other.**
 - That a wave with a hand on these spaces is matter is not said.
 
 *My bets:* all seven held. The one I might have lost (a wave on -LR, 85%) held on the first clean run of the solver; before that I had to mend its scale at the end and one choice of lift.
+
+---
+*[Mended the same day, after main's M147 (row 2807).]* Two signs in `wave.py`, that of the mirror's lift and that of the turn U, were left as the library hands them over,
+so the column *H on the wave* could come out turned on another machine. They are fixed by a rule now (the first entry that is not nought points right, or up), and eight runs of the set-up with the
+library's sign thrown at random give the same. `wave.out.txt` is made again. Least angles and the sign's being alike on both sides are as before. **With the rule H on the wave is minus the
+column *rule* on all 12 lines with a wave, for all three runs;** which of the two signs is called which is still a convention.

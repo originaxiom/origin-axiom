@@ -33,6 +33,9 @@ def setup(word, opp, control=False):
         except AssertionError: continue
         U = conjugator(COMMON, acts(COMMON, word))
         if np.trace(B @ SIG(B)).real < 0: B = 1j * B      # of the two ways to lift a mirror the one with T T of trace +2
+        for name, W in (('B', B), ('U', U)):               # the sign left over, by a rule: the first entry that is not nought points right, or up
+            x = next(x for x in W.ravel() if abs(x) > 1e-6); neg = x.real < -1e-6 or (abs(x.real) <= 1e-6 and x.imag < 0)
+            if neg: B, U = (-B, U) if name == 'B' else (B, -U)
         T2 = B @ SIG(B)                                # the mirror done twice, as a spin lift
         E = conjugator(pr, acts(pr, 'h'))              # half a turn along l
         K = I2

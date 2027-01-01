@@ -2,14 +2,14 @@ H = LP: the mirror takes the closing loop of -HH to itself times one turn of l; 
       t      rule | HH : least angle, next, H and e on the wave | -HH : least angle, next, H and e on the wave
    0.0417   +0   |  1.3e-01  1.4e-01  no wave              |  1.8e-01  1.9e-01  no wave            
    0.1250   +0   |  1.3e-01  1.3e-01  no wave              |  1.8e-01  1.9e-01  no wave            
-   0.2083   -1   |  3.0e-07  1.3e-01  H -1.000  e +1.000  |  4.3e-07  1.9e-01  H -1.000  e +1.000
-   0.2917   -1   |  3.0e-07  1.3e-01  H -1.000  e +1.000  |  4.3e-07  1.9e-01  H -1.000  e +1.000
+   0.2083   -1   |  3.0e-07  1.3e-01  H +1.000  e +1.000  |  4.3e-07  1.9e-01  H +1.000  e +1.000
+   0.2917   -1   |  3.0e-07  1.3e-01  H +1.000  e +1.000  |  4.3e-07  1.9e-01  H +1.000  e +1.000
    0.3750   +0   |  1.3e-01  1.3e-01  no wave              |  1.8e-01  1.9e-01  no wave            
    0.4583   +0   |  1.3e-01  1.4e-01  no wave              |  1.8e-01  1.9e-01  no wave            
    0.5417   +0   |  1.3e-01  1.4e-01  no wave              |  1.8e-01  1.9e-01  no wave            
    0.6250   +0   |  1.3e-01  1.3e-01  no wave              |  1.8e-01  1.9e-01  no wave            
-   0.7083   +1   |  3.0e-07  1.3e-01  H +1.000  e +1.000  |  4.3e-07  1.9e-01  H +1.000  e +1.000
-   0.7917   +1   |  3.0e-07  1.3e-01  H +1.000  e +1.000  |  4.3e-07  1.9e-01  H +1.000  e +1.000
+   0.7083   +1   |  3.0e-07  1.3e-01  H -1.000  e +1.000  |  4.3e-07  1.9e-01  H -1.000  e +1.000
+   0.7917   +1   |  3.0e-07  1.3e-01  H -1.000  e +1.000  |  4.3e-07  1.9e-01  H -1.000  e +1.000
    0.8750   +0   |  1.3e-01  1.3e-01  no wave              |  1.8e-01  1.9e-01  no wave            
    0.9583   +0   |  1.3e-01  1.4e-01  no wave              |  1.8e-01  1.9e-01  no wave            
 H = LLP: the mirror takes the closing loop of -HH to itself times one turn of l; on the spin lift that comes with the sign -1, and on the bundle l is -1
@@ -24,8 +24,8 @@ H = LLP: the mirror takes the closing loop of -HH to itself times one turn of l;
    0.9375   +0   |  6.7e-02  6.9e-02  no wave              |  1.4e-01  1.4e-01  no wave            
 H = LPLPLP: the mirror takes the closing loop of -HH to itself times one turn of l; on the spin lift that comes with the sign -1, and on the bundle l is -1
       t      rule | HH : least angle, next, H and e on the wave | -HH : least angle, next, H and e on the wave
-   0.1250   +1   |  6.9e-08  4.0e-04  H -1.000  e +1.000  |  9.9e-08  5.5e-04  H -1.000  e +1.000
-   0.3750   +1   |  6.9e-08  4.0e-04  H -1.000  e +1.000  |  9.9e-08  5.5e-04  H -1.000  e +1.000
-   0.6250   -1   |  6.9e-08  4.0e-04  H +1.000  e +1.000  |  9.9e-08  5.5e-04  H +1.000  e +1.000
-   0.8750   -1   |  6.9e-08  4.0e-04  H +1.000  e +1.000  |  9.9e-08  5.5e-04  H +1.000  e +1.000
+   0.1250   -1   |  6.9e-08  4.0e-04  H +1.000  e +1.000  |  9.9e-08  5.5e-04  H +1.000  e +1.000
+   0.3750   -1   |  6.9e-08  4.0e-04  H +1.000  e +1.000  |  9.9e-08  5.5e-04  H +1.000  e +1.000
+   0.6250   +1   |  6.9e-08  4.0e-04  H -1.000  e +1.000  |  9.9e-08  5.5e-04  H -1.000  e +1.000
+   0.8750   +1   |  6.9e-08  4.0e-04  H -1.000  e +1.000  |  9.9e-08  5.5e-04  H -1.000  e +1.000
 all as the rule asks
