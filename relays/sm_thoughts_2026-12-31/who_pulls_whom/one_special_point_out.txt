@@ -1,0 +1,7 @@
+no M: a wide D has 0.9496 of what M asks far out (ball 15, waves to 3.3) (0 s)
+strength 1.60: M far out 0.553 L, z 0.841 | the doublet has 0.751 of what it needs, half as wide as 2.42 / L | lowest level 2e-05 (0 s)
+strength 2.00: M far out 0.680 L, z 0.773 | the doublet has 0.866 of what it needs, half as wide as 1.69 / L | lowest level 1e-05 (0 s)
+strength 2.20: M far out 0.728 L, z 0.751 | the doublet has 0.946 of what it needs, half as wide as 1.52 / L | lowest level 5e-05 (1 s)
+strength 2.30: M far out 0.750 L, z 0.741 | the doublet has 0.992 of what it needs, half as wide as 1.42 / L | lowest level 8e-05 (1 s)
+strength 2.35: M far out 0.760 L, z 0.736 | the doublet has 1.016 of what it needs, half as wide as 1.39 / L | lowest level 1e-04 (1 s)
+strength 2.80: M far out 0.840 L, z 0.701 | the doublet has 1.273 of what it needs, half as wide as 1.20 / L | lowest level 4e-04 (1 s)

@@ -1,0 +1,9 @@
+light halves left at M = 0.0: 4.000000
+light halves left at M = 0.7: 4.000000
+light halves left at M = 3.0: 4.000000
+light halves left at M = 9.0: 4.000000
+no M: the neutral pair asks 1.98950721; a doublet of the shape cos x, on the whole box: 1.98950778 (the same by turning one into the other)
+M along one line, waves [1.5     0.14835 0.01646 0.00183] asks 1.52957253; a doublet of the shape of M: 1.52957253; the strongest odd one: 1.52957253, its shape [1.5     0.14835 0.01646 0.00183]
+L = 2.0 | without the neutral pair at 1.214 | after it at 1.699 | M's waves [0.995 0.052 0.003 0.   ], greatest |M| 0.82 L | first heavy wave 0.64 L | an even D alone would have 1.38 of 1.5 | 0.30:1.05:0.83 0.41:1.10:0.84 0.55:1.18:0.86 0.74:1.35:0.90 1.00:1.70:1.00 (2 s)
+L = 2.5 | without the neutral pair at 1.312 | after it at 1.949 | M's waves [1.37e+00 1.19e-01 1.10e-02 1.00e-03], greatest |M| 0.87 L | first heavy wave 0.59 L | an even D alone would have 1.28 of 1.5 | 0.30:1.04:0.77 0.41:1.07:0.77 0.55:1.12:0.78 0.74:1.23:0.80 1.00:1.45:0.85 1.35:1.91:0.99 1.82:3.04:1.50 (4 s)
+L = 3.0 | without the neutral pair at 1.367 | after it at 2.049 | M's waves [1.685 0.195 0.026 0.003], greatest |M| 0.87 L | first heavy wave 0.56 L | an even D alone would have 1.22 of 1.5 | 0.30:1.03:0.73 0.41:1.05:0.74 0.55:1.09:0.74 0.74:1.16:0.76 1.00:1.31:0.79 1.35:1.61:0.86 1.82:2.28:1.09 (6 s)

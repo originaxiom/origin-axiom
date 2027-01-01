@@ -190,7 +190,7 @@ It takes no exchange, no table and no strength. **How much more it costs on the 
 
 *Of my own accord. Said before the program: EXPECT_NEAR_THE_BORDER.md, b0afa67270; the program: near_the_border.py. Read by nobody.*
 
-**[21:14 UTC. What this section leaves out, and should have said. sm2 (M115, on section 8 of B2150) finds that the *neutral* pair of the heavy halves comes before the one that gives weight: it is pulled half as much again, 18/5 against 12/5. That is my own section 9: if the law goes further up than about twice the first heavy wave, the neutral pairs come first. The table below is at L = 8, and by then they have long come. So its numbers, 5 parts in L^4, 1.7 / L and 5.7 / L, hold only if the neutral pairs are kept out by hand. What does not hang on it: two kinds that nothing ties have not the same border. Which of them comes first once the heavy halves have a weight of their own, and how far ahead, nobody has reckoned.]**
+**[21:14 UTC. What this section leaves out, and should have said. sm2 (M115, on section 8 of B2150) finds that the *neutral* pair of the heavy halves comes before the one that gives weight: it is pulled half as much again, 18/5 against 12/5. That is my own section 9: if the law goes further up than about twice the first heavy wave, the neutral pairs come first. The table below is at L = 8, and by then they have long come. So its numbers, 5 parts in L^4, 1.7 / L and 5.7 / L, hold only if the neutral pairs are kept out by hand. What does not hang on it: two kinds that nothing ties have not the same border. Which of them comes first once the heavy halves have a weight of their own, and how far ahead, nobody has reckoned. (How strong the law must be then for any of it to come: section 14.)]**
 
 The pair is light against the room only if the strength lies just at the border (sm2; B2150, section 3). *That was put down as a price, a number to be fitted. Nobody had asked what follows from it for the families.*
 
@@ -261,3 +261,40 @@ The thought wants the strength just above the border, and nothing says why. The 
 With the four flat and the room at rest the bend is - 10 a - 6 k y (13 y - 10), a > 0 being the curving, k the pair's and y the strength in parts of the border's. That is below nought everywhere beyond the border: a top and no valley, near or far. *(200,000 sets by lot: none. Control: with one more thing that pushes by a higher power, B2134, section 2, there are valleys, and near the border just as often as elsewhere, 41 in 100.)*
 
 **So the room can be made to rest near the border, but only by something that knows nothing of the border, and then it is chance.** The strength stays a fitted number. *This closes the plainest way out and no other:* if only the four have a law of lengths (B2134, section 3), the size is given anyway, and so is the strength.
+
+## 14. After the neutral pairs (1 January, 05:34 UTC)
+
+*Of my own accord, since sm2 (M115) and main (B2150, section 8 b) say that nobody has reckoned it. Said before the programs: EXPECT_AFTER_THE_NEUTRAL_PAIR.md, 547a7f0824. Read by nobody.*
+
+> **What gives weight still comes after the neutral pairs. It then needs a law about twice as strong as they do, and half as strong again as it would need without them, however far up the law goes. By then the heavy halves weigh some three quarters of the height at which the law ends. And the further up it ends, the less is the doublet ahead of its coloured partner.**
+
+**By hand.**
+
+1. *Two kinds of neutral pair:* a plain one, M, and one that takes hold of the own spin, M . s. They are pulled alike. On the ring run the second costs less (3.71 against 3.90).
+2. *Beside the plain one the doublet never comes.* The weights are M + D and M - D, and where M changes its sign, D only shifts that place. Reckoned for an M that goes along one direction: D falls from eight tenths of what it needs to two thirds, as the law gets stronger.
+3. *Beside the other the squares add,* and D can come where M is nought. The turn takes M to its opposite, so that is at the special points.
+4. *There the light halves gather:* one where M . s runs outward, none where it runs inward. That is half a count for each point, as on main's page.
+
+**Reckoned,** in a flat box with eight special points (first heavy wave 1, the law stopped at L), and for one special point in endless room. Strength is 1 where the neutral pair begins in the same room.
+
+| L | the doublet without the neutral pair | **after it** | greatest M | how far behind a pair is that must change its sign from one point to the next: without, after |
+|---|---|---|---|---|
+| 2 | 1.21 | **1.81** | 0.73 L | 19 in 100, 5 in 100 |
+| 2.5 | 1.31 | **2.01** | 0.75 L | 13 in 100, 0.7 in 100 |
+| 3 | 1.37 | **2.10** | 0.75 L | 9 in 100, 0.1 in 100 |
+| very far up (one point, endless room) | 1.50 | **2.32** | 0.75 L | |
+
+*Checks:* four light halves at every strength; D in the shape of M needs just what M needs, to eight digits, where the one can be turned into the other; the program with M free against the one with M on lines, to four digits; the box and the single point, two programs that share no wave, 0.961 and 0.960 at one strength. *(With M held to one line for each direction it is 1.70, 1.95 and 2.05. So the shape of M matters little.)*
+
+**What it says for the thought.**
+
+- *That the neutral pairs come first does not end it.* If the pull grows as the cube of the height, as by the plain count in seven directions, 2.3 times the strength is a third further up.
+- *But there the reckoning is near its own end.* With heavy halves at three quarters of L a first go is no more than a sketch. sm2 has said the same of the strength (M115, 2 c).
+- **And the doublet's lead melts.** At a special point nothing tells one letter from another; that is line 12 of the argument, and it is just there that the light halves now sit. What hears a phase still costs more (section 10), but it hears it only by way of the next point, or of its own image, and the heap is only some 1.4 / L wide. What is left then is the pull of the light wave of colour, and that is not in these numbers.
+- *On the ring run* the two special points are nearer to their own images (1.9 and 1.0, in the room's curving) than the points of the box are to each other (4.4). So there the lead melts only for an L of some 5 to 9, if the box is a measure for it. That is not reckoned. The neutral pair also lies less evenly there (1.33 against 1.17), and that helps the doublet a little.
+
+**So the thought is at its best where section 9 had it, with a law that ends below about twice the first heavy wave.** Above that it lives on, at twice the strength, and bit by bit loses what spoke for it.
+
+**How the expectation did.** *Right:* that it comes at every L that I tried; between 2 and 4 at L = 3; heavy halves above half of L. *Wrong:* that the light halves by themselves might carry half of the pull (it is 3 to 4 tenths); that beside the plain pair it is two thirds at *every* strength (near the border it is more, and still too little); by hand I had 1.6 and 2.6 for L = 2 and 3. One control was empty: an M that is even under the turn is not heard at all. **Of the three endings that I had written down none is met:** it is neither well below two, nor three, nor never. *The melting of the lead I had not foreseen. It was seen afterwards, and counts for less.*
+
+**What it leaves out.** One exchange at one place, and the law cut off by hand; pairs across two families; the turning of the spin in a curved room; the light waves of the force; and which of the two kinds of section 12 comes first now.

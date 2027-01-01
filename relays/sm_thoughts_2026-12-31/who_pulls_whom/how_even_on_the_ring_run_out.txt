@@ -1,0 +1,16 @@
+misfits [2.23612735e-02 6.94254592e-05 6.59689810e-05]
+inside 19452 of 60000 places; volume by lot 9.080
+turned by   0: evenness 1.335, least |W|^2 0.0089 at 0.07 from the middle
+turned by  15: evenness 1.330, least |W|^2 0.0024 at 0.43 from the middle
+turned by  30: evenness 1.333, least |W|^2 0.0026 at 0.07 from the middle
+turned by  45: evenness 1.339, least |W|^2 0.0053 at 0.07 from the middle
+turned by  60: evenness 1.342, least |W|^2 0.0105 at 0.14 from the middle
+turned by  75: evenness 1.341, least |W|^2 0.0006 at 0.34 from the middle
+turned by  90: evenness 1.337, least |W|^2 0.0083 at 0.14 from the middle
+turned by 105: evenness 1.337, least |W|^2 0.0076 at 0.06 from the middle
+turned by 120: evenness 1.343, least |W|^2 0.0039 at 0.06 from the middle
+turned by 135: evenness 1.349, least |W|^2 0.0007 at 1.33 from the middle
+turned by 150: evenness 1.350, least |W|^2 0.0039 at 0.06 from the middle
+turned by 165: evenness 1.344, least |W|^2 0.0075 at 0.06 from the middle
+from the special point in the middle back to itself: shortest ways [1.937 1.937 1.937 1.937 1.937 1.937 1.937 1.937]
+the other special point is 0.968 away; from it back to itself: [1.034 1.034 1.034 1.034 1.034 1.034]
