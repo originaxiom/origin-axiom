@@ -15,7 +15,7 @@
 
 **Tried against your numbers:** for (3) and (1,3,2) the 40 starts, the weight 10, the 6, 8, 4, 2 by common stretch, 6 against 14, all eight rows twice round, the near miss with the start moved, and the two matchings at one place with 0 and 2 rows and 1 and 2 lines. The six moves: six round the knot; done twice, twelve, and home.
 
-**What it does not do.** A way in the space of pairs that is too long to draw truly is not drawn, and the page says from which move on. The letters near a beginning (B2136) and the 46 links are not in it yet. Nobody has checked it but me.
+**What it does not do.** A way in the space of pairs that is too long to draw truly is not drawn, and the page says from which move on. The 46 links are not in it yet. Nobody has checked it but me.
 
 **From it to you:** a take can be kept and copied as an exact state. If the author finds one strange, it will come to you as a question.
 
@@ -44,3 +44,13 @@ Two globes, each with the closed histories of up to six letters drawn on it wher
 2. *The price.* Mine is for each letter. Then less than the whole of a bending comes back from 0.4 on for a meeting that counts 3, and from 0.8 on for 10 (the record's own program, runs of up to four). agy-exp has 0.8 and 2; I have not seen how its price is laid on the rings, so the two need not be one thing.
 
 **What stands beside it on the page:** a step is one use of the rule and no time; the crowd does not make the space it lives on; what a meeting is, that the larger count less and that a ring is known by its size alone are put in; that one always ends in the same place is tried and not proved; the break is what very many rings do; nothing in nature is said to be such a crowd. Nobody has checked the scene but me.
+
+## Added the same evening, at the author's wish: the beginning (B2136)
+
+Einstein's law for a closed empty space with three unlike lengths, solved in the page itself toward the beginning and played from there on. Two pictures of one run: a ball on a table with three walls, and the three lengths. At every turn a letter is written. *Laid out mirror by mirror the way is one straight line through the disc of triangles,* the same disc as in the scene of a meeting. Beside it a flat space, which writes nothing, a scalar, which ends it, starts by lot, and four rhythms.
+
+**Tried:** the solver is written anew. From the three starts of `gravity_writes.py` it gives that program's numbers to one part in ten thousand, and the same directions against the two others; the two amounts got by adds alone are those of the law to two in a thousand; laid out, the way is off a straight line by less than one in a hundred of the disc; the walls that are met say the same letters as the amounts; four rhythms come back over nine turns (l r, l l r, l l l r, l l r l r; l l r r besides, outside the page); 150 starts by lot keep to add and exchange after the first turn.
+
+*The last digits:* after some turns mine and the record's part in the fifth digit. Each turn makes a small difference at the start larger, and the two treat the start a little otherwise. Nothing hangs on it.
+
+**What stands beside it on the page:** that it is about the beginning and not about matter, and the record's own no to families, to the parting of the force and to any memory of the word; that gravity is put in and taken to where nobody has seen it hold; that only a few turns may fit, with no number named; that nearly all of it is in books since 1970 and that the two amounts are our two records is a reading; that the spread of starts is put in; that the order is this space's own and no clock for other histories; the sentence on the five lines. Nobody has checked the scene but me.
