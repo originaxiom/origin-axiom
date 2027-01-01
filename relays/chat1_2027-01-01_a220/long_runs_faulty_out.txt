@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "relays/chat1_2027-01-01_a220/long_runs.py", line 4, in <module>
+    with contextlib.redirect_stdout(io.StringIO()): exec(compile(open(os.path.join(here, 'seam_apart.py')).read().split("runs = [(tk.kind")[0], 'seam_apart', 'exec'), ns)
+                                                         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "seam_apart", line 4
+    with contextlib.redirect_stdout(io.StringIO()): exec(compile(open(os.path.join(here, 'their_sign.py')).read().split("
+                                                                                                                        ^
+SyntaxError: unterminated string literal (detected at line 4)

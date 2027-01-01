@@ -1,7 +1,7 @@
 """A220, third program: long hidden runs on the coloured five points. Exact, modulo two."""
 import os, io, contextlib, itertools, collections, functools, random, time
 here = os.path.dirname(os.path.abspath(__file__)); ns = {'__file__': os.path.join(here, 'seam_apart.py'), '__name__': 'x'}
-with contextlib.redirect_stdout(io.StringIO()): exec(compile(open(os.path.join(here, 'seam_apart.py')).read().split("runs = [(tk.kind")[0], 'seam_apart', 'exec'), ns)
+with contextlib.redirect_stdout(io.StringIO()): exec(compile(open(os.path.join(here, 'seam_apart.py')).read().split("\nruns = [(tk.kind")[0], 'seam_apart', 'exec'), ns)
 pm, pinv, table, sh, tk, three, four, reduce_by, insert, act = (ns[k] for k in ('pm', 'pinv', 'table', 'sh', 'tk', 'three', 'four', 'reduce_by', 'insert', 'act'))
 rnd = random.Random(229); red, inv, com = tk.red, tk.inv, tk.comm; loops = [(1,), (2,), (3,), (-3, -2, -1)]; o0 = com(com((1,), (2,)), com((1,), (2, 3)))
 rw = lambda m: red(tuple(rnd.choice((1, 2, 3, -1, -2, -3)) for _ in range(m))); turn = lambda q, w: red(q+w+inv(q))
