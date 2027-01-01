@@ -1,0 +1,17 @@
+opt=
+base quartets 1496
+(1, 1, 1, 2, 2, 2) costs 64 72 72 84 signed contrast 4
+(1, 1, 2, 1, 2, 2) costs 62 72 72 84 signed contrast 2
+one-class quartets 90
+long pair 101 4 2
+long pair 102 4 4
+exit=0
+opt=--no-parity
+FAIL ('counts', (1,), (1,), 4, ()) actual -2 expected 2
+exit=1
+opt=--directed
+FAIL ('counts', (1,), (1,), 4, ()) actual 2 expected 1
+exit=1
+opt=--no-guards
+FAIL ('counts', (1,), (1,), 4, ()) actual 1 expected 2
+exit=1
