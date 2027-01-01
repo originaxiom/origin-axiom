@@ -23,6 +23,14 @@ four steps equally likely: the chance ever to be back at the start is about **0.
 same four steps would bring the walk back with certainty, slowly (0.64 after 400 steps). *Here the two sides do meet:*
 each step may be cancelled by its opposite, and still one gets away.
 
+> **Corrected the same day, after M230; main found both, and I made both again (`after_m230.py`).**
+> *(1)* In the first program's output "at most about 0.358" is wrong: it is a floor. The rate still rises at 30 steps
+> and can never fall. Solved with the walk stopped further and further out, the chance settles at **0.361.**
+> *(2)* The control shows less than it seems to. Six steps in three directions, where order does not matter, get
+> away too: back with a chance of 0.34 only (Polya). **So getting away does not show that order matters. The speed
+> does:** from 200 to 400 steps ours gets twice as far, in the logarithm of its size, and the three directions 1.41
+> times as far. Main had this (B1662).
+
 **This arrow has two heads.** The rule is the same forwards and backwards, so from any start the walk gets away both
 ways. Every place on it has a *before* that lies towards the start and an *after* that lies away from it, on both
 sides. The archive has the picture (P006), with its fence: it is so for every map of its sort and not for ours alone.

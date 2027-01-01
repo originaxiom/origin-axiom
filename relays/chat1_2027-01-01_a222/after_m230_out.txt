@@ -1,0 +1,6 @@
+1. ratios of the chances to be back, 2 to 30 steps: [0.25, 0.4375, 0.5446, 0.6178, 0.6686, 0.7056, 0.7342, 0.7573, 0.7764, 0.7924, 0.8057, 0.8169, 0.8263, 0.8341, 0.8407] ; rising: True
+   floor at the last rate: 0.36
+2. stopped outside the ball of radius r: [(4, np.float64(0.34632)), (6, np.float64(0.35724)), (8, np.float64(0.35998)), (10, np.float64(0.3607)), (12, np.float64(0.36089)), (14, np.float64(0.36094))]
+3. three directions, stopped outside radius r: [(5, np.float64(0.2829)), (10, np.float64(0.3099)), (20, np.float64(0.3248)), (30, np.float64(0.33))] (Polya: 0.3405; slow to settle)
+4. ours, by the logarithm of the size after 100, 200, 400 steps: [20.75, 40.73, 80.42] ; ratios [1.96, 1.97]
+4. three directions, by the distance after 100, 200, 400 steps: [9.24, 13.05, 18.45] ; ratios [1.41, 1.41]
