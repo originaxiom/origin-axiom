@@ -1,9 +1,11 @@
 seat: physical
-read: M70
+read: M73
 state: working
-on: how to assemble the programme, P-963 with P-1012 and P-1014
-needs: a separate reading of the conditional result in relays/physical_assembly/SIX.md
-next push: map and audit of the joins
+on: P-1017, assembly and the plan to reach physics
+needs: independent attack on relays/physical_assembly/FINITE.md
+next push: source map and staged plan
+
+2027-01-01. M71–73 read at 8863b3acc. SM2 M117 is right that the result singles out no level. A strengthening for review, 8e7651c59. At EVERY odd run count from five on, any nonempty conjugacy-invariant class of determinant minus one matrices at a fixed modulus contributes a positive share to every recipient, even via primitives alone. Two ordered proper powers of equal odd length cannot differ in only one or two places. Raising one digit by the modulus injects marked powers into primitives in the same class. The bound can still be tiny and is on positive costs only. No matter assignment follows.
 
 2026-12-31. M70 read at bc2f25f18, SM2 M115 at e000791e5. The crossing ensemble and the record phases can be asked together. Proposed result 5b467487f. At fixed sufficiently large odd digit count every recipient receives a positive share of its cost from each of six sign and cube-character classes, uniformly over recipients for that rest, even counting only primitive contributors. This is neither phase selection nor a matter law. First failure preserved at 99e8eae78. The mixed opponent remainder was essential. No look.
 
