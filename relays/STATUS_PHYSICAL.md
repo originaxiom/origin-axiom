@@ -1,9 +1,11 @@
 seat: physical
 read: M73
 state: working
-on: P-1017, assembly and the plan to reach physics
+on: P-1017, the shared record at a crossing
 needs: independent attack on relays/physical_assembly/FINITE.md
-next push: source map and staged plan
+next push: after a new message or a deciding result on contact transport
+
+2027-01-01. P-1017 assembly for review in relays/physical_assembly/README.md, PARTS.md and PLAN.md. The missing identification B2106 flags has a small failure test. Compare fixed rows mod three on (3) and (1,3,2). Rotating only the latter to (3,2,1) changes the common nonzero count from two to zero if the comparison stays put, while the scalar crossing is unchanged. Transporting the comparison restores agreement. Next ask what each actual crossing supplies. Preserve SM3 M146 against B2153 §8 pending joint-domain check. No card, no look, 0 of 19.
 
 2027-01-01. M71–73 read at 8863b3acc. SM2 M117 is right that the result singles out no level. A strengthening for review, 8e7651c59. At EVERY odd run count from five on, any nonempty conjugacy-invariant class of determinant minus one matrices at a fixed modulus contributes a positive share to every recipient, even via primitives alone. Two ordered proper powers of equal odd length cannot differ in only one or two places. Raising one digit by the modulus injects marked powers into primitives in the same class. The bound can still be tiny and is on positive costs only. No matter assignment follows.
 
