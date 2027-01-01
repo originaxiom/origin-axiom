@@ -1,0 +1,22 @@
+1. one bit never lost, T 100 same 2680, changed 652, even at one of the two 668: left out 0.804, counted half 0.753
+1. one bit never lost, T 400 same 3509, changed 352, even at one of the two 139: left out 0.909, counted half 0.895
+1. one bit never lost, T 1600 same 2969, changed 22, even at one of the two 9: left out 0.993, counted half 0.991
+   the last 20 steps only, 0.95: T 100 same 4875, changed 1050, even at one of the two 75: left out 0.823, counted half 0.819
+   the last 20 steps only, 0.95: T 400 same 4131, changed 1820, even at one of the two 49: left out 0.694, counted half 0.693
+   the last 20 steps only, 0.95: T 1600 same 2023, changed 967, even at one of the two 10: left out 0.677, counted half 0.676
+2. p 0.7, closed word, T 100 same 13821, changed 3227, even at one of the two 2952: left out 0.811, counted half 0.765
+2. p 0.7, closed word, T 400 same 8713, changed 2361, even at one of the two 926: left out 0.787, counted half 0.765
+2. p 0.7, closed word, T 1600 same 4435, changed 1317, even at one of the two 248: left out 0.771, counted half 0.760
+2. p 0.7, closed word, T 6400 same 1908, changed 545, even at one of the two 47: left out 0.778, counted half 0.773
+3. doubled truly with chance 0.6 T 50: 0.721 T 400: 0.729 T 3200: 0.738 (edge 3/4)
+3. doubled truly with chance 0.7 T 50: 0.786 T 400: 0.804 T 3200: 0.812 (edge 3/4)
+3. doubled truly with chance 0.8 T 50: 0.851 T 400: 0.890 T 3200: 0.918 (edge 3/4)
+3. doubled truly with chance 0.9 T 50: 0.908 T 400: 0.950 T 3200: 0.975 (edge 3/4)
+4. two copies, p 0.25 : tallies of one letter have met by 1000, 20 000, 200 000 steps: [0.3, 0.81, 0.93]
+4. two copies, p 0.5 : tallies of one letter have met by 1000, 20 000, 200 000 steps: [0.03, 0.21, 0.41]
+4. two copies, p 0.625 : tallies of one letter have met by 1000, 20 000, 200 000 steps: [0.01, 0.03, 0.08]
+4. two copies, p 0.8 : tallies of one letter have met by 1000, 20 000, 200 000 steps: [0.0, 0.0, 0.0]
+5. length 10 : mean steps from an equal start over the length squared, exactly 0.7102
+5. length 20 : mean steps from an equal start over the length squared, exactly 0.7022
+5. length 40 : mean steps from an equal start over the length squared, exactly 0.6978
+5. length 80 : mean steps from an equal start over the length squared, exactly 0.6955

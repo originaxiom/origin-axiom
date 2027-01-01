@@ -90,6 +90,8 @@ right in 0.5475 of the cases, and that falls towards a half.
 - **Whoever wants a lasting hand in the state itself must put a preference into the steps,** or make them depend on
   one another. Balanced, independent steps cannot give it, on any group. *That closes a door for good, and says where
   the other ones are.*
+  *(Followed up the same day in A224: dependence on a fixed number of steps back is not enough either; something must
+  never be forgotten.)*
 
 **What it does not say.** A hand here is a word that differs from its mirror word, or a shape that does. It is not the
 hand of a particle, and nothing here makes it one. That the four steps are alike and independent is laid down and not
