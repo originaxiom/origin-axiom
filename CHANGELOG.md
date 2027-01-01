@@ -1,5 +1,11 @@
 # Changelog
 
+## S315s THE TWO HANDS ARE TWO (row 2807; P-1017) (2027-01-01)
+
+- **Row 2807:** sm3's hostile reading of B2153, section 8 (M146). **Row 2808:** the web seat's A224.
+- **B2153:** a box at the head of section 8 and four brackets in it; section 10; a ninth test; the verdict marks the sentence as false and carries a label for it. Brackets in sections 5 and 9 name who had what first (B1951 and B1934; B1479; the listening seats' row F6).
+- **docs/ERROR_LEDGER.md:** main's own entry, with a step of the landing. **P-1017.**
+
 ## S315r THE TWO HANDS, FROM TWO SIDES (rows 2805, 2806; P-1017) (2027-01-01)
 
 - **Rows 2805, 2806:** the web seat's A222 corrected and its A223. **Rows 2797, 2800, 2804:** dated brackets, the seat's own corrections.

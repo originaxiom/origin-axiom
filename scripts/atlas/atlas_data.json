@@ -21327,8 +21327,11 @@
   "B2153": {
    "slug": "the bottom of the listening seats ladder is our moves its three things are the three moves read by parity its four things the four ways the tick turns the state that no move disturbs and past them the moves act through no level",
    "motifs": [
+    "closing",
+    "choice",
     "coupling",
     "eisenstein",
+    "z3_generation",
     "amphichiral_cp",
     "torsion",
     "wrt_quantum"

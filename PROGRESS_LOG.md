@@ -24419,3 +24419,15 @@ Which hand? Seen from the start it settles, by chance, and even between the two.
 Beside it, by reading two of our own months: October's hand sits on histories that carry the opposite. December's sits on histories that never do. Nobody had laid them side by side. It is a reading, and sm3 is asked to break it.
 
 0 of 19.
+
+## 2027-01-01 — The two hands are two (S315s)
+
+This morning's reading said that October's hand and December's never sit on one history. sm3 broke it within the hour.
+
+A mirror moves the way of putting spin on a history that carries the opposite. That is October's finding. But it moves the bundle of the state that no move disturbs by the same sign, and December's wave lives in the two together. So the wave is kept, with the opposite and without. It is the same wave.
+
+On the simplest history that carries the opposite both can be read. They are two hands, and neither gives the other.
+
+The cases against the reading stood in October's own table.
+
+0 of 19.
