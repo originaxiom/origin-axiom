@@ -1,0 +1,21 @@
+1. w 2.2: a pair drifts 0.0277 +- 0.0004 a step; a free third gains -0.0170 +- 0.0008 on it
+1. w 2.3: a pair drifts 0.0336 +- 0.0003 a step; a free third gains -0.0105 +- 0.0007 on it
+1. w 2.4: a pair drifts 0.0367 +- 0.0003 a step; a free third gains +0.0007 +- 0.0007 on it
+1. w 2.5: a pair drifts 0.0393 +- 0.0003 a step; a free third gains +0.0123 +- 0.0007 on it
+1. w 2.6: a pair drifts 0.0427 +- 0.0003 a step; a free third gains +0.0217 +- 0.0006 on it
+1. w 3: a pair drifts 0.0480 +- 0.0003 a step; a free third gains +0.0706 +- 0.0006 on it
+1. w 4: a pair drifts 0.0545 +- 0.0003 a step; a free third gains +0.1767 +- 0.0006 on it
+1. w 8: a pair drifts 0.0590 +- 0.0004 a step; a free third gains +0.4274 +- 0.0008 on it
+1. w 1000: a pair drifts 0.0622 +- 0.0004 a step; a free third gains +0.8706 +- 0.0007 on it
+2. w 2.2, each answering to one of its 1 nearest, 3 from one start, 5000 steps each: groups {(1, 2): 36, (3,): 4}
+2. w 4, each answering to one of its 1 nearest, 3 from one start, 1200 steps each: groups {(3,): 40}
+2. w 4, each answering to one of its 1 nearest, 4 from one start, 1200 steps each: groups {(2, 2): 40}
+2. w 4, each answering to one of its 1 nearest, 5 from one start, 1200 steps each: groups {(2, 3): 40}
+2. w 4, each answering to one of its 1 nearest, 6 from one start, 1200 steps each: groups {(2, 2, 2): 39, (3, 3): 1}
+2. w 4, each answering to one of its 1 nearest, 7 from one start, 1200 steps each: groups {(2, 2, 3): 40}
+2. w 8, each answering to one of its 1 nearest, 3 from one start, 1200 steps each: groups {(3,): 40}
+2. w 8, each answering to one of its 1 nearest, 6 from one start, 1200 steps each: groups {(2, 2, 2): 34, (3, 3): 6}
+2. w 8, each answering to one of its 2 nearest, 4 from one start, 1200 steps each: groups {(4,): 40}
+2. w 8, each answering to one of its 2 nearest, 5 from one start, 1200 steps each: groups {(5,): 40}
+2. w 8, each answering to one of its 2 nearest, 6 from one start, 1200 steps each: groups {(3, 3): 40}
+2. w 8, each answering to one of its 2 nearest, 7 from one start, 1200 steps each: groups {(3, 4): 40}
