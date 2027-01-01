@@ -1,0 +1,34 @@
+opt=
+base angle numerators [-32, 40]
+j 1 separation in x 125/84233 both regular
+j 2 separation in x 18869/1779290201 both regular
+j 3 separation in x 2754125/37926154776233 both regular
+j 4 separation in x 402084005/808357716084167993 both regular
+j 5 separation in x 58701509981/17229336373064885581001 both regular
+j 6 separation in x 8570018373845/367226074639793130018475673 both regular
+j 7 separation in x 1251163981070765/7827056537644288052050779822953 both regular
+j 8 separation in x 182661371217958469/166825882676124124155793642582113401 both regular
+PASS split
+same=max, opposite=min by orbit size [(1, 1268), (2, 72), (4, 55)]
+varying fixed rows [(2, 4), (3, 6), (5, 0)] varying lines mod 3 16
+(3,) (1, 3, 2) one turn Counter({0: 14, 2: 6}) same side Counter({0: 12, 2: 6}) lines Counter({1: 12, 0: 4, 2: 4})
+squares at the same placements Counter({8: 20})
+(1, 3) (2, 3) one turn Counter({0: 16, 2: 4}) same side Counter({0: 16, 2: 4}) lines Counter({0: 16, 1: 4})
+PASS all
+exit=0
+opt=--no-edit
+base angle numerators [-32, 40]
+FAIL point never splits
+exit=1
+opt=--omit-double
+same=max, opposite=min by orbit size [(1, 1268), (2, 72), (4, 55)]
+varying fixed rows [(2, 4), (3, 6), (5, 0)] varying lines mod 3 16
+(3,) (1, 3, 2) one turn Counter({0: 14, 2: 6}) same side Counter({0: 12, 2: 6}) lines Counter({1: 12, 0: 4, 2: 4})
+FAIL double
+exit=1
+opt=--turn-one
+FAIL ('sector/max', (1,), (2,), (Fraction(1, 1), Fraction(1, 1)), (Fraction(2, 1), Fraction(1, 1)), {(1, -3, 0, -1): -2, (1, -1, 0, 1): 6, (1, -1, 1, -2): 2, (1, -3, 1, -2): -6})
+exit=1
+opt=--unsigned
+FAIL ('sector/max', (1,), (2,), (Fraction(1, 1), Fraction(1, 1)), (Fraction(2, 1), Fraction(1, 1)), {(1, -3, 0, -1): -2, (1, -1, 0, 1): 6, (1, -1, 1, -2): 2, (1, -3, 1, -2): -6})
+exit=1
