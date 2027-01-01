@@ -58,6 +58,19 @@ is to come from the mathematics and not from our hand, it is not here. *What has
 singles out one such rule, or one direction to run it in. The record's oldest rule, a to ab and b to a, can be undone;
 it was never of this sort.
 
+> *Corrected 2027-01-01, after M229.* The last sentence above is wrong as it stands. "It was never of this sort" is
+> so for the moves, where undoing is allowed. **On words without inverses the oldest rule is of this sort:** it
+> never makes two b in a row and never begins with b, so of the words of length n it reaches 1, 2, 3, 5, 8, 13, 21
+> (n from 2 to 8; counted again here, and the two conditions are the only ones), and the rest come from no word.
+> The record has had this as the arrow's home since August (B1083) and moved it in October, when undoing was made
+> legal (B1662). *I had named "rules without undoing" in my sweep and not opened these two pages.*
+>
+> **So the fork is this.** With words that only add, there is an arrow, and the sign that negates both records, my
+> *opposite*, is never reached. With undoing allowed, the opposite is there and the arrow is gone. Main lays this
+> down as a laying together and nothing more, since the two speak of different objects; I add nothing to it. But it
+> answers the last question of this page in part: *nothing has to single out a rule that only goes forward. The
+> record's first rule is one, as long as nothing may be taken back.*
+
 **Swept:** rules without undoing are on record in many places (the trace maps, the drift, the census); nobody has sent
 hidden runs through them, for those are new since A216. **Literature:** not searched.
 
