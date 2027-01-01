@@ -28,8 +28,8 @@ def groups(args):
     return tuple(sorted(Counter(root(i) for i in range(N)).values()))
 if __name__ == "__main__":
     with Pool(2) as po:
-        for w in (1, 2.2, 2.3, 2.4, 2.5, 2.6, 3, 4, 8, 1000):
-            x = po.map(drift, [(w, 60000, int(w*100)*1000+i) for i in range(40)], 2); V = sum(x)/40; e = (sum((y-V)**2 for y in x)/40/39)**.5
+        for w in (2.2, 2.3, 2.4, 2.5, 2.6, 3, 4, 8, 1000):
+            x = po.map(drift, [(w, 40000, int(w*100)*1000+i) for i in range(40)], 2); V = sum(x)/40; e = (sum((y-V)**2 for y in x)/40/39)**.5
             print(f"1. w {w}: a pair drifts {V:.4f} +- {e:.4f} a step; a free third gains {(w-2)/(3+w)-2*V:+.4f} +- {2*e:.4f} on it", flush=True)
-        for w, k, Ns, n in ((2.2, 1, (3, 4, 5), 6000), (4, 1, (3, 4, 5, 6, 7), 4000), (8, 1, (3, 6), 4000), (8, 2, (4, 5, 6, 7), 3000)):
+        for w, k, Ns, n in ((2.2, 1, (3,), 5000), (4, 1, (3, 4, 5, 6, 7), 1200), (8, 1, (3, 6), 1200), (8, 2, (4, 5, 6, 7), 1200)):
             for N in Ns: print(f"2. w {w}, each answering to one of its {k} nearest, {N} from one start, {n} steps each: groups", dict(Counter(po.map(groups, [(w, k, N, n, int(w*100)*10**6+k*10**5+N*1000+i) for i in range(40)], 2)).most_common()), flush=True)
