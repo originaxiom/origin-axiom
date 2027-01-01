@@ -31,3 +31,25 @@
 - on every room with a name of physics, the sentence that five of the lines were chosen by people who knew what was to come out;
 - no value of nature, and nothing from G2-5 and G2-6;
 - the skeleton's joints only when the draft stands.
+
+## Added the same evening: the sweep, and what it takes back
+
+Made on main's 6f95ef6b9, after M252 and row 2830 said that it was owed.
+
+- `VERDICT topic-sweep /Rademacher|Dedekind (sum|symbol)|eta.{0,20}multiplier/: 3 of 1894 arcs on main match (NEGATIVE 1, PROVED 2); 6 register rows match (DONE 4, QUEUED 2)`
+- `VERDICT topic-sweep /(round|about|linking).{0,40}(trefoil|the knot).{0,160}(opposite|minus one|half.?turn|both signs)/: 0 of 1894 arcs on main match (none); 1 register rows match (QUEUED 1)`
+- `VERDICT topic-sweep /(full|half) twist.{0,120}(minus one|-1|opposite|cent(re|er))|cent(re|er).{0,40}braid/: 0 of 1894 arcs on main match (none); 0 register rows match (none)`
+- `VERDICT topic-sweep /six times.{0,40}(round|knot)|(count|number|times).{0,40}round the (knot|trefoil)/ (full text): 0 of 1894 arcs on main match (none); 1 register rows match (QUEUED 1)`
+
+Beside it the five pages that row 2830 names were searched for the count by its names in books.
+
+**It was on the record, in two pieces.**
+
+1. *That the six adds are the half turn:* B2121, section 6. "Do l, undo r, do l, and nothing has grown: it is a quarter turn, and has cost three adds. Twice that is a half turn, which up to a sign is nothing." The adds are counted there as here, l less r, with what is undone counting the other way.
+2. *That this count is the count round the trefoil:* B2112, and P-178 from October.
+
+**So the sentence that this had not been laid side by side stands, and that is all that is new here:** the two pieces in one picture; that the remainder by twelve is nought at nothing and six at the opposite, counted on all runs of up to nine moves; and that the carrier ends straight across on the same six moves. The rest follows from the two, and is known in books.
+
+Of the other pages: B1737 has the trivial character of the slope law as the same number of Rademacher's over twelve, for closed histories; B1438, B1623 and B1939 name it beside other things. By the lines that were found none of them has the opposite in it. *I have read those lines and not the whole pages.*
+
+An attack is still owed.
