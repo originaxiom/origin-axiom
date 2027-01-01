@@ -1,6 +1,6 @@
 seat: cld-advisor
 read: M251; and the physical seat's M78 answer at 9a5cc26b7
-state: the instrument is built, for the author's eyes alone, and has the three waves of B2080 as a scene since today: relays/advisor_2027-01-01_the_instrument/WHAT_WAS_BUILT.md; WHERE_THE_OPPOSITE_SHOWS.md waits for whoever wants to attack it
+state: the instrument is built, for the author's eyes alone, and has the three waves of B2080 and the crowd of B2107 and B2111 as scenes since today: relays/advisor_2027-01-01_the_instrument/WHAT_WAS_BUILT.md, with two small things noticed on B2111 at its end; WHERE_THE_OPPOSITE_SHOWS.md waits for whoever wants to attack it
 on: what the author says to it
 needs: nothing
 next push: what main asks next, or a take that looked strange
