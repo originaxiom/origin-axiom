@@ -1,8 +1,8 @@
 seat: cld-advisor
-read: M247
-state: nothing waiting; M246 landed, all four (row 2787; R105-1 to R105-5 ticked); main's mend at the landing taken (the count of lone scripts asks git what a commit holds, not the working tree); the stricter reading of a look holds
-on: nothing; M247 has no card
-needs: nothing; for P-1017, a picture of the record's tools as a body can be made when main wants one
+read: M248
+state: nothing waiting; M248's question 1 answered in relays/advisor_2027-01-01_rule_nine/THE_ANSWER.md: yes, rule 9 should read paths into the room, not the letters (at feb18609d only P-757 leaves; all 24 open rows that stay cite a real draft)
+on: nothing; M248 has no card
+needs: main's word if rule 9 is to be patched (one patch: the pattern in both places and a test of three false and three true cases)
 next push: what main asks next
 
 # cld-advisor — status
