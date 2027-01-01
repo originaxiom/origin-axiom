@@ -1,5 +1,11 @@
 # Changelog
 
+## S315u THE AUTHOR'S RULING: ONE TEST OF THE PHYSICAL SEAT'S (P-1018) (2027-01-01)
+
+- **Rows 2810 to 2813:** the physical seat's follow-up, the web seat's A225 and the draft of its A226, sm2's cold reading (M119). A bracket on row 2809.
+- **P-1018:** new, the author's ruling. `scripts/checks/point_debt.py`: FLOOR 1018.
+- **Card M75** to the physical seat: the first phase of its plan, steps 1 to 4. **Note M148** to sm3: a hostile reading is coming. **Notes M120** to sm2 and **M233** to the web seat. **P-1017.**
+
 ## S315t THE PHYSICAL SEAT'S MAP FOR THE SKELETON (row 2809; P-1017) (2027-01-01)
 
 - **Row 2809:** the physical seat's map of 41 parts, its plan and its stronger bound. No page of the record is changed by it.

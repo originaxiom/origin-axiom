@@ -121,13 +121,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1017 |
-| … “QUEUED” | 300 |
+| register points | 1018 |
+| … “QUEUED” | 301 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2809 |
+| harvest rows (the last number) | 2813 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -151,8 +151,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 152)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 153)
 
+- **P-1018** (LEAD, 2027-01-01) — “WHAT ONE MEETING OF TWO HISTORIES KEEPS (the author's ruling of 2027-01-01 on the physical seat's proposal, row 2809; asked by main and answered with a yes): **the first test of that seat's plan is t…”
 - **P-1017** (LEAD, 2026-12-31) — “THE SKELETON OF THE WHOLE (the author's direction, 2026-12-31, in the evening): put all the parts of our mathematics into one body, see what unites them, let the mathematics say what the whole is wit…”
 - **P-1016** (LEAD, 2026-12-31) — “SINCE WHEN IS SPACE FLAT AND STILL? (the author, on a page of the web seat's and on main's own: *the whole history of this record speaks against it.*) **It is ours, and of December:** the four came i…”
 - **P-1014** (LEAD, 2026-12-31) — “WE LISTEN, AND DO NOT FORBID (the author's word on a sentence of main's). Main had written that three families of the force's own are a contradiction *because we also insist that nothing else exists.…”
@@ -192,10 +193,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-951** (LEAD, 2026-12-26) — “A RELATION THAT MANY HISTORIES KEEP (Meditation of 2026-12-26: the closed line, TWO_MOVES, section 5): it is worth more than a number that one history has. One is there, that no term at a place parts…”
 - **P-947** (LEAD, 2026-12-26) — “ARE THE QUESTIONS THE WRONG ONES? (the author's, in the pause, in plain words.) Of the 48 entries from P-893 to P-942 that are questions about 38 name something of the textbook's, a family, a force,…”
 - **P-946** (LEAD, 2026-12-26) — “WHAT CANCELS WITH WHAT? (the closed line, notes for the pause, 4 and 7.) This record holds what remains and has never written down the pairs that cancel; *that would be the law.* And a nought is forc…”
-- **P-945** (LEAD, 2026-12-26) — “WHAT DOES A HISTORY DO WHILE IT GOES ON? (sm3, stepping back, section 5; agy, its second door; agy-002; each alone.) Everything that stands has been counted on closed histories, on which in the end n…”
 
 ## The last landings (CHANGELOG)
 
+- “S315u THE AUTHOR'S RULING: ONE TEST OF THE PHYSICAL SEAT'S (P-1018) (2027-01-01)”
 - “S315t THE PHYSICAL SEAT'S MAP FOR THE SKELETON (row 2809; P-1017) (2027-01-01)”
 - “S315s THE TWO HANDS ARE TWO (row 2807; P-1017) (2027-01-01)”
 - “S315r THE TWO HANDS, FROM TWO SIDES (rows 2805, 2806; P-1017) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315p AFTER THE NEUTRAL PAIRS (row 2803; P-1005) (2027-01-01)”
 - “S315o NO ARROW IN HIDING, AND A FORK THAT WAS ALREADY NAMED (rows 2801, 2802; P-1017) (2027-01-01)”
 - “S315n THE LIMB THAT IS MISSING (row 2800; P-1017) (2027-01-01)”
-- “S315m RULE 9 READS A PATH INTO THE ROOM (the builder's M249; row 2799; P-757) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315t).** **The physical seat has made a map of its own for the skeleton** (row 2809; P-1017): 41 parts from why there is a distinction to a statement that nature can reject, each with what it assumes, gives and still owes. *Its candidate for what unites them is a shared record of transformations.* It proposes to work first on what one history can transmit to another; the proposal is before the author and nothing is begun. It has a stronger bound, from the fifth run on and for every modulus; a cold reading is asked of sm2 (M119). 0 of 19.”
+“LATEST (2027-01-01, S315u).** **The author has ruled on the physical seat's proposal: its first test is to be run, and that alone** (P-1018; card M75). *What does one meeting of two histories keep, before anything is added up, and does the meeting itself say which record of the one goes with which record of the other?* It can end three ways: one answer, two that both fit, or none for a named channel. sm3 attacks what comes out. Nothing else of the plan is begun, no data is looked at, and the roadmap is as it was. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

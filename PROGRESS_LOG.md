@@ -24441,3 +24441,17 @@ Its answer to what unites the parts is a shared record of transformations. The d
 It has one small case that shows the danger. Two closed histories are compared. Start the second at another place, and what they share is gone, while the count of their crossings stays as it was.
 
 0 of 19.
+
+## 2027-01-01 — What a meeting keeps (S315u)
+
+The author has ruled on the physical seat's proposal. One test is to be run, and nothing else of the plan.
+
+When two histories meet, what does the single meeting keep, before anything is added up? And does the meeting itself say which record of the one goes with which record of the other, with no common start laid down?
+
+It can come out three ways: one answer, two that both fit, or none at all. sm3 will attack whichever it is.
+
+Three seats, each by itself, had come to the same missing part: a record that changes what happens next.
+
+While this was being written the web seat answered from its own side. One history that goes on has nothing that lasts, and two have nothing. Three have a place, where their ways part. Many have a space of places. A crowd can find the beginning that no one of them has. And nothing acts: the histories take no notice of one another.
+
+0 of 19.
