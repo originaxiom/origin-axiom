@@ -1,0 +1,4 @@
+control, 3000 triples: same told from the second True ; two exchanged turn it over True ; both mirrors turn it over True True
+T 25 to 100, 6000 times: two: same 2652, changed 1315, even 2033 -> 0.669 | three: same 5445, changed 529, none 26; one way round 0.509 | four: the number moved by less than 0.01 in 0.1770, median move 1.1e-01
+T 100 to 400, 4000 times: two: same 2268, changed 1064, even 668 -> 0.681 | three: same 3995, changed 5, none 0; one way round 0.501 | four: the number moved by less than 0.01 in 0.9657, median move 9.9e-07
+T 400 to 1600, 1500 times: two: same 913, changed 460, even 127 -> 0.665 | three: same 1500, changed 0, none 0; one way round 0.481 | four: the number moved by less than 0.01 in 1.0000, median move 4.3e-14
