@@ -1,0 +1,14 @@
+1. matrices of determinant one modulo 4: 48 ; of trace nothing: 12 ; pairs of them whose product also has trace nothing: 0
+2. near pairs, by e and v(z), full reckoning against the law
+   e = 3  v(z) = 4  {'TELLS': 5}
+   e = 3  v(z) = 5  {'TELLS': 5}
+   e = 3  v(z) = 5  exception {'inside': 4}
+   e = 3  v(z) = 6  {'inside': 6}
+   e = 3  v(z) = 6  exception {'inside': 3}
+   e = 3  v(z) = 7  {'inside': 5}
+   e = 3  v(z) = 8  {'inside': 3}
+   e = 4  v(z) = 6  {'TELLS': 3}
+   e = 4  v(z) = 7  {'TELLS': 4}
+   e = 4  v(z) = 8  {'inside': 4}
+   e = 4  v(z) = 9  {'inside': 4}
+   differing from the law: [] 427 s

@@ -1,0 +1,1 @@
+15000 draws; lattice, criterion on a, b, c, and rule, each differing from the span: [0, 0, 0]
