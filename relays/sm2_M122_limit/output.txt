@@ -1,0 +1,17 @@
+limit: meet on both [('2.5', '8.5'), ('2.5', '8.5')]  shared fixed rows modulo 3: [0, 2]
+j = 0: f(B_j, q) = +0.6  first branch off the mirror by -2.143e-1, rows 0;  second +5.000e-1, rows 2
+j = 1: f(B_j, q) = -0.6  first branch off the mirror by +2.333e-3, rows 0;  second +3.817e-3, rows 2;  shrinks by -91.86
+j = 2: f(B_j, q) = +0.6  first branch off the mirror by -1.590e-5, rows 0;  second -2.651e-5, rows 2;  shrinks by -146.70
+j = 3: f(B_j, q) = -0.6  first branch off the mirror by +1.089e-7, rows 0;  second +1.815e-7, rows 2;  shrinks by -145.99
+j = 4: f(B_j, q) = +0.6  first branch off the mirror by -7.461e-10, rows 0;  second -1.244e-9, rows 2;  shrinks by -145.99
+j = 5: f(B_j, q) = -0.6  first branch off the mirror by +5.111e-12, rows 0;  second +8.518e-12, rows 2;  shrinks by -145.99
+j = 6: f(B_j, q) = +0.6  first branch off the mirror by -3.501e-14, rows 0;  second -5.834e-14, rows 2;  shrinks by -145.99
+j = 7: f(B_j, q) = -0.6  first branch off the mirror by +2.398e-16, rows 0;  second +3.996e-16, rows 2;  shrinks by -145.99
+j = 8: f(B_j, q) = +0.6  first branch off the mirror by -1.642e-18, rows 0;  second -2.737e-18, rows 2;  shrinks by -145.99
+minus the square of the greater root of H: -145.99
+
+the one line, in whole numbers: B_j = e_j t_j H + (something) 1 - (- 1)^j adj X, with H^j = e_j H + e' 1, t_j = trace of H^j X; so f(B_j, .) = e_j t_j f(H, .) + (- 1)^j f(X, .)
+   j = 1: e_j t_j = 65
+   j = 2: e_j t_j = 9432
+   j = 3: e_j t_j = 1377065
+   exact for j = 0 to 40: True
