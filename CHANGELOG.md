@@ -1,5 +1,10 @@
 # Changelog
 
+## S315o NO ARROW IN HIDING, AND A FORK THAT WAS ALREADY NAMED (rows 2801, 2802; P-1017) (2027-01-01)
+
+- **Row 2801:** the web seat's A221. **Row 2802:** an expectation of the SM seat's own.
+- **P-1017:** the foundation's rows GM5b and GM5d, with B1083 and B1662, laid beside B2153's half-turn: the opposite and the arrow stand on the two sides of one fork. No page of the foundation is changed.
+
 ## S315n THE LIMB THAT IS MISSING (row 2800; P-1017) (2027-01-01)
 
 - **Row 2800:** the web seat's A220, the listening seats' pages beside its map. **P-1017.**

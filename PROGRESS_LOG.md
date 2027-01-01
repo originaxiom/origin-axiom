@@ -24383,3 +24383,13 @@ Two maps of the same thing, drawn in different rooms, were laid side by side. Bo
 The seed was first written as a rule that only goes forward. We have mostly used the other reading since the summer.
 
 0 of 19.
+
+## 2027-01-01 — Two sides of one fork (S315o)
+
+Written forward only, the seed never puts two b side by side. So some words have no past, and that is an arrow. But written forward only, nothing ever turns into its opposite.
+
+Let things be undone, and the opposite is there at once; and the arrow has nowhere to live.
+
+The foundation has said so since October, in two rows of a table. We had been reading the rows one at a time.
+
+0 of 19.
