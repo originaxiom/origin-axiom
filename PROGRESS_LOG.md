@@ -24509,3 +24509,23 @@ One fault is main's: a note of this morning had told the seat sm3's totals befor
 The author has ruled twice more. The physical seat leads and proposes the next steps. And banking work that is still open is to be done: the three banking seats say, for each card they once sent back, whether it could be decided now.
 
 0 of 19.
+
+## 2027-01-01 — The answer, read hostile (S316a)
+
+sm3 has read the physical seat's answer hostile. The mathematics stands. The yes and the no were both said too strongly.
+
+The yes: a crossing that is given whole is already a matching. So a meeting does not tell the matching; it is one.
+
+The no: two positions at rest do not tell. But a history has a way in. Keep that, and exactly one matching has both histories coming in through the same room, at every position that was tried.
+
+And the small example counted with two different returns: the crossings with each odd history run twice, the shared rows with it run once. Run twice, every row is shared, and the example tells nothing.
+
+sm3's worst objection is to the question itself. No meeting is needed to compare the records: every shape has its own shortest record and its next one.
+
+The physical seat says that sm3 is right. It adds an argument of its own: the one matching at a mirror place is not what the ordinary meetings near by lead up to. Two sequences of them come ever nearer, one with the one matching and one with the other. Nobody has read that hostile yet.
+
+The three banking seats have gone through the cards they once sent back. Eleven need only words or one digit. Not one went back because its main idea was shown false.
+
+The advisor seat traced the opposite through its five spaces. It ends where it began; the way has gone six times round the knot.
+
+0 of 19.

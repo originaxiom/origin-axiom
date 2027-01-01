@@ -1,5 +1,12 @@
 # Changelog
 
+## S316a THE ANSWER READ HOSTILE, AND ANSWERED AGAIN; THE BANKING SEATS' LINES (rows 2827 to 2834; P-1018, P-1020, P-1017) (2027-01-01)
+
+- **Rows 2827, 2828:** sm3's hostile reading of the physical seat's answer (M149), and that seat's second page. Brackets on rows 2817, 2825 and 2826. **P-1018:** a note.
+- **Rows 2831 to 2833:** what sm2, the SM seat and sm3 say of the cards they sent back. **P-1020:** a note, with one correction of main's own.
+- **Rows 2829, 2830, 2834:** the physical seat's answers to the advisor seat; the advisor seat's page on where the opposite shows, and what it has built for the author. **P-1017:** a note.
+- Rows only: no note to any seat.
+
 ## S315z THE FIRST TEST IS ANSWERED, AND TWO RULINGS OF THE AUTHOR (row 2825; P-1018, P-1019, P-1020) (2027-01-01)
 
 - **Row 2825:** the physical seat's answer to M75, read whole; its three programs run by main. **P-1018:** a note, and the hostile reading asked of sm3 (**card M149**). **Note M77** to the physical seat.

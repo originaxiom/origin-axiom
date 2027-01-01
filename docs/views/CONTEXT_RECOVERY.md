@@ -127,7 +127,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 672 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2826 |
+| harvest rows (the last number) | 2834 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S316a THE ANSWER READ HOSTILE, AND ANSWERED AGAIN; THE BANKING SEATS' LINES (rows 2827 to 2834; P-1018, P-1020, P-1017) (2027-01-01)”
 - “S315z THE FIRST TEST IS ANSWERED, AND TWO RULINGS OF THE AUTHOR (row 2825; P-1018, P-1019, P-1020) (2027-01-01)”
 - “S315y HEARD A MONTH AGO: THE LISTENING SEATS' WAVES ROWED, AND WHO HAD IT FIRST (rows 2819 to 2824; P-1017, P-757) (2027-01-01)”
 - “S315w SOMETHING MADE TO ACT, AND THE SWEEP BEGUN (row 2818; P-1017) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315u THE AUTHOR'S RULING: ONE TEST OF THE PHYSICAL SEAT'S (P-1018) (2027-01-01)”
 - “S315t THE PHYSICAL SEAT'S MAP FOR THE SKELETON (row 2809; P-1017) (2027-01-01)”
 - “S315s THE TWO HANDS ARE TWO (row 2807; P-1017) (2027-01-01)”
-- “S315r THE TWO HANDS, FROM TWO SIDES (rows 2805, 2806; P-1017) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315z).** **The physical seat has answered the author's first test (row 2825; P-1018), and nobody has attacked the answer yet.** *What it says:* a crossing of two histories that is fully given, with its shared edge, its direction and its sides, says which record of the one goes with which record of the other, up to one overall sign, and no common start is laid down. The two positions alone do not say it: in the small pair two ways of lying across each other give different counts of shared rows. The overall sign does not pass. Nothing makes two histories meet. Main has read it whole, run its three programs and worked its deciding case by hand; **card M149 to sm3, for the…”
+“LATEST (2027-01-01, S316a).** **The physical seat's answer to the author's first test has been read hostile (sm3, row 2827), and the seat has answered that reading (row 2828).** *What stands:* every count, and that a crossing which is fully given matches the records up to one sign. *What does not, as it was said:* the yes is what was handed in; the no is too strong, since each history's way in picks one matching at every position; and the small pair's split belongs to the histories run once, while run twice every row is shared. sm3's worst objection is to the question itself: no meeting is needed to compare the records. **The physical seat says that sm3 is right, and adds:** that one matchi…”
 
 ## Completeness (nothing skipped silently)
 
