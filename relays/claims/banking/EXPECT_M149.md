@@ -37,3 +37,47 @@ has already told me.
 The answer is opened alone, because the card names it by its path. The seat's programs and its
 other pages stay closed, and I count with my own program.
 Nothing is compared with a measured value.
+
+---
+
+# Second part: written after ANSWER.md was read, before any program of mine is run
+
+Opened: `relays/physical_assembly/contact/ANSWER.md` @ e7c3d823b, and nothing else there.
+
+Already worked by hand, so no bets: both placements of section 4 carry the second point to the
+first; the rows are (0,2) and (1,1); the tests are -32 and 40 against 1924; the three comparisons
+multiply to [-1 6; 0 1]; the two reflections leave 3 and 81 maps.
+
+## The attacks, and what I bet
+
+A. **The ten.** Same positions, different number of shared rows mod 3. Bet: I get 10, all on an
+   edge or at the square. If other moduli are used the count will be another.
+
+B. **The signs.** The records are said to be matched only up to sign, but the count uses rows that
+   the return leaves alone *with its sign*. For rows up to sign (lines kept, turned over or not)
+   the count must be made again. Bet: the split 6 and 14 changes, and the deciding case still
+   tells its two placements apart.
+
+C. **The run done twice.** The answer takes an odd history twice, as B2106 does. Taken twice, (3)
+   and (1,3,2) leave every row mod 3 alone. So at every meeting all 8 rows are shared, and the
+   small case tells nothing. Certain by hand. Bet: among the 13 histories several more are so.
+
+D. **"The same two instants need not tell us."** At a shape that is its own mirror image both
+   histories bounce off a wall. In one placement both come in together; in the other the one comes
+   in where the other goes out. So the paths themselves, and not only the positions, tell the two
+   placements apart, with no rule added. Bet: at all 1395 positions exactly one placement has both
+   coming in through the same room.
+
+E. **Is a meeting needed at all?** With the exchange among the moves, every shape inside the room
+   has its own two shortest records, each up to sign. That is a common blank that nobody lays
+   down. So for *any* moment of the one and *any* moment of the other there is a matching: shortest
+   with shortest. Bet: at a meeting it is the matching of D, and over all pairs of moments the
+   share with shared rows is near to that at meetings (about a quarter for the small case). If so,
+   the meeting is not what makes the records comparable.
+
+F. **Round a loop of three.** The product is the identity whenever the three lines cross each other
+   in one plane. Bet: for the same three histories there are meetings with the product identity,
+   so the value tells which three meetings were picked, and nothing of the histories.
+
+G. **The raw list.** 6, 8, 4, 2 at middle lengths 0 to 3 in each reading, 40 in all; (1) with (3)
+   four and four; (1) with (1,1) eight empty. Bet: as the answer says.
