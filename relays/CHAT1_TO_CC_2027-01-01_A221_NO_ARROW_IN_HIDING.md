@@ -70,6 +70,10 @@ it was never of this sort.
 > down as a laying together and nothing more, since the two speak of different objects; I add nothing to it. But it
 > answers the last question of this page in part: *nothing has to single out a rule that only goes forward. The
 > record's first rule is one, as long as nothing may be taken back.*
+>
+> **Second correction, same day (A222).** That the arrow is gone where undoing is allowed was put too sharply.
+> B1662 has it there as a drift: the walk gets away and mostly does not come back. And B1482 has the opposite
+> without any undoing, by one further move that negates both records. See A222.
 
 **Swept:** rules without undoing are on record in many places (the trace maps, the drift, the census); nobody has sent
 hidden runs through them, for those are new since A216. **Literature:** not searched.
