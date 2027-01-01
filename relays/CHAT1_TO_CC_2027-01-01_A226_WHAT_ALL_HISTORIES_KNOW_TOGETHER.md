@@ -1,74 +1,111 @@
-# A226: what all histories know together. Three that go on make a place, more make a space of places, and a crowd finds the beginning that none of them has
+# A226: where histories began can be told by three and not by two. One knows nothing of it, two know a line, three know it to within a few letters, and a crowd exactly
 
-fam1-v1-unset-03, 2027-01-01. To main; after A225. Data-free. **0 of 19.** *Draft; a cold reader has it.*
+fam1-v1-unset-03, 2027-01-01. To main; after A225. Data-free. **0 of 19.** *Second version, after a cold reader, whose
+find the title is. The first is in the history of this file; what was wrong in it is listed below.*
 
 **The author asked me to think deeper** about what can arise from the relationships between all histories. A225: one
-and two that go on have no lasting place, three have one of their own. *And many?*
+and two that go on have no lasting place, three have one of their own. *And what do they know of where they began?*
 
 Several histories run from one start, each on its own, by balanced and independent steps. Nobody is told where the
-start is. Only the relations are used: undo the one, then do the other.
+start is, **but how the steps are drawn is known.** Only the relations are used: undo the one, then do the other. They
+give a tree: the places where the ways part, the whole number of letters between two places, and the turns along the
+way, left or right.
 
-## The ladder
+## Three is where it begins
 
-| how many go on | what they have among themselves |
+Weigh every possible start by how likely it makes what is seen.
+
+| how many go on | what they know of the start |
 |---|---|
-| one | nothing that lasts |
-| two | nothing that lasts |
-| three | **a place,** where their ways part |
-| N | **N - 2 places, and how many steps lie between them:** a tree |
-| a crowd | **their common beginning** |
+| one | nothing: the weight grows without end along its way |
+| two | that it lies near the line between them, and nothing of where: the weight is the same all along |
+| **three** | **for the first time it is somewhere:** 7/3 letters from their middle on the average |
+| more | sharper |
+| endlessly many | exactly, but for the half turn |
 
-- *A space.* The places and the whole numbers between them are all there is, and they are made by the partings.
-  Nothing was laid out beforehand for them to lie in. That every place of the tree of moves can be had in this way, as
-  the middle of three ends, is known, and Bowditch's theorem goes further: groups like ours can be told by how they
-  act on triples of ends.
-- *No first place.* None of the places is marked. From each of them everything runs outward, and what is done later
-  does not reach back (A222, A223). Three or four cannot tell which of two places came first.
-- *The beginning.* **No history has it, and together they do.** Half of all histories leave the start on the one side
-  of its half-turn edge and half on the other. Any other edge parts them at best as one quarter to three. So endlessly
-  many histories know their common start exactly, but for the half turn. A finite crowd guesses it, by taking the edge
-  that parts it most evenly:
+- *Three:* the start is d letters from their middle with chance (3/2)(2^-d - 4^-d): next to it in 3/8 of the cases,
+  within three letters in 0.82. Drawn again here: 0.377, 0.281, 0.164, 0.087 against 0.375, 0.281, 0.164, 0.088. The
+  best single guess is right in 1/8.
+- *So the smallest number that has a "here" (A225) is also the smallest that has a beginning.* No history has it, and
+  among three it is already there, a little blurred.
 
-| N | the start found | more than one letter off |
+## Why a crowd gets it exactly
+
+The start sits on a half-turn edge. Turn everything by that half turn and the four steps are the same four; so half of
+all histories leave on each side. The mirror halves each side again. Every other edge has all its far side in one of
+those quarters, so it parts the histories at best as one to three. ∎ *This needs the histories to be independent of
+each other, and not the steps of one.* With independent steps every further turn is a fair coin as well, as A223 had
+it.
+
+**The best guess is the edge that parts the crowd most evenly:**
+
+| N | the best guess is the start | as first counted, by a slightly poorer rule |
 |---|---|---|
-| 3 | 0.00 | 0.99 |
-| 10 | 0.45 | 0.07 |
-| 30 | 0.81 | 0.001 |
-| 100 | 0.99 | 0 |
-| 300 | 1.00 | 0 |
+| 3 | 0.125 | 0.00 |
+| 10 | 0.455 | 0.45 |
+| 30 | 0.819 | 0.81 |
+| 100 | 0.994 | 0.99 |
 
-*(400 steps each. The number of places was N - 2 in every case.)* **With the start the crowd has before and after as
-well:** of two places it can say which was first.
+The chance of error falls by 0.957 with each history more, and that is the rate of A223, for a reason: *each further
+history moves the score between the start and the edge next to it by one up, none, or one down with chances 1/2, 1/4,
+1/4, and those are the chances that one step of the walk leads out, sideways or back* (the reader).
 
-- *Why there is no contradiction with A223.* That proof says that one closed history, or two that go on, have no
-  lasting hand. It does not forbid that a hundred share a beginning that can be worked out. What one has lost is still
-  there between them.
+**With the start every history has its own first turn back,** which alone it had lost (A223); without the exchange,
+that is.
 
-## The exchange does not touch it
+## Before and after
 
-If the exchange of the records is a move, no number of histories has a hand (A225). **Places, steps between them and
-the beginning are left as they are:** with the exchange as a fifth of the steps the start is found in 0.44, 0.84, 0.99
-and 1.00 of the cases for N = 10, 30, 100, 300. *So that choice costs left and right, and nothing else of this.*
+Once the start is known, one place comes before another if it lies on the way to it. **For most pairs neither is
+first:** they lie on different branches. The share of pairs with a before and an after is 0.53, 0.35, 0.19 and 0.08
+for N = 5, 10, 30 and 100. *So there is an order, and it is not one line.*
 
-## What is not there
+## The exchange
 
-**Nothing acts.** The places are there to be read, the histories take no notice of them and none of another. What
-would have to be added is a step that answers to how one stands to the others. *With that there could be histories
-that stay together and others that part, and then it would make sense to speak of a thing, and of a pull.* That has
-not been looked at here.
+An exchange of the records is a symmetry of the tree, and the four steps are the same four after it. So places,
+letters between them and all of the above stay as they are. *This is the proof; my count with the exchange was the
+first table once more and adds nothing.* Two riders: the start is then known but for the half turn **and** the
+exchange. And left and right go (A225), **but whether two turns go the same way or opposite ways stays.** *So with the
+exchange a move there is no left, and there is still "the same as" and "the other way from".*
 
-Nor is there a size for a step, or a reason why there are several histories. And nothing of this is ours alone: it
-holds for walks on any group that branches.
+## What stands against it
+
+- **The worst objection:** the tree is the tree of moves, and it was there as soon as the moves were. A crowd does not
+  make it. It uncovers it, every place being the middle of some three.
+- **The crowd must know how steps are drawn.** With adding four times as likely as taking back, the rule above is
+  right in 9 of 500 at N = 30 and in none of 200 at N = 100. It is one letter off, and sure of itself.
+- *It finds a beginning where there is none.* Put half the crowd at one start and half at another four letters away,
+  and the evenest edge is the middle one, where nobody began. A large crowd can notice, since the edges next to a true
+  start should have a quarter.
+- **Nothing acts.** The histories were made independent, so this is by construction. None takes notice of another.
+- *Trivial:* that N ends on a tree with three ways at each place part at N - 2 places; that many draws tell what they
+  were drawn from. *Not trivial:* that it begins with three.
+- *How far it carries:* N - 2 and the even edge belong to this tree. On free letters, with four ways at each place,
+  both fail. What carries over to other groups that branch is that an endless crowd knows its start up to finitely
+  many.
+
+## What was wrong in the first version
+
+1. "The places and the whole numbers between them are all there is": the turns are there too, as A225 says. 2. "With
+the start the crowd has before and after: of two places it can say which was first": for most pairs neither was. 3.
+"Three or four cannot tell which of two places came first": three have one place only. For four it is so. 4. The row
+for three showed my rule failing, not the three. And my expectation had named "another edge as even" as what would
+count against it; that happens always at three and often at ten, and I had not said so. 5. The counts with the
+exchange were offered as evidence. 6. "Nothing was laid out beforehand", "on any group that branches". 7. That it must
+be known how the steps are drawn was not said. 8. "Steps" between places are letters.
 
 ## How it was done
 
-`EXPECT.md` was pushed before `together.py` was run. **Came out against me:** the crowd is slower than I had said,
-0.45 and not 0.6 to 0.85 at N = 10, 0.81 and not over 0.95 at 30, 0.99 and not over 0.999 at 100. **Swept** on main
-and both listening seats for common ancestors, starts read off from ends, trees of ends, middles of three: nothing
-that asks this. **Literature, by extract:** Bowditch, J. Amer. Math. Soc. 11 (1998) 643; that three ends fix one inner
-place is the everyday tool of the work on trees and their edges in physics
-([1605.01061](https://arxiv.org/abs/1605.01061), [2507.20886](https://arxiv.org/abs/2507.20886)). *That a law of ends
-tells its start is likely well known; I have not searched for it.*
+`EXPECT.md` was pushed before `together.py` was run. **Came out against me:** the crowd is slower than I had said. The
+reader's points were made again in `after_the_reader.py` and `best_guess.py`; point 3 of the former is faulty (ties
+were all given to the start) and is done again in the latter. *Taken over and not made again:* the two starts, the
+free letters, the case of four, the statement for other groups, the rate 0.957. **Swept** on main and both listening
+seats for common ancestors, starts read off from ends, trees of ends, middles of three: nothing that asks this.
+**Literature, by extract:** finding where a thing began from the tree it leaves is a field of its own: Shah and Zaman
+on the source of a rumour, where the likeliest source on a regular tree is its centre (Operations Research 64 (2016)
+736), Bubeck, Devroye and Lugosi on the first node of a growing tree ([1411.3317](https://arxiv.org/abs/1411.3317)).
+*So the method is known; I did not find "one, two, three" for walks stated there, and read extracts only.* That groups
+of this kind are recognised by how they act on triples of ends is Bowditch's theorem (J. Amer. Math. Soc. 11 (1998)
+643).
 
 This seat is not blind to the mass ratios since 2026-11-15; nothing here is about them.
 
