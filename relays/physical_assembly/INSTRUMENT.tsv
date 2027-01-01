@@ -1,0 +1,47 @@
+from	to	use	payload_or_stop
+question	listening	read	Evidence questions only
+question	records	read	Grammar supplied
+records	weave	pass	Ordered generators and common record action
+weave	return	model	Specify feedback space and return map
+records	words	model	Select positive closed runs with exchanges and keep multiplicities
+weave	arithmetic	model	Pick lift and level before computing residues
+weave	root	model	Select a thread and its geometric realization
+words	meeting	pass	Cyclic turns with both phases and readings to occurrence list
+meeting	crowd	model	Scalar I per pair after folding only; activities and rest law extra
+crowd	spread	model	Two supplied rests and fixed threshold; no evolution
+crowd	probe	model	Specify observable and regulator; distinguish weak limit from trace
+words	phase	pass	Product to fixed rows at a stated modulus and traversal
+arithmetic	opposite	model	Keep signed lift; trace alone loses information
+phase	opposite	read	Character counts cannot reconstruct a spin and bundle
+crowd	six	model	Input population with labelled word weights; no selection rule
+phase	six	pass	Fixed row counts to class labels on odd words
+records	chance	model	Supply next-step hypotheses
+chance	memory	read	The signed walk needs a separate law
+opposite	memory	read	A central sign is not a persistent memory
+words	space	read	Alternative interpretations, no automatic metric
+weave	level	model	Select finite action and exterior representation
+weave	exceptional	model	Choose common-point lift, group and domain
+root	covers	model	Specify subgroup, lifts and filling
+root	pulse	model	Specified history and Q0244 fields, connection and data
+words	closure	model	Specified odd closing and turn
+space	closure	model	Specified geometry, spin and operator domain
+closure	direction	model	Need additional direction, lift and action
+letters	direction	model	Specify field and twist for this construction
+direction	sign	model	Supply the splitting assignment and check partners
+phase	sign	model	Choose compatible sign and letters
+closure	ring	model	Use B2142 carrier and repeat only
+letters	ring	model	Use the specified representation and domain
+phase	ring	model	Need the actual retained character and assignment
+closure	fold	model	Give the lift and projection in A213 and A214
+ring	binding	model	Only a conditional channel comparison; binding unproved
+letters	extras	read	No dynamical fate or abundance from the list
+six	transfer	read	Class membership provides no map across records
+return	transfer	read	A scalar value cannot specify an occurrence
+transfer	action	read	No supplied action follows from a marked comparison
+space	action	read	A geometry alone supplies no source or variations
+action	vacuum	read	No common candidate with selected state
+vacuum	spectrum	read	No common operator and domain yet
+spectrum	numbers	read	No earned normalization or numerical readout
+return	observer	read	Registration alone supplies no internal act
+memory	observer	read	No experience or use derived
+arithmetic	parameters	model	Historical choices of identification and normalization only

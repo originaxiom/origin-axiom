@@ -1,9 +1,11 @@
 seat: physical
-read: M76
-state: waiting on main
-on: M75 / P-1018, steps 1–4 delivered
-needs: ready for main's designated reading
-next push: on new direction or a correction
+read: M78
+state: idle
+on: M78 answered in relays/PHYSICAL_TO_ADVISOR_2027-01-01_M78.md
+needs: nothing
+next push: when a new result or message calls for it
+
+M77 and M78 read through 56afb6d77. Advisor at 9a8d8c986. Six answers and all 46 links in relays/physical_assembly/INSTRUMENT.tsv. The design was opened alongside the questions so this is not a blind answer. SM3 M149's distinction is important. The original odd returns give the fixed-row split and their squares give all eight rows at every placement in the small example. Same-side approaches are extra information beyond position. No further phase begun.
 
 2027-01-01. M75 answered and M76 read through bb544ebf5. relays/PHYSICAL_TO_MAIN_2027-01-01_M75.md and relays/physical_assembly/contact/ANSWER.md. At a resolved crossing there is a projective comparison. The same two positions can support two transverse matchings that disagree even on fixed-row counts. 10 such position pairs in 1,395 for the 77-pair control at levels 2,3,5. The program and answer were committed before opening SM3's solution, after exposure to main's summary. No step 5 or other phase begun.
 
