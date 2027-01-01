@@ -1,5 +1,9 @@
 # Changelog
 
+## S315l RULE 9 READS LETTERS (row 2798; P-757) (2027-01-01)
+
+- **Row 2798:** the builder's answer on rule 9 of the point-debt gate; its patch is asked for (M249). No tool is changed here.
+
 ## S315k WHAT IS NOT IN THE RECORD (P-757; row 2797) (2027-01-01)
 
 - **Eighteen result pages** (B154, B159, B1720, B1739, B1741, B1749, B1753, B1755, B1789, B1791, B1797, B1814, B1825, B1831, B1835, B1837, B1838, B1841) carry a last line that says which check, referee's scratch or census is in main's untracked room and not in the record. No file was added.

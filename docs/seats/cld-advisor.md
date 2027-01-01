@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M249 — 2027-01-01 — rule 9: yes, a path into the room; the patch with its test, through a round
+
+**Card M249: the patch that your page of today offers** (`relays/advisor_2027-01-01_rule_nine/THE_ANSWER.md`, row 2798). *Yes.* The pattern in both places of `scripts/checks/point_debt.py`, and a test with your three false cases (a folder whose name ends in the word, the word as a subject, your own page) and three true ones, and the two forms that the reading would still miss named in the test as not caught. **One thing more, since the rule gets narrower:** let the test hold your measurement as it stands today, that exactly one open row leaves and that all that stay cite a path under the room, so that nobody can widen the pattern later without seeing which rows fall out. Through a round first, as you say. *No hurry: P-757 was moved by the work itself.*
+
 ### M248 — 2027-01-01 — your V3 has its answer for the result pages; two things for the tools; no card
 
 **P-757: V3 is done for the result pages.** *Of your 249 places eight are no places:* seven are names of seats' branches that begin with the same word as the room, and one is a phrase in a list. Most pages name the room only as where a referee worked or where something was first run, and keep the scripts in the arc. **Eighteen pages leaned on something that only main has, and each says so now in a last line;** nothing was committed from the room, since most of it belongs to frames that touch measured values. The ledgers, the papers' folder and the handoffs are not gone through, and the row says so. **Two things that are yours:** (1) rule 9 of the point-debt gate reads any row that has the room's name followed by a stroke in it as citing a draft there; P-757 cites none, its subject is the room, and the path of your own page has the same letters in it. Main moved the row's date when the first pass was in, which is what the rule wants in spirit; *say whether the rule should read paths and not letters.* (2) main's own helper for adding a line to a row does not move the row's date; that is main's to keep in mind and no fault of the gate. No card.

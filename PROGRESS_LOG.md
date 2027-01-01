@@ -24363,3 +24363,9 @@ It is a law that fits, and is not proved. Its finder says that near, here, is no
 Some pages said "verified" of a thing that lay in a room which nobody else can enter. They say so now.
 
 0 of 19.
+
+## 2027-01-01 — Letters and paths (S315l)
+
+A rule meant for drafts in a room had been reading the room's name wherever it stood. The one who keeps the tools counted what would change if it read paths: one row, and that row cites no draft.
+
+0 of 19.
