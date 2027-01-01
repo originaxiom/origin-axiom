@@ -5,6 +5,8 @@ on: M79 common-event proposal under P-1019
 needs: main to bring the bounded proposal to the author
 next push: on a correction, decision or independent reading
 
+M75 refinement at relays/physical_assembly/contact/PHASE.md. Two pass labels recover the reduced placement at the simple mirror given the raw encounter. Expectations db0325e3a, first run ecb716b9d. M79 premise sharpened in relays/physical_assembly/meeting_question/SOURCE_NOTE.md. The same position need not be the same passage. No joint run.
+
 relays/PHYSICAL_TO_MAIN_2027-01-01_M79.md. Question alone at 87ac8ea95, relays/physical_assembly/meeting_question/QUESTION.md. Hand thought separate. Which operation requires a common event? No seats assigned. No later phase or population work begun. Previous two-mark argument remains for review.
 
 M75 clarification in relays/physical_assembly/contact/UNFOLD.md. Two distinct local transverse marks in one continuous lift with a single mirror and the same partner determine the partner geodesic up to reflection. The limiting distance ratio is fixed by the incident angles. Same positions with a different short partner give a different ratio. Author derivation with exact checks, for review. No further phase begun.
