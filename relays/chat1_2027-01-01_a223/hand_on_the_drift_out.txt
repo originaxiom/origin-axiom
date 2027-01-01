@@ -1,0 +1,20 @@
+exact: share of the walks of n steps that end in each class
+  1 short 1.00000  not+ 0.00000  not- 0.00000  sym+ 0.00000  sym- 0.00000   places 4
+  2 short 0.75000  not+ 0.00000  not- 0.00000  sym+ 0.25000  sym- 0.00000   places 13
+  3 short 0.81250  not+ 0.18750  not- 0.00000  sym+ 0.00000  sym- 0.00000   places 34
+  4 short 0.67188  not+ 0.06250  not- 0.00000  sym+ 0.26562  sym- 0.00000   places 81
+  5 short 0.70703  not+ 0.27344  not- 0.01953  sym+ 0.00000  sym- 0.00000   places 182
+  6 short 0.59473  not+ 0.10840  not- 0.01758  sym+ 0.25293  sym- 0.02637   places 374
+  7 short 0.61548  not+ 0.31787  not- 0.06665  sym+ 0.00000  sym- 0.00000   places 758
+  8 short 0.52191  not+ 0.14185  not- 0.04712  sym+ 0.23492  sym- 0.05420   places 1526
+  9 short 0.53633  not+ 0.34241  not- 0.12126  sym+ 0.00000  sym- 0.00000   places 3062
+ 10 short 0.45781  not+ 0.16771  not- 0.08087  sym+ 0.21660  sym- 0.07700   places 6134
+ 11 short 0.46905  not+ 0.35726  not- 0.17369  sym+ 0.00000  sym- 0.00000   places 12278
+ 12 short 0.40264  not+ 0.18917  not- 0.11464  sym+ 0.19967  sym- 0.09388   places 24566
+by draws (seed 11)
+ 20 short 0.24724  not+ 0.25900  not- 0.22660  sym+ 0.14905  sym- 0.11811   draws 200000
+ 30 short 0.14130  not+ 0.32569  not- 0.31801  sym+ 0.11044  sym- 0.10456   draws 200000
+ 40 short 0.08341  not+ 0.37770  not- 0.37696  sym+ 0.08164  sym- 0.08028   draws 200000
+ 60 short 0.02950  not+ 0.44392  not- 0.44275  sym+ 0.04133  sym- 0.04250   draws 100000
+100 short 0.00428  not+ 0.49080  not- 0.48554  sym+ 0.00954  sym- 0.00984   draws 50000
+200 short 0.00000  not+ 0.50295  not- 0.49675  sym+ 0.00025  sym- 0.00005   draws 20000
