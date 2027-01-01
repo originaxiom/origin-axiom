@@ -1,0 +1,19 @@
+k from the chain of letters: 0.0625
+control at p = 1/4, 1600 steps: W S per step 0.0688 (k); W W per step 0.2457 (1/4)
+p 0.000 a -0.333 | foretold S, W: 0.602, 0.666 | T 100: S 0.618(0.005) W 0.671(0.005) | T 400: S 0.614(0.007) W 0.683(0.006) | T 1600: S 0.600(0.011) W 0.678(0.011)
+p 0.250 a  0.000 | foretold S, W: 0.667, 0.667 | T 100: S 0.694(0.004) W 0.688(0.005) | T 400: S 0.686(0.006) W 0.692(0.006) | T 1600: S 0.662(0.011) W 0.691(0.011)
+p 0.400 a  0.200 | foretold S, W: 0.729, 0.668 | T 100: S 0.755(0.004) W 0.682(0.005) | T 400: S 0.751(0.006) W 0.681(0.006) | T 1600: S 0.742(0.010) W 0.656(0.011)
+p 0.500 a  0.333 | foretold S, W: 0.792, 0.672 | T 100: S 0.804(0.004) W 0.697(0.005) | T 400: S 0.805(0.005) W 0.682(0.006) | T 1600: S 0.780(0.009) W 0.677(0.011)
+p 0.575 a  0.433 | foretold S, W: 0.865, 0.683 | T 100: S 0.847(0.003) W 0.716(0.005) | T 400: S 0.851(0.005) W 0.710(0.006) | T 1600: S 0.826(0.009) W 0.687(0.011)
+p 0.625 a  0.500 | foretold S, W: rising to one | T 100: S 0.872(0.003) W 0.749(0.004) | T 400: S 0.866(0.004) W 0.716(0.006) | T 1600: S 0.872(0.008) W 0.711(0.010)
+p 0.700 a  0.600 | foretold S, W: rising to one | T 100: S 0.912(0.003) W 0.811(0.004) | T 400: S 0.924(0.003) W 0.791(0.005) | T 1600: S 0.930(0.006) W 0.762(0.010)
+p 0.800 a  0.733 | foretold S, W: rising to one | T 100: S 0.962(0.002) W 0.911(0.003) | T 400: S 0.969(0.002) W 0.909(0.004) | T 1600: S 0.977(0.003) W 0.913(0.006)
+p 0.900 a  0.867 | foretold S, W: rising to one | T 100: S 0.989(0.001) W 0.975(0.001) | T 400: S 0.993(0.001) W 0.983(0.002) | T 1600: S 0.994(0.002) W 0.988(0.002)
+doubling in place, T 25 to 100 : same [0.9373, 0.0012] ; more L at the end 0.501
+doubling in place, T 100 to 400 : same [0.9709, 0.0012] ; more L at the end 0.504
+doubling in place, T 400 to 1600 : same [0.9812, 0.0014] ; more L at the end 0.503
+doubling in place, T 1600 to 6400 : same [0.9914, 0.0013] ; more L at the end 0.495
+length kept, 10 letters: steps until one letter is left 71.7 ; over the length squared 0.717 ; all L 0.499
+length kept, 20 letters: steps until one letter is left 288.4 ; over the length squared 0.721 ; all L 0.502
+length kept, 40 letters: steps until one letter is left 1127.6 ; over the length squared 0.705 ; all L 0.494
+length kept, 80 letters: steps until one letter is left 4474.5 ; over the length squared 0.699 ; all L 0.49
