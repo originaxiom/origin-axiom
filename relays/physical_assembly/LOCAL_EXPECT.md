@@ -1,0 +1,7 @@
+# Direct differential of the total cost, before finite checks
+
+P-1017. Main 53b09a3ec. Extension of the single-digit difference matrix in REGISTER §2 to an edit inside arbitrary mixed sources. This is a consequence of the supplied positive crossing definition. No physical identification or novelty claim. No new queue request.
+
+For a singleton recipient a and cyclic source d, predict 2K minus the number of runs plus a bonus. On the circle of source runs mark each strict comparison with a, ignoring ties. Give one bonus per consecutive pair of marks whose signs are the same at odd spacing or opposite at even spacing. Include the wrap with its actual spacing. If all are ties, zero bonuses. Check against the existing independent letter count in check.py. Include both lift parities and powers.
+
+Predict that raising the first digit b by one (any place by rotation) has no direct effect at a<b and adds exactly two at a>b+1. Thus the change of the difference between costs at a+1 and a is supported on b−1,b,b+1 only, and sums to two for b≥2. For one-digit sources expect 1,0,1 on those sites. For (2,2,4) to (3,2,4) expect a nonzero central effect. Test all ordered records of one through four runs from 1 through 5 and recipients 1 through 7. Any mismatch defeats that assertion. Deliberately ignore tie spacing, omit one reading, and omit the equal-digit term in the singleton comparison. Each fault must be rejected. No execution of physical models, only integer identity checks.
