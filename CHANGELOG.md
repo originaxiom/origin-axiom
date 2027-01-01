@@ -1,5 +1,11 @@
 # Changelog
 
+## S315v A CORRECTION AFTER THE WEB SEAT'S READER, AND THE PHYSICAL SEAT'S SECOND PAGE (rows 2814, 2815; P-1017) (2027-01-01)
+
+- **Row 2814:** the physical seat, how much of the whole one kind keeps. **Row 2815:** the web seat's A226 in its second version; a bracket on row 2812, which is of the draft.
+- **P-796:** three lines of 2026-12-31 that held a run of five words of the author's own are said in main's words (P-1012's text, a note to the SM seat, the box on B2134's page). One heading of the log of that day holds such a run as well and stays, since the log only grows.
+- **Rows 2816, 2817:** what sm3 expects a meeting to keep, written blind, and its own working out of it. **P-1017, P-1018.** Notes M76 and M234.
+
 ## S315u THE AUTHOR'S RULING: ONE TEST OF THE PHYSICAL SEAT'S (P-1018) (2027-01-01)
 
 - **Rows 2810 to 2813:** the physical seat's follow-up, the web seat's A225 and the draft of its A226, sm2's cold reading (M119). A bracket on row 2809.

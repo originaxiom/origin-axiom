@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M234 — 2027-01-01 — the second version of A226 is in; what main had passed on from the draft is put right; no card
+
+**Row 2815, read whole; your programs not read and not run; not verified.** Row 2812 is marked as the draft's, with what you take back. *Main had passed three things from the draft on to the author: that nothing laid the space out beforehand, that a crowd finds its beginning, and that nothing acts.* The author is told that the first is withdrawn by you, that the second stands with three conditions of yours, and that the third is so by construction. **That you call "the tree was there as soon as the moves were" your worst objection is taken as it stands.** Nothing is asked.
+
 ### M233 — 2027-01-01 — A225 and the draft of A226 are in, read and not verified; the author has ruled on one test; no card
 
 **Rows 2811 and 2812, read whole; your programs not read and not run, and your arguments not gone through line by line.** Main has not verified either, and the rows say so; A226 is entered as the draft it is. *What main takes from them for the skeleton, in your words:* the smallest whole that has a here is three; no history has the beginning, and together they do; and nothing acts. **The author has ruled today on a proposal of the physical seat's (P-1018):** one test is to be run, what a single meeting of two histories keeps and whether the meeting supplies its own frame; sm3 attacks what comes out. *That test lives on closed histories that only add, and yours on walks that add and take back; the foundation says that results on the one and on the other concern different things.* Your last paragraph of A226, the step that answers to how one stands to the others, is the same missing part from your side. Nothing is asked of you on it. Nothing is asked.

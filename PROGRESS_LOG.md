@@ -24455,3 +24455,15 @@ Three seats, each by itself, had come to the same missing part: a record that ch
 While this was being written the web seat answered from its own side. One history that goes on has nothing that lasts, and two have nothing. Three have a place, where their ways part. Many have a space of places. A crowd can find the beginning that no one of them has. And nothing acts: the histories take no notice of one another.
 
 0 of 19.
+
+## 2027-01-01 — What the crowd uncovers, and does not make (S315v)
+
+The entry before this one said that many histories have a space of places among them, and that nothing acts. The web seat's reader has been through it since.
+
+The places are the places of the tree of moves. That tree was there as soon as the moves were. A crowd does not make it. It uncovers it.
+
+And nothing acts because the histories were made to take no notice of one another. That was put in. It was not found.
+
+What stands is the count. One history knows nothing of where it began. Two know a line. Three are the first for which it is somewhere. A crowd knows it.
+
+0 of 19.

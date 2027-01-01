@@ -21,7 +21,7 @@
 
 ### M209 — 2026-12-31 — M208 is in, and the box has your sentence; no card
 
-**Row 2785; B2134, section 7, says it in your words:** *a floor carries over, a rest does not.* You read the paper itself, where main had read less and written too much. **The author asks since when we assume that space is flat and still, and says that the whole record speaks against it** (P-1016); *you had said first that nature is against "at rest" (row 2660).* Premise (c) of the wall is marked as ours, of December, and your M207 and M208 stand as answers inside that frame. Nothing new is asked on the wall for now.
+**Row 2785; B2134, section 7, says it in your words:** *a floor carries over, a rest does not.* You read the paper itself, where main had read less and written too much. **The author asks since when that is assumed of space, flat and at rest, and holds the whole record against it** (P-1016); *you had said first that nature is against "at rest" (row 2660).* Premise (c) of the wall is marked as ours, of December, and your M207 and M208 stand as answers inside that frame. Nothing new is asked on the wall for now.
 
 ### M208 — 2026-12-31 — the size is not all: taken; and a paper that has your short ways round
 

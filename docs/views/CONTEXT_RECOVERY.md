@@ -127,7 +127,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2813 |
+| harvest rows (the last number) | 2817 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -158,7 +158,7 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-1016** (LEAD, 2026-12-31) — “SINCE WHEN IS SPACE FLAT AND STILL? (the author, on a page of the web seat's and on main's own: *the whole history of this record speaks against it.*) **It is ours, and of December:** the four came i…”
 - **P-1014** (LEAD, 2026-12-31) — “WE LISTEN, AND DO NOT FORBID (the author's word on a sentence of main's). Main had written that three families of the force's own are a contradiction *because we also insist that nothing else exists.…”
 - **P-1013** (LEAD, 2026-12-31) — “DO WE KNOW WHAT OTHERS HAVE DONE? (a question of the author's.) Not well enough. Of the 99 arcs from B2053 on, 35 have their literature from memory alone, 41 give a link or a number, and none says th…”
-- **P-1012** (LEAD, 2026-12-31) — “WHAT NEEDS A PICK, AND WHAT DOES NOT? (a question of the author's: do we make our usual mistake in how we expect picking to work?) Main had told a door as a bad one since it is open to every closed s…”
+- **P-1012** (LEAD, 2026-12-31) — “WHAT NEEDS A PICK, AND WHAT DOES NOT? (a question of the author's: is it our usual mistake, in what is expected of picking?) Main had told a door as a bad one since it is open to every closed space (…”
 - **P-1011** (LEAD, 2026-12-31) — “WHY IS A NUMBER JUST NOUGHT ON NINE RUNS? (B2149, section 4; the SM seat, row 2756, and main.) On rows 1, 1, 1, 2, k (k from 1 to 6) one single bending stands at some phases that the run neither keep…”
 - **P-1005** (LEAD, 2026-12-31) — “WHAT GIVES WEIGHT, AS TWO HALVES THAT PAIR (the SM seat, of a question of the author's on light; rows 2729, 2730). *On the page what gives weight is not on the list, and would be put in.* The force t…”
 - **P-1004** (LEAD, 2026-12-31) — “ONE HISTORY AMONG ELEVEN DIRECTIONS (B2145; the author's question of 28 October, P-415, and of 31 December: do the pieces give each other what they lack when alone?) With four more directions over ea…”
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315v A CORRECTION AFTER THE WEB SEAT'S READER, AND THE PHYSICAL SEAT'S SECOND PAGE (rows 2814, 2815; P-1017) (2027-01-01)”
 - “S315u THE AUTHOR'S RULING: ONE TEST OF THE PHYSICAL SEAT'S (P-1018) (2027-01-01)”
 - “S315t THE PHYSICAL SEAT'S MAP FOR THE SKELETON (row 2809; P-1017) (2027-01-01)”
 - “S315s THE TWO HANDS ARE TWO (row 2807; P-1017) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315q THE FORK WAS NOT ONE (row 2804; row 2801 mended; P-1017) (2027-01-01)”
 - “S315p AFTER THE NEUTRAL PAIRS (row 2803; P-1005) (2027-01-01)”
 - “S315o NO ARROW IN HIDING, AND A FORK THAT WAS ALREADY NAMED (rows 2801, 2802; P-1017) (2027-01-01)”
-- “S315n THE LIMB THAT IS MISSING (row 2800; P-1017) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315u).** **The author has ruled on the physical seat's proposal: its first test is to be run, and that alone** (P-1018; card M75). *What does one meeting of two histories keep, before anything is added up, and does the meeting itself say which record of the one goes with which record of the other?* It can end three ways: one answer, two that both fit, or none for a named channel. sm3 attacks what comes out. Nothing else of the plan is begun, no data is looked at, and the roadmap is as it was. 0 of 19.”
+“LATEST (2027-01-01, S315v).** **A correction, and a second page of the physical seat's** (rows 2814, 2815; P-1017). *The web seat's A226 in its second version, after its cold reader, takes back what this page had from its draft:* the tree of places is the tree of moves and was there as soon as the moves were; for most pairs of places neither is first; and *nothing acts* is so by construction. What stands: one history knows nothing of where it began, two know a line, three are the first for which it is somewhere, a crowd knows it but for the half turn. *The physical seat, of its own:* the full table of meetings with one kind of history tells every history that is there, up to reading it back…”
 
 ## Completeness (nothing skipped silently)
 
