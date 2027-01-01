@@ -1,0 +1,13 @@
+1. 2 + 6/d | meets again for ever if the first grows without end; has a size if the second does not: {1000: (42080000000.0, 3.25, 1.611), 10000: (417100000000000.0, 3.25, 1.615), 100000: (4.167e+18, 3.25, 1.615), 1000000: (4.167e+22, 3.25, 1.615)}
+1. 1 up to 5 letters, 3 beyond | meets again for ever if the first grows without end; has a size if the second does not: {1000: (1.523e+174, 317.0, 6.473), 'stop 1604': (3.483e+280, 317.0, 6.473)}
+1. 2 - 1/d | meets again for ever if the first grows without end; has a size if the second does not: {1000: (34.7, 93470.0, 600.4), 10000: (111.8, 2954000.0, 6000.0), 100000: (355.8, 93420000.0, 60000.0), 1000000: (1127.0, 2954000000.0, 600000.0)}
+1. 2 - 3/d, from 4 on | meets again for ever if the first grows without end; has a size if the second does not: {1000: (1.464, 56030000.0, 714.8), 10000: (1.489, 17720000000.0, 7143.0), 100000: (1.496, 5605000000000.0, 71430.0), 1000000: (1.499, 1772000000000000.0, 714300.0)}
+1. 4 up to 7, 1 beyond | meets again for ever if the first grows without end; has a size if the second does not: {'stop 945': (382.0, 7.261e+280, 944.0)}
+2. w 4: steps until reach + 12: [np.float64(75.5), np.float64(126.0), np.float64(230.5), np.float64(442.9), np.float64(871.4), np.float64(1731.7)] ; grows by [np.float64(1.669), np.float64(1.829), np.float64(1.922), np.float64(1.967), np.float64(1.987)]
+3. six, w 4: {(2, 2, 2): 241, (3, 3): 59}
+3. six, w 1000: {(2, 2, 2): 236, (3, 3): 64}
+   seven, w 4: {(2, 2, 3): 60}
+4. each answering to one of its 2 nearest, five, w 2.45: {(5,): 16}
+5. all answering to all, w 2.3, 4: widest distance after 1500 steps each: mean 22.9, most 68
+5. all answering to all, w 2.3, 7: widest distance after 1500 steps each: mean 27.6, most 57
+5. all answering to all, w 4, 7: widest distance after 1500 steps each: mean 5.7, most 10
