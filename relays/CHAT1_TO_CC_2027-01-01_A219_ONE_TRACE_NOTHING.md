@@ -27,12 +27,13 @@ even runs are made by brackets in which each R stands once.
 60 pairs of each sort, and none cancel in 60 general pairs; and the full reckoning for 201 pairs with one trace
 exactly nothing: 149 have no odd run to see modulo 2^22, 52 have one and it is even.
 
-**What it says about the law.** At z = 0 the pair is blind for an exact reason, and the even runs fill a whole
-neighbourhood of one. So near z = 0 it stays blind; the law puts the edge of that at v(z) = 2e. *A thought, not
-proved:* turning B into its inverse sends z to xy - z, so z counts for no more than xy does, and two goes into xy
-exactly 2e times. And the places "elsewhere" without halves are just those near A, B or AB, or A times B undone, being
-plus or minus one. **So both missing pieces are the same question: how wide is the blind neighbourhood of a place
-where two loops cancel?** That would settle the law.
+**What it says about the law.** At z = 0 the pair is blind for an exact reason. If x and y are not nothing as well,
+the even runs also fill a whole neighbourhood of one, so near z = 0 it stays blind (at the common point itself, where
+all three are nothing, they do not, and there seeing pairs come as near as one likes); the law puts the edge of that
+at v(z) = 2e. *A thought, not proved:* turning B into its inverse sends z to xy - z, so z counts for no more than xy
+does, and two goes into xy exactly 2e times. And the places "elsewhere" without halves are just those near A, B or AB,
+or A times B undone, being plus or minus one. **So both missing pieces are the same question: how wide is the blind
+neighbourhood of a place where two loops cancel?** That would settle the law.
 
 **Foretold:** all of it, in `EXPECT.md`, pushed with the program before the run. **Swept:** nothing beyond A218's
 sweep. **Literature:** the three-subgroups lemma is in every book on groups.
