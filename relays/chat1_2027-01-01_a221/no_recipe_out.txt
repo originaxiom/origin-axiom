@@ -1,8 +1,24 @@
-Traceback (most recent call last):
-  File "relays/chat1_2027-01-01_a221/no_recipe.py", line 6, in <module>
-    tk, red, inv, com, loops, std, app, K, det, LOOP = (ns[k] for k in ('tk', 'red', 'inv', 'com', 'loops', 'std', 'app', 'K', 'det', 'LOOP')); t0 = time.time()
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "relays/chat1_2027-01-01_a221/no_recipe.py", line 6, in <genexpr>
-    tk, red, inv, com, loops, std, app, K, det, LOOP = (ns[k] for k in ('tk', 'red', 'inv', 'com', 'loops', 'std', 'app', 'K', 'det', 'LOOP')); t0 = time.time()
-                                                        ~~^^^
-KeyError: 'LOOP'
+1. controls
+   no rule, words in the loops: ({'?': 1682, 'odd': 35}, {'odd': 14}, 106112)
+   no rule, words in K: ({'?': 3390, 'odd': 857, 'even': 713}, {'odd': 8, 'even': 10}, 651359) 8 s
+   a to ab, words in K: ({'odd': 909, '?': 307, 'even': 749}, {'odd': 8, 'even': 10}, 661907) 16 s
+2. rules that go along with the half turn, words in the loops
+   ((1,), (2, 2, 2)) determinant 3 ({}, {}, 250002) 17 s
+   ((2,), (1, 1, 1)) determinant -3 ({'?': 4624}, {}, 250002) 19 s
+   ((1, 1, 1), (2,)) determinant 3 ({'?': 4513}, {}, 250002) 20 s
+   ((1, 1, 1), (1, 2, 1)) determinant 3 ({'?': 2851}, {}, 250002) 22 s
+   ((1, 1, 1), (2, 2, 2)) determinant 9 ({}, {}, 250002) 24 s
+   ((1, 2, 1), (1, 1, 1)) determinant -3 ({'?': 2848}, {}, 250002) 26 s
+   ((1, 2, 1), (2, 1, 2)) determinant 3 ({}, {}, 250002) 27 s
+   ((2, 1, 2), (1, 2, 1)) determinant -3 ({}, {}, 250002) 29 s
+   ((2, 1, 2), (2, 2, 2)) determinant 3 ({}, {}, 250002) 31 s
+   ((2, 2, 2), (1,)) determinant -3 ({}, {}, 250002) 33 s
+   ((2, 2, 2), (1, 1, 1)) determinant -9 ({}, {}, 250002) 36 s
+   ((2, 2, 2), (2, 1, 2)) determinant -3 ({}, {}, 250002) 37 s
+3. rules that do not, words in K
+   ((1,), (2, 2, 1, 2)) determinant 3 ({}, {}, 700004) 42 s
+   ((1, 1, 2), (1, 2, 2)) determinant 3 ({}, {}, 700004) 48 s
+   ((1,), (1, 2, 2, 2)) determinant 3 ({}, {}, 700004) 53 s
+   ((1, 2), (1, 1, 2, 2, 2)) determinant 1 ({}, {}, 700004) 60 s
+   ((1, 1, 2), (2, 2, 1, 1, 1)) determinant 1 ({}, {}, 700004) 67 s
+   ((1, 1, 1, 2), (1, 2)) skipped 2
