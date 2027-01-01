@@ -24467,3 +24467,15 @@ And nothing acts because the histories were made to take no notice of one anothe
 What stands is the count. One history knows nothing of where it began. Two know a line. Three are the first for which it is somewhere. A crowd knows it.
 
 0 of 19.
+
+## 2027-01-01 — Old questions, moved (S315w)
+
+Fifty-eight rows of the register go stale in twelve days. Ten of them were moved today without anybody aiming at them.
+
+Six are the author's own, of October and November. Whether what is real comes of what is allowed acting on one another. Whether all that can be chosen happens at once. Whether both twins can be had. What the whole forbids. Which clock. How picking works.
+
+Each has a first answer now, on one law or on one kind of walk, and beside each stands what is still not done.
+
+The web seat, meanwhile, made something act by hand, to see what would follow. Two hold together past an edge. What lasts among many are twos and threes. It says itself that the numbers are the rule's, and that nothing in the record gives such a rule.
+
+0 of 19.

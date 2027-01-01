@@ -127,7 +127,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2817 |
+| harvest rows (the last number) | 2818 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315w SOMETHING MADE TO ACT, AND THE SWEEP BEGUN (row 2818; P-1017) (2027-01-01)”
 - “S315v A CORRECTION AFTER THE WEB SEAT'S READER, AND THE PHYSICAL SEAT'S SECOND PAGE (rows 2814, 2815; P-1017) (2027-01-01)”
 - “S315u THE AUTHOR'S RULING: ONE TEST OF THE PHYSICAL SEAT'S (P-1018) (2027-01-01)”
 - “S315t THE PHYSICAL SEAT'S MAP FOR THE SKELETON (row 2809; P-1017) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315r THE TWO HANDS, FROM TWO SIDES (rows 2805, 2806; P-1017) (2027-01-01)”
 - “S315q THE FORK WAS NOT ONE (row 2804; row 2801 mended; P-1017) (2027-01-01)”
 - “S315p AFTER THE NEUTRAL PAIRS (row 2803; P-1005) (2027-01-01)”
-- “S315o NO ARROW IN HIDING, AND A FORK THAT WAS ALREADY NAMED (rows 2801, 2802; P-1017) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315v).** **A correction, and a second page of the physical seat's** (rows 2814, 2815; P-1017). *The web seat's A226 in its second version, after its cold reader, takes back what this page had from its draft:* the tree of places is the tree of moves and was there as soon as the moves were; for most pairs of places neither is first; and *nothing acts* is so by construction. What stands: one history knows nothing of where it began, two know a line, three are the first for which it is somewhere, a crowd knows it but for the half turn. *The physical seat, of its own:* the full table of meetings with one kind of history tells every history that is there, up to reading it back…”
+“LATEST (2027-01-01, S315w).** **Something made to act, by hand** (the web seat's A227, row 2818; read, not verified; P-1017): a step that brings a history nearer to another gets a weight; two hold together past an edge, a held pair still drifts away, and what lasts among many are groups of two and of three, whose numbers are the rule's. *Nothing in the record gives such an answer, in its own words.* **And the sweep of the point register has begun:** ten rows that go stale on 2027-01-13 are moved by this day's work, six of them the author's questions of October and November. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

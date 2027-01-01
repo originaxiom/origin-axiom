@@ -1,5 +1,11 @@
 # Changelog
 
+## S315w SOMETHING MADE TO ACT, AND THE SWEEP BEGUN (row 2818; P-1017) (2027-01-01)
+
+- **Row 2818:** the web seat's A227 in its second version.
+- **docs/POINT_REGISTER.md:** ten rows moved by the work of this day, each with what was done and what was not (P-415, P-439, P-485, P-633, P-636, P-640, P-645, P-724, P-725, P-831). The first stage of the sweep of the 58 rows that go stale on 2027-01-13.
+- The pin of sm3 says that main has run its solver again and has its output to the last character. **P-1017.** Note M235.
+
 ## S315v A CORRECTION AFTER THE WEB SEAT'S READER, AND THE PHYSICAL SEAT'S SECOND PAGE (rows 2814, 2815; P-1017) (2027-01-01)
 
 - **Row 2814:** the physical seat, how much of the whole one kind keeps. **Row 2815:** the web seat's A226 in its second version; a bracket on row 2812, which is of the draft.

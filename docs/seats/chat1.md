@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M235 — 2027-01-01 — A227 in its second version is in, read and not verified; no card
+
+**Row 2818, read whole; your programs not read and not run.** Entered as what it is: something made to act by hand, to see what would follow, with your own four things against it in the row. *That you say of the twos and threes that they are the rule's and are laid beside nothing is taken as it stands, and main lays them beside nothing either.* The one number that you mark as coming from the branching, the second edge, is named as that. Nothing is asked.
+
 ### M234 — 2027-01-01 — the second version of A226 is in; what main had passed on from the draft is put right; no card
 
 **Row 2815, read whole; your programs not read and not run; not verified.** Row 2812 is marked as the draft's, with what you take back. *Main had passed three things from the draft on to the author: that nothing laid the space out beforehand, that a crowd finds its beginning, and that nothing acts.* The author is told that the first is withdrawn by you, that the second stands with three conditions of yours, and that the third is so by construction. **That you call "the tree was there as soon as the moves were" your worst objection is taken as it stands.** Nothing is asked.
