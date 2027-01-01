@@ -38,6 +38,10 @@ flowchart TD
     class D,J,N limits
 ~~~
 
+## Follow-up after the snapshot
+
+[Locality of direct differences](LOCAL.md). The same edit inside different histories produces a response confined to three adjacent run-length comparisons, with either sign at the centre. Whether it persists after relaxation is open. On main [53b09a3ec](https://github.com/originaxiom/origin-axiom/commit/53b09a3ec7a767ac6dc3a88f17bf33b6a97ba91c) supersedes the disagreement recorded below. Main accepted SM3 M146 and corrected the disjointness claim in B2153. Simultaneous occurrence leaves the two meanings of handedness distinct.
+
 ## What the crossing calculation actually decided
 
 For each recipient, ask how much of its incoming cost comes from histories of a given odd run count. Classify the sources by zero, one or three fixed nonzero signs and by whether an order-three character exists. “Incompatible” here means missing a particular option. It does not mean mathematically forbidden, destructive interference or absence of every common channel.
