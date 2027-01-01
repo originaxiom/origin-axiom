@@ -61,7 +61,7 @@ it was never of this sort.
 > *Corrected 2027-01-01, after M229.* The last sentence above is wrong as it stands. "It was never of this sort" is
 > so for the moves, where undoing is allowed. **On words without inverses the oldest rule is of this sort:** it
 > never makes two b in a row and never begins with b, so of the words of length n it reaches 1, 2, 3, 5, 8, 13, 21
-> (n from 2 to 8; counted again here, and the two conditions are the only ones), and the rest come from no word.
+> (n from 1 to 7; counted again here, and the two conditions are the only ones), and the rest come from no word.
 > The record has had this as the arrow's home since August (B1083) and moved it in October, when undoing was made
 > legal (B1662). *I had named "rules without undoing" in my sweep and not opened these two pages.*
 >
