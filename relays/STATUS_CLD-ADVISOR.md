@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M249
-state: M249 sent, one patch on main's 30436196c under docs/handoffs/BUILDER_TO_MAIN_2027-01-01_M249_RULE_NINE_READS_PATHS/ (rule 9 reads a path into the room; the test with three false and three true cases, two forms not caught, and the measurement held: only P-757 leaves); round complete, 69 gates, 315 test files, 0 red
-on: nothing; waiting on main's reading of M249
+read: M250
+state: nothing waiting; M249 landed (row 2799; rule 9 reads a path into the room, the measurement held); main's log lines in place of mine, as with M246
+on: nothing; M250 has no card
 needs: nothing
 next push: what main asks next
 
