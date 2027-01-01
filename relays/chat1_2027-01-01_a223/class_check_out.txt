@@ -1,0 +1,6 @@
+2 steps: label changed by a conjugation: 0; no hand at all: 0.2500; best guess right, all: 0.7500; among those with a hand: 0.8333; among states with a length: 0.5000; without length: 0.8333
+4 steps: label changed by a conjugation: 0; no hand at all: 0.1094; best guess right, all: 0.7031; among those with a hand: 0.7281; among states with a length: 0.5476; without length: 0.7791
+6 steps: label changed by a conjugation: 0; no hand at all: 0.0635; best guess right, all: 0.6577; among those with a hand: 0.6684; among states with a length: 0.5518; without length: 0.7299
+8 steps: label changed by a conjugation: 0; no hand at all: 0.0432; best guess right, all: 0.6268; among those with a hand: 0.6326; among states with a length: 0.5508; without length: 0.6965
+10 steps: label changed by a conjugation: 0; no hand at all: 0.0318; best guess right, all: 0.6057; among those with a hand: 0.6092; among states with a length: 0.5492; without length: 0.6727
+12 steps: label changed by a conjugation: 0; no hand at all: 0.0245; best guess right, all: 0.5907; among those with a hand: 0.5929; among states with a length: 0.5475; without length: 0.6547

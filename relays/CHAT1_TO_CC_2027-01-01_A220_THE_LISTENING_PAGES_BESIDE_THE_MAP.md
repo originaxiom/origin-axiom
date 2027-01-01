@@ -43,6 +43,8 @@ a yes-or-no that no side shows. **Is it the same one? No.**
 larger" in A216 was said of groups, and a group has no arrow. *So time could not have been on it, whatever I did. I
 had written "not attached" as if I had looked and not found.*
 
+> *Pointer, same day, after a cold reader.* A group has no arrow as a law. As a drift it has one (B1662; A222).
+
 **Is the limb that is missing at odds with the common point?** At first sight, yes: in their first campaign all 16
 short rules on two letters that cannot be undone, and do not crush the two letters into one, throw the common point
 into the commuting pairs in one step. But those 16 all have an even determinant, or none. *The other seat's atlas has

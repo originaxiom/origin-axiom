@@ -1,0 +1,13 @@
+1. first version - flips under: undoing both records False ; exchanging the records True ; the half turn about the start True (a hand: yes, yes, no)
+1. repaired - flips under: undoing both records True ; exchanging the records True ; the half turn about the start False (a hand: yes, yes, no)
+2. T 100 to 400, 20000 histories: first version same 19990, changed 9, none 1; repaired same 19989, changed 10, none 1
+2. T 200 to 800, 10000 histories: first version same 10000, changed 0, none 0; repaired same 10000, changed 0, none 0
+2. T 400 to 1600, 5000 histories: first version same 5000, changed 0, none 0; repaired same 5000, changed 0, none 0
+3. the last hand (first version) goes with the record of the first step: 0.624 (5/8 = 0.625); repaired hand the same seen from a start one step off: 0.37445
+4. 4 steps, 16 classes: what the class tells of the first version: 0; best guess of the repaired hand from the class right 0.7031
+5. the count of steps mod 12 belongs to the state: True ; odd after an odd number, so never 0 or 6
+4. 8 steps, 88 classes: what the class tells of the first version: 0; best guess of the repaired hand from the class right 0.6268
+4. 12 steps, 692 classes: what the class tells of the first version: 0; best guess of the repaired hand from the class right 0.5907
+6. (L, R undone, L) twice: (-1, 0, 0, -1) ; (L, L undone) three times: (1, 0, 0, 1)
+7. share of symmetric closed words of length 2k, against k/2^k: [(2, 0.5, 0.5), (4, 0.375, 0.5), (6, 0.3125, 0.375), (8, 0.2109, 0.25), (10, 0.1484, 0.1562), (12, 0.0908, 0.0938), (14, 0.0557, 0.0547)]
+8. A219: traces 1 1 0 group of 24 ; second pair: traces 6/5 8/5 0 commute True

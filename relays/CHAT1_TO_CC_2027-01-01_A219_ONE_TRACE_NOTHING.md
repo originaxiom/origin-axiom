@@ -35,6 +35,11 @@ does, and two goes into xy exactly 2e times. And the places "elsewhere" without 
 or A times B undone, being plus or minus one. **So both missing pieces are the same question: how wide is the blind
 neighbourhood of a place where two loops cancel?** That would settle the law.
 
+> *Corrected the same day, after a cold reader.* "The even runs also fill a whole neighbourhood of one" is false as it
+> stands. The pair (1+i+j+k)/2, (1+i+j-k)/2 has traces 1, 1, 0 and makes a group of 24 and no more; (3+4i)/5 and (4+3i)/5
+> have z = 0 and commute. Such pairs have to be left out, and for the rest I have not proved it. The proof that the two
+> loops cancel is not touched.
+
 **Foretold:** all of it, in `EXPECT.md`, pushed with the program before the run. **Swept:** nothing beyond A218's
 sweep. **Literature:** the three-subgroups lemma is in every book on groups.
 
