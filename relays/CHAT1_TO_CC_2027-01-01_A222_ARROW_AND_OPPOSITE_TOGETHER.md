@@ -49,8 +49,8 @@ theorem, and not a finding about our two records.
   beside nature. The archive's fence stands: this walk is a walk in moves and not in time.
 
 > **Corrected the same day, after a cold reader.** *(1)* "One in four takes back the step before it" is as true in two
-> directions where order does not matter, and there one always comes back. What does it is that the steps *branch*: in the
-> long run one in two leads further out, one in four back, one in four sideways. *(2)* I used "opposite" for two things.
+> directions where order does not matter, and there one always comes back. What does it is
+> that the steps *branch*: in the long run one in two leads further out, one in four back, one in four sideways. *(2)* I used "opposite" for two things.
 > In the table it is the state with both records negated; in "each step may be cancelled by its opposite" it is the
 > undoing of a step. **That the two meet is shown for the undoing and not for the negated state.** *(3)* A before and an
 > after there are in the long run and not at every place. Any place may serve as the start, so no turning point is
