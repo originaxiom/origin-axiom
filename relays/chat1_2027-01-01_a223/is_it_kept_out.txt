@@ -1,0 +1,10 @@
+control L L L R whole 1 beginning 1
+control R R R L whole -1 beginning -1
+control L R whole 0 beginning 1
+control undone L L L R whole -1 beginning -1
+T 100, 20000 histories; hand of the whole: same 0.682, other 0.318 (no hand at one of the two: 4522); L at 4T 0.462
+T 100, 20000 histories; hand of the beginning: same 1.000, other 0.000 (no hand at one of the two: 1); L at 4T 0.499
+T 200, 10000 histories; hand of the whole: same 0.688, other 0.312 (no hand at one of the two: 1662); L at 4T 0.474
+T 200, 10000 histories; hand of the beginning: same 1.000, other 0.000 (no hand at one of the two: 0); L at 4T 0.501
+T 400, 5000 histories; hand of the whole: same 0.672, other 0.328 (no hand at one of the two: 600); L at 4T 0.475
+T 400, 5000 histories; hand of the beginning: same 1.000, other 0.000 (no hand at one of the two: 0); L at 4T 0.496
