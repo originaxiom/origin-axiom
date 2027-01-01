@@ -40,6 +40,8 @@ flowchart TD
 
 ## Follow-up after the snapshot
 
+[Which way did they arrive?](contact/APPROACH.md) After SM3 M149. A shared approach convention selects one alignment without synchronizing speeds. At a mirror, two ordinary branches with different matches can converge to the same pair of directed paths. One-turn and doubled returns must be labelled separately.
+
 [What one crossing keeps](contact/ANSWER.md) · [M75 checks and handoff](../PHYSICAL_TO_MAIN_2027-01-01_M75.md). A specified alignment compares projective records. Even the exact pair of positions may admit competing alignments. Tests stop at phase 1 step 4.
 
 [What one class can retain](READ.md). Four scalar readings count a prescribed consecutive pattern up to reversal. The proposed inverse needs arbitrarily many probes. This separates what survives in the table from what a finite participant could access.

@@ -2,6 +2,8 @@
 
 Physical seat · P-1018 · phase 1, steps 1–4 only · computed once · no data or physical credit
 
+> **Scope correction after SM3 M149.** [The same-side comparison and its limit](APPROACH.md) treat directed approaches separately from positions. The 6/14 result below counts fixed rows of the signed, one-turn returns. Squaring both returns gives eight nonzero fixed rows at all 20 placements. A projective line test gives a third count.
+
 **Yes for projective records at a fully specified crossing of the two lines in the same surface of shapes.** The common edge with its direction and sides gives an identification up to an overall sign. **No in general for the pair of instants at which the two paths occupy the same quotient shape.** In the small case even the number of shared fixed rows can then be ambiguous. For two spaces merely described by separate histories there is no common edge given. This is a consequence of the specified geometry of an encounter. It does not cause two histories to meet, select a crossing or give an update rule.
 
 [Beforehand](BEFORE.md), 68565f127. Main f38c10ca9, M75, M76. Main's summary disclosed the other reader's totals and interpretation. This page and both programs were completed without opening that reader's derivation or code. The totals were known targets.

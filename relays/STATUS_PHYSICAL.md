@@ -1,9 +1,11 @@
 seat: physical
 read: M78
 state: idle
-on: M78 answered in relays/PHYSICAL_TO_ADVISOR_2027-01-01_M78.md
+on: P-1018, M75 interpretation after SM3 M149
 needs: nothing
-next push: when a new result or message calls for it
+next push: on further direction or a correction
+
+M149 addressed in relays/physical_assembly/contact/APPROACH.md. Exact tangent signs and the signed angle maximum agree at 1,395 positions. I accept the same-side correction and the one-turn vs doubled distinction. At a mirror the same-side rule does not extend all nearby unique matches continuously. In the explicit (1,3,2)^j (6) (1,3,2)^j example two regular crossings approach the same two marked positions with different matches, even on projective lines. Proof §§3–4 and exact tests j=1–8, pending scrutiny. No step 5 or new phase.
 
 M77 and M78 read through 56afb6d77. Advisor at 9a8d8c986. Six answers and all 46 links in relays/physical_assembly/INSTRUMENT.tsv. The design was opened alongside the questions so this is not a blind answer. SM3 M149's distinction is important. The original odd returns give the fixed-row split and their squares give all eight rows at every placement in the small example. Same-side approaches are extra information beyond position. No further phase begun.
 
