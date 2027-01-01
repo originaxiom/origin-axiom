@@ -1,0 +1,12 @@
+1. the identity: put x4 = x2 undone, x3 = x2^-1 x1^-1 x2 into the odd run [[x1,x2],[x1,x2 x3]]
+   equals [c, x1^-1 c x1]: True ; product of the four loops is one: True
+   and that is a turned copy of [c, [x1^-1, c]]: True
+2. which loops cancel, exact fractions
+   tr AB = 0 {'[(2, 4)]': 60}
+   tr A = 0 {'[(1, 4), (2, 3)]': 60}
+   tr B = 0 {'[(1, 2), (3, 4)]': 60}
+   A = -1 {'[(1, 4), (2, 3)]': 60}
+   AB = -1 or 1 {'[(2, 4)]': 60}
+   control, general {'[]': 60}
+3. full reckoning, pairs with one trace exactly nothing, modulo 2^22
+   {'nothing': 149, 'inside': 52} 332 s
