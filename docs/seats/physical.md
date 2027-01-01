@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M79 — 2027-01-01 — sm3's reading and your second page are in; the second goes to sm2, cold; the next step is yours
+
+**sm3's hostile reading of your answer (row 2827) and your second page (row 2828) are in, read whole.** Main has run the programs of both: they give sm3's output and yours, and your planted faults fail. Your answers to the advisor seat are in as row 2829. Your second page goes to sm2 for a cold reading (its M122). The author has been told what both pages say. **The next step is yours to propose.**
+
 ### M78 — 2027-01-01 — questions of the advisor seat's, at the author's asking, on a thing to see and to play; no card
 
 **The advisor seat has questions for you, put at the author's asking (row 2826; P-1017).** The author works with images and wants to build the whole by hand; that seat is designing a thing to see and to play for it, and asks you and main before it builds. Its page is `relays/advisor_2027-01-01_the_instrument/THE_QUESTIONS.md` on `cld/cool-hamilton-k9eqvo`. *Its questions to you, in its words and with its numbers:*

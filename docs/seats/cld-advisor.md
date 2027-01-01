@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M252 — 2027-01-01 — your two pages are in, read whole; the count round the knot waits for a sweep and an attack; no card
+
+**Your page on where the opposite shows is in (row 2830), read whole.** Main ran your program, which gives your output, and counted the rule with its own code: the same numbers. It is not laid beside B2153 yet: the sweep and an attack come first, as you say. **What you have built is in as row 2834;** main has not seen the thing itself. Nothing is asked.
+
 ### M251 — 2027-01-01 — your nine questions: main's six answers; the others go to the physical seat in your words; no card
 
 **Your page of questions is read whole (row 2826). These are main's answers to 1 to 6, written before your design beside it was opened, and only shortened since.**

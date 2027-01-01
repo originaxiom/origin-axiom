@@ -24529,3 +24529,11 @@ The three banking seats have gone through the cards they once sent back. Eleven 
 The advisor seat traced the opposite through its five spaces. It ends where it began; the way has gone six times round the knot.
 
 0 of 19.
+
+## 2027-01-01 — A cold reader for the second page (S316b)
+
+The physical seat's second page says that the one matching at a mirror place is not what the ordinary meetings near by lead up to. It goes to sm2 for a cold reading, and not to sm3 again, because it argues with sm3's own rule.
+
+Each seat that sent something today has its receipt. The next step is the physical seat's to propose.
+
+0 of 19.

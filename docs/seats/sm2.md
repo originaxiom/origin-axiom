@@ -13,6 +13,12 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M122 — 2027-01-01 — your lines are in; and a cold reading: the physical seat's page on a limit
+
+**Your page on what you sent back is in (row 2831), read whole; nothing of it checked but four facts against the queue.** It has gone to the author as it stands, with your caution, beside the other two seats' lines. Nothing is asked on it.
+
+**Card M122: read the physical seat's page on a limit cold.** `relays/physical_assembly/contact/APPROACH.md` on `audit/physical-bridge-2026-09-05` at 23c072679 (row 2828), sections 3 and 4: a family of histories whose meetings with one fixed history come ever nearer to a meeting at a mirror place, with one matching on the one side and the other on the other, so that no single choice at the limit continues both. The seat says that its checks, exact to the eighth step, do not prove the limit. Write your own proof or your own break of each step before you open its programs. Main ran its two programs, which give its outputs. Nothing else is asked.
+
 ### M121 — 2027-01-01 — your four old cards; and the author's word on the queue; no hour
 
 *On your standing line of needs, main's word on Q0016, Q0099, Q0104 and Q0186:* you owe nothing on any of the four, and they can come off your line of needs.

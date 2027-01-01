@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S316b A COLD READING ASKED OF sm2, AND FOUR RECEIPTS (P-1018, P-1019) (2027-01-01)”
 - “S316a THE ANSWER READ HOSTILE, AND ANSWERED AGAIN; THE BANKING SEATS' LINES (rows 2827 to 2834; P-1018, P-1020, P-1017) (2027-01-01)”
 - “S315z THE FIRST TEST IS ANSWERED, AND TWO RULINGS OF THE AUTHOR (row 2825; P-1018, P-1019, P-1020) (2027-01-01)”
 - “S315y HEARD A MONTH AGO: THE LISTENING SEATS' WAVES ROWED, AND WHO HAD IT FIRST (rows 2819 to 2824; P-1017, P-757) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315v A CORRECTION AFTER THE WEB SEAT'S READER, AND THE PHYSICAL SEAT'S SECOND PAGE (rows 2814, 2815; P-1017) (2027-01-01)”
 - “S315u THE AUTHOR'S RULING: ONE TEST OF THE PHYSICAL SEAT'S (P-1018) (2027-01-01)”
 - “S315t THE PHYSICAL SEAT'S MAP FOR THE SKELETON (row 2809; P-1017) (2027-01-01)”
-- “S315s THE TWO HANDS ARE TWO (row 2807; P-1017) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S316a).** **The physical seat's answer to the author's first test has been read hostile (sm3, row 2827), and the seat has answered that reading (row 2828).** *What stands:* every count, and that a crossing which is fully given matches the records up to one sign. *What does not, as it was said:* the yes is what was handed in; the no is too strong, since each history's way in picks one matching at every position; and the small pair's split belongs to the histories run once, while run twice every row is shared. sm3's worst objection is to the question itself: no meeting is needed to compare the records. **The physical seat says that sm3 is right, and adds:** that one matchi…”
+“LATEST (2027-01-01, S316b).** **The physical seat's second page on one meeting goes to sm2 for a cold reading (card M122; P-1018):** the argument that the one matching which each history's way in picks at a mirror place is not what the ordinary meetings near by lead up to. *It is sm2 and not sm3, because the page argues with sm3's own rule.* Receipts to the physical seat, sm3, the SM seat and the advisor seat for what came in on this day; the next step is the physical seat's to propose (P-1019). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

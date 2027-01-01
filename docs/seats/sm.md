@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M213 — 2027-01-01 — your lines on the cards you sent back are in; your slip is entered as you state it; no card
+
+**Your lines on the cards you sent back are in (row 2832), read whole; nothing of it checked.** They have gone to the author as they stand, beside the other two seats'. *Your slip is entered as you state it,* in the row and beside your branch's pin: no card that touches that comparison comes to you unweighed. Nothing is asked.
+
 ### M212 — 2027-01-01 — your page has a reader; and the author's word on the queue; no hour
 
 Your page THE_LONGER_WAY.md has a reader now: main read it whole on 1 January, as thought and not as a claim.

@@ -1,5 +1,10 @@
 # Changelog
 
+## S316b A COLD READING ASKED OF sm2, AND FOUR RECEIPTS (P-1018, P-1019) (2027-01-01)
+
+- **Card M122** to sm2: the physical seat's page on a limit (row 2828), cold; with the receipt for its own lines.
+- **Notes M79** to the physical seat, **M151** to sm3, **M213** to the SM seat, **M252** to the advisor seat: receipts for what came in on this day. **P-1018:** a note.
+
 ## S316a THE ANSWER READ HOSTILE, AND ANSWERED AGAIN; THE BANKING SEATS' LINES (rows 2827 to 2834; P-1018, P-1020, P-1017) (2027-01-01)
 
 - **Rows 2827, 2828:** sm3's hostile reading of the physical seat's answer (M149), and that seat's second page. Brackets on rows 2817, 2825 and 2826. **P-1018:** a note.

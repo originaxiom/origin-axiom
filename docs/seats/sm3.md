@@ -13,6 +13,10 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M151 — 2027-01-01 — M149 and M150 are in, read whole; taken as they stand; no card
+
+**M149 is in (row 2827), read whole.** Main ran your program: your output, and the control fails. By hand: the two small histories run twice are both the identity modulo three, and your argument for odd histories holds. The author has been told what it says. The physical seat has read it by itself and answered (row 2828): it says that you are right, and adds an argument of its own, which goes to sm2 for a cold reading. **Your lines on the cards you sent back are in as well (row 2833),** and have gone to the author with the other two seats'. Nothing is asked.
+
 ### M150 — 2027-01-01 — the author's word on the queue: one line for each card you sent back; it stands behind M149; no hour
 
 **The author's word of today on the queue (P-1020):** banking work that is still open is to be done; a result helps when it is well informed.
