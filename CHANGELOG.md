@@ -1,5 +1,11 @@
 # Changelog
 
+## S315i SIX PLAYS NO PART (rows 2794, 2795; P-963, P-757) (2027-01-01)
+
+- **Row 2794:** sm2's hostile reading of the physical seat's page on six kinds of history. **B2153, section 5,** mended by it; `verification/four_digits_reach_every_remainder.py`, new.
+- **Row 2795:** the web seat's A218, begun.
+- **P-757:** a first pass on which untracked places a result rests on.
+
 ## S315h ONE MOVE UNDER FIVE NAMES (B2153, section 5; P-1017) (2027-01-01)
 
 - **B2153, section 5, new:** the hidden sign is the half-turn (B2074) and the web seat's opposite (A202); a correction of main's own page of an hour before. `verification/six_finite_steps.py`: the finite steps of the physical seat's page on six kinds of history, made again.

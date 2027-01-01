@@ -24341,3 +24341,11 @@ Nobody had said that they were talking about the same move.
 And the page's title said one thing too many. A reader took thirty minutes to find three small groups that it had not tried.
 
 0 of 19.
+
+## 2027-01-01 — Any remainder (S315i)
+
+We had taken the six kinds for a sign that a third road led to the same place. The reader who was asked to break the proof left the proof whole and took the six away: it holds for every number.
+
+What is left is a no. The crowd lets nothing die out.
+
+0 of 19.

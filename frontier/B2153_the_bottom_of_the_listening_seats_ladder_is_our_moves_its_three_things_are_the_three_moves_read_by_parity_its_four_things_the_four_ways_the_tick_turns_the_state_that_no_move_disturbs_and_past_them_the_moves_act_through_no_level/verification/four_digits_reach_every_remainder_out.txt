@@ -1,0 +1,16 @@
+modulo  2:     6 different products of 4 digits; matrices of that determinant:     6; all are reached: True
+modulo  3:    24 different products of 4 digits; matrices of that determinant:    24; all are reached: True
+modulo  4:    48 different products of 4 digits; matrices of that determinant:    48; all are reached: True
+modulo  5:   120 different products of 4 digits; matrices of that determinant:   120; all are reached: True
+modulo  6:   144 different products of 4 digits; matrices of that determinant:   144; all are reached: True
+modulo  7:   336 different products of 4 digits; matrices of that determinant:   336; all are reached: True
+modulo  8:   384 different products of 4 digits; matrices of that determinant:   384; all are reached: True
+modulo  9:   648 different products of 4 digits; matrices of that determinant:   648; all are reached: True
+modulo 10:   720 different products of 4 digits; matrices of that determinant:   720; all are reached: True
+modulo 11:  1320 different products of 4 digits; matrices of that determinant:  1320; all are reached: True
+modulo 12:  1152 different products of 4 digits; matrices of that determinant:  1152; all are reached: True
+modulo 13:  2184 different products of 4 digits; matrices of that determinant:  2184; all are reached: True
+modulo 14:  2016 different products of 4 digits; matrices of that determinant:  2016; all are reached: True
+modulo 15:  2880 different products of 4 digits; matrices of that determinant:  2880; all are reached: True
+modulo 16:  3072 different products of 4 digits; matrices of that determinant:  3072; all are reached: True
+four digits reach every matrix of determinant one, modulo every n from 2 to 16

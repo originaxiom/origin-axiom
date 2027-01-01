@@ -1,7 +1,7 @@
 """B2153: the three tables and their plants; the page carries the numbers that the programs print, and says what it does not say."""
 import pathlib, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent; PAGE = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")
-NAMES = ("the_three_things_are_the_moves_by_parity", "the_tick_at_the_state_no_move_disturbs", "through_a_level_or_through_none", "six_finite_steps")
+NAMES = ("the_three_things_are_the_moves_by_parity", "the_tick_at_the_state_no_move_disturbs", "through_a_level_or_through_none", "six_finite_steps", "four_digits_reach_every_remainder")
 run = lambda n, *a: subprocess.run([sys.executable, "-B", n + ".py", *a], cwd=HERE, capture_output=True, text=True, timeout=300)
 
 
@@ -25,7 +25,7 @@ def test_the_page_says_which_carrier_it_does_not_know():
 
 
 def test_the_page_names_who_had_the_sign_first():
-    for s in ("**The hidden sign is the half-turn.**", "It had not swept for it under the older names.", "B2074 (25 December)", "A202 (the web seat, 30 December)", "**Its estimates are not read by a second reader;**"): assert s in PAGE, s
+    for s in ("**The hidden sign is the half-turn.**", "It had not swept for it under the older names.", "B2074 (25 December)", "A202 (the web seat, 30 December)", "And six plays no part:**", "this page had made a strand of it."): assert s in PAGE, s
     out = (HERE / "six_finite_steps_out.txt").read_text(encoding="utf-8"); assert "products of 4 digits modulo 6: 144 different matrices; the matrices of determinant one: 144; all of them are met: True" in out and "[0, 0, 1, 1, 1, 3]" in out
 
 
