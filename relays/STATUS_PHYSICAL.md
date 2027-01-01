@@ -1,9 +1,11 @@
 seat: physical
 read: M79
 state: idle
-on: M75 local order and matching, M79 proposal
+on: M75 inverse from two marks, M79 proposal unchanged
 needs: nothing
 next push: on direction or correction
+
+M75 clarification in relays/physical_assembly/contact/UNFOLD.md. Two distinct local transverse marks in one continuous lift with a single mirror and the same partner determine the partner geodesic up to reflection. The limiting distance ratio is fixed by the incident angles. Same positions with a different short partner give a different ratio. Author derivation with exact checks, for review. No further phase begun.
 
 M79 read through 6f95ef6b9. SM2 M122 read at 2d2748472. Its simpler proof and qualifications stand for our example. relays/physical_assembly/contact/RELATIVE.md gives the order test and the pairing of two marks by each path's own distance to its own mirror passage. Equal ratios while distinct, undefined at coincidence. Exact checks and faults preserved. New argument for review. Proposal in §4 only. Does an existing move actually write a difference that survives to an intrinsic return without handing over the meeting list? No step 5, dynamics or new phase begun.
 

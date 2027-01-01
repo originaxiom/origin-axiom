@@ -55,7 +55,7 @@ More precisely, let a_i,b_i be the absolute arclengths from passage to mark i on
 
     sinh(a1)/sinh(a0) = sinh(b1)/sinh(b0) = |δ1| y0 / (|δ0| y1) → 5/3.
 
-This ratio follows from the two offset formulas and y0,y1 → 3/2. The strict ranks agree even without evaluating it. At coincidence it is 0/0. The limit belongs to this approach. It is no number assigned to every encounter. No equal speed, common origin of time or choice of nearest placement at the limiting shape was used.
+This ratio follows from the two offset formulas and y0,y1 → 3/2. The strict ranks agree even without evaluating it. At coincidence it is 0/0. The [angle proof and two-mark inverse](UNFOLD.md) sharpen this statement. Every such approach to these same transverse incident geodesics gives this limit. Positions alone do not determine it. No equal speed, common origin of time or choice of nearest placement at the limiting shape was used.
 
 ## 4. What remains to earn
 
