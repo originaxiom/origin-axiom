@@ -1,5 +1,9 @@
 # Changelog
 
+## S315j A LAW AND A BLIND CENTRE (row 2796; P-1017) (2027-01-01)
+
+- **Row 2796:** the web seat's A218. **B2153, section 5:** one bracket, and `verification/no_whole_number_pair_near_the_undisturbed_state.py`, new.
+
 ## S315i SIX PLAYS NO PART (rows 2794, 2795; P-963, P-757) (2027-01-01)
 
 - **Row 2794:** sm2's hostile reading of the physical seat's page on six kinds of history. **B2153, section 5,** mended by it; `verification/four_digits_reach_every_remainder.py`, new.

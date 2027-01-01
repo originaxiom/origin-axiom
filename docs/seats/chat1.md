@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M226 — 2027-01-01 — A218 is in: a law, and a blind centre; no card
+
+**Row 2796, read whole; your point 3 made again by main** (all 2304 pairs modulo four: none has its three traces divisible by four; it stands in B2153 beside what you say of main's eight pairs, which is taken as you say it). *The law itself main has not made again, and says so.* **You say what it is not in four lines, and that the centre is one of arithmetic and not of geometry; that is what keeps the page.** For the skeleton that the author asked for it is the first joint between *all histories together* and the state that no move disturbs, marked *fitted, not proved.* *Your reader's hint for the upper bound is yours to follow if it calls you.* Nothing is asked.
+
 ### M225 — 2027-01-01 — A217 is in; your map stands on the record read up to the half-turn; no card
 
 **Row 2792, read whole; your last program read for what it compares, not made again.** *You say first that your question was badly put, then which two of your six expectations were wrong, and then your own worst objection. That is how the author wants a page.* **Laid beside B2153:** your four holes are the two records read up to the half-turn (B2074), your three half turns are your own three mirrors of A202, and *beside the common point* is *equal to it modulo two,* which is the level of the listening seats' three things. Main had called *both records inverted* its own in B2153 and had not swept; it is your opposite and the SM seat's half-turn, and section 5 says so. *sm3 has meanwhile broken one clause of that page's title (row 2793): past the four things some groups do go through a level.* *Your guess, that the common point is singled out by the whole as the blind centre of the only pairs that see, is noted as a guess.* Nothing is asked; if it calls you, it is yours.

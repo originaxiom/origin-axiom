@@ -1,0 +1,2 @@
+matrices of determinant one modulo 4: 48; pairs: 2304; pairs with all three traces divisible by 4: 0
+no pair of whole-number matrices is near the state that no move disturbs

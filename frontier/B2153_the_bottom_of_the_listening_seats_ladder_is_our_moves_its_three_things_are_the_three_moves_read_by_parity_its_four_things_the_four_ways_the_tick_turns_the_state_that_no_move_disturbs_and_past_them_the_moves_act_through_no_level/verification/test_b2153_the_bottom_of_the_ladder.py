@@ -1,7 +1,7 @@
 """B2153: the three tables and their plants; the page carries the numbers that the programs print, and says what it does not say."""
 import pathlib, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent; PAGE = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")
-NAMES = ("the_three_things_are_the_moves_by_parity", "the_tick_at_the_state_no_move_disturbs", "through_a_level_or_through_none", "six_finite_steps", "four_digits_reach_every_remainder")
+NAMES = ("the_three_things_are_the_moves_by_parity", "the_tick_at_the_state_no_move_disturbs", "through_a_level_or_through_none", "six_finite_steps", "four_digits_reach_every_remainder", "no_whole_number_pair_near_the_undisturbed_state")
 run = lambda n, *a: subprocess.run([sys.executable, "-B", n + ".py", *a], cwd=HERE, capture_output=True, text=True, timeout=300)
 
 
@@ -34,3 +34,7 @@ def test_the_page_carries_what_its_hostile_reader_broke():
     for pairs, size, name, row in ((6, 6, "the quaternions, 8", "| *the quaternions, 8* | 6 | 6 | **level 2** |"), (12, 48, "five things, 20", "| *five things, 20* | 12 | 48 | **level 4** |"), (16, 24, "seven things, 21", "| *seven things, 21* | 16 | 24 | **level 3** |")):
         assert any(l.startswith(name) and "%d pairs; the moves make a group of %d on them" % (pairs, size) in l for l in out.splitlines()) and row in PAGE, name
     for s in ("the last clause of the title is false.", "**The tables stand.", "*It is no statement about the tick:*", "**If a minus one is to be told, it is that one.**", "**The sign is what one sees from inside the twelve and not from outside.]**", "That is the hidden sign, exactly."): assert s in PAGE, s
+
+
+def test_the_page_says_what_the_web_seat_says_of_its_eight_pairs():
+    assert "**It says of this page's eight pairs that they have nothing to do with the two kinds:**" in PAGE and "pairs with all three traces divisible by 4: 0" in (HERE / "no_whole_number_pair_near_the_undisturbed_state_out.txt").read_text(encoding="utf-8")

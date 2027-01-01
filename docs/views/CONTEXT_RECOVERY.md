@@ -127,7 +127,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2795 |
+| harvest rows (the last number) | 2796 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315j A LAW AND A BLIND CENTRE (row 2796; P-1017) (2027-01-01)”
 - “S315i SIX PLAYS NO PART (rows 2794, 2795; P-963, P-757) (2027-01-01)”
 - “S315h ONE MOVE UNDER FIVE NAMES (B2153, section 5; P-1017) (2027-01-01)”
 - “S315g THE BOTTOM OF TWO LADDERS (B2153; P-1017) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315e WHAT STANDS BESIDE THE KNOWN THINGS (B2152; P-1014, P-1015, P-1016) (2026-12-31)”
 - “S315d WHAT OTHERS HAVE, AND WHAT WE MAKE OURSELVES (B2059, B2134, B2147, B2150; P-954, P-965, P-1005, P-1010, P-1012 to P-1015) (2026-12-31)”
 - “S315c REVIEW 105 IS ENTERED (B2151; B2134, B2059; P-954, P-965) (2026-12-31)”
-- “S315b REVIEW 105 IS OPEN (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315i).** **The physical seat's page on six kinds of history is read hostile by sm2** (M117, row 2794): every estimate holds, and six plays no part: under that law every kind of history that a remainder can tell keeps a positive share. *Good as a no:* the crowd does not pick histories by letting others die out. Main had made a strand of the six for the skeleton, and has taken it back (B2153, section 5). **The old question which untracked places a result rests on has a first pass** (P-757): the eight that seemed gone are names of branches; about seventeen pages are the work that is left. The web seat is at work on A218 (row 2795). 0 of 19.”
+“LATEST (2027-01-01, S315j).** **The web seat's A218 is in** (row 2796): one law in the three traces fits every pair tried and is not proved; by it the pairs of our two records that can tell the two kinds of hidden runs apart crowd upon the state that no move disturbs, and that state does not see. *A centre in the arithmetic of the record, by its own word, and nothing that could be observed.* One statement of it is made again by main (B2153). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 
