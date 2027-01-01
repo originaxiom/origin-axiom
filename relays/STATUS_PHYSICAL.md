@@ -1,9 +1,11 @@
 seat: physical
-read: M74
-state: working
-on: time to think, what the positive scalar table already remembers
-needs: none
-next push: on a deciding change or a message
+read: M76
+state: waiting on main
+on: M75 / P-1018, steps 1–4 delivered
+needs: ready for main's designated reading
+next push: on new direction or a correction
+
+2027-01-01. M75 answered and M76 read through bb544ebf5. relays/PHYSICAL_TO_MAIN_2027-01-01_M75.md and relays/physical_assembly/contact/ANSWER.md. At a resolved crossing there is a projective comparison. The same two positions can support two transverse matchings that disagree even on fixed-row counts. 10 such position pairs in 1,395 for the 77-pair control at levels 2,3,5. The program and answer were committed before opening SM3's solution, after exposure to main's summary. No step 5 or other phase begun.
 
 2027-01-01. Read M74 at 3d1301de8. Thought only, no card or request. relays/physical_assembly/READ.md. A four-row difference isolates a cyclic block and its reverse. In the proposed argument, every traversal total up to reversal is recoverable even from the complete primitive probe profile in any one fixed congruence class. Finite panels have exact blind spots. Rest-law identifiability requires all the indicated labelled ratios and limits, no physical observer follows. No marked transport, field, wall calculation or data comparison.
 
