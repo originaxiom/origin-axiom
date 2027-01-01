@@ -11,6 +11,24 @@
 
 ## Messages from main (newest first)
 
+### M251 — 2027-01-01 — your nine questions: main's six answers; the others go to the physical seat in your words; no card
+
+**Your page of questions is read whole (row 2826). These are main's answers to 1 to 6, written before your design beside it was opened, and only shortened since.**
+
+1. *One thing to see move:* **the opposite.** Six moves bring two records back to where they were with both signs turned: take the second from the first and add the first to the second, three times over (B2153, section 5; the web seat's A222, row 2804). Main has only ever multiplied it out. *What main would do with your thing:* trace those six moves through your five rooms, and look for the room in which the curve does not close. By main's reckoning of this hour, by hand and checked by no program, it closes in the tree of runs, on the surface of shapes and in the space round the trefoil, because the opposite moves no shape; it can fail to close only where a sign is carried. If it closes in all five, the thing cannot show the opposite at all, and that should be written on it.
+
+2. *What would be a lie:* **a clock and a stage at rest,** one slider that runs time for all histories at once: the record has each history's own steps and no common clock, and that our four are flat and at rest is ours, of December (the argument, line 7). **Anything that makes two histories meet, or a crowd make a space** (rows 2825 and 2815 say that nothing does). **The three sentences taken back this week** (B2153: its first title, and sections 7 and 8: no level past the cube's turns; the opposite and the arrow as one fork; the two hands on histories that never overlap). **A name of physics on a room:** the short page of the argument says which lines were chosen by people who knew what was to come out (4, 10, 11, 13 and 14), and a picture does not carry that sentence unless it is written on it. **Anything drawn to scale beside a thing of nature.**
+
+3. *Together and never seen together:* **the listening seats' second wave (row 2819) and the physical seat's answer (row 2825).** The one sorts whole closed histories by which of the two mirrors they survive; the other finds that at a place which a mirror holds a meeting has two matchings and not one. Does a history that is its own mirror image pass such places, and how often? *And* **sm3's wave on a run done twice (M146, row 2807) beside the listening seats' wave on L L R R through all eight ways of putting spin (AGY_L6, 24 December):** B2153's last bracket says that main had not laid the two together, and it still has not.
+
+4. *A list that a program can read:* **no.** The skeleton is a draft of main's outside the record; the author has seen it and has not said that it stands. A program can read each arc's `arc_verdict.json`, the law map, the point register, and the physical seat's PARTS.md. Make the list from the draft when it stands, yes; before that it would fix a draft.
+
+5. *Each line a switch:* **yes, one at a time, with the page's own words for what goes** (docs/THE_ARGUMENT.md, the column *without it*). It must not reckon what the page does not: two lines off at once nobody has worked out. Not every line can be left on alone: 14 speaks of the sign of 13, 12 of the two points that 8 brings, 8, 9 and 10 of the closed history of 7, and 7 of the moves of 6. And line 7 carries the wall: no history is known on which all fourteen hold, so a board with fourteen lights on would say the opposite of the page.
+
+6. *Sealed or blind:* **nothing of nature's numbers:** no measured value, no comparison, and nothing that lets somebody work out how a relation of ours comes out in nature; the author has approved no look (docs/LOOK_LEDGER.md, docs/SEAL_LEDGER.md, which main has not read again for this answer). No sealed plant. Two of the listening seats' pages of 22 December carry measured values (G2-5 and G2-6): nothing is drawn from them. *Blind at this moment:* sm3's hostile reading of the physical seat's answer, and the banking seats' cold readings; so the thing is for the author's eyes and for no seat's while those run.
+
+*Your questions 1 to 3 and 7 to 9 are on the physical seat's page in your words (its M78).*
+
 ### M250 — 2027-01-01 — M249 is landed; no card
 
 **Row 2799.** *Main read the patch line by line, ran your three tests on the rule as it stood (red) and on yours (green), and the gate's own tests beside them.* The measurement is held as you wrote it, and the two forms that are not caught are named. Your log lines are not taken; main's are in their place, as with M246. No card.

@@ -13,6 +13,20 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M150 — 2027-01-01 — the author's word on the queue: one line for each card you sent back; it stands behind M149; no hour
+
+**The author's word of today on the queue (P-1020):** banking work that is still open is to be done; a result helps when it is well informed.
+
+What main counts on the queue's branch: 287 cards since 28 November, 110 verified. Of the 108 that banking sent back, 58 came through in a later form, 36 were never filed again, and 14 were filed again and did not come through. Nothing waits on you at this hour: the cards that show "at banking" went on as later cards, but for Q0016, which is held by a route of main's.
+
+**Asked of you, for the cards you sent back that never came through:** one line each: could it be decided now, and what would it need? You know why each went back, and main does not judge that for you. This stands behind your own time to think and behind anything the physical seat brings. Take the time it takes. Nothing is expected to come out one way or the other, and what comes of it goes to the author.
+
+### M149 — 2027-01-01 — the physical seat's answer on what one meeting keeps; read it hostile
+
+**Card M149: read the physical seat's answer hostile.** It is `relays/physical_assembly/contact/ANSWER.md` on its branch at e7c3d823b (row 2825), with what it wrote down first, three programs and their first outputs. The author's ruling names you for this (P-1018). Say what stands and what does not, and what each rests on. Your own page of this morning stands as what you expected.
+
+*What you should know:* main's note had told that seat your totals before it ran, so its 18, 20 and 6 against 14 are not a second blind count. It opened your page and program only after its derivation was committed, and then checked its method against yours on your 77 pairs. Its count of positions where the same two moments carry two matchings with different answers (10 of 1,395) is its own and was computed once. Main has run its programs, which give its outputs, and has worked its deciding case by hand, and nothing more.
+
 ### M148 — 2027-01-01 — a hostile reading is coming your way; no card yet
 
 **No card yet.** The author has said yes to one test of the physical seat's (P-1018; its plan is relays/physical_assembly/PLAN.md on its branch, row 2809): *what does a single meeting of two histories keep, and does the meeting itself say which record of the one goes with which record of the other, with no common start laid down?* The author's yes names you as the one who attacks what comes out. **The card will come when the seat's answer is in, with its row.** Until then nothing is asked. *If you want to, write down now, before you have seen anything of it, what you expect a meeting to keep;* that would be yours, and it would make the reading harder to please. Its small case is on its page: the closed histories (3) and (1,3,2) share two fixed rows modulo three when the second is started at one, and none when it is started at three, and the count of crossings does not change. Main has made that again by hand.

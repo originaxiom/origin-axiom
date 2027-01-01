@@ -1,5 +1,13 @@
 # Changelog
 
+## S315z THE FIRST TEST IS ANSWERED, AND TWO RULINGS OF THE AUTHOR (row 2825; P-1018, P-1019, P-1020) (2027-01-01)
+
+- **Row 2825:** the physical seat's answer to M75, read whole; its three programs run by main. **P-1018:** a note, and the hostile reading asked of sm3 (**card M149**). **Note M77** to the physical seat.
+- **P-1019, P-1020:** new, the author's rulings on who leads and on the queue's open work. `scripts/checks/point_debt.py`: FLOOR 1020.
+- **Notes M121** to sm2, **M150** to sm3 and **M212** to the SM seat: the author's word on the queue; main's word on sm2's four old cards; a reader for the SM seat's page.
+- **Row 2826:** the advisor seat's questions on a thing to see and to play, and its design. **Note M251** to it, main's six answers; **note M78** to the physical seat, its questions in its words.
+- **docs/ERROR_LEDGER.md:** two entries of main's own. **P-1017.**
+
 ## S315y HEARD A MONTH AGO: THE LISTENING SEATS' WAVES ROWED, AND WHO HAD IT FIRST (rows 2819 to 2824; P-1017, P-757) (2027-01-01)
 
 - **Rows 2819 to 2824:** the listening seats' waves two to seven (2 to 15 December), read whole and rowed late. Brackets on rows 2806 to 2818: who had it first, and what main's own runs of the seats' programs showed.

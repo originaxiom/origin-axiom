@@ -24489,3 +24489,23 @@ A history with an odd number of exchanges, done twice, is exactly a history that
 Main had read that page by its summary. The page and the five after it had no row in the ledger at all. They are read now, and they have rows.
 
 0 of 19.
+
+## 2027-01-01 — What a meeting keeps: the answer (S315z)
+
+The physical seat has answered the author's first test. Nobody has attacked the answer yet.
+
+When two histories cross, and the crossing is given whole, with its shared edge, its direction and its sides, the crossing itself says which record of the one goes with which record of the other. It says so up to one overall sign, and no common start is laid down.
+
+The two positions alone do not say it. In the small pair there are two ways of lying across each other at the same two positions, mirror images, and they give different counts of shared rows.
+
+The overall sign does not pass through one meeting. Its square does.
+
+Nothing in it makes two histories meet, and nothing picks a crossing. The seat stopped where the author's yes ends.
+
+Main read it whole, ran its three programs and worked the deciding case by hand. sm3 reads it hostile next.
+
+One fault is main's: a note of this morning had told the seat sm3's totals before it ran.
+
+The author has ruled twice more. The physical seat leads and proposes the next steps. And banking work that is still open is to be done: the three banking seats say, for each card they once sent back, whether it could be decided now.
+
+0 of 19.

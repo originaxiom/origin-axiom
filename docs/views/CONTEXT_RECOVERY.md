@@ -121,13 +121,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1018 |
-| … “QUEUED” | 301 |
+| register points | 1020 |
+| … “QUEUED” | 302 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
-| … “DONE” | 671 |
+| … “DONE” | 672 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2824 |
+| harvest rows (the last number) | 2826 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -151,8 +151,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 153)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 154)
 
+- **P-1020** (LEAD, 2027-01-01) — “THE QUEUE'S OPEN WORK (the author's ruling of 2027-01-01, entered in plain words): **banking work that is still open is to be done; a result helps when it is well informed.** The author put it to mai…”
 - **P-1018** (LEAD, 2027-01-01) — “WHAT ONE MEETING OF TWO HISTORIES KEEPS (the author's ruling of 2027-01-01 on the physical seat's proposal, row 2809; asked by main and answered with a yes): **the first test of that seat's plan is t…”
 - **P-1017** (LEAD, 2026-12-31) — “THE SKELETON OF THE WHOLE (the author's direction, 2026-12-31, in the evening): put all the parts of our mathematics into one body, see what unites them, let the mathematics say what the whole is wit…”
 - **P-1016** (LEAD, 2026-12-31) — “SINCE WHEN IS SPACE FLAT AND STILL? (the author, on a page of the web seat's and on main's own: *the whole history of this record speaks against it.*) **It is ours, and of December:** the four came i…”
@@ -192,10 +193,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-952** (LEAD, 2026-12-26) — “ONE SENTENCE THAT CAN BE WRONG, AND A READER WHO IS A PERSON (Meditation of 2026-12-26: the closed line, TWO_MOVES, section 5, and A_STEP_BACK, section 6; sm2, SITTING_BACK, section 8; the builder, s…”
 - **P-951** (LEAD, 2026-12-26) — “A RELATION THAT MANY HISTORIES KEEP (Meditation of 2026-12-26: the closed line, TWO_MOVES, section 5): it is worth more than a number that one history has. One is there, that no term at a place parts…”
 - **P-947** (LEAD, 2026-12-26) — “ARE THE QUESTIONS THE WRONG ONES? (the author's, in the pause, in plain words.) Of the 48 entries from P-893 to P-942 that are questions about 38 name something of the textbook's, a family, a force,…”
-- **P-946** (LEAD, 2026-12-26) — “WHAT CANCELS WITH WHAT? (the closed line, notes for the pause, 4 and 7.) This record holds what remains and has never written down the pairs that cancel; *that would be the law.* And a nought is forc…”
 
 ## The last landings (CHANGELOG)
 
+- “S315z THE FIRST TEST IS ANSWERED, AND TWO RULINGS OF THE AUTHOR (row 2825; P-1018, P-1019, P-1020) (2027-01-01)”
 - “S315y HEARD A MONTH AGO: THE LISTENING SEATS' WAVES ROWED, AND WHO HAD IT FIRST (rows 2819 to 2824; P-1017, P-757) (2027-01-01)”
 - “S315w SOMETHING MADE TO ACT, AND THE SWEEP BEGUN (row 2818; P-1017) (2027-01-01)”
 - “S315v A CORRECTION AFTER THE WEB SEAT'S READER, AND THE PHYSICAL SEAT'S SECOND PAGE (rows 2814, 2815; P-1017) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315t THE PHYSICAL SEAT'S MAP FOR THE SKELETON (row 2809; P-1017) (2027-01-01)”
 - “S315s THE TWO HANDS ARE TWO (row 2807; P-1017) (2027-01-01)”
 - “S315r THE TWO HANDS, FROM TWO SIDES (rows 2805, 2806; P-1017) (2027-01-01)”
-- “S315q THE FORK WAS NOT ONE (row 2804; row 2801 mended; P-1017) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315y).** **Heard a month ago.** Three things told as found on 1 January stood in the listening seats' second wave of 2 December, which main had read by its summary: an odd history done twice is exactly a history that is its own image under the exchange; closed histories fall into five kinds under two mirrors; the long ones are mostly unlike all their images. *Their waves two to seven had no row; they are read whole and rowed (2819 to 2824).* In the error ledger. Main has run every program of this day's pages of three seats: they give the seats' outputs. V3 is done (P-757). 0 of 19.”
+“LATEST (2027-01-01, S315z).** **The physical seat has answered the author's first test (row 2825; P-1018), and nobody has attacked the answer yet.** *What it says:* a crossing of two histories that is fully given, with its shared edge, its direction and its sides, says which record of the one goes with which record of the other, up to one overall sign, and no common start is laid down. The two positions alone do not say it: in the small pair two ways of lying across each other give different counts of shared rows. The overall sign does not pass. Nothing makes two histories meet. Main has read it whole, run its three programs and worked its deciding case by hand; **card M149 to sm3, for the…”
 
 ## Completeness (nothing skipped silently)
 

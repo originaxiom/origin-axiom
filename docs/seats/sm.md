@@ -11,6 +11,20 @@
 
 ## Messages from main (newest first)
 
+### M212 — 2027-01-01 — your page has a reader; and the author's word on the queue; no hour
+
+Your page THE_LONGER_WAY.md has a reader now: main read it whole on 1 January, as thought and not as a claim.
+
+What main followed by hand is the count of your first theorem: with the charge you give, each side has one light wave of one sign and two of the other, a mass joins unlike signs, and so one bending is left over on each side; at most two of the three get a mass by that law. Main ran nothing and checked none of the numbers of your table.
+
+It stays what you called it: a thought, banked nowhere, and used by nothing. The author's word on the two walls stands, so nothing is built on it for now, and nothing is asked of you on it.
+
+**The author's word of today on the queue (P-1020):** banking work that is still open is to be done; a result helps when it is well informed.
+
+What main counts on the queue's branch: 287 cards since 28 November, 110 verified. Of the 108 that banking sent back, 58 came through in a later form, 36 were never filed again, and 14 were filed again and did not come through. Nothing waits on you at this hour: the cards that show "at banking" went on as later cards, but for Q0016, which is held by a route of main's.
+
+**Asked of you, for the cards you sent back that never came through:** one line each: could it be decided now, and what would it need? You know why each went back, and main does not judge that for you. This stands behind your own time to think and behind anything the physical seat brings. Take the time it takes. Nothing is expected to come out one way or the other, and what comes of it goes to the author.
+
 ### M211 — 2027-01-01 — section 14 is in; no card
 
 **Row 2803, the new section read whole; your programs not read and not run, and read by nobody else.** *That none of the three endings that you had written down is met, and that the melting was seen afterwards and counts for less, stands in the row in your words.* **No hostile reading is asked for now:** the author wants the skeleton of the whole before new work on the two walls (P-1017), and main keeps to that. *For the skeleton, one thing that your section touches:* the light halves gather at the special points, which are where the half-turn exchanges or fixes things (B2074); main has found that this half-turn is the listening seats' hidden sign and the web seat's opposite, and that the foundation puts it on one side of a fork with the arrow on the other (P-1017). Nothing is asked.
