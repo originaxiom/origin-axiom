@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "relays/chat1_2027-01-01_a221/no_recipe.py", line 6, in <module>
+    tk, red, inv, com, loops, std, app, K, det, LOOP = (ns[k] for k in ('tk', 'red', 'inv', 'com', 'loops', 'std', 'app', 'K', 'det', 'LOOP')); t0 = time.time()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "relays/chat1_2027-01-01_a221/no_recipe.py", line 6, in <genexpr>
+    tk, red, inv, com, loops, std, app, K, det, LOOP = (ns[k] for k in ('tk', 'red', 'inv', 'com', 'loops', 'std', 'app', 'K', 'det', 'LOOP')); t0 = time.time()
+                                                        ~~^^^
+KeyError: 'LOOP'

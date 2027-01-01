@@ -3,7 +3,7 @@ Ways are words in the loops x1, x2, x3 where the rule goes along with the half t
 import os, io, contextlib, itertools, collections, time
 here = os.path.dirname(os.path.abspath(__file__)); ns = {'__file__': os.path.join(here, 'every_length.py'), '__name__': 'x'}
 with contextlib.redirect_stdout(io.StringIO()): exec(compile(open(os.path.join(here, 'every_length.py')).read(), 'every_length', 'exec'), ns)
-tk, red, inv, com, loops, std, app, K, det, LOOP = (ns[k] for k in ('tk', 'red', 'inv', 'com', 'loops', 'std', 'app', 'K', 'det', 'LOOP')); t0 = time.time()
+tk, red, inv, com, loops, std, app, K, det = (ns[k] for k in ('tk', 'red', 'inv', 'com', 'loops', 'std', 'app', 'K', 'det')); LOOP = ns['ns']['LOOP']; t0 = time.time()
 def search(im, steps, cap):
     """im: images (in x1, x2, x3) of the free letters; all words up to so many steps, sorted by what four sides see"""
     n = len(im); lev = [((), ((),)*4)]; seen = {hash(((),)*4): ()}; side = [[tk.kill(x, j) for j in (1, 2, 3, 4)] for x in im]; sinv = [[inv(x) for x in s] for s in side]; kinds = collections.Counter(); ex = {}; cnt = 1
