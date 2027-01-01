@@ -12,6 +12,8 @@ preserved files.**
 **Design credit: cc3 (2026-08-09). Re-implemented and verified on main rather than merged, per
 integrate-don't-merge.**
 
+*2027-01-01 (P-757, V3): where a row of this ledger names a path into main's untracked room, the thing named lay in that room on the row's day and is not in the record; the row holds of it what the row says, and no more.*
+
 **The rule.** Every relay carries one disposition:
 
 > *2026-11-13: the notes and hand-overs this ledger names under `docs/handoffs/` were removed from the tree at the owner's

@@ -1,5 +1,7 @@
 # The decadal repo reviews — ledger (GOVERNANCE §11)
 
+*2027-01-01 (P-757, V3): where an entry of this ledger names a path into main's untracked room, the thing named lay in that room on the entry's day and is not in the record.*
+
 Every ~20 merges on `main` (threshold raised from 10 on 2026-07-14; the historical entries below reflect the old cadence), a whole-repo review fires: full suite + all gates +
 atlas regeneration + a claims-vs-frontier promotion-candidacy sweep + a framing sweep +
 a stale-leads check, ending in a dated report appended here. The gates surface DUE

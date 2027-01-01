@@ -146,6 +146,8 @@ In their own words: "Adding the single central move −I to the grammar gives ev
 
 **Against it, main's own.** *Hand* may be one word for two things here: a phase of a torsion and a count of waves; agy-002's reading of B2053 (M115) names what must be put in before December's is the hand of matter. October's is a census to words of twelve letters, with one of its four predictions failed. And whether the way of putting spin that December's theorem keeps is one of the ways that October's instrument reads is taken here from the words of the two pages and is not checked. **sm3 was asked to break this section (M146; in, row 2807): section 10.**
 
+*[2027-01-01, later: **the count of this section was a theorem of the listening seats' since 2 December** (their second wave, row 2819): "`[g] -> [g^2]` is an exact `1`-to-`1` bijection between primitive `det = -1` classes and `P`-self-dual primitive `PSL(2, Z)` classes at all traces". An odd history done twice, and a history that is its own image under the exchange, are the same thing. Their page also says when such a history is not its own image read backwards as well: first at trace 146, a word of twelve letters. Main had read that page by its summary.]*
+
 ## 9. The joint tried on the drift (the web seat's A223, row 2806), and what is made again here
 
 *The web seat took the joint from the other side: what does the walk of section 7's third setting end in?*
@@ -159,6 +161,8 @@ In their own words: "Adding the single central move −I to the grammar gives ev
 **Where December's hands lie on this walk:** wholly in the share that dies out, by section 8's count, since each is its own mirror image. *The walk has no exchange among its steps. What a walk with the exchange among them ends in is not asked here.*
 
 **What the seat does not say, and this page does not either:** a hand here is a word or a shape that differs from its mirror image. It is not the hand of a particle. That the four steps are alike and independent is laid down.
+
+*[2027-01-01, later: **and the first point of this section was heard by the listening seats on 2 December, on closed histories sorted by trace** (row 2819): five kinds under the two mirrors, the exchange and reading backwards, and "Crossover of generic chirality: Between `T = 150` and `T = 200`, `trivial_chiral4` (`2,152`) overtakes `P_inv_only` (`1,964`) to become the largest sector." That is why no state met in ten steps here was its own image under the exchange alone.]*
 
 ## 10. sm3's hostile reading of section 8 (M146, row 2807): the rows stand, the sentence drawn from them does not
 
@@ -185,3 +189,5 @@ In their own words: "Adding the single central move −I to the grammar gives ev
 **Its own objections.** The bundle and the free phase are put in, as in December; October's hand still needs neither. The wave equation is solved on three runs only, and the step from one side to the other rests on December's theorem. On the twenty-one words that are not a run done twice only the keeping is shown; whether a wave stands there is open. October's count goes to words of twelve letters.
 
 **What main has checked.** Both of its programs were run, and both of its controls fail as they should. The first gives its 26 lines. The second gives its output to the last character but for the sign of the mirror on the wave, which on main's machine is the opposite one on 8 of the 12 lines that have a wave, on both sides alike: the program fixes the mirror's lift only up to its sign. *What sm3 claims is that the sign is the same with the opposite and without, and that holds in main's run on all 12.* *The wave equation has not been solved by main by another road.* Section 9 stands, by sm3 as well: a run done twice with the opposite applied is its own mirror image too, so December's hands still lie in the share that dies out on the web seat's walk.
+
+*[2027-01-01, later: what sm3 shows here for the run done twice with the opposite applied, that the way of putting spin and the free phase trade against each other, the listening seats had for the run done twice on 24 December, through all eight ways of putting spin on L L R R: "Flipping the spin lift to a non-mirror-invariant lift" shifts the whole picture by half the circle (their AGY_L6). Main had not laid the two together.]*

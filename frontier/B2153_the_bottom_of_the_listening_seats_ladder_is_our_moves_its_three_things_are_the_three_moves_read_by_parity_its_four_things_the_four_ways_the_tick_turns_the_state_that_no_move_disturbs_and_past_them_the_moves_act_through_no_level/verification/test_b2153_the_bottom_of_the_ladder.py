@@ -54,3 +54,7 @@ def test_the_page_lays_the_two_hands_side_by_side_and_says_who_tried_the_joint()
 
 def test_the_page_carries_what_its_second_hostile_reader_broke():
     for s in ("The table's rows stand, but for two that say too much; the sentence drawn from them is false.**", "*[FALSE: section 10.]*", "## 10. sm3's hostile reading of section 8 (M146, row 2807): the rows stand, the sentence drawn from them does not", "| so the two hands never sit on one history | **false, twice over** |", "*Tried on the smallest cases: L L R R", "*So the two hands are two, and neither gives the other.*", "*The wave equation has not been solved by main by another road.*", "This section was not told to the author as a result.", "Neither the web seat's page nor this one had named them.]*", "B2074 says of the SM seat's rule that it is B1951's in space.]*"): assert s in PAGE, s
+
+
+def test_the_page_names_the_listening_seats_as_the_first():
+    for s in ("the count of this section was a theorem of the listening seats' since 2 December", "Main had read that page by its summary.]*", "five kinds under the two mirrors, the exchange and reading backwards", "through all eight ways of putting spin on L L R R"): assert s in PAGE, s

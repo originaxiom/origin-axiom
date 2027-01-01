@@ -127,7 +127,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2818 |
+| harvest rows (the last number) | 2824 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315y HEARD A MONTH AGO: THE LISTENING SEATS' WAVES ROWED, AND WHO HAD IT FIRST (rows 2819 to 2824; P-1017, P-757) (2027-01-01)”
 - “S315w SOMETHING MADE TO ACT, AND THE SWEEP BEGUN (row 2818; P-1017) (2027-01-01)”
 - “S315v A CORRECTION AFTER THE WEB SEAT'S READER, AND THE PHYSICAL SEAT'S SECOND PAGE (rows 2814, 2815; P-1017) (2027-01-01)”
 - “S315u THE AUTHOR'S RULING: ONE TEST OF THE PHYSICAL SEAT'S (P-1018) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315s THE TWO HANDS ARE TWO (row 2807; P-1017) (2027-01-01)”
 - “S315r THE TWO HANDS, FROM TWO SIDES (rows 2805, 2806; P-1017) (2027-01-01)”
 - “S315q THE FORK WAS NOT ONE (row 2804; row 2801 mended; P-1017) (2027-01-01)”
-- “S315p AFTER THE NEUTRAL PAIRS (row 2803; P-1005) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315w).** **Something made to act, by hand** (the web seat's A227, row 2818; read, not verified; P-1017): a step that brings a history nearer to another gets a weight; two hold together past an edge, a held pair still drifts away, and what lasts among many are groups of two and of three, whose numbers are the rule's. *Nothing in the record gives such an answer, in its own words.* **And the sweep of the point register has begun:** ten rows that go stale on 2027-01-13 are moved by this day's work, six of them the author's questions of October and November. 0 of 19.”
+“LATEST (2027-01-01, S315y).** **Heard a month ago.** Three things told as found on 1 January stood in the listening seats' second wave of 2 December, which main had read by its summary: an odd history done twice is exactly a history that is its own image under the exchange; closed histories fall into five kinds under two mirrors; the long ones are mostly unlike all their images. *Their waves two to seven had no row; they are read whole and rowed (2819 to 2824).* In the error ledger. Main has run every program of this day's pages of three seats: they give the seats' outputs. V3 is done (P-757). 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

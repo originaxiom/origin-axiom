@@ -1,5 +1,11 @@
 # Changelog
 
+## S315y HEARD A MONTH AGO: THE LISTENING SEATS' WAVES ROWED, AND WHO HAD IT FIRST (rows 2819 to 2824; P-1017, P-757) (2027-01-01)
+
+- **Rows 2819 to 2824:** the listening seats' waves two to seven (2 to 15 December), read whole and rowed late. Brackets on rows 2806 to 2818: who had it first, and what main's own runs of the seats' programs showed.
+- **B2153:** three brackets naming the listening seats' second wave and their page of 24 December as the first; a tenth test. **docs/ERROR_LEDGER.md:** main's own entry.
+- **P-757:** V3 is done: a line at the head of the ledgers of relays, of the harvest and of the reviews. No note to any seat.
+
 ## S315w SOMETHING MADE TO ACT, AND THE SWEEP BEGUN (row 2818; P-1017) (2027-01-01)
 
 - **Row 2818:** the web seat's A227 in its second version.

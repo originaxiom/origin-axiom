@@ -24479,3 +24479,13 @@ Each has a first answer now, on one law or on one kind of walk, and beside each 
 The web seat, meanwhile, made something act by hand, to see what would follow. Two hold together past an edge. What lasts among many are twos and threes. It says itself that the numbers are the rule's, and that nothing in the record gives such a rule.
 
 0 of 19.
+
+## 2027-01-01 — Heard a month ago (S315y)
+
+Three things that were told as found on the first of January stood in a page of the listening seats of the second of December.
+
+A history with an odd number of exchanges, done twice, is exactly a history that is its own image under the exchange. Closed histories fall into five kinds under two mirrors. And the long ones are mostly unlike all their images.
+
+Main had read that page by its summary. The page and the five after it had no row in the ledger at all. They are read now, and they have rows.
+
+0 of 19.
