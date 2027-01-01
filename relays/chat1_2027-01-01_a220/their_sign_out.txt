@@ -1,0 +1,8 @@
+1. rooms and pentagons
+   ways to cut a pentagon into triangles: 5 ; corners of a room: 5 ; each cut has {2} flips, each corner {2} walls to a next corner
+2. their three things : signs 4 of which trivial 4 ; not trivial 0
+   colourings of five strands with product one: 0 ; not all alike: 0
+   none: the sphere with five points has no such colouring
+2. their four things : signs 16 of which trivial 8 ; not trivial 8
+   colourings of five strands with product one: 0 ; not all alike: 0
+   none: the sphere with five points has no such colouring
