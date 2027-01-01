@@ -1,0 +1,10 @@
+1. four things, seam the other way round : colours 8 ; lawful signs 2^10
+   colourings with product one: 256 ; relations of the sphere bring the colours back: 4
+   runs: {('odd', 'back'): 224, ('even', 'back'): 7168, ('odd', 'moved'): 14112}
+   signs left by the runs that come back (different odd, different even): {(1, 1, 'odd all nothing', 'even all nothing'): 4, (0, 4, 'odd all nothing', 'even something'): 96, (0, 1, 'odd all nothing', 'even all nothing'): 72, (0, 2, 'odd all nothing', 'even something'): 84}
+   colourings with a sign that follows the kind: 0 []
+2. three things, seam a third of a turn : colours 5 ; lawful signs 2^5
+   colourings with product one: 54 ; relations of the sphere bring the colours back: 0
+   runs: {('odd', 'back'): 3024, ('even', 'back'): 1512}
+   signs left by the runs that come back (different odd, different even): {(1, 1, 'odd all nothing', 'even all nothing'): 54}
+   colourings with a sign that follows the kind: 0 []
