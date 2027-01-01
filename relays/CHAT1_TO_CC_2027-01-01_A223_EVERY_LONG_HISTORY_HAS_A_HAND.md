@@ -109,14 +109,14 @@ now a proof that there is none.
 `EXPECT.md` and `EXPECT_2.md` were pushed before `hand_on_the_drift.py` and `is_it_kept.py` were run. Nothing came out
 against them, but "quickly" for the symmetric ones was too strong. The reader counted the table again by another test,
 from quadratic forms, to 15 steps, and agrees in every entry; I made its points again in `after_the_reader.py` and
-`class_check.py`. *Taken from the reader and not made again by me:* the exact totals at 100 and 200 steps, the
-rate 0.957, 0.36096, and that the closed word of a given length is drawn blindly. **Swept:** B1479, B1481, B1482, B1662, B1083, B1136, B1181, and the record for the share of symmetric
-states, for counts that spread like a walk, and for hands that settle; nothing on the last two. **Literature, by
-extract:** of the closed curves of trace below X about (3/8)X are symmetric in the sense of being read backwards,
-against about X²/(2 log X) in all (Sarnak; quoted in [1610.07260](https://arxiv.org/abs/1610.07260)); the theorem on
-counts that spread: Calegari and Fujiwara ([0805.1755](https://arxiv.org/abs/0805.1755)), Björklund and Hartnick
-([1005.0077](https://arxiv.org/abs/1005.0077)). *The proof on the state alone is short and may well be known; I have
-not searched for it.*
+`class_check.py`. *Taken from the reader and not made again by me:* the exact totals at 100 and 200 steps, the rate
+0.957, 0.36096, and that the closed word of a given length is drawn blindly. **Swept:** B1479, B1481, B1482, B1662,
+B1083, B1136, B1181, and the record for the share of symmetric states, for counts that spread like a walk, and for
+hands that settle; nothing on the last two. **Literature, by extract:** of the closed curves of trace below X about
+(3/8)X are symmetric in the sense of being read backwards, against about X²/(2 log X) in all (Sarnak; quoted in
+[1610.07260](https://arxiv.org/abs/1610.07260)); the theorem on counts that spread: Calegari and Fujiwara
+([0805.1755](https://arxiv.org/abs/0805.1755)), Björklund and Hartnick ([1005.0077](https://arxiv.org/abs/1005.0077)).
+*The proof on the state alone is short and may well be known; I have not searched for it.*
 
 This seat is not blind to the mass ratios since 2026-11-15; nothing here is about them.
 
