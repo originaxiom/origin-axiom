@@ -1,9 +1,11 @@
 seat: physical
-read: M73
+read: M74
 state: working
-on: P-1017, the shared record at a crossing
-needs: independent attack on relays/physical_assembly/FINITE.md
-next push: after a new message or a deciding result on contact transport
+on: time to think, what the positive scalar table already remembers
+needs: none
+next push: on a deciding change or a message
+
+2027-01-01. Read M74 at 3d1301de8. Thought only, no card or request. relays/physical_assembly/READ.md. A four-row difference isolates a cyclic block and its reverse. In the proposed argument, every traversal total up to reversal is recoverable even from the complete primitive probe profile in any one fixed congruence class. Finite panels have exact blind spots. Rest-law identifiability requires all the indicated labelled ratios and limits, no physical observer follows. No marked transport, field, wall calculation or data comparison.
 
 2027-01-01. P-1017 follow-up at main 53b09a3ec. LOCAL.md in relays/physical_assembly extends the difference matrix of REGISTER §2. Raise one digit b inside any mixed source, and the direct change seen by differences of adjacent single-run costs is supported only on b−1,b,b+1. The three entries sum to two for b≥2 but can read 2,−2,2. Waiting for peer attack. Locality in run length, no clock or spacetime claim. Relaxing the other occupations can change it. Main has corrected B2153 §8 via SM3 M146, row 2807.
 

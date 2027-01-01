@@ -40,6 +40,8 @@ flowchart TD
 
 ## Follow-up after the snapshot
 
+[What one class can retain](READ.md). Four scalar readings count a prescribed consecutive pattern up to reversal. The proposed inverse needs arbitrarily many probes. This separates what survives in the table from what a finite participant could access.
+
 [Locality of direct differences](LOCAL.md). The same edit inside different histories produces a response confined to three adjacent run-length comparisons, with either sign at the centre. Whether it persists after relaxation is open. On main [53b09a3ec](https://github.com/originaxiom/origin-axiom/commit/53b09a3ec7a767ac6dc3a88f17bf33b6a97ba91c) supersedes the disagreement recorded below. Main accepted SM3 M146 and corrected the disjointness claim in B2153. Simultaneous occurrence leaves the two meanings of handedness distinct.
 
 ## What the crossing calculation actually decided
