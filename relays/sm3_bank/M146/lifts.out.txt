@@ -1,0 +1,26 @@
+A. What the opposite does, by itself
+   on the eight elements of the common point its lift e does nothing: True  and l is -1 there
+   the lifts keep l (P turns it over), and e twice is one turn of l: True
+
+B. Runs with an odd number of exchanges, with the opposite and without
+   10922 runs of 1 to 7 moves. -H turns the cube as H does: 10922. -H is H read backwards and undone: 10922.
+
+C. October's states: the words that are their own mirror image, to 12 letters, with the opposite (-) and without (+)
+   34 words
+   + : 34 states, 152 ways of putting spin; free of a phase 100; kept by some mirror 100; free of a phase just where a mirror keeps them: True
+       every state has a mirror that keeps a way of putting spin on the fibre: True
+   - : 34 states, 152 ways of putting spin; free of a phase 0; kept by some mirror 0; free of a phase just where a mirror keeps them: True
+       every state has a mirror that keeps a way of putting spin on the fibre: True
+   +, free of a phase out of all: {'2 of 2': 20, '4 of 8': 13, '8 of 8': 1}
+
+   the mirrors that keep the way round the base (the state is a run H done twice):
+   + : 13 states; spin times the common point's bundle is kept, at every value of the free phase, in 48 of 48
+   - : 13 states; spin times the common point's bundle is kept, at every value of the free phase, in 48 of 48
+   the mirrors that turn the base round:
+   + : 32 states; kept at the phases 0 and 1/2 in 88, at the phases 1/4 and 3/4 in 0, of 88
+   - : 32 states; kept at the phases 0 and 1/2 in 88, at the phases 1/4 and 3/4 in 0, of 88
+
+D. States without the opposite that carry both hands by the pages' own words
+   13 + states are a run H done twice; on 8 of them some ways of putting spin have a phase that is not nought: LLRR (4 of 8), LLLLRRRR (4 of 8), LLRLRRLR (4 of 8), LLLLLLRRRRRR (4 of 8), LLLLRLRRRRLR (4 of 8), LLLRLLRRRLRR (4 of 8), LLLRRLRRRLLR (4 of 8), LLRLRLRRLRLR (4 of 8)
+
+all as it should be
