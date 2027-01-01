@@ -128,3 +128,5 @@
 - **What it changes:** nothing in the verdict. The card is NEGATIVE as sealed, and the miss (χ²_ten above 291 at every
   point of the reach) does not depend on CM.
 - **Where the CM leads went:** P-425 and P-449 now live under P-419 (selection by inversion), and no card has read them.
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: two of the referee's scripts that are kept here (`verification/referee/node_pulls.py`, `node_scan.py`) read a census of 266 files, some 1.3 GB, that is in main's untracked room and not in the record. *They do not run from a clean copy.*]*

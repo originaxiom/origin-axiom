@@ -24357,3 +24357,9 @@ Some pairs of records can tell apart what no single history shows. Asked where t
 It is a law that fits, and is not proved. Its finder says that near, here, is not near in any way one could walk.
 
 0 of 19.
+
+## 2027-01-01 — What only one of us has (S315k)
+
+Some pages said "verified" of a thing that lay in a room which nobody else can enter. They say so now.
+
+0 of 19.

@@ -10672,7 +10672,8 @@
     "P1",
     "P16",
     "V146",
-    "V151"
+    "V151",
+    "V3"
    ],
    "obstacle": "spacetime_3p1",
    "obstacle_conf": 29,
@@ -10829,7 +10830,8 @@
     "L8",
     "P1",
     "P16",
-    "V153"
+    "V153",
+    "V3"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 4,
@@ -13431,7 +13433,8 @@
     "K1",
     "K2",
     "K3",
-    "K4"
+    "K4",
+    "V3"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 11,
@@ -13752,7 +13755,8 @@
    ],
    "refs": [
     "S216",
-    "S242"
+    "S242",
+    "V3"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 12,
@@ -13821,7 +13825,8 @@
     "S216",
     "S217",
     "S238",
-    "S276"
+    "S276",
+    "V3"
    ],
    "obstacle": "measure",
    "obstacle_conf": 5,
@@ -13957,7 +13962,8 @@
     "P1",
     "P2",
     "S238",
-    "S275"
+    "S275",
+    "V3"
    ],
    "obstacle": "measure",
    "obstacle_conf": 4,
@@ -14064,7 +14070,8 @@
     "P2",
     "S238",
     "S275",
-    "V1"
+    "V1",
+    "V3"
    ],
    "obstacle": "measure",
    "obstacle_conf": 3,
@@ -14098,7 +14105,8 @@
    ],
    "refs": [
     "P1",
-    "S225"
+    "S225",
+    "V3"
    ],
    "obstacle": "observable",
    "obstacle_conf": 3,
@@ -14339,7 +14347,8 @@
     "amphichiral_cp"
    ],
    "refs": [
-    "S201"
+    "S201",
+    "V3"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 7,
@@ -14399,7 +14408,9 @@
     "eisenstein",
     "wrt_quantum"
    ],
-   "refs": [],
+   "refs": [
+    "V3"
+   ],
    "obstacle": "units_scale",
    "obstacle_conf": 3,
    "status": "dormant",
@@ -14506,7 +14517,9 @@
     "z3_generation",
     "wrt_quantum"
    ],
-   "refs": [],
+   "refs": [
+    "V3"
+   ],
    "obstacle": "units_scale",
    "obstacle_conf": 2,
    "status": "banked",
@@ -14943,7 +14956,8 @@
    "refs": [
     "S257",
     "S261",
-    "S275"
+    "S275",
+    "V3"
    ],
    "obstacle": "measure",
    "obstacle_conf": 23,
@@ -15143,7 +15157,8 @@
    ],
    "refs": [
     "S287",
-    "S298"
+    "S298",
+    "V3"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 33,
@@ -15292,7 +15307,8 @@
    "refs": [
     "L251",
     "S298",
-    "S299"
+    "S299",
+    "V3"
    ],
    "obstacle": null,
    "obstacle_conf": 0,
@@ -15406,7 +15422,8 @@
     "L189",
     "P10",
     "S300",
-    "S303"
+    "S303",
+    "V3"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 13,
@@ -15472,7 +15489,8 @@
     "S301",
     "S302",
     "S303",
-    "S305"
+    "S305",
+    "V3"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 8,
@@ -15492,7 +15510,8 @@
     "S238",
     "S303",
     "S304",
-    "S305"
+    "S305",
+    "V3"
    ],
    "obstacle": "particle_dict",
    "obstacle_conf": 6,
@@ -15551,7 +15570,8 @@
     "figure_eight"
    ],
    "refs": [
-    "P1"
+    "P1",
+    "V3"
    ],
    "obstacle": "measure",
    "obstacle_conf": 2,

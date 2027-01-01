@@ -78,3 +78,5 @@ B158 (the spectral-image relation `(p−2)(q−2)=−2(m+1)`). Ledger V153.
 ## Reproduction
 `python frontier/B159_omega_class_dag/verify_gate2_dag.py` — PART 1 (full L4–L10 from the banked CSVs) +
 PART 2 (re-enumerate L4–L7 from scratch, compare). Prints `ALL CHECKS PASS`.
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: the full export of 1.16 MB is in main's untracked room only. Its SHA-256 is on this page, and the two tables that the reproducer reads are kept here, so that nothing on this page rests on what is not in the record.]*

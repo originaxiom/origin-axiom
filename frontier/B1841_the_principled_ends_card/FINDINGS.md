@@ -82,3 +82,5 @@ no reduction is claimed.
 agy-002's A2-NEG (harvest row 1789, read through the mask) recomputed the look-elsewhere null of cell D on its own code
 from the cards' sealed definitions. The result is the same, so this negative now has its independent second
 computation.
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: main's third opinion, which the page marks as made afterwards, is in main's untracked room and was never committed.]*

@@ -77,3 +77,5 @@ As B1796's sweep: `VERDICT topic-sweep /cusp unit|unit of end data|end data|O\(n
 - `received/GENESIS_v1_58_main.md` (sha256 95e6d2f5…).
 
 The lock: `tests/test_b1797_genesis_v1_59.py`.
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: the referee's one file, a build of the foundation at version 1.59, is in main's untracked room and was never committed. Its findings stand on this page as main wrote them down.]*

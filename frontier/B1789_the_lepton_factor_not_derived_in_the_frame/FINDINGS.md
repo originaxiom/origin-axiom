@@ -140,3 +140,5 @@ B1786's raw census is restored with `gunzip -k`. The lock: `tests/test_b1789_the
 ## Dated note (2026-12-30, M227, Review 74, B1822; the builder): the scope H = I
 
 Every FR-FIB output here is computed in B1656's frame, and so at the generations' metric H = I, a chosen input (B1822). *This page did not say so;* the arcs it rests on do (B1726 and B1742). Whether the conclusion holds at another H is not computed here.
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: the reckoning behind *Pati–Salam: the split is not structural* (`pati_salam_split.py` and its run) is in main's untracked room and was never committed. That no stands on main's word.]*

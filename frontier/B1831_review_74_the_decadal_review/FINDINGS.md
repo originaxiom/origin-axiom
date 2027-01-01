@@ -56,3 +56,5 @@ source first. The entry is `docs/progress/REVIEWS.md`, Review 74. Nothing here i
   item, every cited register row's state, and read the load-bearing ones at source.
 - W183's cells were verified by a reader against the seat's committed JSON, not re-run on main.
 - The fresh-clone suite ran at the window's last landing; four of its seven failures are date-driven and closed here.
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: the readers' reports that the dispositions of the 84 open rows give as their grounds, main's note of decision on P-592 and the harvest reader's report are in main's untracked room and were never committed; the apply scripts that are kept here name them.]*

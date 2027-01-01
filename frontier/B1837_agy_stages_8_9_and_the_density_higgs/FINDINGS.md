@@ -145,3 +145,5 @@ so that main's public record does not carry the quantity further.
 > terms are held fixed, so "the tame profile keeps the hierarchy only through the small-cut norm" is untouched; its "frame"
 > variant applies the disc formula past the cell's sides (e^{−L_max} > ½, B1838 § 2b), a continuation of the closed form, not
 > a geometric cut. No joint earned or removed; A07 stays an ANSATZ (B1839 decides it).*
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: the firewalled reader's re-run of all 236 lines, and main's comparison of every field with it, are in main's untracked room (some 16 000 files) and were never committed.]*

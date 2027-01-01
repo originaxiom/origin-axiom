@@ -157,3 +157,5 @@ python frontier/B154_silver_bundle_foundation/silver_construct.py # SL(n) constr
 sage   frontier/B154_silver_bundle_foundation/silver_tracemap.sage # exact fixed locus (needs Sage)
 python -m pytest tests/test_b154_silver_bundle_foundation.py -q
 ```
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: the two reproducers that this page names (`silver_exp3.py`, `fig_exponent.py`) are in main's untracked room and were never committed. *The closed form that they reproduce was refuted two days later* (the correction on this page).]*

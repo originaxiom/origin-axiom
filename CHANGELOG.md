@@ -1,5 +1,10 @@
 # Changelog
 
+## S315k WHAT IS NOT IN THE RECORD (P-757; row 2797) (2027-01-01)
+
+- **Eighteen result pages** (B154, B159, B1720, B1739, B1741, B1749, B1753, B1755, B1789, B1791, B1797, B1814, B1825, B1831, B1835, B1837, B1838, B1841) carry a last line that says which check, referee's scratch or census is in main's untracked room and not in the record. No file was added.
+- **Row 2797:** the web seat's A219.
+
 ## S315j A LAW AND A BLIND CENTRE (row 2796; P-1017) (2027-01-01)
 
 - **Row 2796:** the web seat's A218. **B2153, section 5:** one bracket, and `verification/no_whole_number_pair_near_the_undisturbed_state.py`, new.

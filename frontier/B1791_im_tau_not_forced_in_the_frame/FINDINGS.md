@@ -109,3 +109,5 @@ line-independent, since the Higgs is line-free.
   - `cbcheck.py` → `cbcheck_run.txt`.
 
 The lock: `tests/test_b1791_im_tau_not_forced_in_the_frame.py`.
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: the reckoning behind *no threshold or crossing marks the band* (`channels.py` and its run) is in main's untracked room and was never committed. That no stands on main's word.]*

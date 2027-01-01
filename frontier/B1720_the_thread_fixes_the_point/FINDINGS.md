@@ -95,3 +95,5 @@ under Γ⁰(2) (index 3). The classes' apexes sit at Re τ up to 3.6, so an S* r
   of random hierarchies fit as well (1.65% as sealed), **still above the 1% bar: T2 still fails.**
 - **The mixing best (1.203) was an S* row,** one sheet's value; with the covariant readings it is **1.225** (29.48% of
   random mixings as good). K2 fails either way.
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: the look along the geodesic, which the page marks as made after the read, is in main's untracked room and was never committed.]*

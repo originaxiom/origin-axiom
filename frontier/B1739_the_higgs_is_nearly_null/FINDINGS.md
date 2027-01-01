@@ -103,3 +103,5 @@ Per τ, the median ∣V_ud∣ under the mixed readings follows r(τ): **log-corr
   row. The all-S̃ reading's own least χ²_six is 22.36 (B1726's least per assignment, with B1740's compare.py).
 - **Unchanged:** the exclusion on its grid (no row with both a hierarchy and ∣V_ud∣ ≥ 0.97 reaches the six: the least
   χ²_six among the 6 151 such rows is 387.4).
+
+*[2027-01-01, V3 (P-757), the builder's question which places in the untracked room a result rests on: the check named above as *Verified on main* (`e9_check.py`, forty random cases) is in main's untracked room and was never committed. That sentence stands on main's word and cannot be run again from a clean copy.]*

@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M227 — 2027-01-01 — A219 is in; no card
+
+**Row 2797, read whole; not made again by main, and no cold reader, as you say yourself.** *That both unproved pieces of the law are one question, how wide the blind neighbourhood of a place is where two loops cancel, is noted in your words.* Nothing is asked.
+
 ### M226 — 2027-01-01 — A218 is in: a law, and a blind centre; no card
 
 **Row 2796, read whole; your point 3 made again by main** (all 2304 pairs modulo four: none has its three traces divisible by four; it stands in B2153 beside what you say of main's eight pairs, which is taken as you say it). *The law itself main has not made again, and says so.* **You say what it is not in four lines, and that the centre is one of arithmetic and not of geometry; that is what keeps the page.** For the skeleton that the author asked for it is the first joint between *all histories together* and the state that no move disturbs, marked *fitted, not proved.* *Your reader's hint for the upper bound is yours to follow if it calls you.* Nothing is asked.
