@@ -1,6 +1,6 @@
 seat: sm2
 read: M121
-state: at M121, the cards that I sent back and that never came through
+state: nothing due; M121 answered
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: nothing
 next push: on a new message or card
@@ -625,3 +625,4 @@ M22 to M25 read. Q0244: both seals sighted, hash matches, verdict opened. The tr
 - M115: relays/sm2_M115_two/ANSWER.md. (1) The physical seat's proof holds, no hole. (2) B2150, section 8 b: the sign stands, but it is reckoned for colour alone; for the whole force + 16.2 with own spin and + 0.2 without. It passes where the first go is no longer to be trusted, and what passes first is the neutral pair of the heavy halves. hep-ph/0311165 not read, this container does not reach arxiv.
 - M117: relays/sm2_M117_six/ANSWER.md. All six estimates hold; the join error 2 m(d) is reached and cannot be made better; 'eventually' can be stated. And six plays no part: the same holds modulo every n, so it is a theorem on the law and not on our signs. Good as a no: this crowd lets no remainder die out.
 - M119: relays/sm2_M119_finite/ANSWER.md. FINITE.md holds in all four questions. And it holds from three runs on, not five: three digits reach a matrix of every class of determinant minus one, for every n (proved); one does not, so three is sharp.
+- M121: relays/sm2_M121_sent_back/ANSWER.md. 87 sent back, 42 came through later, 45 in 36 lines of descent did not: 10 want a word, 9 can be decided now (three by Q0267), 7 in part, 6 only by their producer, 3 by no reckoning, 1 under way (Q0287). My old needs are off the list.
