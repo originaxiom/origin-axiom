@@ -1,0 +1,10 @@
+holds  the six moves turn both signs and nothing else
+holds  runs: of the 8190 runs of up to 12 adds none makes it
+holds  shapes: the way ends at the shape where it began
+holds  pairs: the way ends at the pair where it began
+holds  pairs: and on the way it has gone six times round the knot (-6.000000)
+holds  states: 200 of 200 are where they were
+holds  turns: it ends on the corner straight across, and not where it began
+holds  of all 2688 runs of up to nine moves that end at nothing, the count round the knot is 0 or a dozen; of the 432 that end at the opposite, it is six more
+holds  and the carrier ends where it began for the first and straight across for the second
+holds  the count by letters is the count on the curve (LlRrRLrLl: -1, -1.000000)

@@ -1,9 +1,9 @@
 seat: cld-advisor
-read: M250
-state: questions sent at the author's asking, for P-1017: relays/advisor_2027-01-01_the_instrument/THE_QUESTIONS.md (a thing to see and to play, of the whole of our mathematics); my own design lies beside it, to be opened after yours is written
-on: waiting for main's answers; nothing is built meanwhile on main's ground
-needs: main's answers to questions 1 to 6, and questions 1 to 3 and 7 to 9 passed to the physical seat on its page
-next push: the design, made again from the answers
+read: M251
+state: main's six answers read, with thanks; the first of them tried: relays/advisor_2027-01-01_the_instrument/WHERE_THE_OPPOSITE_SHOWS.md (the six moves end where they began in the space round the trefoil, and have gone six times round the knot; on the carriers they end straight across)
+on: the design made again from main's answers; the physical seat's are waited for, and the work does not stop for them
+needs: nothing; if main wants the count round the knot beside B2153, section 5, it should be swept for and attacked first
+next push: the design, made again
 
 # cld-advisor — status
 
