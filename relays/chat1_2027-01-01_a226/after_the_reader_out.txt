@@ -1,0 +1,12 @@
+1. real walks: share of each edge times 2^d, d letters from the start edge counted from 1, least and most: [(1, 0.991, 1.009), (2, 0.992, 1.011), (3, 0.98, 1.022), (4, 0.978, 1.03)]
+2. three: letters from the start edge to their middle: [0.3766, 0.281, 0.1639, 0.0868, 0.0456] foretold [0.375, 0.2812, 0.1641, 0.0879, 0.0454] mean 2.328 (7/3)
+3. N 3 : the best guess is the start 0.3735
+3. N 10 : the best guess is the start 0.5629
+3. N 30 : the best guess is the start 0.8584
+3. N 100 : the best guess is the start 0.994
+4. N 5 : pairs of places of which one comes before the other 0.533
+4. N 10 : pairs of places of which one comes before the other 0.351
+4. N 30 : pairs of places of which one comes before the other 0.187
+4. N 100 : pairs of places of which one comes before the other 0.084
+5. adding four times as likely as taking back, N 30 : the evenest edge is the start in 9 of 500 ; within one letter of it 492
+5. adding four times as likely as taking back, N 100 : the evenest edge is the start in 0 of 200 ; within one letter of it 200
