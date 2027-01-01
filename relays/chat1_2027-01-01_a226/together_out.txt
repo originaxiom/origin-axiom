@@ -1,0 +1,10 @@
+no exchange | N 3: the start found 0.003; off by more than one letter 0.990; places of parting N - 2 in 1.000
+no exchange | N 10: the start found 0.448; off by more than one letter 0.066; places of parting N - 2 in 1.000
+no exchange | N 30: the start found 0.806; off by more than one letter 0.001; places of parting N - 2 in 1.000
+no exchange | N 100: the start found 0.992; off by more than one letter 0.000; places of parting N - 2 in 1.000
+no exchange | N 300: the start found 1.000; off by more than one letter 0.000; places of parting N - 2 in 1.000
+exchange among the steps | N 3: the start found 0.003; off by more than one letter 0.987; places of parting N - 2 in 1.000
+exchange among the steps | N 10: the start found 0.444; off by more than one letter 0.068; places of parting N - 2 in 1.000
+exchange among the steps | N 30: the start found 0.835; off by more than one letter 0.000; places of parting N - 2 in 1.000
+exchange among the steps | N 100: the start found 0.988; off by more than one letter 0.000; places of parting N - 2 in 1.000
+exchange among the steps | N 300: the start found 1.000; off by more than one letter 0.000; places of parting N - 2 in 1.000
