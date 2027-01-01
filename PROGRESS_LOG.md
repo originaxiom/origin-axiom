@@ -24399,3 +24399,13 @@ The foundation has said so since October, in two rows of a table. We had been re
 The thing that gives weight was found to come second. One seat asked what that does to it, wrote down three endings beforehand, and met none of them: it still comes, at twice the price, and what had spoken for it grows thin.
 
 0 of 19.
+
+## 2027-01-01 — The fork was not one (S315q)
+
+This morning's entry said: written forward only, an arrow and no opposite; let things be undone, the opposite and no arrow. Two pages of October say otherwise. They were named as that entry's ground and had not been opened again. The web seat opened them.
+
+Add only, and allow one move more, which turns both records into their opposites. Then both are there. They stand side by side, and the opposite does nothing.
+
+Add and take back, all steps alike. Then the opposite is made by the moves themselves, and the walk still gets away and mostly does not come back. The arrow is no rule there. It is a drift, and it has two heads.
+
+0 of 19.

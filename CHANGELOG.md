@@ -1,5 +1,11 @@
 # Changelog
 
+## S315q THE FORK WAS NOT ONE (row 2804; row 2801 mended; P-1017) (2027-01-01)
+
+- **Row 2804:** the web seat's A222. **Row 2801:** a dated bracket, the seat's two corrections of its A221.
+- **B2153:** section 7 with `three_settings_for_arrow_and_opposite.py` (whole numbers; a plant), a seventh test, a bracket in section 5; the verdict names B1479, B1481, B1482 and B1662.
+- **B1662:** one dated line on its seeded mean of returns. **docs/THE_OPPOSITE.md:** one bracket. **docs/ERROR_LEDGER.md:** main's own entry. **P-1017.**
+
 ## S315p AFTER THE NEUTRAL PAIRS (row 2803; P-1005) (2027-01-01)
 
 - **Row 2803:** the SM seat's own section 14 of its page on who pulls whom. **P-1005.** No page of main's is changed.

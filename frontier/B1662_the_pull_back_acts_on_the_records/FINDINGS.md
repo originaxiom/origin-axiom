@@ -82,6 +82,7 @@ as the trefoil's complement; Series (1985) for the cutting sequences.
 - Which side our reality is on. CP violation would read it (S_THE_PUSH_BACK §8.3c, an argument not yet computed).
 - The pull-back's strength p: transience and escape hold for every p, and anything that depends on p is open.
 - That the push-back picture is right. It stays firewalled (P-177, P-179). Only the move's legality is adopted.
+- *Added 2027-01-01 (the web seat's A222, row 2804; B2153, section 7).* W1's seeded mean of returns, 0.477, is low. Counted exactly, the mean number of returns within 26 steps is 0.5455 already, and the chance ever to return is at least 0.353 and about 0.36. What W1 tests, that the returns stop growing, is untouched.
 
 Files: `verification/the_pull_back_acts.py` (with `.json` and `_run.txt`); `adoption/amend.py` with
 `received/GENESIS_v1_47_main.md`; `verification/regrade.py`; the lock `tests/test_b1662_the_pull_back_acts.py`.

@@ -21335,10 +21335,13 @@
    ],
    "refs": [
     "B347",
-    "B353"
+    "B353",
+    "S1",
+    "S3",
+    "S4"
    ],
-   "obstacle": "selector",
-   "obstacle_conf": 1,
+   "obstacle": "numerology",
+   "obstacle_conf": 7,
    "status": "banked",
    "domain": "arithmetic"
   },

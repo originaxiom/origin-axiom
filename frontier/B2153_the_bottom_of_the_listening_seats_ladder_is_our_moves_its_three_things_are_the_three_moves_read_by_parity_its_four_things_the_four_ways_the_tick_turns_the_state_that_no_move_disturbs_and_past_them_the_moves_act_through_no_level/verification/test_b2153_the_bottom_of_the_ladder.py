@@ -1,7 +1,7 @@
 """B2153: the three tables and their plants; the page carries the numbers that the programs print, and says what it does not say."""
 import pathlib, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent; PAGE = (HERE.parent / "FINDINGS.md").read_text(encoding="utf-8")
-NAMES = ("the_three_things_are_the_moves_by_parity", "the_tick_at_the_state_no_move_disturbs", "through_a_level_or_through_none", "six_finite_steps", "four_digits_reach_every_remainder", "no_whole_number_pair_near_the_undisturbed_state")
+NAMES = ("the_three_things_are_the_moves_by_parity", "the_tick_at_the_state_no_move_disturbs", "through_a_level_or_through_none", "six_finite_steps", "four_digits_reach_every_remainder", "no_whole_number_pair_near_the_undisturbed_state", "three_settings_for_arrow_and_opposite")
 run = lambda n, *a: subprocess.run([sys.executable, "-B", n + ".py", *a], cwd=HERE, capture_output=True, text=True, timeout=300)
 
 
@@ -38,3 +38,9 @@ def test_the_page_carries_what_its_hostile_reader_broke():
 
 def test_the_page_says_what_the_web_seat_says_of_its_eight_pairs():
     assert "**It says of this page's eight pairs that they have nothing to do with the two kinds:**" in PAGE and "pairs with all three traces divisible by 4: 0" in (HERE / "no_whole_number_pair_near_the_undisturbed_state_out.txt").read_text(encoding="utf-8")
+
+
+def test_the_page_says_that_the_fork_was_not_one():
+    out = (HERE / "three_settings_for_arrow_and_opposite_out.txt").read_text(encoding="utf-8")
+    for s in ("products of up to 9: 1534 (three times two to the 9, less two: True); it is there: True; every product of one sign: True; those whose undoing is among them: [(-1, 0, 0, -1), (1, 0, 0, 1)]", "it is first made by 6 moves", "the first eleven are the web seat's: True", "they rise throughout: True", "ever back, at least: 0.3530", "within 26: 0.5455", "ever back within 60 steps: 0.3018"): assert s in out, s
+    for s in ("## 7. The sign in October, and a fork that was not one", "It named B1482 and B1662 as its ground and had not opened them again.", "| **to add, and to negate both** | **there at one step, as one move more** | **no add can be undone** |", "**The chance ever to be back is at least 0.353,**", "should read *at least about.*", "**That a walk gets away does not by itself show that order matters.**", "*No page of December names B1481.*", "and nothing here touches that ruling.*"): assert s in PAGE, s

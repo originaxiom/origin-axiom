@@ -70,7 +70,7 @@ Take all pairs of records that together make a small group, counting pairs once 
 
 **The hidden sign is the half-turn.** B2074 (25 December): the half-turn undoes both records, *a* to 1/*a* and *b* to 1/*b*; every move leaves it as it is; **no state of two records of size two can tell it** (the SM seat's reason), which is why the three traces cannot see it; and it parts the five letters three and two on every closed odd history. A202 (the web seat, 30 December): all moves can be made of three mirrors, no two of them fit, **and what stands in the place of nothing when two of them take turns is both records turned into their opposites.** B347 and B353 (June): on the simplest space it grades the six lines and is the turning-over of the diagram.
 
-> **So one move is all of these: the listening seats' hidden sign, what every move leaves as it is, what our coordinates cannot see, what the mirrors make in place of nothing, and what parts the five three and two.** *The first is this page's; the others stood on our pages, each under a name of its own.*
+> **So one move is all of these: the listening seats' hidden sign, what every move leaves as it is, what our coordinates cannot see, what the mirrors make in place of nothing, and what parts the five three and two.** *The first is this page's; the others stood on our pages, each under a name of its own.* *[2027-01-01, later: and under three names more, in October, which this list does not carry: section 7.]*
 
 *How the four things can feel what no state of size two can tell:* in the group of twelve there is nothing that carries a pair to its inverse; in the cube's 24 turns there is. Section 3's last column says just that.
 
@@ -89,3 +89,34 @@ Take all pairs of records that together make a small group, counting pairs once 
 *Its worst objection to itself:* the listening seats may mean by their ladder only things whose group is a group of turns of a room. Then the title's clause may stand for the cube's turns and the sixty, and should say so. *Its one lost bet:* it had expected the double of the twelve to go through a level.
 
 **Not said here:** that this picks anything. That the 24 is the 24 of anything in nature. That the half spin of section 2 is the spin of matter. Why the levels and the ladder part where they do. *[2027-01-01: it has been looked for, and it does: section 5.]*
+
+## 7. The sign in October, and a fork that was not one (after the web seat's A222, row 2804)
+
+*Main had told the author, and written into the skeleton's row, that the opposite and the arrow are the two sides of one choice: where nothing is taken back there is an arrow and no opposite, and where things may be undone there is the opposite and no arrow. It named B1482 and B1662 as its ground and had not opened them again. They say otherwise. The web seat, which had the same sentence from main's note, opened them and said so.*
+
+| what is allowed | the move that negates both records | the arrow | where it stands |
+|---|---|---|---|
+| to add only | never made | no add can be undone | B1482, S1; B1662, F3 |
+| **to add, and to negate both** | **there at one step, as one move more** | **no add can be undone** | B1482, S3 and S4 (7 October) |
+| **to add and to take back, all four alike** | **made by the moves themselves** | **gone as a rule, there as a drift** | B1662, F2, W1 and W3 (16 October, the author's ruling by the mathematics) |
+
+In their own words: "Adding the single central move −I to the grammar gives every state its sign-twin and uses no inverse letter." (B1482). "A full turn round a balance point negates the records (F2), and no forward word reaches them (F3)." "It is a positive rate with no preference (W3, Furstenberg), not non-invertibility." (B1662).
+
+**So the half-turn of section 5 had three names more, and older ones:** the sign of a word state (B1479, 6 October), the cancelling move (B1482) and what a turn about a balance point makes (B1662). *Main's sweep for section 5 had B1479 among its hits and did not follow it.* No page from B1900 on names B1479, B1481 or B1482.
+
+**Made again here** (`three_settings_for_arrow_and_opposite.py`, in whole numbers):
+
+- *To add only:* of the 8191 products of up to twelve moves none is the move that negates both, and none has an entry below nought.
+- *To add, and to negate both:* the products of up to n moves are 3 x 2^n - 2 in number (4, 10, 22; 1534 at nine, which is the web seat's count; 12286 at twelve); every one is of one sign; **and the only ones whose undoing is among them are one and minus one.** The sign goes along with everything and meets nothing.
+- *To add and to take back:* the move that negates both is first made by six moves; it is the turn about the one balance point three times over and the turn about the other twice over. With the four steps equally likely the chance to be at the start again after 2, 4, .. 22 steps is the web seat's in every digit, and it is reckoned here to 26 steps. **The chance ever to be back is at least 0.353,** and about 0.36 if the rest goes on as it has.
+- *Beside it:* the same four steps where order does not matter come back with a chance of 0.46 within 22 steps and 0.64 within 400, and in the end with certainty.
+
+**Two things against the reading, and one against an older page.**
+
+- The web seat's *at most about 0.358* should read *at least about.* The chance to be back after two more steps, over the chance before, rises all the way (0.44, 0.54, .. 0.83), so that a remainder reckoned at the last rate is too small. *That the chance is less than one is the theorem's (Kesten) and no count's.*
+- **That a walk gets away does not by itself show that order matters.** Six steps in three directions in which order does not matter get away as well, and with nearly the same chance: 0.30 within 60 steps, 0.34 in all (Polya; made again here). What differs is the speed: ours goes away in proportion to the number of steps (B1662, W3), that one like its square root. *The web seat says itself that this drift is every such set of moves' and no finding about our two records.*
+- B1662's seeded figure for the mean number of returns, 0.477, is low: exactly, the mean within 26 steps is 0.5455 already. Six hundred walks put it about two of their own errors below. *What its W1 tests, that the returns stop growing, is untouched.*
+
+**What October has on the hand, and December never laid beside its own.** B1481: on every word state to length twelve that is its own mirror image and carries the sign, each way of putting spin on it carries a phase and its mirror partner the opposite one; on every such state without the sign at least two carry none (a census; one of its four predictions failed and is reported there). December's hand comes with the exchange, on closed runs with an odd number of them (B2053 to B2059). *No page of December names B1481.* **It is named here as a joint that nobody has tried, and it is not tried here.**
+
+**Not said here:** which of the three settings is nature's. What a step is, how long it is, or why the four should be alike. That the drift is time. *The author ruled for the third setting on 16 October, and nothing here touches that ruling.*
