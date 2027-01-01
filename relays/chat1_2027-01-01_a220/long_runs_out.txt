@@ -1,8 +1,5 @@
-Traceback (most recent call last):
-  File "/home/claude/origin-axiom/relays/chat1_2027-01-01_a220/long_runs.py", line 4, in <module>
-    with contextlib.redirect_stdout(io.StringIO()): exec(compile(open(os.path.join(here, 'seam_apart.py')).read().split("runs = [(tk.kind")[0], 'seam_apart', 'exec'), ns)
-                                                         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "seam_apart", line 4
-    with contextlib.redirect_stdout(io.StringIO()): exec(compile(open(os.path.join(here, 'their_sign.py')).read().split("
-                                                                                                                        ^
-SyntaxError: unterminated string literal (detected at line 4)
+long runs: {'odd': 293, 'even': 407} ; strands crossed, most: 588
+four things, seam the other way round : colourings up to a common turn: 22 ; runs: {('odd', 'back'): 1369, ('even', 'back'): 2299, ('odd', 'moved'): 5077, ('even', 'moved'): 6655}
+   colourings that some odd run brings back: 22 ; with a lawful sign that follows the kind: 0 ; where none can: 22 1 s
+three things, seam a third of a turn : colourings up to a common turn: 9 ; runs: {('odd', 'back'): 1269, ('even', 'moved'): 2097, ('even', 'back'): 1566, ('odd', 'moved'): 1368}
+   colourings that some odd run brings back: 9 ; with a lawful sign that follows the kind: 0 ; where none can: 9 1 s

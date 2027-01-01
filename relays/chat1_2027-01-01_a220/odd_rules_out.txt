@@ -1,0 +1,1 @@
+rules with images up to four letters: 900; the common point is kept just when the determinant is odd, exceptions: 0; kept with determinants beyond one: {3: ('a', 'bbb'), 5: ('aab', 'abbb'), 9: ('aaa', 'bbb')}
