@@ -1,0 +1,10 @@
+1. control, the 84 of A216 read again: hidden 84 ; kind as before 84
+2. moves that can be undone: {'a to ab': {'odd stays hidden, odd': 56, 'even stays hidden, even': 28}, 'b to ab': {'odd stays hidden, odd': 56, 'even stays hidden, even': 28}, 'exchange': {'odd stays hidden, odd': 56, 'even stays hidden, even': 28}, 'a to a undone': {'odd stays hidden, odd': 56, 'even stays hidden, even': 28}}
+3. rules with images of up to three letters, no undoing: {'determinant even': 66, 'determinant odd': 52}
+   determinant even {'seen from 2 of four': 336, 'seen from 4 of four': 5208}
+      rules that keep some hidden: 0 ; that keep all 84: 0 [] 5 s
+   determinant odd {'seen from 2 of four': 340, 'seen from 4 of four': 3780, 'seen from 3 of four': 224, 'seen from 1 of four': 24}
+      rules that keep some hidden: 0 ; that keep all 84: 0 [] 5 s
+4. the other way: ways of the seam that are seen, of up to five steps, sent into hiding
+   seen ways tried: 2224
+   sent into hiding: 0 [] ; rules tried: 52 6 s
