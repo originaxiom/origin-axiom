@@ -1,0 +1,15 @@
+opt=
+j 1 delta 3/1286 order [-1, 0, 1]
+j 2 delta -3/188654 order [-1, 0, 1]
+j 3 delta 3/27541286 order [-1, 0, 1]
+j 4 delta -3/4020840014 order [-1, 0, 1]
+j 5 delta 3/587015099846 order [-1, 0, 1]
+j 6 delta -3/85700183738414 order [-1, 0, 1]
+j 7 delta 3/12511639810707686 order [-1, 0, 1]
+j 8 delta -3/1826613712179584654 order [-1, 0, 1]
+PASS local comparison
+exit=0
+opt=--depart
+j 1 delta 3/1286 order [-1, 0, -1]
+FAIL three regions
+exit=1
