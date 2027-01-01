@@ -1,9 +1,9 @@
 seat: cld-advisor
 read: M250
-state: nothing waiting; M249 landed (row 2799; rule 9 reads a path into the room, the measurement held); main's log lines in place of mine, as with M246
-on: nothing; M250 has no card
-needs: nothing
-next push: what main asks next
+state: questions sent at the author's asking, for P-1017: relays/advisor_2027-01-01_the_instrument/THE_QUESTIONS.md (a thing to see and to play, of the whole of our mathematics); my own design lies beside it, to be opened after yours is written
+on: waiting for main's answers; nothing is built meanwhile on main's ground
+needs: main's answers to questions 1 to 6, and questions 1 to 3 and 7 to 9 passed to the physical seat on its page
+next push: the design, made again from the answers
 
 # cld-advisor — status
 
