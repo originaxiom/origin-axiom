@@ -1,0 +1,26 @@
+length  3, 5 letters,    5 proper powers: least distance 3
+length  5, 5 letters,    5 proper powers: least distance 5
+length  9, 3 letters,   27 proper powers: least distance 3
+length 15, 2 letters,   38 proper powers: least distance 3
+length 21, 2 letters,  134 proper powers: least distance 3
+length  4, 3 letters,    9 proper powers: least distance 2
+length  6, 2 letters,   10 proper powers: least distance 2
+
+  n   matrices of det -1   by three digits   their classes cover   one digit's classes cover
+  2            6                  6                  6   all              5
+  3           24                 21                 24   all             24
+  4           48                 44                 48   all             40
+  5          120                105                120   all             94
+  6          144                126                144   all            120
+  7          336                301                336   all            336
+  8          384                344                384   all            272
+  9          648                549                648   all            648
+ 10          720                630                720   all            470
+ 11         1320               1221               1320   all           1320
+ 12         1152                924               1152   all            960
+ 13         2184               2041               2184   all           2014
+ 14         2016               1806               2016   all           1680
+ 15         2880               2205               2880   all           2256
+ 16         3072               2736               3072   all           2176
+ 17         4896               4641               4896   all           4606
+ 18         3888               3294               3888   all           3240
