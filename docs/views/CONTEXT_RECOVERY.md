@@ -127,7 +127,7 @@ and the five close together; and there three versions have a hand. Room for thre
 | … “OWNER” | 0 |
 | … “DONE” | 671 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2799 |
+| harvest rows (the last number) | 2800 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -196,6 +196,7 @@ and the five close together; and there three versions have a hand. Room for thre
 
 ## The last landings (CHANGELOG)
 
+- “S315n THE LIMB THAT IS MISSING (row 2800; P-1017) (2027-01-01)”
 - “S315m RULE 9 READS A PATH INTO THE ROOM (the builder's M249; row 2799; P-757) (2027-01-01)”
 - “S315l RULE 9 READS LETTERS (row 2798; P-757) (2027-01-01)”
 - “S315k WHAT IS NOT IN THE RECORD (P-757; row 2797) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315i SIX PLAYS NO PART (rows 2794, 2795; P-963, P-757) (2027-01-01)”
 - “S315h ONE MOVE UNDER FIVE NAMES (B2153, section 5; P-1017) (2027-01-01)”
 - “S315g THE BOTTOM OF TWO LADDERS (B2153; P-1017) (2027-01-01)”
-- “S315f THE TOOLS MENDED, AND A SKELETON ASKED FOR (R105-1 to R105-5; P-992, P-1017) (2026-12-31)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S315m).** Rule 9 of the point-debt gate reads a path into main's untracked room and no longer the room's letters (the builder's patch, row 2799; a test holds which rows leave: one, which cites no draft). 0 of 19.”
+“LATEST (2027-01-01, S315n).** **The web seat has laid the listening seats' pages beside its map** (A220, row 2800; P-1017): they meet at the rule of five steps; their hidden sign is not its yes-or-no; **and both lack an arrow for one reason, that everything in them can be undone.** Rules that cannot be undone and keep the state that no move disturbs are there, those with an odd determinant. Its next question is its own. 0 of 19.”
 
 ## Completeness (nothing skipped silently)
 

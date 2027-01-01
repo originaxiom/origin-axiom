@@ -24375,3 +24375,11 @@ A rule meant for drafts in a room had been reading the room's name wherever it s
 The gate for drafts in the room reads where a path begins. A test keeps count of which rows it lets go: one.
 
 0 of 19.
+
+## 2027-01-01 — What can be undone has no arrow (S315n)
+
+Two maps of the same thing, drawn in different rooms, were laid side by side. Both lack time, and for the same reason: every step on them can be taken back.
+
+The seed was first written as a rule that only goes forward. We have mostly used the other reading since the summer.
+
+0 of 19.

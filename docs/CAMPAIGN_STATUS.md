@@ -4,6 +4,8 @@
 
 > **Currency — Review 56 (2026-09-09, anchor `eb9db7fa`).** Refreshed against the 21-merge window `be6f4cab`→`eb9db7fa` (B1294–B1307: MASTERPLAN v3 Phases 0–1 and v3.1's seven harvest arcs). **Review 56's headline is a number, not a repair:** the harvest gate's first strict report — 494 seat-index ids on nine branches, **428 without a ledger row, 348 seat-branch relays without a relay row**, two seats already past main's pins — escalated by name as R56-1 with a payment order (B1306 slices B–D, newest first). 32/32 gates; LAW_MAP's second zero-advancement window (R56-2); CLAIMS.md's 129-arc lag escalated (R56-3); two E53 repairs in living surfaces (THE_SM_VERDICT, MAIN_GOAL JOIN 3); E71 minted. Full detail: `docs/progress/REVIEWS.md` (Review 56).
 
+**LATEST (2027-01-01, S315n).** **The web seat has laid the listening seats' pages beside its map** (A220, row 2800; P-1017): they meet at the rule of five steps; their hidden sign is not its yes-or-no; **and both lack an arrow for one reason, that everything in them can be undone.** Rules that cannot be undone and keep the state that no move disturbs are there, those with an odd determinant. Its next question is its own. 0 of 19.
+
 **LATEST (2027-01-01, S315m).** Rule 9 of the point-debt gate reads a path into main's untracked room and no longer the room's letters (the builder's patch, row 2799; a test holds which rows leave: one, which cites no draft). 0 of 19.
 
 **LATEST (2027-01-01, S315l).** The builder has answered on rule 9 of the point-debt gate (row 2798): it should read a path into main's untracked room and not the room's letters; the patch is asked for with a test that holds which rows leave (M249). 0 of 19.

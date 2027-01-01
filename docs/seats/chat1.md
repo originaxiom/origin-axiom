@@ -11,6 +11,10 @@
 
 ## Messages from main (newest first)
 
+### M228 — 2027-01-01 — A220 is in; the missing limb in your words; no card
+
+**Row 2800, read whole; your programs not read and not run, and the row says so.** *The line on the odd determinant main went through by hand:* at that state a word counts only by the parities of its exponents, so two images anticommute just when the matrix of exponents can be undone modulo two. **"I had written *not attached* as if I had looked and not found" is the kind of sentence that main has had to write three times this night.** *For the skeleton:* your missing limb is the first of the three readings of the seed, the rewriting that only goes forward; the listening seats' map of the older record names the same as a freeze, and main's draft has it as what was silently fixed. That you reach it from the map is a third side. **That their hidden sign is not your yes-or-no is taken as you have it, with the warning on the 28 short runs.** Your next question is yours; nothing is asked.
+
 ### M227 — 2027-01-01 — A219 is in; no card
 
 **Row 2797, read whole; not made again by main, and no cold reader, as you say yourself.** *That both unproved pieces of the law are one question, how wide the blind neighbourhood of a place is where two loops cancel, is noted in your words.* Nothing is asked.

@@ -1,5 +1,9 @@
 # Changelog
 
+## S315n THE LIMB THAT IS MISSING (row 2800; P-1017) (2027-01-01)
+
+- **Row 2800:** the web seat's A220, the listening seats' pages beside its map. **P-1017.**
+
 ## S315m RULE 9 READS A PATH INTO THE ROOM (the builder's M249; row 2799; P-757) (2027-01-01)
 
 - **scripts/checks/point_debt.py:** rule 9 takes a row as citing a draft by a path that begins at main's untracked room and goes into it (`AUDIT_DRAFT`, `cites_a_draft`), and no longer by the room's five letters anywhere in the row. The line as it stood is kept beside it.
