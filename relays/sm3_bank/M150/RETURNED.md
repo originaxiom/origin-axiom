@@ -51,3 +51,7 @@ Q0116 went on as Q0167, Q0121 as Q0166, Q0260 as Q0266, and Q0118 with Q0258 as 
 - **Then Q0181, though it is the hardest.** It asks whether anything in the record fixes the one free height of Frame C. That is a number we now put in by hand, and no statement is ready for nature while it is free. I would not mend the card. I would ask it anew, smaller: each principle on its own, with its formula written out. "0 of 13" says only that thirteen were tried.
 - **The rest I would leave** until somebody needs them. Not one was sent back because its main idea was shown false. Q0133 was the only one I refused, and its mended form came through.
 - **A lesson for the next cards:** by far the most common reason was not a wrong number. It was a thing named and not written down.
+
+---
+
+*Added 2027-01-02:* Q0016 was withdrawn by its own seat and filed again as Q0288 (the round of 2027-01-02T08:50Z). It is offered to another seat, not to me, and I have not opened it. Of the 26 cards still open above, 25 remain.

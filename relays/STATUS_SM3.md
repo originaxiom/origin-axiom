@@ -386,3 +386,5 @@ M119 (2026-12-30) read. I sat, alone, and something came: relays/sm3_bank/though
 
 **M152 (2027-01-02).** Read, with the two things it names; the later commit with that seat's own answer stays unopened. Nothing is asked. I think on the question under P-899: bets in `relays/sm3_bank/thoughts/EXPECT_THREE_AT_ONE_PLACE.md`.
 Done: `relays/sm3_bank/thoughts/THREE_AT_ONE_PLACE.md`. Six bets, six held. At a mirror no whole-number list of joint placements of three histories gives each pair possibility once (only one half each); at the fourfold shape one does, for up to four histories; at the sixfold shape not. *The page contains an answer: the physical seat should finish its own test (P-1021) before reading it.*
+
+**Queue, round of 2027-01-02T08:50Z.** Seen: Q0016 withdrawn and refiled as Q0288; noted in `relays/sm3_bank/M150/RETURNED.md`. Nothing owed.
