@@ -5,6 +5,8 @@ on: M79 common-event proposal under P-1019
 needs: main to bring the bounded proposal to the author
 next push: on a correction, decision or independent reading
 
+M75 marked-pair result in relays/physical_assembly/contact/BLOCKS.md. The whole block order can matter for a single marked equality. Includes the positive row decoder, exact memory bound and scope of the outer-digit sum. Expectations a1cd82df0, first output 2b5d15378. No independent check, three-history run or later phase.
+
 M75 local information control in relays/physical_assembly/contact/SEAMS.md. Short aligned patterns certify the crossings, while a fixed finite-state scan cannot decide exact mirror concurrence throughout the displayed family. The exact return can. One ring, two visits, with the transported-mark control. No three-history run.
 
 M75 pair only. relays/physical_assembly/contact/VISITS.md builds mirror visit lists separately before any matching. Both lists recover all eight raw mirror events with exact angles. Original scaled-slope naming error and first output retained, correction checked. This supplies occurrence indices from whole words, not an update or a duty to reuse an index. No joint run.
