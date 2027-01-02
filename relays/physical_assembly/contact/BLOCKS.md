@@ -43,13 +43,13 @@ Indeed the block is [xtz+x+z  xt+1; tz+1  t]. Equating the constant and linear p
 
 ## 2. Why reversal decides the marked meeting
 
-For a list w of positive middle labels, let M(w) multiply the blocks in that order. Define the adjoint X* = P⁻¹ Xᵀ P. It reverses products and fixes every F(t). So
+For a nonempty list w of positive integer middle labels, let M(w) multiply the blocks in that order. Define the adjoint X* = P⁻¹ Xᵀ P. It reverses products and fixes every F(t). So
 
     M(w)* = M(reverse w).
 
 The product passes q if and only if the two matrices agree. Distinct digit strings have distinct products by the decoding argument below. Since the cut fixes the grouping into triples, this is equivalent to w being a palindrome. The same proof applies to P_xz. It tests reversal of the **block labels**, not reversal of the raw digits or agreement after rotating the cut.
 
-In the original chart the two maps T0,T1 in [APPROACH](APPROACH.md) carry q to p. For a hit both images cross G transversely. The T0 image has centre 2+tr(M)/(2b)>5/2 since the final block has its first column strictly larger entrywise. The T1 image is its reflection and T1 itself equals G. The original product axis differs from G since its attracting endpoint is between 1 and 2 (first digit 1) while G's is above 3. Thus neither image coincides with G. Conversely either image containing p forces the original axis through q.
+In the original chart the two maps T0,T1 in [APPROACH](APPROACH.md) carry q to p. For a hit both images cross G transversely. The T0 image has centre 2+(a−d)/(2b)>5/2 by the [corrected conjugation and bound](CENTRE.md). The T1 image is its reflection and T1 itself equals G. The original product axis differs from G since its attracting endpoint is between 1 and 2 (first digit 1) while G's is above 3. Thus neither image coincides with G. Conversely either image containing p forces the original axis through q.
 
 For example, labels (3,1,3) pass. The rotation (3,3,1) fails at this same coordinate. Transporting the question along with the mark preserves a hit. Asking at a new cut is a change of question.
 
@@ -59,7 +59,7 @@ For the specified row seed (1,1), right multiplication by A(t) gives
 
     (x,y) ↦ (X,Y) = (tx+y,x).
 
-Because 1 ≤ y ≤ x, the last digit is floor((X−1)/Y) and the previous row is (Y,X−tY). Iterate to (1,1). The subtraction of one matters at the initial equality. Thus the terminal row uniquely determines the full marked positive digit string. The same terminal row would result if we started at (2,1) and omitted an initial digit 1. An unknown seed is a real ambiguity. An unordered pair, quotient by the starting cut, or signed grammar admitting cancellations is a different input.
+Because 1 ≤ y ≤ x, the last digit is floor((X−1)/Y) and the previous row is (Y,X−tY). Iterate to (1,1). The subtraction of one matters at the initial equality. Thus the terminal row uniquely determines the full marked positive digit string. Even unordered terminal coordinates sort uniquely by X>Y for a nonempty word in this convention. If both seed and length are unknown, (1,1) F(1) F(3) and (8,3) F(3) give the same row but different marked answers. A supplied block count removes this ambiguity for seeds with x≥y≥1 by peeling exactly that many triples. See the [review and correction](CENTRE.md).
 
 This shows sufficiency of two exact integers under the stated convention. It is not a proof that two registers are minimal, that their precision is free, or that the row after one marked traversal is physically available. Decoding uses a final readout. Ordinary positive-word recovery is background, distinct from the particular geometric equality it decides here.
 

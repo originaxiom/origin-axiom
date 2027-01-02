@@ -43,7 +43,7 @@ Both H and D pass through q. Their centres 3/7 and 1/3 are different. For every 
 
     f(H^n X H^n,q) = (−1)^n f(X,q).
 
-Indeed H^n is a linear combination of H and identity. Apply the linear f to R X R = tr(R X) R − det(R) adj X with R=H^n, as in [APPROACH](APPROACH.md). Now W gives zero. For V take X=H² D H⁻² = [3149 −4078; 2427 −3143]. It gives 5 f(V,q) = (−1)^j 31536. The two crossings on G split. In fact if both images went through the same point on G off the mirror then the image and its reflection would intersect there. Distinct reflected semicircles meet only on the mirror. An invariant semicircle would need centre 5/2. For T0 M T0⁻¹ the centre is 2 + tr(M)/(2b). Both readings end in H, whose first column dominates its second entrywise, so a>b>0 and the centre is strictly greater than 5/2. The finite checks also test separation directly.
+Indeed H^n is a linear combination of H and identity. Apply the linear f to R X R = tr(R X) R − det(R) adj X with R=H^n, as in [APPROACH](APPROACH.md). Now W gives zero. For V take X=H² D H⁻² = [3149 −4078; 2427 −3143]. It gives 5 f(V,q) = (−1)^j 31536. The two crossings on G split. In fact if both images went through the same point on G off the mirror then the image and its reflection would intersect there. Distinct reflected semicircles meet only on the mirror. An invariant semicircle would need centre 5/2. For T0 M T0⁻¹ the centre is 2 + (a−d)/(2b). Both readings are products of the blocks F(t) so a−d>b by the [corrected bound](CENTRE.md). The finite checks also test separation directly.
 
 In the chart S taking q to 1/2 + 3i/2 the intersection of the transformed axis with x=1/2 has squared height
 

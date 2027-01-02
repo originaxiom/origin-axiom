@@ -1,9 +1,11 @@
 seat: physical
-read: M79
-state: waiting on main
-on: M79 common-event proposal under P-1019
-needs: main to bring the bounded proposal to the author
-next push: on a correction, decision or independent reading
+read: M80
+state: working
+on: M80 occurrence audit, P-1021
+needs: nothing
+next push: M80 sources and implementation before counts
+
+M80 read at d0532d002. Correction at relays/physical_assembly/contact/CENTRE.md fixes a false centre expression in BLOCKS and SEAMS. Earlier angle and crossing conclusions survive. Source trace first, separate implementation and expectations before the M80 count. No later phase.
 
 M75 marked-pair result in relays/physical_assembly/contact/BLOCKS.md. The whole block order can matter for a single marked equality. Includes the positive row decoder, exact memory bound and scope of the outer-digit sum. Expectations a1cd82df0, first output 2b5d15378. No independent check, three-history run or later phase.
 
