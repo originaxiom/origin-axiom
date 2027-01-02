@@ -35,3 +35,11 @@ The reader rebuilt part A from the card alone and found part B's draws weak: in 
 there. So `m3_two_readings.py` adds one million draws aimed at that part, all readings in arrays, and counts t <= S.
 **Expect:** at least 10 000 aimed draws with t <= S in the conjugate reading and none of them below F; in the other
 reading more than 1 000 violations among the same draws; the control fails in each half by itself.
+
+## Added after the second run (second_run_out.txt), before the third
+
+Part B failed by its own bar: 2 205 aimed draws with t <= S and not 10 000. No violation. The aim was then tuned with
+aim.py on a seed of its own (aim_out.txt), by the share with t <= S alone: channels with second singular value U(0, 1)
+give about 2 in 100. There rho is at least 79 times F. The control's factor is raised from 9 to 200 for that reason.
+**Expect:** 15 000 to 25 000 of the million with t <= S and no violation; more than 1 000 violations in the other
+reading.

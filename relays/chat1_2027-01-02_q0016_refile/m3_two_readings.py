@@ -17,7 +17,8 @@ PART A, exact. Gaussian integers as pairs of ints; no rounding anywhere but in t
 PART B, by draws: the samplers are written out in general() and aimed(); arrays of draws, the last axes the matrix.
 
 It replaces m3_by_example.py, whose part A is taken over unchanged. A cold reader found that of its 120 000 draws only 121
-have t <= S in the conjugate reading. In floating point |V33| can come out 1 - 1e-16, its arccos 1.5e-8 and not 0, and F
+have t <= S in the conjugate reading. The first aim of this script gave 2 205 of a million (second_run_out.txt) and
+missed its own bar of 10 000; the aim below was tuned on another seed (aim.py). In floating point |V33| can come out 1 - 1e-16, its arccos 1.5e-8 and not 0, and F
 then misses its exact value by about 1e-9: hence the bar of 1e-7 for the printed value.
 """
 import itertools
@@ -163,15 +164,18 @@ def general(rng, n):
 
 
 def aimed(rng, n, blocks):
-    """near a null h and near channels of rank one: h = e1 + i e2 + 10^U(-3,0) g; M_f = p_f w_f^T + 10^U(-3,0) G, with
-    p_f, w_u of entries G scaled to length 1 and w_d = w_u + 10^U(-3,0) x scaled to length 1, x of entries G"""
+    """near a null h and with nearly one right vector: h = e1 + i e2 + 10^U(-3,0) g; M_f = p_f w_f^T + x_f e^(i phi_f)
+    p'_f w'_f^T, x_f from U(0,1), phi_f from U(0, 2 pi), v' = (-conj(v_2), conj(v_1)); p_f, w_u of entries G scaled to
+    length 1, w_d = w_u + 10^U(-3,0) y scaled to length 1, y of entries G"""
     G, P, null = tools(rng)
     unit = lambda x: x / np.linalg.norm(x, axis=1)[:, None]
+    other = lambda v: np.stack([-v[:, 1].conj(), v[:, 0].conj()], 1)
     for _ in range(blocks):
-        wu = unit(G(n, 2))
-        wd = unit(wu + P(n, -3, 0)[:, None] * G(n, 2))
-        yield (null(n, -3, 0),) + tuple(unit(G(n, 2))[:, :, None] * w[:, None, :] + P(n, -3, 0)[:, None, None] * G(n, 2, 2)
-                                        for w in (wu, wd))
+        wu, out = unit(G(n, 2)), []
+        for w in (wu, unit(wu + P(n, -3, 0)[:, None] * G(n, 2))):
+            p, x = unit(G(n, 2)), rng.uniform(0, 1, n) * np.exp(2j * np.pi * rng.uniform(size=n))
+            out.append(p[:, :, None] * w[:, None, :] + x[:, None, None] * other(p)[:, :, None] * other(w)[:, None, :])
+        yield (null(n, -3, 0),) + tuple(out)
 
 
 def count(draws, times=1.0):
@@ -186,7 +190,7 @@ def count(draws, times=1.0):
 
 
 def main(control):
-    tag, times = ("control: ", 9.0) if control else ("DECISIVE: ", 1.0)
+    tag, times = ("control: ", 200.0) if control else ("DECISIVE: ", 1.0)
     ex, fam, F = exact(*EXAMPLE, alike=not control), family(500, 1), (2 * 3 ** 0.5 - 3) / 6
     arr = [np.array([[[complex(*x) for x in r] for r in m]]) for m in EXAMPLE[1:]]
     num = [float(x[0]) for x in evaluate(np.array([[complex(*x) for x in EXAMPLE[0]]]), *arr, not control)]
