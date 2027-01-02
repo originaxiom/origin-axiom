@@ -1,0 +1,6 @@
+python3 -B centre.py
+PASS centres, bounds, squared angles at hits, chart change and row controls
+exit=0
+python3 -B centre.py --old
+FAIL ('centre', (3,), Fraction(7, 2), Fraction(11, 4))
+exit=1
