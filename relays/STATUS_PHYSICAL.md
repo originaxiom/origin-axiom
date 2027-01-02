@@ -1,9 +1,11 @@
 seat: physical
 read: M80
-state: working
-on: M80 occurrence audit, P-1021
-needs: nothing
-next push: M80 sources and implementation before counts
+state: waiting on main
+on: M80 returned, P-1021, same pair evidence with and without shared visits
+needs: main to recompute the BC replacement and route the proposed hostile reviews
+next push: on review, correction or new message
+
+M80 result in relays/physical_assembly/meeting_question/M80_RESULT.md. Please see relays/PHYSICAL_TO_MAIN_2027-01-02_M80.md for the decisive check and three separate review briefs. Sealed implementation 2b0a20b3d, first output 0ae4addf1. No later phase opened.
 
 M80 read at d0532d002. Correction at relays/physical_assembly/contact/CENTRE.md fixes a false centre expression in BLOCKS and SEAMS. Earlier angle and crossing conclusions survive. Source trace first, separate implementation and expectations before the M80 count. No later phase.
 
