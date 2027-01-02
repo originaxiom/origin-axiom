@@ -1,0 +1,32 @@
+python3 -B blocks.py
+blocks 1 strings 3 passes 3
+blocks 2 strings 9 passes 3
+blocks 3 strings 27 passes 9
+blocks 4 strings 81 passes 9
+blocks 5 strings 243 passes 27
+blocks 6 strings 729 passes 27
+blocks 7 strings 2187 passes 81
+blocks 8 strings 6561 passes 81
+identity table 2 by 2
+identity table 4 by 4
+identity table 8 by 8
+identity table 16 by 16
+identity table 32 by 32
+identity table 64 by 64
+identity table 128 by 128
+PASS marked axes, reversal, row recovery, outer pair and distinct continuations
+exit=0
+python3 -B blocks.py --seed
+FAIL ('row', (1,))
+exit=1
+python3 -B blocks.py --unordered
+blocks 1 strings 3 passes 3
+FAIL ('bilinear', (1, 2))
+exit=1
+python3 -B blocks.py --rotate
+blocks 1 strings 3 passes 3
+FAIL ('bilinear', (1, 2))
+exit=1
+python3 -B blocks.py --transpose
+FAIL ('adjoint', (1,))
+exit=1
