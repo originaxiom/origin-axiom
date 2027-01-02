@@ -27,3 +27,11 @@ No violation from 400 starts, but every descent ran into the corner where F = 0 
 once more with rho / F as what goes down, and F kept above 0.005 and then above 0.03. **Expect:** the least ratio
 stays at 1 or more; *near 1 only if the floor is sharp, which I do not know.* A ratio below 1 refutes M3 and the card
 says so.
+
+## Added after the cold reader of the card, before the second version of the script
+
+The reader rebuilt part A from the card alone and found part B's draws weak: in the conjugate reading only 121 of 120
+000 have t <= S, the only part of the floor in which the alignment counts, and all violations of the other reading lie
+there. So `m3_two_readings.py` adds one million draws aimed at that part, all readings in arrays, and counts t <= S.
+**Expect:** at least 10 000 aimed draws with t <= S in the conjugate reading and none of them below F; in the other
+reading more than 1 000 violations among the same draws; the control fails in each half by itself.
