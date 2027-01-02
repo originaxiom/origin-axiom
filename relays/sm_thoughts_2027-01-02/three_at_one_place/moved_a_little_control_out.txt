@@ -1,0 +1,4 @@
+no turn        1 turns, 1 ways to compare at the place itself | moved a little: 1 meetings, each at an ordinary place: True
+a mirror       2 turns, 2 ways to compare at the place itself | moved a little: 4 meetings, each at an ordinary place: True
+two mirrors    4 turns, 4 ways to compare at the place itself | moved a little: 8 meetings, each at an ordinary place: True
+three mirrors  6 turns, 6 ways to compare at the place itself | moved a little: 18 meetings, each at an ordinary place: True, 36 meetings, each at an ordinary place: True (1 draw left out: a path square to a mirror)

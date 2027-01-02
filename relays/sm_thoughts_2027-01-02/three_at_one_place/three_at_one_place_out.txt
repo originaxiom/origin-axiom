@@ -1,0 +1,16 @@
+turns that leave the place: [(1, 0, -1, -1), (1, 0, 0, 1)] | from p to q: [(0, 1, -1, 2), (0, 1, 1, -3)]
+  not  | angles first-second 136.85, first-third 127.87, second-third 152.10 | lie in one plane: False (-3564/2405), by lines without a way: False
+closes | angles first-second 136.85, first-third 127.87, second-third 8.97 | lie in one plane: True (0), by lines without a way: True
+closes | angles first-second 136.85, first-third 15.26, second-third 152.10 | lie in one plane: True (0), by lines without a way: True
+  not  | angles first-second 136.85, first-third 15.26, second-third 8.97 | lie in one plane: False (-6804/2405), by lines without a way: False
+closes | angles first-second 24.23, first-third 127.87, second-third 152.10 | lie in one plane: True (0), by lines without a way: True
+  not  | angles first-second 24.23, first-third 127.87, second-third 8.97 | lie in one plane: False (-5508/2405), by lines without a way: False
+  not  | angles first-second 24.23, first-third 15.26, second-third 152.10 | lie in one plane: False (-7452/2405), by lines without a way: False
+closes | angles first-second 24.23, first-third 15.26, second-third 8.97 | lie in one plane: True (0), by lines without a way: True
+closing: 4 of 8; told by the angles: True; by lines without a way: True
+joint placements: 4 | they are the closing ones: True
+equations of rank 4 for 4 numbers, without contradiction: True; the only answer: ['1/2', '1/2', '1/2', '1/2']
+moving one frame: comparisons changed [2] | whether they close is never changed: True
+history (3,) | its two legs at the place are two lines, mirror images of each other
+history (1, 3, 2) | its two legs at the place are two lines, mirror images of each other
+history (1, 1, 2) | its two legs at the place are two lines, mirror images of each other

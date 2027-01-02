@@ -1,0 +1,12 @@
+no turn        1 turns, 1 ways to compare at the place itself | moved a little: 1 meetings, each at an ordinary place: True
+a mirror       2 turns, 2 ways to compare at the place itself | moved a little: 2 meetings, each at an ordinary place: True
+two mirrors    4 turns, 4 ways to compare at the place itself | moved a little: 4 meetings, each at an ordinary place: True
+three mirrors  6 turns, 6 ways to compare at the place itself | moved a little: 6 meetings, each at an ordinary place: True (1 draw left out: a path square to a mirror)
+
+(3) against (1,3,2) at the place itself: two ways, angles 136.85 and 24.23
+(3) against (1,3,2) 3 times and then (1,2), where it comes nearest: two meetings at two ordinary places, 1.5e-04 and 2.5e-04 away, angles 136.85 and 24.23
+(3) against (1,3,2) 5 times and then (1,2), where it comes nearest: two meetings at two ordinary places, 1.0e-06 and 1.7e-06 away, angles 136.85 and 24.23
+(3) against (1,3,2) 3 times and then (4,), where it comes nearest: two meetings at two ordinary places, 2.7e-03 and 4.5e-03 away, angles 136.95 and 24.33
+(3) against (1,3,2) 5 times and then (4,), where it comes nearest: two meetings at two ordinary places, 1.8e-05 and 3.1e-05 away, angles 136.85 and 24.23
+(3) against (1,3,2) 3 times and then (1,1,2), where it comes nearest: two meetings at two ordinary places, 8.1e-04 and 1.4e-03 away, angles 136.88 and 24.26
+(3) against (1,3,2) 5 times and then (1,1,2), where it comes nearest: two meetings at two ordinary places, 5.6e-06 and 9.3e-06 away, angles 136.85 and 24.23

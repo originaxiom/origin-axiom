@@ -1,0 +1,12 @@
+t t = - det of the pairs: 2000 of 2000 made-up threes
+own numbers: [13, 148, 40]
+closes | numbers of the pairs   -32   -26    34 | t t would be   22500, the square of 150
+  not  | numbers of the pairs   -32   -26   -62 | t t would be  217188, no square: no three in one frame have these pairs
+  not  | numbers of the pairs   -32    -2    34 | t t would be  -24732, no square: no three in one frame have these pairs
+closes | numbers of the pairs   -32    -2   -62 | t t would be   22500, the square of 150
+  not  | numbers of the pairs    40   -26    34 | t t would be  172836, no square: no three in one frame have these pairs
+closes | numbers of the pairs    40   -26   -62 | t t would be    8100, the square of 90
+closes | numbers of the pairs    40    -2    34 | t t would be    8100, the square of 90
+  not  | numbers of the pairs    40    -2   -62 | t t would be   27684, no square: no three in one frame have these pairs
+the number of three itself, for every joint placement: [-150, -90, 90, 150]
+threes of closed words in one frame that cross two by two: (number nought, one place): {(True, True): 967, (False, False): 7671}
