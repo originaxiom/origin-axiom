@@ -1,0 +1,91 @@
+python3 -B m80.py
+edge 0 1 whole raw by reading 20 20 weight 10 marked 4
+  -1 1 (3, 1, 1, 0) False 1 1 3 absolute numerator 40
+  1 -1 (3, 1, 1, 0) False 4 7 3 absolute numerator 40
+  -1 -1 (2, -1, 1, 0) True 0 7 1 absolute numerator 32
+  1 1 (2, -1, 1, 0) True 3 1 1 absolute numerator 32
+edge 1 2 whole raw by reading 32 32 weight 16 marked 4
+  1 1 (1, 0, 0, 1) False 2 2 5 absolute numerator 76
+  -1 -1 (1, 0, 0, 1) False 8 6 5 absolute numerator 76
+  1 -1 (1, 0, -1, -1) True 0 5 1 absolute numerator 68
+  -1 1 (1, 0, -1, -1) True 6 1 1 absolute numerator 68
+edge 2 0 whole raw by reading 16 16 weight 8 marked 4
+  1 -1 (0, 1, 1, -3) False 1 1 3 absolute numerator 22
+  -1 1 (0, 1, 1, -3) False 5 4 3 absolute numerator 22
+  1 1 (0, 1, -1, 2) True 0 4 1 absolute numerator 14
+  -1 -1 (0, 1, -1, 2) True 4 1 1 absolute numerator 14
+absolute (16, 17, 7) closes False raw shared 0 raw product 8
+absolute (16, 17, 11) closes True raw shared 2 raw product 8
+absolute (16, 19, 7) closes True raw shared 2 raw product 8
+absolute (16, 19, 11) closes False raw shared 0 raw product 8
+absolute (20, 17, 7) closes True raw shared 2 raw product 8
+absolute (20, 17, 11) closes False raw shared 0 raw product 8
+absolute (20, 19, 7) closes False raw shared 0 raw product 8
+absolute (20, 19, 11) closes True raw shared 2 raw product 8
+raw product / closing / shared 64 32 8
+extra arc (3, 1, 1, 0) det -1
+extra arc (10, 3, 3, 1) det 1
+PASS M80
+exit=0
+python3 -B m80.py --bad-edge
+edge 0 1 whole raw by reading 20 20 weight 10 marked 4
+  -1 1 (3, 1, 1, 0) False 1 1 3 absolute numerator 40
+  1 -1 (3, 1, 1, 0) False 4 7 3 absolute numerator 40
+  -1 -1 (2, -1, 1, 0) True 0 7 1 absolute numerator 32
+  1 1 (2, -1, 1, 0) True 3 1 1 absolute numerator 32
+edge 1 2 whole raw by reading 32 32 weight 16 marked 4
+  1 1 (1, 0, 0, 1) False 2 2 5 absolute numerator 76
+  -1 -1 (1, 0, 0, 1) False 8 6 5 absolute numerator 76
+  1 -1 (1, 0, -1, -1) True 0 5 1 absolute numerator 68
+  -1 1 (1, 0, -1, -1) True 6 1 1 absolute numerator 68
+edge 2 0 whole raw by reading 16 16 weight 8 marked 4
+  1 -1 (0, 1, 1, -3) False 1 1 3 absolute numerator 22
+  -1 1 (0, 1, 1, -3) False 5 4 3 absolute numerator 22
+  1 1 (0, 1, -1, 2) True 0 4 1 absolute numerator 14
+  -1 -1 (0, 1, -1, 2) True 4 1 1 absolute numerator 14
+FAIL join closes
+exit=1
+python3 -B m80.py --half
+edge 0 1 whole raw by reading 20 20 weight 10 marked 2
+FAIL chart vs letters
+exit=1
+python3 -B m80.py --forward
+edge 0 1 whole raw by reading 20 0 weight 5 marked 2
+FAIL chart vs letters
+exit=1
+python3 -B m80.py --weight
+edge 0 1 whole raw by reading 20 20 weight 10 marked 4
+  -1 1 (3, 1, 1, 0) False 1 1 3 absolute numerator 40
+  1 -1 (3, 1, 1, 0) False 4 7 3 absolute numerator 40
+  -1 -1 (2, -1, 1, 0) True 0 7 1 absolute numerator 32
+  1 1 (2, -1, 1, 0) True 3 1 1 absolute numerator 32
+edge 1 2 whole raw by reading 32 32 weight 16 marked 4
+  1 1 (1, 0, 0, 1) False 2 2 5 absolute numerator 76
+  -1 -1 (1, 0, 0, 1) False 8 6 5 absolute numerator 76
+  1 -1 (1, 0, -1, -1) True 0 5 1 absolute numerator 68
+  -1 1 (1, 0, -1, -1) True 6 1 1 absolute numerator 68
+edge 2 0 whole raw by reading 16 16 weight 8 marked 4
+  1 -1 (0, 1, 1, -3) False 1 1 3 absolute numerator 22
+  -1 1 (0, 1, 1, -3) False 5 4 3 absolute numerator 22
+  1 1 (0, 1, -1, 2) True 0 4 1 absolute numerator 14
+  -1 -1 (0, 1, -1, 2) True 4 1 1 absolute numerator 14
+FAIL projection of complete raw rows
+exit=1
+python3 -B m80.py --forget
+edge 0 1 whole raw by reading 20 20 weight 10 marked 4
+  -1 1 (3, 1, 1, 0) False 1 1 3 absolute numerator 40
+  1 -1 (3, 1, 1, 0) False 4 7 3 absolute numerator 40
+  -1 -1 (2, -1, 1, 0) True 0 7 1 absolute numerator 32
+  1 1 (2, -1, 1, 0) True 3 1 1 absolute numerator 32
+edge 1 2 whole raw by reading 32 32 weight 16 marked 4
+  1 1 (1, 0, 0, 1) False 2 2 5 absolute numerator 76
+  -1 -1 (1, 0, 0, 1) False 8 6 5 absolute numerator 76
+  1 -1 (1, 0, -1, -1) True 0 5 1 absolute numerator 68
+  -1 1 (1, 0, -1, -1) True 6 1 1 absolute numerator 68
+edge 2 0 whole raw by reading 16 16 weight 8 marked 4
+  1 -1 (0, 1, 1, -3) False 1 1 3 absolute numerator 22
+  -1 1 (0, 1, 1, -3) False 5 4 3 absolute numerator 22
+  1 1 (0, 1, -1, 2) True 0 4 1 absolute numerator 14
+  -1 -1 (0, 1, -1, 2) True 4 1 1 absolute numerator 14
+FAIL frame transport
+exit=1
