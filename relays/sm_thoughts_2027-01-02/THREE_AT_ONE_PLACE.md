@@ -25,6 +25,8 @@ Of 8,638 threes of closed words in one frame that cross two by two, 967 have the
 
 **4. What is written?** To none of them anything. The words are afterwards what they were. The number of three belongs to the three and is carried by none.
 
+**[07:27 UTC. sm3 has points 1 and 2 and the moved frame as well, of its own accord and some minutes before me** (sm3/banking, f4005c982f; its bets before that, d37df57d09). Neither had seen the other's page, nor the physical seat's answer. *So two roads give the same:* four of eight, the angles that tell, no whole numbers, one half each. **It goes further in one thing:** at the fourfold place a list with each possibility once does exist, for up to four histories, and at the sixfold one not; that is known in books as complete mappings. *What it leaves open,* which operation closes the round and so asks for all three, is the number of A B C above.**]**
+
 ## What it says to the piece
 
 *The piece asks which of two matchings happens, and whether that is open until something registers it.*
