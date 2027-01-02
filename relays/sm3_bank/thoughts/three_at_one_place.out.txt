@@ -1,0 +1,32 @@
+A. the small input
+ok   the axis of (3,) goes through its marked point
+ok   the axis of (1, 3, 2) goes through its marked point
+ok   the axis of (1, 1, 2) goes through its marked point
+     pair (3,) (1, 3, 2): 2 comparisons, cos|cos| = ['-256/481', '400/481']
+ok        they differ and the paths cross
+     pair (1, 3, 2) (1, 1, 2): 2 comparisons, cos|cos| = ['-289/370', '361/370']
+ok        they differ and the paths cross
+     pair (3,) (1, 1, 2): 2 comparisons, cos|cos| = ['-49/130', '121/130']
+ok        they differ and the paths cross
+ok   moves keeping the shape: 2; triples 8, joint 4
+ok   directed angles: determinant zero exactly at the joint triples
+ok   undirected: every joint triple still passes
+     undirected: 4 of 8 pass the test, 4 of them joint
+B. each pair possibility counted once
+     1 move: any number of histories, nothing to choose
+     mirror, 2 moves: 0 lists for three; serves at most 2 histories
+     without exchange, 3 moves: 3 lists for three; serves at most 3 histories
+     fourfold, 4 moves (no turn of order 4): 8 lists for three; serves at most 4 histories
+     sixfold, 6 moves: 0 lists for three; serves at most 2 histories
+ok   mirror: no list for three
+ok   sixfold: no list for three
+ok   fourfold: a list exists, for up to four histories
+ok   three moves: a list exists
+ok   mirror: the only weights, negative ones allowed, are ['1/2', '1/2', '1/2', '1/2']
+ok   counted twice, mirror and sixfold have a list too
+C. four real histories at the fourfold shape
+ok   moves keeping it: [(0, 1, -1, 0), (0, 1, 1, 0), (1, 0, 0, -1), (1, 0, 0, 1)]
+ok   [(1,), (2,), (3,), (1, 2, 1)] all go through it
+ok   every pair: four comparisons, four different angles
+ok   four joint placements give each of the six pairs each of its angles once: [(0, 0, 0, 0), (0, 1, 2, 3), (0, 2, 3, 1), (0, 3, 1, 2)]
+DECISIVE: all hold
