@@ -16,10 +16,12 @@ PART A, exact. Gaussian integers as pairs of ints; no rounding anywhere but in t
   Then S = sin(arccos(1/3)/2) = 1/sqrt(3) and F = S^2/(2(1+2S)) = (2 sqrt(3) - 3)/6 = 0.0773...
 PART B, by draws: the samplers are written out in general() and aimed(); arrays of draws, the last axes the matrix.
 
-It replaces m3_by_example.py, whose part A is taken over unchanged. A cold reader found that of its 120 000 draws only 121
-have t <= S in the conjugate reading. The first aim of this script gave 2 205 of a million (second_run_out.txt) and
-missed its own bar of 10 000; the aim below was tuned on another seed (aim.py). In floating point |V33| can come out 1 - 1e-16, its arccos 1.5e-8 and not 0, and F
-then misses its exact value by about 1e-9: hence the bar of 1e-7 for the printed value.
+It replaces m3_by_example.py, whose part A is taken over unchanged. A cold reader found that of its 120 000 draws
+only 121 have t <= S in the conjugate reading. The first aim of this script gave 2 205 of a million
+(second_run_out.txt) and missed its own bar of 10 000; the aim below was tuned on another seed (aim.py). In floating
+point |V33| can come out 1 - 1e-16, its arccos 1.5e-8 and not 0, and F then misses its exact value by about 1e-9:
+hence the bar of 1e-7 for the printed value. The exact counts are printed beside the decisive lines and not in them:
+they can move by a few with the machine's linear algebra.
 """
 import itertools
 import sys
@@ -200,12 +202,15 @@ def main(control):
     print(tag + "A: of 500 integer members of the family, rho = 0, |V33| = 1, s_L = 0 and t = 0 exactly on %d" % fam)
     c1 = count(general(np.random.default_rng(20270102), 20000), times)
     c2 = count(aimed(np.random.default_rng(20270103), 50000, 20), times)
-    for name, c in (("general", c1), ("aimed", c2)):
+    for name, c, part, low in (("general", c1, 100, 10), ("aimed", c2, 15000, 1000)):
         for alike, what in ((False, "the conjugate reading"), (True, "one vector alike")):
-            print(tag + "B, %s draws, %s: %d draws, %d with t <= S, %d below the floor, %d of these with t <= S"
-                  % ((name, what) + tuple(c[alike])))
+            n, p, v, vp = c[alike]
+            print("counted: %s draws, %s: %d with t <= S, %d below the floor, %d of these with t <= S" % (name, what, p, v, vp))
+            print(tag + "B, %s draws, %s: %d draws; more than %d with t <= S: %s; %s"
+                  % (name, what, n, part, p > part, "more than %d below the floor: %s" % (low, vp > low) if alike
+                     else "below the floor: %s" % ("none" if v == 0 else "some")))
     okA = all(ex.values()) and fam == 500 and abs(num[1] - F) < 1e-7 and num[0] < 1e-9
-    okB = c1[False][2] == 0 and c2[False][2] == 0 and c2[False][1] > 10000 and c2[True][3] > 1000
+    okB = c1[False][2] == 0 and c2[False][2] == 0 and c2[False][1] > 15000 and c2[True][3] > 1000
     print(tag + "part A: %s; part B: %s" % tuple("holds" if x else "FAILS" for x in (okA, okB)))
     if control:
         return 1 if not okA and not okB and c2[False][3] > 0 else 3      # each half has to fail by itself
