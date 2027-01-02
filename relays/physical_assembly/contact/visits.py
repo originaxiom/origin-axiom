@@ -9,7 +9,7 @@ class Visit(NamedTuple):
     step: int
     chart: tuple
     height2: F
-    slope: F
+    scaled_slope: F
     direction: int
 
 
@@ -58,7 +58,7 @@ def join(left,right,mode):
         for v in right:
             if u.height2!=v.height2 and mode!='--ignore-height':
                 continue
-            if u.slope==v.slope:
+            if u.scaled_slope==v.scaled_slope:
                 continue
             direction=u.direction*v.direction
             yield u,v,(-direction if mode=='--flip' else direction)
@@ -69,13 +69,13 @@ def check(mode):
     x=visits(g)
     ys=[visits(h[i:]+h[:i]) for i in range(len(h))]
     for w,events in ((g,x),(h,ys[0])):
-        print(w,'visits (step,height^2,slope,direction)',flush=True)
+        print(w,'visits (step,height^2,scaled_slope,direction)',flush=True)
         for v in events:
-            print(v.step,str(v.height2),str(v.slope),v.direction,flush=True)
+            print(v.step,str(v.height2),str(v.scaled_slope),v.direction,flush=True)
     for w,events in [(g,x)]+[(h,y) for y in ys]:
         n=sum(w)
-        require(Counter((v.step,v.height2,v.slope,v.direction) for v in events)==
-                Counter(((v.step+n)%(2*n),v.height2,-v.slope,-v.direction) for v in events),
+        require(Counter((v.step,v.height2,v.scaled_slope,v.direction) for v in events)==
+                Counter(((v.step+n)%(2*n),v.height2,-v.scaled_slope,-v.direction) for v in events),
                 'half pass exchange')
     if mode=='--one-pass':
         x=[u for u in x if u.step<sum(g)]
@@ -101,20 +101,31 @@ def check(mode):
         r=act(h[:k])
         found=Counter()
         for u,v,direction in out:
-            require(u.height2==v.height2,'different places')
             place=(F(1,2),u.height2)
+            other=(F(1,2),v.height2)
             lframe,rframe=u.chart,mul(r,v.chart)
             l,p=normalize(G,move(lframe,place))
-            m,q=normalize(H,move(rframe,place))
+            m,q=normalize(H,move(rframe,other))
             t=proj(mul(l,lframe,inv(mul(m,rframe))))
             found[(p,q),t,direction]+=1
+            if u.height2==v.height2:
+                # Tangents are proportional to direction * (y, y dy/dx).
+                a,b=u.scaled_slope,v.scaled_slope
+                d=1 if mode=='--unscaled' else u.height2
+                dot=direction*(d+a*b)
+                image=conj(t,H)
+                n=2*trace(mul(G,image))-trace(G)*trace(image)
+                require(dot*n>0 and 1924*dot**2==n*n*(d+a*a)*(d+b*b),
+                        ('angle',k,u.step,v.step,n))
         print('rotation',k,'events',len(out),'height^2',sorted({str(u.height2) for u,_,_ in out}),
               'direction counts',sorted(Counter(d for _,_,d in out).items()),flush=True)
         require(found==expected,('mirror list',k,(found-expected).most_common(1),
                                  (expected-found).most_common(1)))
+        require({u.height2 for u,_,_ in out}=={F(9,4)},'height target')
+    print('PASS signed angles against one-turn traces')
     print('PASS independent inputs, all raw mirror multiplicities, directions and placements')
 
 
 if __name__=='__main__':
-    require(sys.argv[1:] in ([],['--one-pass'],['--flip'],['--ignore-height']),'argument')
+    require(sys.argv[1:] in ([],['--one-pass'],['--flip'],['--ignore-height'],['--unscaled']),'argument')
     check(sys.argv[1] if len(sys.argv)>1 else None)

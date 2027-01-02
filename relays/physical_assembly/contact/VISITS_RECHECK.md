@@ -1,0 +1,5 @@
+# After VISITS_FIRST, before the label correction and angle check
+
+The third column called slope is (a−d−c)/(2c), equal to y times dy/dx at x=1/2. It is not the slope. Retain the first receipt and correct the name in the source. Equal-height comparisons are unchanged because y>0. First output has squared height 9/4 at every transverse match. For the original lists the corresponding scaled slopes have magnitudes 1 and 1/4.
+
+Check before using any normalized positions, using the two signed horizontal components and the scaled slopes, that the unnormalized tangent cosine numerator is exactly the earlier trace numerator n in the one-turn charts, with common squared norm product 1924. Expect absolute values 32 and 40. Direction matters. For m_i=y dy_i/dx the dot product uses y² + m_1 m_2, with squared lengths y² + m_i². Test signs and squares on each listed occurrence under all rotations and require the actual height target after the join. A planted failure treating the column as the ordinary slope should give a wrong angle. Re-run all three earlier controls. For the height fault test the final list, instead of rejecting it merely by checking the erased condition.
