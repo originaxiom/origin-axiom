@@ -12,3 +12,11 @@ by more than 0.03. *95 in 100.* Perhaps rho can be brought to nought at a fixed 
 **Reading (i), looked for harder.** The same descent from the 200 draws with the least margin and from 200 others.
 *Expect:* no violation. **If one is found, M3 is refuted, and the card says so.** *85 in 100.* 3. The two draws of the
 old card, 0 of 120 000 and 58 of 120 000, come out again with the same seed. *Sure.*
+
+## Added after the search in reading (ii), before the decisive script's first run
+
+The descent in reading (ii) ended on rho = 0, F = 0.0773502692 from all 40 starts, which is (2 sqrt(3) - 3)/6, so an
+exact example was looked for and found by hand: h = (1, i, 0) and two channels of rank one with the same right vector.
+Three such examples were tried in the old program before this was written. **Expect of `m3_by_example.py`:** the four
+facts of the example true; all 500 members of the family; none of 120 000 draws below F in the conjugate reading (new
+seed, and a sampler written anew with the same six modes); between 20 and 120 with one Higgs alike; the control exits 1.
