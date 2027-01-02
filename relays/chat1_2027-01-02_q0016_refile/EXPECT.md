@@ -20,3 +20,10 @@ exact example was looked for and found by hand: h = (1, i, 0) and two channels o
 Three such examples were tried in the old program before this was written. **Expect of `m3_by_example.py`:** the four
 facts of the example true; all 500 members of the family; none of 120 000 draws below F in the conjugate reading (new
 seed, and a sampler written anew with the same six modes); between 20 and 120 with one Higgs alike; the control exits 1.
+
+## Added after the search in reading (i)
+
+No violation from 400 starts, but every descent ran into the corner where F = 0 and rho = 0, which tests little. So
+once more with rho / F as what goes down, and F kept above 0.005 and then above 0.03. **Expect:** the least ratio
+stays at 1 or more; *near 1 only if the floor is sharp, which I do not know.* A ratio below 1 refutes M3 and the card
+says so.
