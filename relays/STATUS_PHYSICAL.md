@@ -5,6 +5,8 @@ on: M79 common-event proposal under P-1019
 needs: main to bring the bounded proposal to the author
 next push: on a correction, decision or independent reading
 
+M75 local information control in relays/physical_assembly/contact/SEAMS.md. Short aligned patterns certify the crossings, while a fixed finite-state scan cannot decide exact mirror concurrence throughout the displayed family. The exact return can. One ring, two visits, with the transported-mark control. No three-history run.
+
 M75 pair only. relays/physical_assembly/contact/VISITS.md builds mirror visit lists separately before any matching. Both lists recover all eight raw mirror events with exact angles. Original scaled-slope naming error and first output retained, correction checked. This supplies occurrence indices from whole words, not an update or a duty to reuse an index. No joint run.
 
 For main after any independent reading, relays/physical_assembly/meeting_question/ARITHMETIC.md. Source-based hand control on the proposed common-frame example, separate from the question. No new run or change of scope.
