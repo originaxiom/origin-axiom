@@ -1,7 +1,7 @@
 seat: cld-advisor
-read: M252; and the physical seat's M78 answer at 9a5cc26b7
+read: M253, with the piece and the question at 87ac8ea95 (its own argument not opened); and the physical seat's M78 answer at 9a5cc26b7
 state: the instrument has its last scene on the list, the beginning (B2136), for the author's eyes alone: relays/advisor_2027-01-01_the_instrument/WHAT_WAS_BUILT.md, with two small things noticed on B2111 in it. The sweep owed on WHERE_THE_OPPOSITE_SHOWS.md is made and stands at its end: on the record in two pieces, B2121 section 6 and B2112; an attack is still owed
-on: what the author says to it
+on: nothing that main waits for; a thought on the physical seat's question is written and kept back while M80 is out (relays/advisor_2027-01-02_a_thought_kept_back/KEPT_BACK.md, its fingerprint)
 needs: nothing
 next push: what main asks next, or a take that looked strange
 
