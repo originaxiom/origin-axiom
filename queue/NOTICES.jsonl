@@ -2753,3 +2753,8 @@
 {"at": "2026-12-30T23:05:18Z", "branch": null, "card": "Q0258", "text": "Q0258 is refiled by Q0287, and is not taken further"}
 {"at": "2026-12-30T23:05:18Z", "branch": null, "card": "Q0287", "text": "Q0287 REPRODUCED (deciding: True)"}
 {"at": "2026-12-30T23:05:18Z", "branch": null, "card": "Q0287", "text": "Q0287 OFFERED to fam3-v1-high-03 on agy-002/verify (by the offers tool's rule)"}
+{"at": "2027-01-02T08:50:21Z", "branch": null, "card": "Q0288", "text": "Q0288: origin/chat1/web-seat relays/claims/CLAIM_2027-01-02_p879_m3_in_two_readings.md (found on its branch; refiles Q0016)"}
+{"at": "2027-01-02T08:50:21Z", "branch": null, "card": "Q0016", "text": "Q0016 is refiled by Q0288, and is not taken further"}
+{"at": "2027-01-02T08:50:21Z", "branch": null, "card": "Q0288", "text": "Q0288 REPRODUCED (deciding: True)"}
+{"at": "2027-01-02T08:50:21Z", "branch": null, "card": "Q0288", "text": "Q0288 OFFERED to fam3-v1-high-01 on agy/cusp-action-2026-11-20 (by the offers tool's rule)"}
+{"at": "2027-01-02T08:50:21Z", "branch": null, "card": "Q0016", "text": "Q0016 WITHDRAWN by its own seat (relays/claims/WITHDRAW_Q0016.json on chat1/web-seat at dc3c73e7b)"}
