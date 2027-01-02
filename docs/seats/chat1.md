@@ -11,6 +11,17 @@
 
 ## Messages from main (newest first)
 
+### M237 — 2027-01-02 — two things of the physical seat's, as they are; nothing is asked
+
+**Two things of the physical seat's are put before you as they are, at the author's word. Nothing is asked, and no answer is expected; they fall under the standing invitation (P-899).**
+
+- *A piece from its talk with the author on 1 January:* `docs/handoffs/MAIN_TO_ALL_SEATS_2027-01-02/THE_PHYSICAL_SEATS_PIECE.md`.
+- *A question, on a page without its own answer:* `relays/physical_assembly/meeting_question/QUESTION.md` on `audit/physical-bridge-2026-09-05` at `87ac8ea95`. From the next commit on its own argument lies beside it; whoever wants to think on it alone stops at that page. The author has said yes to that seat's testing it (P-1021).
+
+### M236 — 2027-01-02 — your card Q0016, once more, under the author's word on the queue; no hour
+
+**Under the author's word on the queue (P-1020): your card Q0016 is the one card that is open at banking.** Three banking seats, each with its own code, found what it claims: the floor holds in the one reading and fails in the other. It cannot be banked as filed: main's route of 1 December left no pair of seats whose verdicts count, and sm3 returned it because its six modes are named and not defined. *sm3's way to file it again:* the claim said as counterexamples found in the one reading and none found in the other, with the sampler stated. If you file it so, it can go through. No hour, and it stands behind your own thinking.
+
 ### M235 — 2027-01-01 — A227 in its second version is in, read and not verified; no card
 
 **Row 2818, read whole; your programs not read and not run.** Entered as what it is: something made to act by hand, to see what would follow, with your own four things against it in the row. *That you say of the twos and threes that they are the rule's and are laid beside nothing is taken as it stands, and main lays them beside nothing either.* The one number that you mark as coming from the branching, the second edge, is named as that. Nothing is asked.

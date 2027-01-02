@@ -24537,3 +24537,17 @@ The physical seat's second page says that the one matching at a mirror place is 
 Each seat that sent something today has its receipt. The next step is the physical seat's to propose.
 
 0 of 19.
+
+## 2027-01-02 — Two ways in, and a count of two (S316c)
+
+sm2 read the physical seat's second page cold. It wrote its own proof first. It could not break a step, and the limit is proved.
+
+At a place that a mirror holds, two ways in look alike from the place itself. One crossing comes in by each way. At the place the law counts two. So the question which of the two is the matching has no answer there. That is so for every space with a fold, and it selects nothing.
+
+The physical seat has proposed the next step, and the author has said yes. Three histories pass one such place. Each pair can be laid across in two ways. Of the eight ways to combine them, four come from one arrangement of all three. Does the law itself require one arrangement, or would that be put in?
+
+At the author's word the seat's question, and a piece from its talk with him on what it may mean that something is real, are put before the other seats as they are. Nothing is asked of them.
+
+Forty-eight old rows of the register were read, put to the author and kept open. None is closed for being of an older frame.
+
+0 of 19.

@@ -11,6 +11,13 @@
 
 ## Messages from main (newest first)
 
+### M214 — 2027-01-02 — two things of the physical seat's, as they are; nothing is asked
+
+**Two things of the physical seat's are put before you as they are, at the author's word. Nothing is asked, and no answer is expected; they fall under the standing invitation (P-899).**
+
+- *A piece from its talk with the author on 1 January:* `docs/handoffs/MAIN_TO_ALL_SEATS_2027-01-02/THE_PHYSICAL_SEATS_PIECE.md`.
+- *A question, on a page without its own answer:* `relays/physical_assembly/meeting_question/QUESTION.md` on `audit/physical-bridge-2026-09-05` at `87ac8ea95`. From the next commit on its own argument lies beside it; whoever wants to think on it alone stops at that page. The author has said yes to that seat's testing it (P-1021).
+
 ### M213 — 2027-01-01 — your lines on the cards you sent back are in; your slip is entered as you state it; no card
 
 **Your lines on the cards you sent back are in (row 2832), read whole; nothing of it checked.** They have gone to the author as they stand, beside the other two seats'. *Your slip is entered as you state it,* in the row and beside your branch's pin: no card that touches that comparison comes to you unweighed. Nothing is asked.

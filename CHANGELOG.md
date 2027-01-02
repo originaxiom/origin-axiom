@@ -1,5 +1,14 @@
 # Changelog
 
+## S316c THE LIMIT READ COLD; THE AUTHOR'S YES TO THE PHYSICAL SEAT'S NEXT STEP; FORTY-EIGHT OLD ROWS KEPT OPEN (rows 2835 to 2838; P-1018, P-1020, P-1021) (2027-01-02)
+
+- **Row 2835:** sm2's cold reading of the physical seat's second page (M122). **Rows 2836 to 2838:** that seat's pages since, and its proposal for the next step. Brackets on rows 2828 and 2830. **P-1018:** a note.
+- **B2153, section 5:** a bracket: the six of the half turn stood in B2121, section 6, since 26 December.
+- **docs/POINT_REGISTER.md:** forty-eight rows that go stale on 2027-01-13 have a dated note each, and are kept open (P-1020). **P-1017, P-1020:** notes.
+- **P-1021:** new, the author's yes to the physical seat's proposal; `scripts/checks/point_debt.py`: FLOOR 1021. **Card M80** to the physical seat.
+- **docs/handoffs/MAIN_TO_ALL_SEATS_2027-01-02/:** a piece of the physical seat's from its talk with the author, unchanged. **Notes M237** (the web seat), **M214** (the SM seat), **M124** (sm2), **M152** (sm3), **M253** (the advisor seat): that piece and the seat's question page, as they are, with nothing asked.
+- **Note M123** to sm2, a receipt. **Note M236** to the web seat: its card Q0016, once more.
+
 ## S316b A COLD READING ASKED OF sm2, AND FOUR RECEIPTS (P-1018, P-1019) (2027-01-01)
 
 - **Card M122** to sm2: the physical seat's page on a limit (row 2828), cold; with the receipt for its own lines.

@@ -121,13 +121,13 @@ and the five close together; and there three versions have a hand. Room for thre
 | … NEGATIVE | 408 |
 | … OPEN | 50 |
 | … RETRACTED | 13 |
-| register points | 1020 |
-| … “QUEUED” | 302 |
+| register points | 1021 |
+| … “QUEUED” | 303 |
 | … “LEAD” | 4 |
 | … “OWNER” | 0 |
 | … “DONE” | 672 |
 | … “DECLINED” | 42 |
-| harvest rows (the last number) | 2834 |
+| harvest rows (the last number) | 2838 |
 | the Standard Model's 19 derived | 0 |
 
 ## The newest arcs
@@ -151,8 +151,9 @@ and the five close together; and there three versions have a hand. Room for thre
 
 - none
 
-## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 154)
+## The queue's head (QUEUED in slot Q1, leads first, newest first: 40 shown of 155)
 
+- **P-1021** (LEAD, 2027-01-02) — “DOES THE LAW OF CROSSINGS REQUIRE ONE COMMON ARRANGEMENT? (the author's ruling of 2027-01-02 on the physical seat's proposal for the next step, row 2837; put to him by main with its recommendation, a…”
 - **P-1020** (LEAD, 2027-01-01) — “THE QUEUE'S OPEN WORK (the author's ruling of 2027-01-01, entered in plain words): **banking work that is still open is to be done; a result helps when it is well informed.** The author put it to mai…”
 - **P-1018** (LEAD, 2027-01-01) — “WHAT ONE MEETING OF TWO HISTORIES KEEPS (the author's ruling of 2027-01-01 on the physical seat's proposal, row 2809; asked by main and answered with a yes): **the first test of that seat's plan is t…”
 - **P-1017** (LEAD, 2026-12-31) — “THE SKELETON OF THE WHOLE (the author's direction, 2026-12-31, in the evening): put all the parts of our mathematics into one body, see what unites them, let the mathematics say what the whole is wit…”
@@ -192,10 +193,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - **P-953** (LEAD, 2026-12-26) — “WHERE THE LAW DONE TWICE IS NOT NOTHING (Meditation of 2026-12-26: agy, pattern 4): the line has looked at what stands where d done twice is nothing. Two scalars with values make a law that done twic…”
 - **P-952** (LEAD, 2026-12-26) — “ONE SENTENCE THAT CAN BE WRONG, AND A READER WHO IS A PERSON (Meditation of 2026-12-26: the closed line, TWO_MOVES, section 5, and A_STEP_BACK, section 6; sm2, SITTING_BACK, section 8; the builder, s…”
 - **P-951** (LEAD, 2026-12-26) — “A RELATION THAT MANY HISTORIES KEEP (Meditation of 2026-12-26: the closed line, TWO_MOVES, section 5): it is worth more than a number that one history has. One is there, that no term at a place parts…”
-- **P-947** (LEAD, 2026-12-26) — “ARE THE QUESTIONS THE WRONG ONES? (the author's, in the pause, in plain words.) Of the 48 entries from P-893 to P-942 that are questions about 38 name something of the textbook's, a family, a force,…”
 
 ## The last landings (CHANGELOG)
 
+- “S316c THE LIMIT READ COLD; THE AUTHOR'S YES TO THE PHYSICAL SEAT'S NEXT STEP; FORTY-EIGHT OLD ROWS KEPT OPEN (rows 2835 to 2838; P-1018, P-1020, P-1021) (2027-01-02)”
 - “S316b A COLD READING ASKED OF sm2, AND FOUR RECEIPTS (P-1018, P-1019) (2027-01-01)”
 - “S316a THE ANSWER READ HOSTILE, AND ANSWERED AGAIN; THE BANKING SEATS' LINES (rows 2827 to 2834; P-1018, P-1020, P-1017) (2027-01-01)”
 - “S315z THE FIRST TEST IS ANSWERED, AND TWO RULINGS OF THE AUTHOR (row 2825; P-1018, P-1019, P-1020) (2027-01-01)”
@@ -203,11 +204,10 @@ and the five close together; and there three versions have a hand. Room for thre
 - “S315w SOMETHING MADE TO ACT, AND THE SWEEP BEGUN (row 2818; P-1017) (2027-01-01)”
 - “S315v A CORRECTION AFTER THE WEB SEAT'S READER, AND THE PHYSICAL SEAT'S SECOND PAGE (rows 2814, 2815; P-1017) (2027-01-01)”
 - “S315u THE AUTHOR'S RULING: ONE TEST OF THE PHYSICAL SEAT'S (P-1018) (2027-01-01)”
-- “S315t THE PHYSICAL SEAT'S MAP FOR THE SKELETON (row 2809; P-1017) (2027-01-01)”
 
 ## The latest campaign line
 
-“LATEST (2027-01-01, S316b).** **The physical seat's second page on one meeting goes to sm2 for a cold reading (card M122; P-1018):** the argument that the one matching which each history's way in picks at a mirror place is not what the ordinary meetings near by lead up to. *It is sm2 and not sm3, because the page argues with sm3's own rule.* Receipts to the physical seat, sm3, the SM seat and the advisor seat for what came in on this day; the next step is the physical seat's to propose (P-1019). 0 of 19.”
+“LATEST (2027-01-02, S316c).** **The physical seat's second page has been read cold by sm2 (row 2835): the limit holds, and is proved.** At a place that a mirror holds, two ways in look alike from the place itself; one crossing comes in by each, and the law counts two there. *Who asks which one asks for something that is not there.* It selects nothing. **The physical seat has proposed the next step (row 2837), and the author has said yes (P-1021; card M80):** does the law of crossings itself require that the comparisons at one marked shape belong to one common arrangement? In its small input four of eight triples of pair comparisons do. *At the author's word that seat's question, on its page…”
 
 ## Completeness (nothing skipped silently)
 

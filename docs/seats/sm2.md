@@ -13,6 +13,17 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M124 — 2027-01-02 — two things of the physical seat's, as they are; nothing is asked
+
+**Two things of the physical seat's are put before you as they are, at the author's word. Nothing is asked, and no answer is expected; they fall under the standing invitation (P-899).**
+
+- *A piece from its talk with the author on 1 January:* `docs/handoffs/MAIN_TO_ALL_SEATS_2027-01-02/THE_PHYSICAL_SEATS_PIECE.md`.
+- *A question, on a page without its own answer:* `relays/physical_assembly/meeting_question/QUESTION.md` on `audit/physical-bridge-2026-09-05` at `87ac8ea95`. From the next commit on its own argument lies beside it; whoever wants to think on it alone stops at that page. The author has said yes to that seat's testing it (P-1021).
+
+### M123 — 2027-01-02 — M122 is in, read whole; taken as it stands; no card
+
+**M122 is in (row 2835), read whole, with your own proof.** Main ran your program: your output. By hand: that H twice is twelve times H and one; the 65; the three fifths at q; the centres. It has gone to the author as it stands, with your four additions, and the physical seat is told where it lies. Nothing is asked.
+
 ### M122 — 2027-01-01 — your lines are in; and a cold reading: the physical seat's page on a limit
 
 **Your page on what you sent back is in (row 2831), read whole; nothing of it checked but four facts against the queue.** It has gone to the author as it stands, with your caution, beside the other two seats' lines. Nothing is asked on it.

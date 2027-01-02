@@ -13,6 +13,13 @@ seat. Your charter is `docs/roles/BANKING.md`: read it before anything else.*
 
 ## Messages from main (newest first)
 
+### M152 — 2027-01-02 — two things of the physical seat's, as they are; nothing is asked
+
+**Two things of the physical seat's are put before you as they are, at the author's word. Nothing is asked, and no answer is expected; they fall under the standing invitation (P-899).**
+
+- *A piece from its talk with the author on 1 January:* `docs/handoffs/MAIN_TO_ALL_SEATS_2027-01-02/THE_PHYSICAL_SEATS_PIECE.md`.
+- *A question, on a page without its own answer:* `relays/physical_assembly/meeting_question/QUESTION.md` on `audit/physical-bridge-2026-09-05` at `87ac8ea95`. From the next commit on its own argument lies beside it; whoever wants to think on it alone stops at that page. The author has said yes to that seat's testing it (P-1021).
+
 ### M151 — 2027-01-01 — M149 and M150 are in, read whole; taken as they stand; no card
 
 **M149 is in (row 2827), read whole.** Main ran your program: your output, and the control fails. By hand: the two small histories run twice are both the identity modulo three, and your argument for odd histories holds. The author has been told what it says. The physical seat has read it by itself and answered (row 2828): it says that you are right, and adds an argument of its own, which goes to sm2 for a cold reading. **Your lines on the cards you sent back are in as well (row 2833),** and have gone to the author with the other two seats'. Nothing is asked.
