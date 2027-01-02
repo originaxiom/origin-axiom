@@ -1,8 +1,12 @@
 DECISIVE: A, one vector alike: h = (1, i, 0), M_u = [1 0; 0 0], M_d = [1 0; 1 0]: rho = 0 True, |V33| = 1 True, s_L = 0 True, t = 0 True
 DECISIVE: A: there F = (2 sqrt(3) - 3)/6 = 0.077350; in floating point rho 0.000000, F 0.077350
 DECISIVE: A: of 500 integer members of the family, rho = 0, |V33| = 1, s_L = 0 and t = 0 exactly on 500
-DECISIVE: B, general draws, the conjugate reading: 120000 draws, 122 with t <= S, 0 below the floor, 0 of these with t <= S
-DECISIVE: B, general draws, one vector alike: 120000 draws, 25996 with t <= S, 81 below the floor, 81 of these with t <= S
-DECISIVE: B, aimed draws, the conjugate reading: 1000000 draws, 20377 with t <= S, 0 below the floor, 0 of these with t <= S
-DECISIVE: B, aimed draws, one vector alike: 1000000 draws, 845615 with t <= S, 3519 below the floor, 3519 of these with t <= S
+counted: general draws, the conjugate reading: 122 with t <= S, 0 below the floor, 0 of these with t <= S
+DECISIVE: B, general draws, the conjugate reading: 120000 draws; more than 100 with t <= S: True; below the floor: none
+counted: general draws, one vector alike: 25996 with t <= S, 81 below the floor, 81 of these with t <= S
+DECISIVE: B, general draws, one vector alike: 120000 draws; more than 100 with t <= S: True; more than 10 below the floor: True
+counted: aimed draws, the conjugate reading: 20377 with t <= S, 0 below the floor, 0 of these with t <= S
+DECISIVE: B, aimed draws, the conjugate reading: 1000000 draws; more than 15000 with t <= S: True; below the floor: none
+counted: aimed draws, one vector alike: 845615 with t <= S, 3519 below the floor, 3519 of these with t <= S
+DECISIVE: B, aimed draws, one vector alike: 1000000 draws; more than 15000 with t <= S: True; more than 1000 below the floor: True
 DECISIVE: part A: holds; part B: holds
