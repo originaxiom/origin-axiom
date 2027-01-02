@@ -1,0 +1,8 @@
+# M75 marked-pair information audit, following SEAMS
+
+Before running. Same fixed G and q. No third history or new joint-law test. The hand argument predicts a larger class for the existing question at the marked seam. Write F(t) for the positive digit block (1,t,2). H and D were F(3) and F(1).
+
+* F(t) should pass q for every positive t. The symmetric form [5 1; 1 2] should make each block self-adjoint, uniquely up to scale already from H,D. In the ansatz (x,t,z) expect just (1,2) as outer digits if two different t work.
+* At a given block cut, a product should pass q exactly when the block labels read the same both ways. The two images should then meet G transversely at p. Check all strings on 1,2,3 with one through eight blocks, retaining even counts and powers for the axis test. For each length n expect 3^n words and 3^ceil(n/2) hits. Compare the geometric circle intersection in both charts, the bilinear condition and reversal. Try outer digits 1 through 12 against t=1,3.
+* A single ordered row starting at (1,1) should decode all positive digit strings exactly by subtracting multiples from the larger entry. Check every string above. For binary prefixes of length 1 through 7 on 1 and 3 with central label 2, expect a table of passes for prefix, centre, reversed second prefix equal to the identity matrix. This tests the distinguishability lower bound, not the evolution of an observer.
+* Erasing the order of labels, using ordinary transpose in the digit frame, accepting a cyclic rotation of a block palindrome as the same marked question, or silently changing the seed to (2,1) must each fail. Preserve the first evidence. Old targets are known. The extension, uniqueness and memory bounds require proofs.
