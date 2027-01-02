@@ -37,6 +37,10 @@ count.
   k/2^k, and given its length the closed word *is* drawn blindly; the share falls by 0.957 a step in the end.
 - **So nearly every long state differs from its own mirror image.** *It has a hand by its shape, with the sign or
   without.*
+  *(Added 2027-01-02: the listening seats heard this first, on 2 December, on closed histories sorted by trace, in their
+  second wave (`AGY_W2_2026-12-02_FINDINGS.md`): five kinds under the two mirrors, and the kind that is unlike all its
+  images becomes the largest. Main found it on 1 January. I had swept both listening seats and not found that page. What is
+  left as new here is the same along a walk, with its rate.)*
 
 **What becomes of the joint.** On a symmetric state B1481 stands, on the range it looked at: with the sign every spin
 structure has a hand, without it at least two have none. But that matters on a share of states that dies out. *Along
