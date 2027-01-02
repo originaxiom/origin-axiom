@@ -1,0 +1,7 @@
+# M75 local information control, before execution
+
+Same G=(3) against one odd word at a time. Use H=(1,3,2), D=(1,1,2) already used in UNFOLD. Mark a seam of W=H^j D H^j, then a second seam twelve turns earlier, so the same ring reads H^(j+2) D H^(j−2). These are different visits. Holding the location relative to each seam fixed is intentional. Separately carry the same mark through the chart change as a control.
+
+For j=3 through 32 I expect the same last and next 6(j−2) letters, same phase, same return trace and residue modulo three. Both placements should keep the same crossing certificates LLR against RLL and LLLRR against RLLRL at the same aligned edges as for H. At the first seam both should have the marked mirror height squared 9/4 and meet G at p. At the second seam the marked height should differ and the two transverse positions on G should separate, with their side alternating. I expect f(M,q) equal to zero vs (−1)^j 31536/5 from a hand multiplication. Test the height directly in the separate VISITS lists at the end of each half, as well as the positions from conjugated axes. The finite tests are controls for a local distinction argument, not a frequency estimate or a three-history experiment.
+
+Faults to reject separately are identifying the two visits just from matching letters, calling a correctly transported original mark a different visit, and substituting the forward reading for the reverse one in the first certificate. Results of earlier crossing and visiting work are known. Preserve the first output.
