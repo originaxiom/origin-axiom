@@ -1,0 +1,12 @@
+words: [(3, 1, 1, 0), (9, 4, 7, 3), (5, 2, 3, 1)] 
+local placements of each at p: [[(1, -5, 0, -1), (1, 0, 0, 1)], [(2, -1, 1, 0), (3, 1, 1, 0)], [(2, -1, 1, 0), (3, 1, 1, 0)]]
+comparisons for each pair: [2, 2, 2] ; triples of them: 8 ; from one arrangement: 4 , each by {2} choices of frame
+  cosines -0.7295 -0.8838 -0.6139  flat: -1.4819  without signs, the nearer of two: 0.1015  none
+  cosines -0.7295 -0.8838 +0.9648  flat: -0.0000  without signs, the nearer of two: 0.0000  one arrangement
+  cosines -0.7295 +0.9878 -0.6139  flat: -0.0000  without signs, the nearer of two: 0.0000  one arrangement
+  cosines -0.7295 +0.9878 +0.9648  flat: -2.8291  without signs, the nearer of two: 0.0482  none
+  cosines +0.9119 -0.8838 -0.6139  flat: -0.0000  without signs, the nearer of two: 0.0000  one arrangement
+  cosines +0.9119 -0.8838 +0.9648  flat: -3.0985  without signs, the nearer of two: 0.0116  none
+  cosines +0.9119 +0.9878 -0.6139  flat: -2.2902  without signs, the nearer of two: 0.0782  none
+  cosines +0.9119 +0.9878 +0.9648  flat: -0.0000  without signs, the nearer of two: 0.0000  one arrangement
+whole-number weights with each comparison once: [] ; halves: True

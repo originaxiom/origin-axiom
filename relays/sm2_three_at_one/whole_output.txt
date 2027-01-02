@@ -1,0 +1,3 @@
+a mirror, two: 0 ways
+two mirrors square to each other, four: 8 ways
+three mirrors, six: 0 ways
