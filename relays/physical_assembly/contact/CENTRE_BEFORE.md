@@ -1,0 +1,3 @@
+# Correction control for BLOCKS and SEAMS, before the run
+
+Two temporary proof readers identified the same incorrect formula at 3badc7971. Expect centre 2+(a−d)/(2b) for the T0 image, with H giving 11/4. The old trace expression gives 7/2. Check the actual conjugate, the margin 0<a−b−d<2b, the two incident angles by radii against their signed trace magnitudes at hits, and the auxiliary intertwining identity suggested by the geometry reader. Reuse the old label range 1..3 of lengths 1..8 and both old SEAMS readings for j=3..32. Check an unknown-seed collision and sorted terminal reconstruction. The old centre formula must fail. No joint-event run.
