@@ -205,7 +205,8 @@ def main(control):
     for name, c, part, low in (("general", c1, 100, 10), ("aimed", c2, 15000, 1000)):
         for alike, what in ((False, "the conjugate reading"), (True, "one vector alike")):
             n, p, v, vp = c[alike]
-            print("counted: %s draws, %s: %d with t <= S, %d below the floor, %d of these with t <= S" % (name, what, p, v, vp))
+            print("counted: %s draws, %s: %d with t <= S, %d below the floor, %d of these with t <= S"
+                  % (name, what, p, v, vp))
             print(tag + "B, %s draws, %s: %d draws; more than %d with t <= S: %s; %s"
                   % (name, what, n, part, p > part, "more than %d below the floor: %s" % (low, vp > low) if alike
                      else "below the floor: %s" % ("none" if v == 0 else "some")))
