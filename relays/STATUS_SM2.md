@@ -1,6 +1,6 @@
 seat: sm2
-read: M122
-state: nothing due; M122 answered
+read: M124
+state: nothing due; M123 and M124 read
 on: 2026-12-30, verdicts opened: Q0282 A, Q0258 A, Q0281 A, Q0283 A (before: Q0266 A, Q0267 A, Q0268 A, Q0270 R, Q0272 A, Q0276 R, Q0277 A, Q0278 R, Q0279 A)
 needs: nothing
 next push: on a new message or card
