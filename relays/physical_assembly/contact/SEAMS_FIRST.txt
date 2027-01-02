@@ -1,0 +1,15 @@
+python3 -B seams.py
+j 3 one pass 40 matching turns each side 6 exact heights? True False x side 1
+j 4 one pass 52 matching turns each side 12 exact heights? True False x side -1
+j 32 one pass 388 matching turns each side 180 exact heights? True False x side -1
+PASS j=3..32, seam distinction, transported mark and both finite crossings
+exit=0
+python3 -B seams.py --forward
+FAIL first certificate
+exit=1
+python3 -B seams.py --merge
+FAIL separate visits
+exit=1
+python3 -B seams.py --no-transport
+FAIL carried mark
+exit=1
