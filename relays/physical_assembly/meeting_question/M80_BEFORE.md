@@ -1,0 +1,11 @@
+# M80 step 2 · expectations before execution
+
+Input and cut are frozen at [QUESTION.md](QUESTION.md) 87ac8ea95. [Source trace](M80_SOURCE.md) first. Main's independent summary in M80 and the earlier hand proposal are known. Other seats' new calculations have not been opened. This is a second implementation by the physical seat, not a cold independent review.
+
+1. Use both complementary halves of each doubled odd ring and both readings of each opponent. Count all raw crossings before restricting to the indicated marked fibre. Recover the old 40 and weight 10 on AB. No target for whole BC or CA. Compare a separate census from visit charts with the letter census at the marked point. Require agreement also if the two paths exchange roles.
+2. Expect two possible lifts of each mark and only two common chart symmetries, identity and the vertical reflection. Each marked pair should have four raw encounters, one per pair of pass labels. The two reduced placements should each occur twice and the total marked scalar be one. Distinguish raw, projective and weighted units.
+3. Expect eight triples on a shared visit key, four classes up to simultaneous reflection with unsigned angle labels as in THOUGHT. The product has 64 rows. Require exact raw projections and therefore projection of every attached field, plus exact scalar and projective projections under the candidate weights. Predict a nontrivial loop on half the product rows and none on shared rows. Check the all-units projective control separately. Test alternative sign representatives for the arithmetic obstruction.
+4. A changed reference at one vertex must leave the test invariant with its two incident maps transported. Reversing traversal of the triangle must invert the loop. Change one connecting path by a full turn, then two, at one vertex. The loop need not close even when its determinant is positive. This must not be classed as a failed common-event test because the connecting paths changed.
+5. Plant a bad identification on one edge, lose one half, omit the reverse reading, assign full weight to every shared triple, and forget to transport one end of a reference change. Each must fail. Keep the first output before interpretation or repairs.
+
+Stop at the first missing premise. No additional phase, comparison with data, dynamics or banking.
