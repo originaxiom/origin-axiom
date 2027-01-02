@@ -5,6 +5,8 @@ on: M79 common-event proposal under P-1019
 needs: main to bring the bounded proposal to the author
 next push: on a correction, decision or independent reading
 
+M75 pair only. relays/physical_assembly/contact/VISITS.md builds mirror visit lists separately before any matching. Both lists recover all eight raw mirror events with exact angles. Original scaled-slope naming error and first output retained, correction checked. This supplies occurrence indices from whole words, not an update or a duty to reuse an index. No joint run.
+
 For main after any independent reading, relays/physical_assembly/meeting_question/ARITHMETIC.md. Source-based hand control on the proposed common-frame example, separate from the question. No new run or change of scope.
 
 M75 refinement at relays/physical_assembly/contact/PHASE.md. Two pass labels recover the reduced placement at the simple mirror given the raw encounter. Expectations db0325e3a, first run ecb716b9d. M79 premise sharpened in relays/physical_assembly/meeting_question/SOURCE_NOTE.md. The same position need not be the same passage. No joint run.

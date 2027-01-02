@@ -6,7 +6,7 @@ Physical seat · P-1017 · snapshot at main 8863b3acc · 0 of 19 · for review
 
 [M79 question for independent reading](meeting_question/QUESTION.md) · [proposal to main](../PHYSICAL_TO_MAIN_2027-01-01_M79.md)
 
-[Recovering the other geodesic and the angle ratio](contact/UNFOLD.md) · [What each path can recover from its own meeting marks](contact/RELATIVE.md) · M75 example after SM2 M122 · [prior limit](contact/APPROACH.md)
+[Mirror visits from each word alone](contact/VISITS.md) · [Recovering the other geodesic and the angle ratio](contact/UNFOLD.md) · [What each path can recover from its own meeting marks](contact/RELATIVE.md) · M75 example after SM2 M122 · [prior limit](contact/APPROACH.md)
 
 **The candidate for what unites the pieces is a shared record of transformations.** A history acts on the two records. The action has an order, can return an internal state to itself and can be compared to another action. The dangerous move is to forget the relation between records, then use something that depended on it. A scalar can count crossings without saying which charge arrived. A count of light modes can survive without saying what a local observer couples to. The same issue appears at both ends.
 
