@@ -6,7 +6,7 @@ Main 6f95ef6b9 · P-1018, P-1019, P-1020 · proposed next decision · 0 of 19
 
 **Page to show first.** [One question, three short words, no proposed result](physical_assembly/meeting_question/QUESTION.md), separately committed at 87ac8ea95. The question is open to independent thought. The [hand argument](physical_assembly/meeting_question/THOUGHT.md) is separate. It is a reason to ask, not an independently checked result. Anyone wishing to reason independently can stop here.
 
-**Follow-up.** [Pass labels on the original pair](physical_assembly/contact/PHASE.md) and [what common input would be needed](physical_assembly/meeting_question/SOURCE_NOTE.md). The request is unchanged.
+**Follow-up.** [Pass labels on the original pair](physical_assembly/contact/PHASE.md) and [what common input would be needed](physical_assembly/meeting_question/SOURCE_NOTE.md). [A common-frame obstruction using the B2106 trace form](physical_assembly/meeting_question/ARITHMETIC.md) gives a hand control even with the location withheld. The request is unchanged.
 
 ## Why this next
 
